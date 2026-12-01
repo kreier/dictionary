@@ -19,8 +19,8 @@
   },
   {
     "key": "pdf_subject",
-    "text": "인류의 타임라인",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "text": "기원전 4000년부터 현재까지의 인류 역사 연대표",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "False",
@@ -109,7 +109,7 @@
   },
   {
     "key": "day",
-    "text": "낮",
+    "text": "일",
     "english": "day",
     "notes": "",
     "tag": "text",
@@ -398,7 +398,7 @@
   {
     "key": "jesus_service",
     "text": "예수의 3년 반의 봉사 기간 후, 기원 33년 니산월 14일에 처형되심.",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "유럽의 30년 전쟁 1618년~1648년",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "바울의 1차 선교 여행, c. 47년~48년 바나바와 요한 마가와 함께",
+    "text": "바울의 1차 선교 여행, 기원 47~48년경 바나바와 요한 마가와 함께",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "안티오크에서의 할례 문제, 예루살렘 회의 c. 49년",
+    "text": "안티오크에서의 할례 문제, 예루살렘 회의 기원 49년경",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,8 +613,8 @@
   },
   {
     "key": "missionary2",
-    "text": "두 번째 선교 여행 c. 49년~52년 실라(실바누스)",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "text": "두 번째 선교 여행 기원 49~52년경 실라(실바누스)와 함께",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "세 번째 선교 여행 c. 52년~56년",
+    "text": "세 번째 선교 여행 기원 52~56년경",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "가이사랴에 감금된 바울 c. 56년-58년",
+    "text": "가이사랴에 감금된 바울 기원 56~58년경",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "바울이 로마에서 첫 번째 투옥됨 c. 59년-61년",
+    "text": "바울이 로마에서 첫 번째 투옥됨 기원 59~61년경",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "바울이 로마에서 두 번째 투옥됨 c. 65년, 디모데 후서가 기록되고 바울이 처형됨",
+    "text": "바울이 로마에서 두 번째 투옥됨 기원 65년경, 디모데 후서가 기록되고 바울이 처형됨",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -722,7 +722,7 @@
   {
     "key": "event_division_kingdom",
     "text": "기원전 997년 이스라엘 분열",
-    "english": "Division of Israel 997 BCE",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "기원전 607년 왕국이 분열된 지 390년 후 바벨론에 의해 예루살렘 멸망(에스겔 4:5)",
+    "text": "기원전 607년 왕국이 분열된 지 390년 후 바빌론에 의해 예루살렘 멸망(에스겔 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "70년 티투스 휘하의 로마에 의해 예루살렘을 멸망",
+    "text": "기원 70년 티투스 휘하의 로마에 의해 예루살렘 멸망",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "1914년 나라들의 때의 끝 (누가 21:24), 하나님의 왕국이 하늘에서의 통치 시작",
+    "text": "1914년 나라들의 때의 끝(누가 21:24), 하느님의 왕국이 하늘에서 통치 시작",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,8 +865,8 @@
   },
   {
     "key": "vulgate",
-    "text": "제롬의 불가타 완성(성경의 라틴어 번역) c. 405년",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "text": "제롬의 불가타 완성(성경의 라틴어 번역) 기원 405년경",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -974,7 +974,7 @@
   {
     "key": "69weeks3",
     "text": "29년 예수의 봉사 시작 (누가 복음 3:1, 21)",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1028,7 +1028,7 @@
   {
     "key": "columbus",
     "text": "1492년 아메리카 대륙의 콜럼버스 이전 시대의 끝",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "1776년 미국 13개 식민지의 독립 선언",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1118,7 +1118,7 @@
   {
     "key": "watchtower",
     "text": "1879년 “시온의 파수대와 그리스도의 임재의 전령” 창간호 발행",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "1931년 오하이오주 콜럼버스에서 성경 연구생들은 여호와의 증인이라는 새로운 이름 채택",
+    "text": "1931년 오하이오주 콜럼버스에서 성경 연구생들이 여호와의 증인이라는 새 이름 채택(이사야 43:10, 12)",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "1960년 6월 18일 영국 맨체스터에서 “신세계역 성경” 발표",
+    "text": "1960년 6월 18일 영국 맨체스터에서 “신세계역 성경” 발표, 성경 여러 곳에 여호와라는 이름을 복원",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "2013년 연례 총회에서 개정판 “신세계역 성경”이 발표",
+    "text": "2013년 연례 총회에서 디지털 및 온라인 사용에 최적화된 개정판 “신세계역 성경” 발표",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1262,7 +1262,7 @@
   {
     "key": "leningrad_codex",
     "text": "1008년 카이로에서 레닌그라드 책자본 기록",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1280,7 +1280,7 @@
   {
     "key": "john",
     "text": "기원 96년-98년 요한이 파트모스 섬에 유배되어 있는 동안 “계시록” 기록",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1297,8 +1297,8 @@
   },
   {
     "key": "buddha",
-    "text": "붓다 – 고타마 싯다르타 c. 기원전 563년~483년경",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "text": "붓다 – 고타마 싯다르타 기원전 563~483년경",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "대안으로 부처님 c. 기원전 480년~400년",
+    "text": "붓다(다른 연대설) 기원전 480~400년경",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "모하메드 c. 570년~632년",
+    "text": "모하메드 기원 570년경~632년",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,8 +1351,8 @@
   },
   {
     "key": "confucius",
-    "text": "공자 c. 기원전 551년~479년",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "text": "공자 기원전 551~479년경",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1370,7 +1370,7 @@
   {
     "key": "hijrah",
     "text": "히즈라 - 메카에서 메디나로의 여행 622년 7월 16일",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "기원전 1553년 모세는 애굽에서 탈출 – 출애굽기 2:15, 사도행전 7:23",
+    "text": "기원전 1553년 모세가 이집트에서 도망함 – 출애굽기 2:15, 사도행전 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "기원전 1513년 이집트가 10가지 재앙을 받음",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1424,7 +1424,7 @@
   {
     "key": "joseph_sold",
     "text": "요셉은 17세에 노예로 팔림 – 창 37:2",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
+    "key": "affliction",
     "text": "400년 동안의 괴롭힘(행 7:6) – 이스마엘, 기원전 1913년",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1478,7 +1478,7 @@
   {
     "key": "persia",
     "text": "고레스 대왕, 캄비세스 2세, 다리우스 1세(기원전 490년), 크세르크세스 1세(기원전 480년)(에스더의 남편, 다니엘 11:2)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "셀레우코스 1세 니카토르(v5) 시리아에서 안티오코스 3세(10절) 및 셀레우코스 4세(18, 19절)에서 옥타비아누스(20절) 및 티베리우스(21-24절)까지",
+    "text": "셀레우코스 1세 니카토르(5절) 시리아에서 안티오코스 3세(10절) 및 셀레우코스 4세(18, 19절)에서 옥타비아누스(20절) 및 티베리우스(21-24절)까지",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1532,7 +1532,7 @@
   {
     "key": "king_south",
     "text": "프톨레마이오스 1세, 2세, 3세, 4세(11, 12절), 5세(15, 16절) - 기원전 31년 악티움 전투",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "독일과 빌헬름 1세 1871년(v28), 1914년(v29), 1935년(v30b), 1939년(v31a)",
+    "text": "독일과 빌헬름 1세 1871년(28절), 1914년(29절), 1935년(30절 하), 1939년(31절 상)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "2017년 이후 러시아 (5월 20일)",
+    "text": "2017년 이후 러시아(파20 5월)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1710,7 +1710,7 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
+    "key": "suryavarman2",
     "text": "수르야바르만 2세 국왕이 앙코르와트 건설 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
+    "key": "affliction1",
     "text": "400년의 괴롭힘",
-    "english": "400 year infliction",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "False",
@@ -1855,8 +1855,8 @@
   },
   {
     "key": "Herodotus",
-    "text": "헤로도토스 ㄷ. 484 – 다. 기원전 425년, 『역사』 집필",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "text": "헤로도토스 기원전 484년경~425년경, 『역사』 집필",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "False",
@@ -1874,7 +1874,7 @@
   {
     "key": "Aristotle",
     "text": "아리스토텔레스 기원전 384년 – 기원전 322년",
-    "english": "Aristotle 384 – 322 BC",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "False",
@@ -1891,8 +1891,8 @@
   },
   {
     "key": "Ptolemy",
-    "text": "프톨레마이오스 c 100 – c. 기원 170년",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "text": "프톨레마이오스 기원 100년경~170년경",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1909,8 +1909,8 @@
   },
   {
     "key": "Pythagoras",
-    "text": "피타고라스 ㄷ. 570 – c. 기원전 495년",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "text": "피타고라스 기원전 570년경~495년경",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1927,8 +1927,8 @@
   },
   {
     "key": "Plato",
-    "text": "플라톤 ㄷ. 427 – c. 기원전 348년",
-    "english": "Plato c. 427 – c. 348 BC",
+    "text": "플라톤 기원전 427년경~348년경",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1945,8 +1945,8 @@
   },
   {
     "key": "Socrates",
-    "text": "소크라테스 ㄷ. 470 – c. 기원전 399년",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "text": "소크라테스 기원전 470년경~399년경",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "요세푸스 ㄷ. 37 – 다. 기원 100년",
+    "text": "요세푸스 기원 37년경~100년경",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "라기스 편지 ㄷ. 기원전 590년",
+    "text": "라기스 편지 기원전 590년경",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "라기스 부조 ㄷ. 기원전 681년",
+    "text": "라기스 부조 기원전 681년경",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "메사비석(모압석) 다. 기원전 840년",
+    "text": "메사 비석(모압석) 기원전 840년경",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2107,8 +2107,8 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "c. 기원전 1600-1046년",
-    "english": "c. 1600-1046 BC",
+    "text": "기원전 1600~1046년경",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2125,8 +2125,8 @@
   },
   {
     "key": "western-zhou",
-    "text": "c. 기원전 1046-771년",
-    "english": "c. 1046-771 BC",
+    "text": "기원전 1046~771년경",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2144,7 +2144,7 @@
   {
     "key": "qin-dynasty",
     "text": "진 기원전 221-207",
-    "english": "Qin 221-207 BC",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2179,8 +2179,8 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "삼국시대 220-280 CE",
-    "english": "Three kingdoms 220-280 CE",
+    "text": "삼국 시대 기원 220~280년",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2197,8 +2197,8 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "16개 왕국 304-439 CE",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "text": "오호십육국 기원 304~439년",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 우저우",
+    "text": "690~705 무주",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2269,8 +2269,8 @@
   },
   {
     "key": "gonghe",
-    "text": "공허섭정(기원전 841-828년)",
-    "english": "Gonghe Regency 841-828 BC",
+    "text": "공화 섭정(기원전 841~828년)",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2288,7 +2288,7 @@
   {
     "key": "Ashoka",
     "text": "아쇼카(기원전 304-232년경)는 불교를 장려했습니다.",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2324,7 +2324,7 @@
   {
     "key": "Angloamerica2",
     "text": "영미권은 다니엘 2:33, 41-43의 예언에서 진흙과 철이 섞인 발로 상징됩니다.",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2430,7 +2430,7 @@
     "category": "text"
   },
   {
-    "key": "annointed",
+    "key": "anointed",
     "text": "왕국 통치자들의 집합 (마태복음 24:31; 고린도전서 15:50-53; 데살로니가전서 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "아마겟돈 전쟁 (요한계시록 16:14, 16; 이사야 13:9; 베드로후서 3:12)",
+    "text": "아마겟돈 전쟁(계시록 16:14, 16; 이사야 13:9; 베드로 후서 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2466,7 +2466,7 @@
     "category": "text"
   },
   {
-    "key": "millenium",
+    "key": "millennium",
     "text": "하느님의 왕국이 1000년 통치를 시작합니다 (계시 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "지난 2000년간 수십억의 세계 인구",
+    "text": "지난 2000년간의 세계 인구(10억 명 단위)",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2611,8 +2611,8 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "아메리카 대륙에서 가장 큰 도시, 피라미드 건설 c. 기원 200년",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "text": "아메리카 대륙에서 가장 큰 도시, 피라미드 건설 기원 200년경",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Anno Domini의 발명가인 Dionysius Exiguus",
+    "text": "서기(Anno Domini) 기원법의 창시자 디오니시우스 엑시구스",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "al-Khwarizmi는 Al-Jabr(대수학)을 씁니다.",
+    "text": "알콰리즈미, 알자브르(Al-Jabr, 대수학) 저술",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,8 +2719,8 @@
   },
   {
     "key": "al-azhar",
-    "text": "Al-Azhar University가 카이로에 설립됨",
-    "english": "Al-Azhar University is established in Cairo",
+    "text": "카이로에 알아즈하르 대학교 설립",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "Maya Calendar의 시작 계산 기원전 8 월 11 일 기원전.",
+    "text": "마야 달력의 계산된 시작일: 기원전 3114년 8월 11일",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,8 +2809,8 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "기음. 2070 - c. 기원전 1600 년, 서부 Zhou 기간 동안 가장 초기의 언급",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "text": "기원전 2070년경~1600년경; 서주 시대에 처음 언급된 시대",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "False",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "중국의 Xia 왕조",
+    "text": "중국의 하나라",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "조셉과 야곱은 이집트에서 재결합했다 - 1728 년 기원전. (창 45:11; 47 : 9)",
+    "text": "요셉과 야곱이 이집트에서 재회함 – 기원전 1728년(창세기 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": "다니엘 11 장에서 남쪽 왕",
+    "text": "다니엘 11장의 남방 왕",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "다니엘 11에서 북쪽 왕",
+    "text": "다니엘 11장의 북방 왕",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "다니엘 2의 철 다리",
+    "text": "다니엘 2장의 철 다리",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "코덱스 아르겐테우스 c. 505",
+    "text": "코덱스 아르겐테우스 기원 505년경",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "알레포 코덱스 c. 920",
+    "text": "알레포 코덱스 기원 920년경",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3061,8 +3061,8 @@
   },
   {
     "key": "francia",
-    "text": "기음. 481/509 – 843 C.E., 메로빙거 왕조는 751년까지, 이후 카롤링거 왕조",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "text": "기원 481/509년경~843년, 751년까지 메로빙거 왕조, 이후 카롤링거 왕조",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "False",
@@ -3116,7 +3116,7 @@
   {
     "key": "black_death",
     "text": "흑사병 1346-1353",
-    "english": "Black death 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "False",
@@ -3188,7 +3188,7 @@
   {
     "key": "timeline_created",
     "text": "이 타임라인은 인류 역사상, 그리고 지난 12만 5천 년 중 가장 더운 해인 2023년에 작성되었습니다.",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -3277,7 +3277,7 @@
   },
   {
     "key": "Mahalalel",
-    "text": "마할랄레엘(마할랄레엘)",
+    "text": "마할랄렐(마할랄레엘)",
     "english": "Mahalalel (Mahalaleel)",
     "notes": "Genesis 5:15; Luke 3:37",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "바락",
+    "text": "바락, 드보라, 야엘",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3727,7 +3727,7 @@
   },
   {
     "key": "Tola",
-    "text": "돌라와",
+    "text": "돌라",
     "english": "Tola",
     "notes": "Judges 10:1",
     "tag": "bible",
@@ -3781,7 +3781,7 @@
   },
   {
     "key": "Ibzan",
-    "text": "입산과",
+    "text": "입산",
     "english": "Ibzan",
     "notes": "Judges 12:8",
     "tag": "bible",
@@ -3925,7 +3925,7 @@
   },
   {
     "key": "Malachi",
-    "text": "말라기서",
+    "text": "말라기",
     "english": "Malachi",
     "notes": "Malachi 1:1; bible book ",
     "tag": "bible",
@@ -3943,7 +3943,7 @@
   },
   {
     "key": "Ruth",
-    "text": "룻기",
+    "text": "룻",
     "english": "Ruth",
     "notes": "Ruth 1:4; bible book ",
     "tag": "bible",
@@ -3961,7 +3961,7 @@
   },
   {
     "key": "Ezra",
-    "text": "에스라가",
+    "text": "에스라",
     "english": "Ezra",
     "notes": "Ezra 7:1; bible book ",
     "tag": "bible",
@@ -3979,7 +3979,7 @@
   },
   {
     "key": "Nehemiah",
-    "text": "느헤미야서",
+    "text": "느헤미야",
     "english": "Nehemiah",
     "notes": "Nehemiah 1:1; bible book ",
     "tag": "bible",
@@ -3997,7 +3997,7 @@
   },
   {
     "key": "Esther",
-    "text": "에스더가",
+    "text": "에스더",
     "english": "Esther",
     "notes": "Esther 2:7; bible book ",
     "tag": "bible",
@@ -4015,7 +4015,7 @@
   },
   {
     "key": "Job",
-    "text": "욥기",
+    "text": "욥",
     "english": "Job",
     "notes": "Job 1:1; bible book ",
     "tag": "bible",
@@ -4447,7 +4447,7 @@
   },
   {
     "key": "Rachel",
-    "text": "레이첼",
+    "text": "라헬",
     "english": "Rachel",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4537,7 +4537,7 @@
   },
   {
     "key": "Levi",
-    "text": "남자 이름",
+    "text": "레위",
     "english": "Levi",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4699,7 +4699,7 @@
   },
   {
     "key": "Ephraim",
-    "text": "그리고 에브라임)",
+    "text": "및 에브라임)",
     "english": "and Ephraim)",
     "notes": "Genesis 41:52",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "애셔",
+    "text": "아셀",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "우스, 부스, 케무엘,",
+    "text": "우스, 부스, 그무엘,",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "헤세드, 하조,",
+    "text": "게셋, 하소,",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "필다쉬, 지들라프",
+    "text": "빌다스, 이들랍",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "테바",
+    "text": "데바",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "타하쉬",
+    "text": "다하스",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "기초·수학",
+    "text": "바스맛",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
-    "text": "샤마",
-    "english": "Schammah",
+    "key": "Shammah",
+    "text": "삼마",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "False",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "미자",
+    "text": "미사",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5131,7 +5131,7 @@
   },
   {
     "key": "Zepho",
-    "text": "제포",
+    "text": "스보",
     "english": "Zepho",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "케나즈",
+    "text": "그나스",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "잘람",
+    "text": "얄람",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5293,7 +5293,7 @@
   },
   {
     "key": "Kedar",
-    "text": "케달",
+    "text": "게달",
     "english": "Kedar",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5311,7 +5311,7 @@
   },
   {
     "key": "Mishma",
-    "text": "미슈마",
+    "text": "미스마",
     "english": "Mishma",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "아드벨, 밉삼",
+    "text": "앗브엘, 밉삼",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "하다드",
+    "text": "하닷",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5383,7 +5383,7 @@
   },
   {
     "key": "Tema",
-    "text": "테마",
+    "text": "데마",
     "english": "Tema",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "제투르",
+    "text": "여두르",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5419,7 +5419,7 @@
   },
   {
     "key": "Naphish",
-    "text": "나피쉬",
+    "text": "나비스",
     "english": "Naphish",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5581,7 +5581,7 @@
   },
   {
     "key": "Timna",
-    "text": "팀 나",
+    "text": "딤나",
     "english": "Timna",
     "notes": "Genesis 36:12; 1 Chronicles 1:36",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "햄",
+    "text": "함",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5635,7 +5635,7 @@
   },
   {
     "key": "Canaan",
-    "text": "가나안 땅",
+    "text": "가나안",
     "english": "Canaan",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "기르가스테",
+    "text": "기르가스 사람",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "아르카이트",
+    "text": "아르가 사람",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "신나이트",
+    "text": "신 사람",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "아르바디테",
+    "text": "아르왓 사람",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "제마라이트",
+    "text": "스마르 사람",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "카슬루",
+    "text": "가슬루힘",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5959,7 +5959,7 @@
   },
   {
     "key": "Lud",
-    "text": "루드",
+    "text": "룻",
     "english": "Lud",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6013,7 +6013,7 @@
   },
   {
     "key": "Joktan",
-    "text": "욕탄",
+    "text": "욕단",
     "english": "Joktan",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6049,7 +6049,7 @@
   },
   {
     "key": "Sheleph",
-    "text": "셀레프",
+    "text": "셀렙",
     "english": "Sheleph",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "하살마렛",
+    "text": "하살마웻",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6121,7 +6121,7 @@
   },
   {
     "key": "Uzal",
-    "text": "우잘",
+    "text": "우살",
     "english": "Uzal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "디클라, 오발",
+    "text": "디글라, 오발",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6229,8 +6229,8 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) 애굽인: 시편 105:23",
-    "english": "1) Egyptians: Psalms 105:23",
+    "text": "1) 이집트인: 시편 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "False",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) 아람어: 호세아 12:12",
+    "text": "3) 아람 사람: 호세아 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6338,7 +6338,7 @@
   {
     "key": "Cush_fn",
     "text": "7) 에티오피아인[구스인]: 왕하 19:9",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "False",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) 모압: 신명기 23:3, 4",
+    "text": "9) 모압 사람: 신명기 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "주디스?",
+    "text": "유딧?",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) 아모리 족속: 사사기 6:10",
+    "text": "19) 아모리 족속: 재판관기 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6607,7 +6607,7 @@
   },
   {
     "key": "Cain",
-    "text": "카인",
+    "text": "가인",
     "english": "Cain",
     "notes": "Genesis 4:1; son Enoch same name as other",
     "tag": "bible",
@@ -6643,7 +6643,7 @@
   },
   {
     "key": "Irad",
-    "text": "이라드",
+    "text": "이랏",
     "english": "Irad",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "메후야엘",
+    "text": "므후야엘",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "질라",
+    "text": "실라",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "여호아하스",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "True",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "여호아하스와 여호아스",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "True",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
+    "key": "Shallum",
     "text": "살룸",
-    "english": "Schallum",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "True",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "하박국",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "True",
@@ -8137,7 +8137,7 @@
   },
   {
     "key": "daniel2_11",
-    "text": "영미 세계 강국이 등장하다 등장하다",
+    "text": "영미 세계 강국이",
     "english": "Anglo-American World Power",
     "notes": "",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "요한 계시록 12:9",
+    "text": "계시록 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "사도행전 7:6",
     "english": "Acts 7:6",
     "notes": "",
@@ -8336,7 +8336,7 @@
   {
     "key": "eastern-zhou",
     "text": "기원전 770-256년",
-    "english": "770-256 BC",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "False",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 B.C.E.",
+    "text": "기원전 1943~1513년",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8372,7 +8372,7 @@
   {
     "key": "eastern-han",
     "text": "서기 25-220년",
-    "english": "25-220 CE",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8389,8 +8389,8 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 CE",
-    "english": "368-581 CE",
+    "text": "기원 368~581년",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8407,8 +8407,8 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 CE",
-    "english": "420-589 CE",
+    "text": "기원 420~589년",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8587,7 +8587,7 @@
   },
   {
     "key": "qing-dynasty_c",
-    "text": "청왕조",
+    "text": "청나라",
     "english": "Qing dynasty",
     "notes": "https://en.wikipedia.org/wiki/Qing_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "송나라 남쪽",
+    "text": "남송",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "송나라 북쪽",
+    "text": "북송",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "하왕조 서쪽",
+    "text": "서하",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "서부 저우",
+    "text": "서주",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "저우 동부",
+    "text": "동주",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "서부 한",
+    "text": "서한",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "한 동부",
+    "text": "동한",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8875,7 +8875,7 @@
   },
   {
     "key": "northern-dynasties_c",
-    "text": "북부 왕조",
+    "text": "북조",
     "english": "Northern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Northern_dynasties",
     "tag": "wiki",
@@ -8893,7 +8893,7 @@
   },
   {
     "key": "southern-dynasties_c",
-    "text": "남부 왕조",
+    "text": "남조",
     "english": "Southern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Southern_dynasties",
     "tag": "wiki",
@@ -8984,7 +8984,7 @@
   {
     "key": "inca_empire_c",
     "text": "잉카 제국",
-    "english": "Inca empire",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Trịnh 영주와 Nguyễn 영주",
+    "text": "찐 가와 응우옌 가",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9164,7 +9164,7 @@
   {
     "key": "seljuk_empire_c",
     "text": "셀주크 제국",
-    "english": "Seljuk empire",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9181,7 +9181,7 @@
   },
   {
     "key": "vandals_c",
-    "text": "파괴자",
+    "text": "반달족",
     "english": "Vandals",
     "notes": "https://en.wikipedia.org/wiki/Vandals",
     "tag": "wiki",

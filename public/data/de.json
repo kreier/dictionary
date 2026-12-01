@@ -19,8 +19,8 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Chronik der Menschheitsgeschichte von 4026 v. Chr. bis zur Gegenwart",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "text": "Chronik der Menschheitsgeschichte von 4026 v.u.Z. bis zur Gegenwart",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "True",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "Nisan 1513 v.u.Z bis Ziv 1034 v.u.Z.",
+    "text": "Nisan 1513 v.u.Z. bis Siw 1034 v.u.Z.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Jesus getauft im Herbst 29 u.Z",
+    "text": "Jesus getauft im Herbst 29 u.Z.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -398,7 +398,7 @@
   {
     "key": "jesus_service",
     "text": "3,5 Jahre Dienstzeit Jesu, getötet am 14. Nisan 33 u.Z.",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "Dreißigjähriger Krieg in Europa 1618-1648 u.Z.",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -614,7 +614,7 @@
   {
     "key": "missionary2",
     "text": "Zweite Missionsreise ca. 49-52 u.Z. mit Silas (Silvanus)",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Paulus in Gefangenschaft in Cäserea ca. 56-58 u.Z.",
+    "text": "Paulus in Gefangenschaft in Cäsarea ca. 56-58 u.Z.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -722,7 +722,7 @@
   {
     "key": "event_division_kingdom",
     "text": "Teilung Israels 997 v.u.Z.",
-    "english": "Division of Israel 997 BCE",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "Jerusalems Mauern aufgebaut 455 v.u.Z",
+    "text": "Jerusalems Mauern wiederaufgebaut 455 v.u.Z.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Ende der „Zeiten der Nationen“ (Lukas 21:24), Gottes Königkreich beginnt im Himmel zu regieren 1914 u.Z.",
+    "text": "Ende der „Zeiten der Nationen“ (Lukas 21:24), Gottes Königreich beginnt im Himmel zu regieren 1914 u.Z.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,8 +865,8 @@
   },
   {
     "key": "vulgate",
-    "text": "Vulgata von Hieronymus fertiggestellt (Lateinische Übersetzung der Bibel) ca. 405 u.Z.",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "text": "Vulgata von Hieronymus fertiggestellt (lateinische Übersetzung der Bibel) ca. 405 u.Z.",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -974,7 +974,7 @@
   {
     "key": "69weeks3",
     "text": "Jesus beginnt seinen Dienst 29 u.Z. (Lukas 3:1, 21)",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Opfergaben hören zur “Mitte der Woche” auf Daniel 9:27",
+    "text": "Opfergaben hören zur „Mitte der Woche“ auf – Daniel 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Kornelius am Ende der 70 Wochen getauft (Daniel 9:24) in 36 u.Z.",
+    "text": "Kornelius am Ende der 70 Wochen getauft (Daniel 9:24) 36 u.Z.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1028,7 +1028,7 @@
   {
     "key": "columbus",
     "text": "Ende der präkolumbianischen Zeitepoche in Amerika 1492",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "Unabhängigkeitserklärung der 13 Kolonien Amerikas 1776",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf entdeckt den Codex Sinaiticus aus dem 4ten Jahrhundert in 1844",
+    "text": "Tischendorf entdeckt den Codex Sinaiticus aus dem 4. Jahrhundert 1844",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1117,8 +1117,8 @@
   },
   {
     "key": "watchtower",
-    "text": "Erste Ausgabe des “Zion’s Watch Tower and Herald of Christ’s Presence” veröffentlicht in 1879",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "text": "Erste Ausgabe von „Zion’s Watch Tower and Herald of Christ’s Presence“ 1879 veröffentlicht",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "Am 1. Februar 1943 beginnt die “Watchtower Bible School of Gilead”",
+    "text": "Am 1. Februar 1943 beginnt die „Watchtower Bible School of Gilead“",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "“New World Translation of the Holy Scriptures” wird am 18 Juni 1960 in Manchester, England veröffentlicht; der Name Jehova and vielen Stellen wieder eingefügt",
+    "text": "„New World Translation of the Holy Scriptures“ wird am 18. Juni 1960 in Manchester, England, veröffentlicht; der Name Jehova an vielen Stellen wieder eingefügt",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Revidierte “New World Translation of the Holy Scriptures” auf Englisch auf der Jahresversammlung 2013 veröffentlicht, optimiert zur digitalen und online Benutzung",
+    "text": "Revidierte „New World Translation of the Holy Scriptures“ auf Englisch auf der Jahresversammlung 2013 veröffentlicht, optimiert für die digitale und Online-Nutzung",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "Geopolitische Situation “Kalter Krieg” 1945-1991",
+    "text": "Geopolitische Situation „Kalter Krieg“ 1945-1991",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1261,8 +1261,8 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex geschrieben in Kairo AD 1008",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "text": "Leningrad-Codex geschrieben in Kairo 1008 u.Z.",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1280,7 +1280,7 @@
   {
     "key": "john",
     "text": "Johannes schreibt die Offenbarung im Exil auf Patmos 96-98 u.Z.",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1297,8 +1297,8 @@
   },
   {
     "key": "buddha",
-    "text": "Siddhartha Gautama – Buddha ca.563-ca.483 v.u.Z.",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "text": "Siddhartha Gautama – Buddha ca. 563 – ca. 483 v.u.Z.",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1351,8 +1351,8 @@
   },
   {
     "key": "confucius",
-    "text": "Konfuzius ca.551-ca.479 v.u.Z.",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "text": "Konfuzius ca. 551 – ca. 479 v.u.Z.",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1369,8 +1369,8 @@
   },
   {
     "key": "hijrah",
-    "text": "Hidschra – Mecca nach Medina 16 Juli 622",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "text": "Hidschra – von Mekka nach Medina 16. Juli 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "1513 v.u.Z. zehn Plagen in Ägypten",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1424,7 +1424,7 @@
   {
     "key": "joseph_sold",
     "text": "Joseph als Sklave im Alter von 17 verkauft – 1Mo 37:2",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
+    "key": "affliction",
     "text": "400 Jahre Unterdrückung (Apg 7:6) – Ismael 1913 v.u.Z.",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1477,8 +1477,8 @@
   },
   {
     "key": "persia",
-    "text": "Cyrus der Große, Cambyses II, Darius I 490 v.u.Z., Xerxes I 480 v.u.Z. (Ehemann von Esther, Daniel 11:2)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "text": "Cyrus der Große, Kambyses II., Darius I. 490 v.u.Z., Xerxes I. 480 v.u.Z. (Ehemann von Esther, Daniel 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (v5) in Syrien, dann Antiochus III (v10) und Seleucus IV (v18, 19) bis zu Octavian (v20) und Tiberius (v21-24)",
+    "text": "Seleukos I. Nikator (V. 5) in Syrien, dann Antiochus III. (V. 10) und Seleukos IV. (V. 18, 19) bis zu Octavian (V. 20) und Tiberius (V. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,8 +1531,8 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) bis zur Schlacht bei Actium 31 v.u.Z.",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "text": "Ptolemäus I., II., III., IV. (V. 11, 12), V. (V. 15, 16) bis zur Schlacht bei Actium 31 v.u.Z.",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "Britisches Imperium 1870, Anglo-Amerikanische Weltmacht seit 1914",
+    "text": "Britisches Imperium 1870, anglo-amerikanische Weltmacht seit 1914",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Deutschland mit Kaiser Wilhelm I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "Deutschland mit Kaiser Wilhelm I. 1871 (V. 28), 1914 (V. 29), 1935 (V. 30b), 1939 (V. 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1710,8 +1710,8 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
-    "text": "König Suryavarman II erbaut Angkor Wat 1113-1150",
+    "key": "suryavarman2",
+    "text": "König Suryavarman II. erbaut Angkor Wat 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
+    "key": "affliction1",
     "text": "400 Jahre Unterdrückung",
-    "english": "400 year infliction",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "True",
@@ -1855,8 +1855,8 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodot c. 484 – ca. 425 v.u.Z., schreibt Historien",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "text": "Herodot ca. 484 – ca. 425 v.u.Z., schreibt Historien",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "True",
@@ -1874,7 +1874,7 @@
   {
     "key": "Aristotle",
     "text": "Aristoteles 384 – 322 v.u.Z.",
-    "english": "Aristotle 384 – 322 BC",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "True",
@@ -1891,8 +1891,8 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Claudius Ptolemäus c. 100 – c. 170 u.Z.",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "text": "Claudius Ptolemäus ca. 100 – ca. 170 u.Z.",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1910,7 +1910,7 @@
   {
     "key": "Pythagoras",
     "text": "Pythagoras ca. 570 – 495 v.u.Z.",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1927,8 +1927,8 @@
   },
   {
     "key": "Plato",
-    "text": "Platon c. 427 – ca. 348v.u.Z.",
-    "english": "Plato c. 427 – c. 348 BC",
+    "text": "Platon ca. 427 – ca. 348 v.u.Z.",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1945,8 +1945,8 @@
   },
   {
     "key": "Socrates",
-    "text": "Sokrates c. 470 – ca. 399 v.u.Z.",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "text": "Sokrates ca. 470 – ca. 399 v.u.Z.",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 – c. 100 u.Z.",
+    "text": "Josephus ca. 37 – ca. 100 u.Z.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Lachisch-Briefe c. 590 v.u.Z.",
+    "text": "Lachisch-Briefe ca. 590 v.u.Z.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Lachisch-Relief c. 681 v.u.Z.",
+    "text": "Lachisch-Relief ca. 681 v.u.Z.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2108,7 +2108,7 @@
   {
     "key": "shang-dynasty",
     "text": "ca. 1600-1046 v.u.Z.",
-    "english": "c. 1600-1046 BC",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2126,7 +2126,7 @@
   {
     "key": "western-zhou",
     "text": "ca. 1046-771 v.u.Z.",
-    "english": "c. 1046-771 BC",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2144,7 +2144,7 @@
   {
     "key": "qin-dynasty",
     "text": "Qin 221-207 v.u.Z.",
-    "english": "Qin 221-207 BC",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 v.u.Z.– 9 u.Z.",
+    "text": "207 v.u.Z. – 9 u.Z.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2180,7 +2180,7 @@
   {
     "key": "three-kingdoms",
     "text": "Zeit der drei Reiche 220-280 u.Z.",
-    "english": "Three kingdoms 220-280 CE",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2198,7 +2198,7 @@
   {
     "key": "sixteen-kingdoms",
     "text": "Sechzehn Königreiche 304-439 u.Z.",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2270,7 +2270,7 @@
   {
     "key": "gonghe",
     "text": "Gonghe 841–828 v.u.Z.",
-    "english": "Gonghe Regency 841-828 BC",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2288,7 +2288,7 @@
   {
     "key": "Ashoka",
     "text": "Ashoka (ca. 304–232 v.u.Z.) fördert den Buddhismus",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2324,7 +2324,7 @@
   {
     "key": "Angloamerica2",
     "text": "Anglo-Amerika wird in der Prophezeiung in Daniel 2:33, 41-43 durch die Füße aus Eisen, vermischt mit Ton, symbolisiert",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "„Frieden und Sicherheit!“ (1 Thessalonicher 5:3, das ist eine Möglichkeit, FvL 26/2, 25/11)",
+    "text": "„Frieden und Sicherheit!“ (1. Thessalonicher 5:3, das ist eine Möglichkeit, FvL 26/2, 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "Bewohner der Erde werden gerichtet, Trennung von Schafe und Böcken (Matthäus 25:31-33)",
+    "text": "Bewohner der Erde werden gerichtet, Trennung von Schafen und Böcken (Matthäus 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2430,7 +2430,7 @@
     "category": "text"
   },
   {
-    "key": "annointed",
+    "key": "anointed",
     "text": "Jesu Mitregenten versammeln sich (Matthäus 24:31; 1. Korinther 15:50-53; 1. Thes. 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
@@ -2466,7 +2466,7 @@
     "category": "text"
   },
   {
-    "key": "millenium",
+    "key": "millennium",
     "text": "Gottes Königreich beginnt seine tausendjährige Regierungszeit (Offenbarung 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
@@ -2611,8 +2611,8 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "größte Stadt Amerikas, Pyramiden erbaut ca. 200 u.Z.",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "text": "Größte Stadt Amerikas, Pyramiden erbaut ca. 200 u.Z.",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III-Dynastie 𒋀𒀕𒆠",
+    "text": "Ur-III-Dynastie 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2720,7 +2720,7 @@
   {
     "key": "al-azhar",
     "text": "Gründung der Al-Azhar-Universität in Kairo",
-    "english": "Al-Azhar University is established in Cairo",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "berechneter Beginn des Maya-Kalenders: 11. August 3114 v. u. Z.",
+    "text": "Berechneter Beginn des Maya-Kalenders: 11. August 3114 v.u.Z.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,8 +2809,8 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "ca. 2070 – ca. 1600 v. u. Z.; früheste Erwähnungen während der Westlichen Zhou-Zeit",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "text": "ca. 2070 – ca. 1600 v.u.Z.; früheste Erwähnungen während der Westlichen Zhou-Zeit",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "True",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "Füße aus Eisen aus Daniel 2",
+    "text": "Beine aus Eisen aus Daniel 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus c. 505",
+    "text": "Codex Argenteus ca. 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -3061,8 +3061,8 @@
   },
   {
     "key": "francia",
-    "text": "c. 481/509 – 843, Merowinger bis 751, dann Karolinger",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "text": "ca. 481/509 – 843, Merowinger bis 751, dann Karolinger",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "True",
@@ -3116,7 +3116,7 @@
   {
     "key": "black_death",
     "text": "Schwarzer Tod 1346-1353",
-    "english": "Black death 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "True",
@@ -3188,7 +3188,7 @@
   {
     "key": "timeline_created",
     "text": "Jahr 2023: Zeitleiste erstellt, heißestes Jahr der Menschheit – und der letzten 125000 Jahre!",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
+    "key": "Shammah",
     "text": "Schạmma",
-    "english": "Schammah",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "True",
@@ -6230,7 +6230,7 @@
   {
     "key": "Ham_fn",
     "text": "1) Ägypter: Psalm 105:23",
-    "english": "1) Egyptians: Psalms 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "True",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) Philister: 1 Chronika 1:12",
+    "text": "6) Philister: 1. Chronika 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,8 +6337,8 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Äthiọpier [Kuschịter]: 2 Könige 19:9",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "text": "7) Äthiọpier [Kuschịter]: 2. Könige 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "True",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) Lyder: 1 Chronika 1:17",
+    "text": "17) Lyder: 1. Chronika 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "Jehoahas",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "True",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "Jehoahas und Joas",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "True",
@@ -7201,7 +7201,7 @@
   },
   {
     "key": "Jeroboam2",
-    "text": "Jerobeam II",
+    "text": "Jerobeam II.",
     "english": "Jeroboam II",
     "notes": "",
     "tag": "A6-A",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
+    "key": "Shallum",
     "text": "Schallum",
-    "english": "Schallum",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "True",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "Habakuk",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "True",
@@ -8245,7 +8245,7 @@
   },
   {
     "key": "63BCE",
-    "text": "63v.u.Z.",
+    "text": "63 v.u.Z.",
     "english": "63 B.C.E.",
     "notes": "prior to the year",
     "tag": "B9",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "Apostelgeschichte 7:6",
     "english": "Acts 7:6",
     "notes": "",
@@ -8336,7 +8336,7 @@
   {
     "key": "eastern-zhou",
     "text": "770-256 v.u.Z.",
-    "english": "770-256 BC",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "True",
@@ -8372,7 +8372,7 @@
   {
     "key": "eastern-han",
     "text": "25-220 u.Z.",
-    "english": "25-220 CE",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "True",
@@ -8390,7 +8390,7 @@
   {
     "key": "northern-dynasties",
     "text": "368-581 u.Z.",
-    "english": "368-581 CE",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "True",
@@ -8408,7 +8408,7 @@
   {
     "key": "southern-dynasties",
     "text": "420-589 u.Z.",
-    "english": "420-589 CE",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "True",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus Papyri",
+    "text": "Oxyrhynchus-Papyri",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8749,7 +8749,7 @@
   },
   {
     "key": "shang-dynasty_c",
-    "text": "Shang Dynastie",
+    "text": "Shang-Dynastie",
     "english": "Shang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Shang_dynasty",
     "tag": "wiki",
@@ -8984,7 +8984,7 @@
   {
     "key": "inca_empire_c",
     "text": "Inka-Reich",
-    "english": "Inca empire",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "True",
@@ -9164,7 +9164,7 @@
   {
     "key": "seljuk_empire_c",
     "text": "Seldschuken",
-    "english": "Seljuk empire",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "True",

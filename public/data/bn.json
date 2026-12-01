@@ -20,7 +20,7 @@
   {
     "key": "pdf_subject",
     "text": "খ্রিস্টপূর্ব ৪০০০ থেকে বর্তমান পর্যন্ত মানব ইতিহাসের কালরেখা",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "False",
@@ -398,7 +398,7 @@
   {
     "key": "jesus_service",
     "text": "যিশুর ৩.৫ বছরের সেবাকাল, ৩৩ খ্রিস্টাব্দের ১৪ নিসানে মৃত্যুদণ্ড কার্যকর",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "ইউরোপে ত্রিশ বছরের যুদ্ধ ১৬১৮-১৬৪৮",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -614,7 +614,7 @@
   {
     "key": "missionary2",
     "text": "দ্বিতীয় মিশনারি যাত্রা আনু. ৪৯-৫২ খ্রিষ্টাব্দ, শীলার (সিলভানাস) সাথে",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -722,7 +722,7 @@
   {
     "key": "event_division_kingdom",
     "text": "ইস্রায়েলের বিভাজন ৯৯৭ খ্রিষ্টপূর্ব",
-    "english": "Division of Israel 997 BCE",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -866,7 +866,7 @@
   {
     "key": "vulgate",
     "text": "জেরোম কর্তৃক ভালগেট সম্পন্ন (বাইবেলের লাতিন অনুবাদ) আনু. ৪০৫ খ্রিষ্টাব্দ",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -974,7 +974,7 @@
   {
     "key": "69weeks3",
     "text": "২৯ খ্রিস্টাব্দে যিশু তাঁর সেবা শুরু করেন (লূক ৩:১, ২১)",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1028,7 +1028,7 @@
   {
     "key": "columbus",
     "text": "আমেরিকায় প্রাক-কলম্বীয় যুগের সমাপ্তি ১৪৯২",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "১৭৭৬ সালে আমেরিকায় ১৩টি উপনিবেশের স্বাধীনতার ঘোষণাপত্র",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1118,7 +1118,7 @@
   {
     "key": "watchtower",
     "text": "১৮৭৯ সালে “জায়ন’স ওয়াচ টাওয়ার অ্যান্ড হেরাল্ড অব ক্রাইস্ট’স প্রেজেন্স”-এর প্রথম সংখ্যা প্রকাশিত হয়",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1262,7 +1262,7 @@
   {
     "key": "leningrad_codex",
     "text": "কায়রোতে কোডেক্স লেনিনগ্রাদ লিখিত ১০৮ খ্রিষ্টাব্দ (AD 1008)",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1280,7 +1280,7 @@
   {
     "key": "john",
     "text": "যোহন পাতম দ্বীপে নির্বাসিত অবস্থায় “প্রকাশিত বাক্য” লেখেন ৯৬–৯৮ খ্রিষ্টাব্দ",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1298,7 +1298,7 @@
   {
     "key": "buddha",
     "text": "বুদ্ধ – সিদ্ধার্থ গৌতম আনু. ৫৬৩ – আনু. ৪৮৩ খ্রিষ্টপূর্ব",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1352,7 +1352,7 @@
   {
     "key": "confucius",
     "text": "কনফুসিয়াস আনু. ৫৫১ – আনু. ৪৭৯ খ্রিষ্টপূর্ব",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1370,7 +1370,7 @@
   {
     "key": "hijrah",
     "text": "হিজরত - মক্কা থেকে মদিনায় যাত্রা ১৬ জুলাই ৬২২",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "১৫১৩ খ্রিষ্টপূর্ব: মিশরে ১০টি মহামারি আঘাত হানে",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1424,7 +1424,7 @@
   {
     "key": "joseph_sold",
     "text": "১৭ বছর বয়সে যোষেফ ক্রীতদাস হিসেবে বিক্রি হন – আদিপুস্তক ৩৭:২",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
+    "key": "affliction",
     "text": "৪০০ বছরের ক্লেশভোগ (প্রেরিত ৭:৬) – ইশ্মায়েল ১৯১৩ খ্রিষ্টপূর্ব",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1478,7 +1478,7 @@
   {
     "key": "persia",
     "text": "মহান কুরুশ (সাইরাস), দ্বিতীয় ক্যাম্বিসেস, দারিয়াবশ প্রথম ৪৯০ খ্রিষ্টপূর্ব, অহশ্বেরশ (জার্ক্সিস প্রথম) ৪৮০ খ্রিষ্টপূর্ব (ইষ্টেরের স্বামী, দানিয়েল ১১:২)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1532,7 +1532,7 @@
   {
     "key": "king_south",
     "text": "প্রথম, দ্বিতীয়, তৃতীয়, চতুর্থ টলেমি (পদ ১১, ১২), পঞ্চম টলেমি (পদ ১৫, ১৬) থেকে ৩১ খ্রিষ্টপূর্বের অ্যাক্টিয়ামের যুদ্ধ পর্যন্ত",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1710,7 +1710,7 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
+    "key": "suryavarman2",
     "text": "রাজা দ্বিতীয় সূর্যবর্মণ আংকর বাট নির্মাণ করেন ১১১৩–১১৫০",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
+    "key": "affliction1",
     "text": "৪০০ বছরের ক্লেশভোগ",
-    "english": "400 year infliction",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "False",
@@ -1856,7 +1856,7 @@
   {
     "key": "Herodotus",
     "text": "হিরোডোটাস আনু. ৪৮৪ – আনু. ৪২৫ খ্রিষ্টপূর্ব, ‘ইতিহাস’ (দ্য হিস্ট্রিজ) রচনা করেন",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "False",
@@ -1874,7 +1874,7 @@
   {
     "key": "Aristotle",
     "text": "অ্যারিস্টটল ৩৮৪ – ৩২২ খ্রিষ্টপূর্ব",
-    "english": "Aristotle 384 – 322 BC",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "False",
@@ -1892,7 +1892,7 @@
   {
     "key": "Ptolemy",
     "text": "টলেমি আনু. ১০০ – আনু. ১৭০ খ্রিষ্টাব্দ",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1910,7 +1910,7 @@
   {
     "key": "Pythagoras",
     "text": "পিথাগোরাস আনু. ৫৭০ – আনু. ৪৯৫ খ্রিষ্টপূর্ব",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1928,7 +1928,7 @@
   {
     "key": "Plato",
     "text": "প্লেটো আনু. ৪২৭ – আনু. ৩৪৮ খ্রিষ্টপূর্ব",
-    "english": "Plato c. 427 – c. 348 BC",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1946,7 +1946,7 @@
   {
     "key": "Socrates",
     "text": "সক্রেটিস আনু. ৪৭০ – আনু. ৩৯৯ খ্রিষ্টপূর্ব",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2108,7 +2108,7 @@
   {
     "key": "shang-dynasty",
     "text": "আনু. ১৬০০–১০৪৬ খ্রিষ্টপূর্ব",
-    "english": "c. 1600-1046 BC",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2126,7 +2126,7 @@
   {
     "key": "western-zhou",
     "text": "আনু. ১০৪৬–৭৭১ খ্রিষ্টপূর্ব",
-    "english": "c. 1046-771 BC",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2144,7 +2144,7 @@
   {
     "key": "qin-dynasty",
     "text": "কিন (ছিন) রাজবংশ ২২১–২০৭ খ্রিষ্টপূর্ব",
-    "english": "Qin 221-207 BC",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2180,7 +2180,7 @@
   {
     "key": "three-kingdoms",
     "text": "তিন রাজ্য ২২০–২৮০ খ্রিষ্টাব্দ",
-    "english": "Three kingdoms 220-280 CE",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2198,7 +2198,7 @@
   {
     "key": "sixteen-kingdoms",
     "text": "ষোলো রাজ্য ৩০৪–৪৩৯ খ্রিষ্টাব্দ",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2270,7 +2270,7 @@
   {
     "key": "gonghe",
     "text": "গংহে অভিভাবকত্ব ৮৪১–৮২৮ খ্রিষ্টপূর্ব",
-    "english": "Gonghe Regency 841-828 BC",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2288,7 +2288,7 @@
   {
     "key": "Ashoka",
     "text": "অশোক (আনু. ৩০৪–২৩২ খ্রিষ্টপূর্ব) বৌদ্ধধর্মের প্রসার ঘটান",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2324,7 +2324,7 @@
   {
     "key": "Angloamerica2",
     "text": "দানিয়েল ২:৩৩, ৪১-৪৩ পদের ভবিষ্যদ্বাণীতে মাটি ও লোহার মিশ্রিত পায়ের পাতা দ্বারা ইঙ্গ-মার্কিন শক্তিকে চিত্রিত করা হয়েছে",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2430,7 +2430,7 @@
     "category": "text"
   },
   {
-    "key": "annointed",
+    "key": "anointed",
     "text": "রাজ্যের শাসকদের একত্রীকরণ (মথি ২৪:৩১; ১ করিন্থীয় ১৫:৫০–৫৩; ১ থিষলনীকীয় ৪:১৫–১৭)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
@@ -2466,7 +2466,7 @@
     "category": "text"
   },
   {
-    "key": "millenium",
+    "key": "millennium",
     "text": "ঈশ্বরের রাজ্যের ১০০০ বছরের শাসন শুরু (প্রকাশিত বাক্য ৫:৯, ১০; ২০:৪, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
@@ -2612,7 +2612,7 @@
   {
     "key": "Teotihuacan",
     "text": "আমেরিকার বৃহত্তম শহর, পিরামিড নির্মিত আনু. ২০০ খ্রিষ্টাব্দ",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2720,7 +2720,7 @@
   {
     "key": "al-azhar",
     "text": "কায়রোতে আল-আজহার বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয়",
-    "english": "Al-Azhar University is established in Cairo",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2810,7 +2810,7 @@
   {
     "key": "xia-dynasty2",
     "text": "আনু. ২০৭০ – আনু. ১৬০০ খ্রিষ্টপূর্ব; পশ্চিম চৌ যুগে এই যুগের প্রথম উল্লেখ পাওয়া যায়",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "False",
@@ -3062,7 +3062,7 @@
   {
     "key": "francia",
     "text": "আনু. ৪৮১/৫০৯ – ৮৪৩, ৭৫১ পর্যন্ত মেরোভিঞ্জীয়, এরপর ক্যারোলিঞ্জীয়",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "False",
@@ -3116,7 +3116,7 @@
   {
     "key": "black_death",
     "text": "ব্ল্যাক ডেথ (মহামারি) ১৩৪৬–১৩৫৩",
-    "english": "Black death 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "False",
@@ -3188,7 +3188,7 @@
   {
     "key": "timeline_created",
     "text": "এই সময়রেখাটি ২০২৩ সালে তৈরি করা হয়েছে, যা মানব ইতিহাসের এবং গত ১,২৫,০০০ বছরের মধ্যে উষ্ণতম বছর",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
+    "key": "Shammah",
     "text": "শাম্মা",
-    "english": "Schammah",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "False",
@@ -6230,7 +6230,7 @@
   {
     "key": "Ham_fn",
     "text": "১) মিশরীয়রা: গীতসংহিতা ১০৫:২৩",
-    "english": "1) Egyptians: Psalms 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "False",
@@ -6338,7 +6338,7 @@
   {
     "key": "Cush_fn",
     "text": "7) ইথিওপিয়ান [কুশিট]: 2 কিংস 19:9",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "False",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "জেওহাজ",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "False",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "যিহোয়াহজ এবং যিহোয়াশ",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "False",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
+    "key": "Shallum",
     "text": "শ্যালাম",
-    "english": "Schallum",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "False",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "হাবাকুক",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "False",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "প্রেরিত ৭:৬",
     "english": "Acts 7:6",
     "notes": "",
@@ -8336,7 +8336,7 @@
   {
     "key": "eastern-zhou",
     "text": "৭৭০-২৫৬ খ্রিস্টপূর্বাব্দ",
-    "english": "770-256 BC",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "False",
@@ -8372,7 +8372,7 @@
   {
     "key": "eastern-han",
     "text": "২৫-২২০ খ্রিস্টাব্দ",
-    "english": "25-220 CE",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8390,7 +8390,7 @@
   {
     "key": "northern-dynasties",
     "text": "৩৬৮-৫৮১ খ্রিস্টাব্দ",
-    "english": "368-581 CE",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8408,7 +8408,7 @@
   {
     "key": "southern-dynasties",
     "text": "৪২০-৫৮৯ খ্রিস্টাব্দ",
-    "english": "420-589 CE",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8984,7 +8984,7 @@
   {
     "key": "inca_empire_c",
     "text": "ইনকা সাম্রাজ্য",
-    "english": "Inca empire",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9164,7 +9164,7 @@
   {
     "key": "seljuk_empire_c",
     "text": "সেলজুক সাম্রাজ্য",
-    "english": "Seljuk empire",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "False",

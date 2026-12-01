@@ -20,7 +20,7 @@
   {
     "key": "pdf_subject",
     "text": "Timeline ti sangatauan",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "False",
@@ -398,7 +398,7 @@
   {
     "key": "jesus_service",
     "text": "3.5 a tawen a panagserbi ni Jesus, napapatay idi maika-14 ti Nisan, 33 K.P.",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "Tallopulo a Tawen a Gubat idiay Europa 1618-1648",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -614,7 +614,7 @@
   {
     "key": "missionary2",
     "text": "Maikadua a Panagdaliasat ni Pablo kas Misionero c. 49-52 K.P. kaduana ni Silas (Silvanus)",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -722,7 +722,7 @@
   {
     "key": "event_division_kingdom",
     "text": "Dibision ti Israel 997 K.K.P",
-    "english": "Division of Israel 997 BCE",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -866,7 +866,7 @@
   {
     "key": "vulgate",
     "text": "Inleppas ni Jerome ti Vulgate (Latin a patarus tiBiblia) c. 405 K.P.",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -974,7 +974,7 @@
   {
     "key": "69weeks3",
     "text": "Rugi ti panagserbi ni Jesus - 29 K.P. ( Luc 3:1, 21 )",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1028,7 +1028,7 @@
   {
     "key": "columbus",
     "text": "Ngudo ti pre-columbian period jay Americas 1492",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "panaka wayawaya ti 13 a kolonia ti Amerika 1776",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1118,7 +1118,7 @@
   {
     "key": "watchtower",
     "text": "Ti umuna a ruar ti “Zion’s Watch Tower and Herald of Christ’s Presence” ket naipablaak idi 1879",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1262,7 +1262,7 @@
   {
     "key": "leningrad_codex",
     "text": "Naisurat ti Leningrad Codex idiay Cairo AD 1008",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1280,7 +1280,7 @@
   {
     "key": "john",
     "text": "Insurat ni Juan ti “Apocalipsis” bayat a naidestiero idiay Patmos 96-98 K.P.",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1298,7 +1298,7 @@
   {
     "key": "buddha",
     "text": "Buddha – Siddhartha Gautama c.563-c.483 K.K.P",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1352,7 +1352,7 @@
   {
     "key": "confucius",
     "text": "Confucius c.551-c.479 K.K.P.",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1370,7 +1370,7 @@
   {
     "key": "hijrah",
     "text": "Hijrah - Panagdaliasat Mecca – Medina 16 Hulio 622",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "1513 K.K.P. immawat ti Egipto iti 10 a saplit",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1424,7 +1424,7 @@
   {
     "key": "joseph_sold",
     "text": "Nailako ni Jose kas adipen idi agtawen iti 17 – Gen 37:2",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
+    "key": "affliction",
     "text": "400 a tawen a pannagrigat (Aramid 7:6) – Ismael 1913",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1478,7 +1478,7 @@
   {
     "key": "persia",
     "text": "Ciro a Dakkel, Cambyses II, Dario I 490 K.K.P., Xerxes I 480 K.K.P. (asawa ni Ester, Daniel 11:2)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1532,7 +1532,7 @@
   {
     "key": "king_south",
     "text": "Tolomeo I, II, III, IV (b11, 12), V (b15, 16) agingga iti gubat Actium 31 K.K.P.",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1710,7 +1710,7 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
+    "key": "suryavarman2",
     "text": "Inbangon ni Ari Suryavarman II ti Angkor Wat 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
+    "key": "affliction1",
     "text": "400 a panagrigat",
-    "english": "400 year infliction",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "False",
@@ -1856,7 +1856,7 @@
   {
     "key": "Herodotus",
     "text": "Herodotus c. 484 – c. 425 K.K.P., insurat ti The Histories",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "False",
@@ -1874,7 +1874,7 @@
   {
     "key": "Aristotle",
     "text": "Aristotle 384 – 322 K.K.P.",
-    "english": "Aristotle 384 – 322 BC",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "False",
@@ -1892,7 +1892,7 @@
   {
     "key": "Ptolemy",
     "text": "Ptolemy c 100 – c. 170 K.P.",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1910,7 +1910,7 @@
   {
     "key": "Pythagoras",
     "text": "Pythagoras c. 570 – c. 495 K.K.P.",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1928,7 +1928,7 @@
   {
     "key": "Plato",
     "text": "Plato c. 427 – c. 348 K.K.P.",
-    "english": "Plato c. 427 – c. 348 BC",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1946,7 +1946,7 @@
   {
     "key": "Socrates",
     "text": "Socrates c. 470 – c. 399 K.K.P.",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2108,7 +2108,7 @@
   {
     "key": "shang-dynasty",
     "text": "c. 1600-1046 K.K.P.",
-    "english": "c. 1600-1046 BC",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2126,7 +2126,7 @@
   {
     "key": "western-zhou",
     "text": "c. 1046-771 K.K.P.",
-    "english": "c. 1046-771 BC",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2144,7 +2144,7 @@
   {
     "key": "qin-dynasty",
     "text": "Qin 221-207 K.K.P.",
-    "english": "Qin 221-207 BC",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2180,7 +2180,7 @@
   {
     "key": "three-kingdoms",
     "text": "Tallo a pagarian 220-280 K.P.",
-    "english": "Three kingdoms 220-280 CE",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2198,7 +2198,7 @@
   {
     "key": "sixteen-kingdoms",
     "text": "Desisais a pagarian 304-439 K.P.",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2270,7 +2270,7 @@
   {
     "key": "gonghe",
     "text": "Gonghe -Nasuspendi ti turay 841-828",
-    "english": "Gonghe Regency 841-828 BC",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2288,7 +2288,7 @@
   {
     "key": "Ashoka",
     "text": "Ashoka (c. 304-232 K.K.P.) intantandudo na ti Budismo",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2324,7 +2324,7 @@
   {
     "key": "Angloamerica2",
     "text": "Ti Anglo-American ket nailadawan babaen kadagiti saka ti landok a nalaokan iti damili iti padto iti Daniel 2:33, 41-43",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2430,7 +2430,7 @@
     "category": "text"
   },
   {
-    "key": "annointed",
+    "key": "anointed",
     "text": "Panagtitipon dagiti agtuturay ti Pagarian (Mateo 24:31; 1 Corinto 15:50-53; 1 Tesalonica 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
@@ -2466,7 +2466,7 @@
     "category": "text"
   },
   {
-    "key": "millenium",
+    "key": "millennium",
     "text": "Rugian ti Pagarian ti Dios ti 1000 a tawen a panagturayna (Apocalipsis 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
@@ -2612,7 +2612,7 @@
   {
     "key": "Teotihuacan",
     "text": "kadakkelan a siudad jay America, naibangon nga piramid c. 200 K.P.",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2720,7 +2720,7 @@
   {
     "key": "al-azhar",
     "text": "Naipatakdet tiAl Azhar University idiay Cairo",
-    "english": "Al-Azhar University is established in Cairo",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2810,7 +2810,7 @@
   {
     "key": "xia-dynasty2",
     "text": "c. 2070 – c. 1600 K.K.P.; Panawen a naipakdaar idi kapanawenan ti Abagatan a Zhou",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "False",
@@ -3062,7 +3062,7 @@
   {
     "key": "francia",
     "text": "c. 481/509 – 843, Merovingian agingga iti 751, kalpasanna Carolingian .",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "False",
@@ -3116,7 +3116,7 @@
   {
     "key": "black_death",
     "text": "Nangisit nga Ipapatay 1346-1353 .",
-    "english": "Black death 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "False",
@@ -3188,7 +3188,7 @@
   {
     "key": "timeline_created",
     "text": "Naaramid daytoy a timeline idi 2023, ti kabaraan a tawen iti napalabas a 125,000 a taw-tawen",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
+    "key": "Shammah",
     "text": "Schammah",
-    "english": "Schammah",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "False",
@@ -6230,7 +6230,7 @@
   {
     "key": "Ham_fn",
     "text": "1) Dagiti Ehipsio: Salmo 105:23.",
-    "english": "1) Egyptians: Psalms 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "False",
@@ -6338,7 +6338,7 @@
   {
     "key": "Cush_fn",
     "text": "7) Etiopia [Cushite]: 2 Ar-ari 19:9.",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "False",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "Jehoahaz",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "True",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "Jehoahaz ken Jehoas",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "True",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
+    "key": "Shallum",
     "text": "Sallum",
-    "english": "Schallum",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "True",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "Habakuk",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "True",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "Acts 7:6",
     "english": "Acts 7:6",
     "notes": "",
@@ -8336,7 +8336,7 @@
   {
     "key": "eastern-zhou",
     "text": "770-256 K.K.P.",
-    "english": "770-256 BC",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "False",
@@ -8372,7 +8372,7 @@
   {
     "key": "eastern-han",
     "text": "25-220 K.P.",
-    "english": "25-220 CE",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8390,7 +8390,7 @@
   {
     "key": "northern-dynasties",
     "text": "368-581 K.P.",
-    "english": "368-581 CE",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8408,7 +8408,7 @@
   {
     "key": "southern-dynasties",
     "text": "420-589 K.P.",
-    "english": "420-589 CE",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8984,7 +8984,7 @@
   {
     "key": "inca_empire_c",
     "text": "imperio ti inca",
-    "english": "Inca empire",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9164,7 +9164,7 @@
   {
     "key": "seljuk_empire_c",
     "text": "Imperio ti Seljuk .",
-    "english": "Seljuk empire",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "False",

@@ -20,7 +20,7 @@
   {
     "key": "pdf_subject",
     "text": "मानव जाति की समयरेखा",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "False",
@@ -398,7 +398,7 @@
   {
     "key": "jesus_service",
     "text": "यीशु की सेवा के 3.5 वर्ष, निसान 14वीं, 33 ई.पू. को निष्पादित किए गए।",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "यूरोप में तीस साल का युद्ध 1618-1648",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -614,7 +614,7 @@
   {
     "key": "missionary2",
     "text": "दूसरी मिशनरी यात्रा सी. 49-52 ई.पू सिलास (सिलवानस) के साथ",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -722,7 +722,7 @@
   {
     "key": "event_division_kingdom",
     "text": "इज़राइल का विभाजन 997 ईसा पूर्व",
-    "english": "Division of Israel 997 BCE",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -866,7 +866,7 @@
   {
     "key": "vulgate",
     "text": "वुल्गेट जेरोम द्वारा पूरा किया गया (बाइबिल का लैटिन अनुवाद) सी। 405 ई.पू.",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -974,7 +974,7 @@
   {
     "key": "69weeks3",
     "text": "यीशु ने 29 ई.पू. में अपनी सेवा आरंभ की (लूका 3:1, 21)",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1028,7 +1028,7 @@
   {
     "key": "columbus",
     "text": "1492 में अमेरिका में पूर्व-कोलंबियाई काल का अंत",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "अमेरिका में 13 उपनिवेशों की स्वतंत्रता की घोषणा 1776",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1118,7 +1118,7 @@
   {
     "key": "watchtower",
     "text": "सिय्योन वॉच टावर एंड हेराल्ड ऑफ क्राइस्ट्स प्रेजेंस का पहला अंक 1879 में प्रकाशित हुआ।",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1262,7 +1262,7 @@
   {
     "key": "leningrad_codex",
     "text": "लेनिनग्राद कोडेक्स 1008 ई. में काहिरा में लिखा गया",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1280,7 +1280,7 @@
   {
     "key": "john",
     "text": "96-98 ई. में पतमोस में निर्वासन के दौरान जॉन ने \"रहस्योद्घाटन\" लिखा।",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1298,7 +1298,7 @@
   {
     "key": "buddha",
     "text": "बुद्ध - सिद्धार्थ गौतम सी.563-सी.483 ई.पू",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1352,7 +1352,7 @@
   {
     "key": "confucius",
     "text": "कन्फ्यूशियस सी.551-सी.479 ई.पू.",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1370,7 +1370,7 @@
   {
     "key": "hijrah",
     "text": "हिजरत - मक्का से मदीना की यात्रा 16 जुलाई 622",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "1513 ईसा पूर्व मिस्र में 10 विपत्तियाँ आईं",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1424,7 +1424,7 @@
   {
     "key": "joseph_sold",
     "text": "जोसेफ को 17 साल की उम्र में गुलाम के रूप में बेच दिया गया - जनरल 37:2",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
+    "key": "affliction",
     "text": "400 वर्ष का दंड (प्रेरितों 7:6) - इश्माएल 1913 ईसा पूर्व",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1478,7 +1478,7 @@
   {
     "key": "persia",
     "text": "साइरस द ग्रेट, कैंबिसेस II, डेरियस I 490 ईसा पूर्व, ज़ेरक्सेस I 480 ईसा पूर्व (एस्तेर का पति, डैनियल 11:2)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1532,7 +1532,7 @@
   {
     "key": "king_south",
     "text": "टॉलेमी I, II, III, IV (v11, 12), V (v15, 16) युद्ध एक्टियम 31 ई.पू.",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1710,7 +1710,7 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
+    "key": "suryavarman2",
     "text": "राजा सूर्यवर्मन द्वितीय ने अंगकोरवाट 1113-1150 का निर्माण कराया",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
+    "key": "affliction1",
     "text": "400 वर्ष की सजा",
-    "english": "400 year infliction",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "False",
@@ -1856,7 +1856,7 @@
   {
     "key": "Herodotus",
     "text": "हेरोडोटस सी. 484 - सी. 425 ईसा पूर्व, द हिस्ट्रीज़ लिखते हैं",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "False",
@@ -1874,7 +1874,7 @@
   {
     "key": "Aristotle",
     "text": "अरस्तू 384 - 322 ई.पू",
-    "english": "Aristotle 384 – 322 BC",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "False",
@@ -1892,7 +1892,7 @@
   {
     "key": "Ptolemy",
     "text": "टॉलेमी सी 100 - सी. 170 ई.पू.",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1910,7 +1910,7 @@
   {
     "key": "Pythagoras",
     "text": "पाइथागोरस सी. 570 - सी. 495 ई.पू",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1928,7 +1928,7 @@
   {
     "key": "Plato",
     "text": "प्लेटो सी. 427 - सी. 348 ई.पू",
-    "english": "Plato c. 427 – c. 348 BC",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1946,7 +1946,7 @@
   {
     "key": "Socrates",
     "text": "सुकरात सी. 470 - सी. 399 ई.पू",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2108,7 +2108,7 @@
   {
     "key": "shang-dynasty",
     "text": "सी। 1600-1046 ई.पू",
-    "english": "c. 1600-1046 BC",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2126,7 +2126,7 @@
   {
     "key": "western-zhou",
     "text": "सी। 1046-771 ई.पू",
-    "english": "c. 1046-771 BC",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2144,7 +2144,7 @@
   {
     "key": "qin-dynasty",
     "text": "क़िन 221-207 ई.पू",
-    "english": "Qin 221-207 BC",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2180,7 +2180,7 @@
   {
     "key": "three-kingdoms",
     "text": "तीन राज्य 220-280 ई",
-    "english": "Three kingdoms 220-280 CE",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2198,7 +2198,7 @@
   {
     "key": "sixteen-kingdoms",
     "text": "सोलह राज्य 304-439 ई.पू",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2270,7 +2270,7 @@
   {
     "key": "gonghe",
     "text": "गोंघे रीजेंसी 841-828 ई.पू",
-    "english": "Gonghe Regency 841-828 BC",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2288,7 +2288,7 @@
   {
     "key": "Ashoka",
     "text": "अशोक (लगभग 304-232 ईसा पूर्व) बौद्ध धर्म को बढ़ावा देता है",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2324,7 +2324,7 @@
   {
     "key": "Angloamerica2",
     "text": "डैनियल 2:33, 41-43 की भविष्यवाणी में एंग्लो-अमेरिकन को मिट्टी के साथ मिश्रित लोहे के पैरों का प्रतीक माना गया है।",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2430,7 +2430,7 @@
     "category": "text"
   },
   {
-    "key": "annointed",
+    "key": "anointed",
     "text": "राज्य शासकों का जमावड़ा (मैथ्यू 24:31; 1 कुरिन्थियों 15:50-53; 1 थिस्सलुनीकियों 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
@@ -2466,7 +2466,7 @@
     "category": "text"
   },
   {
-    "key": "millenium",
+    "key": "millennium",
     "text": "परमेश्‍वर का राज्य अपना 1000-वर्षीय शासनकाल शुरू करता है (प्रकाशितवाक्य 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
@@ -2612,7 +2612,7 @@
   {
     "key": "Teotihuacan",
     "text": "अमेरिका का सबसे बड़ा शहर, पिरामिड का निर्माण सी। 200 ई.पू.",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2720,7 +2720,7 @@
   {
     "key": "al-azhar",
     "text": "अल-अज़हर विश्वविद्यालय काहिरा में स्थापित है",
-    "english": "Al-Azhar University is established in Cairo",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2810,7 +2810,7 @@
   {
     "key": "xia-dynasty2",
     "text": "सी। 2070 - सी. 1600 ईसा पूर्व; युग का सर्वप्रथम उल्लेख पश्चिमी झोउ काल के दौरान हुआ",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "False",
@@ -3062,7 +3062,7 @@
   {
     "key": "francia",
     "text": "सी। 481/509 - 843, 751 तक मेरोविंगियन, फिर कैरोलिंगियन",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "False",
@@ -3116,7 +3116,7 @@
   {
     "key": "black_death",
     "text": "काली मृत्यु 1346-1353",
-    "english": "Black death 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "False",
@@ -3188,7 +3188,7 @@
   {
     "key": "timeline_created",
     "text": "यह समयरेखा 2023 में बनाई गई थी, जो मानव इतिहास का सबसे गर्म वर्ष और पिछले 125,000 वर्षों में था",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
+    "key": "Shammah",
     "text": "शम्माह",
-    "english": "Schammah",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "False",
@@ -6230,7 +6230,7 @@
   {
     "key": "Ham_fn",
     "text": "1) मिस्रवासी: भजन 105:23",
-    "english": "1) Egyptians: Psalms 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "False",
@@ -6338,7 +6338,7 @@
   {
     "key": "Cush_fn",
     "text": "7) इथियोपियाई [कुशाइट]: 2 राजा 19:9",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "False",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "जिओहाज़",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "False",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "यहोआहाज और यहोआश",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "False",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
+    "key": "Shallum",
     "text": "शल्लम",
-    "english": "Schallum",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "False",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "हबाकुक",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "False",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "अधिनियम 7:6",
     "english": "Acts 7:6",
     "notes": "",
@@ -8336,7 +8336,7 @@
   {
     "key": "eastern-zhou",
     "text": "770-256 ई.पू",
-    "english": "770-256 BC",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "False",
@@ -8372,7 +8372,7 @@
   {
     "key": "eastern-han",
     "text": "25-220 ई.पू",
-    "english": "25-220 CE",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8390,7 +8390,7 @@
   {
     "key": "northern-dynasties",
     "text": "368-581 ई.पू",
-    "english": "368-581 CE",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8408,7 +8408,7 @@
   {
     "key": "southern-dynasties",
     "text": "420-589 ई.पू",
-    "english": "420-589 CE",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8984,7 +8984,7 @@
   {
     "key": "inca_empire_c",
     "text": "इंका साम्राज्य",
-    "english": "Inca empire",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9164,7 +9164,7 @@
   {
     "key": "seljuk_empire_c",
     "text": "सेल्जुक साम्राज्य",
-    "english": "Seljuk empire",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "False",

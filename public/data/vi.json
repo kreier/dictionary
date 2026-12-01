@@ -19,8 +19,8 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Dòng thời gian của loài người",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "text": "Dòng thời gian lịch sử nhân loại từ năm 4000 TCN đến nay",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "True",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Giê-su báp-têm mùa thu 29 CN",
+    "text": "Chúa Giê-su chịu phép báp-têm mùa thu 29 CN",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "Thời gian của Quan xét",
+    "text": "Thời kỳ các Quan xét",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 năm mới xây dựng đền – 1 Các vua 6:1",
+    "text": "479 năm cho đến khi xây dựng đền thờ – 1 Các vua 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -397,8 +397,8 @@
   },
   {
     "key": "jesus_service",
-    "text": "3,5 năm phục vụ Giê-su, được thực hiện 14 Ni-san 33 CN",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "text": "3,5 năm thánh chức của Chúa Giê-su, bị xử tử ngày 14 Ni-san năm 33 CN",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "70 năm Dân Y-sơ-ra-ên bị lưu đày tại Ba-by-lon (607 - 537 TCN) (Giê-rê-mi 25:11)",
+    "text": "70 năm dân Y-sơ-ra-ên bị lưu đày tại Ba-by-lôn (607–537 TCN) (Giê-rê-mi 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -451,7 +451,7 @@
   },
   {
     "key": "exile2",
-    "text": "lưu đày",
+    "text": "Lưu đày",
     "english": "Exile",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "Bảy kỳ , “các kỳ dân ngoại” (Đa-ni-ên 4:16) – 2520 năm đến khi Nước Trời cai trị (thành lập) năm 1914 CN (Đa-ni-ên 4:23)",
+    "text": "Bảy kỳ, “các kỳ dân ngoại” (Đa-ni-ên 4:16) – 2520 năm đến khi Nước Trời cai trị (thành lập) năm 1914 CN (Đa-ni-ên 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "Chiến tranh 30 năm ở châu Âu 1618-1648",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Chuyến hành trình truyền giáo đầu tiên của Phao-lô, c. 47-48 CN với Ba-na-ba và Giăng Mác",
+    "text": "Chuyến hành trình truyền giáo đầu tiên của Phao-lô, khoảng 47-48 CN với Ba-na-ba và Giăng Mác",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Vấn đề cắt bao quy đầu tại Antioch, hội nghị ở Jerusalem c. 49 CN",
+    "text": "Vấn đề cắt bì tại An-ti-ốt, hội nghị ở Giê-ru-sa-lem khoảng 49 CN",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,8 +613,8 @@
   },
   {
     "key": "missionary2",
-    "text": "Chuyến hành trình truyền giáo thứ hai của Phao-lô c. 49-52 CN với Si-la (Silvanus)",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "text": "Chuyến hành trình truyền giáo thứ hai của Phao-lô khoảng 49-52 CN với Si-la (Sin-vanh)",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Chuyến hành trình truyền giáo thứ ba của Phao-lô c. 52-56 CN",
+    "text": "Chuyến hành trình truyền giáo thứ ba của Phao-lô khoảng 52-56 CN",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Phao-lô bị giam ở Sê-sa-rê c. 56-58 CN",
+    "text": "Phao-lô bị giam ở Sê-sa-rê khoảng 56-58 CN",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "Phao-lô bị tù lần đầu ở Rô-ma c. 59-61 CN",
+    "text": "Phao-lô bị tù lần đầu ở Rô-ma khoảng 59-61 CN",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "Phao-lô bị tù lần thứ hai ở Rô-ma c. 65 CN, 2 Ti-mô-thê được viết, Phao-lô bị xử tử",
+    "text": "Phao-lô bị tù lần thứ hai ở Rô-ma khoảng 65 CN, 2 Ti-mô-thê được viết, Phao-lô bị xử tử",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Ra khỏi xứ Ai-Cập vào ngày 14 tháng Ni-san năm 1513 TCN",
+    "text": "Ra khỏi xứ Ai Cập vào ngày 14 tháng Ni-san năm 1513 TCN",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -722,7 +722,7 @@
   {
     "key": "event_division_kingdom",
     "text": "Y-sơ-ra-ên chia làm hai nước 997 TCN",
-    "english": "Division of Israel 997 BCE",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Sự hủy diệt Sa-ma-ri 740 TCN bởi người Assyria",
+    "text": "Sa-ma-ri bị A-si-ri hủy diệt năm 740 TCN",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Sự phá hủy thành Giê-ru-sa-lem vào năm 70 CN bởi La Mã dưới thời Titus",
+    "text": "Giê-ru-sa-lem bị La Mã dưới quyền Titus hủy diệt năm 70 CN",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Cuối thời kỳ của các dân ngoại (Lu-ca 21:24), Vương quốc của Đức Chúa Trời bắt đầu cai trị trên trời 1914",
+    "text": "Cuối thời kỳ của các dân ngoại (Lu-ca 21:24), Nước Đức Chúa Trời bắt đầu cai trị trên trời 1914 CN",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,8 +865,8 @@
   },
   {
     "key": "vulgate",
-    "text": "Vulgate được hoàn thành bởi Jerome (bản dịch kinh thánh bằng tiếng Latin) c. 405 CN",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "text": "Bản Vulgate do Jerome hoàn thành (bản dịch Kinh Thánh tiếng La-tinh) khoảng 405 CN",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "Kinh thánh Gutenberg in năm 1455",
+    "text": "Kinh Thánh Gutenberg được in năm 1455",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Năm 1516, Desiderius Erasmus xuất bản phần tân ước của kinh thánh trong tiếng Hy lạp ở Rotterdam.",
+    "text": "Năm 1516, Desiderius Erasmus ở Rotterdam xuất bản bản văn tiếng Hy Lạp của phần Kinh Thánh tiếng Hy Lạp",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -919,7 +919,7 @@
   },
   {
     "key": "luther",
-    "text": "Bản dịch Kinh thánh Luther vào tháng 9 năm 1522",
+    "text": "Bản dịch Kinh Thánh của Luther vào tháng 9 năm 1522",
     "english": "Luther Bible translation in September 1522",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "Bản dịch Kinh thánh tiếng Anh của Tyndale 1536",
+    "text": "Bản dịch Kinh Thánh tiếng Anh của Tyndale 1536",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "Kinh thánh King James 1611",
+    "text": "Kinh Thánh King James 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -974,7 +974,7 @@
   {
     "key": "69weeks3",
     "text": "Chúa Giê-su bắt đầu rao truyền 29 CN (Lu-ca 3:1, 21)",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Giữa tuần “hy sinh để chấm dứt” Đa-ni-ên 9:27",
+    "text": "Giữa tuần lễ “vật tế lễ phải chấm dứt” Đa-ni-ên 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1027,8 +1027,8 @@
   },
   {
     "key": "columbus",
-    "text": "Kết thúc thời kỳ tiền Colombia ở châu Mỹ 1492",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "text": "Kết thúc thời kỳ tiền Columbus ở châu Mỹ 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "Tuyên ngôn độc lập của 13 thuộc địa ở Mỹ 1776",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf phát hiện ra Codex Sinaiticus năm 1844",
+    "text": "Tischendorf phát hiện Codex Sinaiticus từ thế kỷ thứ 4 vào năm 1844",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1118,7 +1118,7 @@
   {
     "key": "watchtower",
     "text": "Số đầu tiên của tạp chí “Tháp Canh Si-ôn và sứ giả loan báo sự hiện diện của Đấng Ki-tô” được xuất bản năm 1879",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "Trường Kinh Thánh Ga-la-át của Tháp Canh bắt đầu vào thứ Hai 1. 2. 1943",
+    "text": "Trường Kinh Thánh Ga-la-át của Tháp Canh khai giảng vào thứ Hai, ngày 1 tháng 2 năm 1943",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "“Kinh Thánh—Bản dịch Thế Giới Mới” ra mắt tại Manchester, Anh quốc vào ngày 18. 6. 1960, khôi phục lại danh Giê-hô-va trong nhiều phần của Kinh Thánh",
+    "text": "“Kinh Thánh—Bản dịch Thế Giới Mới” ra mắt tại Manchester, Anh quốc vào ngày 18 tháng 6 năm 1960, khôi phục lại danh Giê-hô-va trong nhiều phần của Kinh Thánh",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1262,7 +1262,7 @@
   {
     "key": "leningrad_codex",
     "text": "Leningrad Codex được viết ở Cairo năm 1008 CN",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1280,7 +1280,7 @@
   {
     "key": "john",
     "text": "Giăng viết “Khải huyền” khi bị lưu đày ở Bát-mô vào năm 96-98 CN",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1297,8 +1297,8 @@
   },
   {
     "key": "buddha",
-    "text": "Đức Phật – Siddhartha Gautama c.563-c.483 TCN",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "text": "Đức Phật – Siddhartha Gautama khoảng 563–483 TCN",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Đức Phật thay thế c. 480-400 TCN",
+    "text": "Đức Phật (niên đại khác) khoảng 480–400 TCN",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Mohammed c. 570-632",
+    "text": "Mohammed khoảng 570–632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,8 +1351,8 @@
   },
   {
     "key": "confucius",
-    "text": "Khổng Tử c.551-c.479 TCN",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "text": "Khổng Tử khoảng 551–479 TCN",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1369,8 +1369,8 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Mecca đến Medina 16. 7. 622",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "text": "Hijrah – Hành trình từ Mecca đến Medina ngày 16 tháng 7 năm 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "1513 TCN Ai Cập hứng chịu 10 tai vạ",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1424,7 +1424,7 @@
   {
     "key": "joseph_sold",
     "text": "Giô-sép bị bán làm nô lệ ở tuổi 17 – Sáng thế 37:2",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
+    "key": "affliction",
     "text": "400 năm bị hà hiếp (Công vụ 7:6) – Ích-ma-ên 1913 TCN",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1478,7 +1478,7 @@
   {
     "key": "persia",
     "text": "Cyrus Đại Đế, Cambyses II, Darius I 490 TCN, Xerxes I 480 TCN (chồng của Ê-xơ-tê, Đa-ni-ên 11:2)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleukos I Nicator (v5) Syria đến Antiochus III (v10) và Seleukos IV (v18, 19) xuống Octavian (v20) và Tiberius (v21-24)",
+    "text": "Seleucus I Nicator (câu 5) Syria đến Antiochus III (câu 10) và Seleucus IV (câu 18, 19) cho đến Octavian (câu 20) và Tiberius (câu 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,8 +1531,8 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) tới Trận Actium 31 TCN",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "text": "Ptolemy I, II, III, IV (câu 11, 12), V (câu 15, 16) cho đến Trận Actium 31 TCN",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Đức với Hoàng đế William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "Đức dưới thời Hoàng đế William I 1871 (câu 28), 1914 (câu 29), 1935 (câu 30b), 1939 (câu 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1621,7 +1621,7 @@
   },
   {
     "key": "king_north3",
-    "text": "Bắc",
+    "text": "Bắc",
     "english": "North",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Sự hiện diện của Đấng Ki tô, Sự kết thúc của hệ thống mọi sự (Ma-thi-ơ 24:3), ngày sau cùng (2 Ti-mô-thê 3:1)",
+    "text": "Sự hiện diện của Đấng Ki-tô, sự kết thúc của hệ thống mọi sự (Ma-thi-ơ 24:3), những ngày sau cùng (2 Ti-mô-thê 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1693,7 +1693,7 @@
   },
   {
     "key": "time_of_end2",
-    "text": "Ngày cuối cùng",
+    "text": "Những ngày sau cùng",
     "english": "Last days",
     "notes": "",
     "tag": "text",
@@ -1710,7 +1710,7 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
+    "key": "suryavarman2",
     "text": "Vua Suryavarman II xây dựng Angkor Wat 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
+    "key": "affliction1",
     "text": "400 năm bị hà hiếp",
-    "english": "400 year infliction",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "False",
@@ -1855,8 +1855,8 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodotus c. 484 – c. 425 TCN, viết Lịch sử",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "text": "Herodotus khoảng 484–425 TCN, viết tác phẩm Lịch sử (The Histories)",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "False",
@@ -1873,8 +1873,8 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristoteles 384 – 322 TCN",
-    "english": "Aristotle 384 – 322 BC",
+    "text": "Aristotle 384–322 TCN",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "True",
@@ -1891,8 +1891,8 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptolemaeus c 100 – c. 170 CN",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "text": "Ptolemy khoảng 100–170 CN",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1909,8 +1909,8 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras c. 570 – c. 495 TCN",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "text": "Pythagoras khoảng 570–495 TCN",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1927,8 +1927,8 @@
   },
   {
     "key": "Plato",
-    "text": "Platon c. 427 – c. 348 TCN",
-    "english": "Plato c. 427 – c. 348 BC",
+    "text": "Plato khoảng 427–348 TCN",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1945,8 +1945,8 @@
   },
   {
     "key": "Socrates",
-    "text": "Socrates c. 470 – c. 399 TCN",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "text": "Socrates khoảng 470–399 TCN",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 – c. 100 CN",
+    "text": "Josephus khoảng 37–100 CN",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Chữ Lachish c. 590 TCN",
+    "text": "Các bức thư Lachish khoảng 590 TCN",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Phù điêu Lachish c. 681 TCN",
+    "text": "Phù điêu Lachish khoảng 681 TCN",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Tấm bia Mê-sa (Bia đá Mô-áp) c. 840 TCN",
+    "text": "Tấm bia Mê-sa (Bia đá Mô-áp) khoảng 840 TCN",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2107,8 +2107,8 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "c. 1600-1046 TCN",
-    "english": "c. 1600-1046 BC",
+    "text": "khoảng 1600–1046 TCN",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2125,8 +2125,8 @@
   },
   {
     "key": "western-zhou",
-    "text": "c. 1046-771 TCN",
-    "english": "c. 1046-771 BC",
+    "text": "khoảng 1046–771 TCN",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2144,7 +2144,7 @@
   {
     "key": "qin-dynasty",
     "text": "Nhà Tần 221-207 TCN",
-    "english": "Qin 221-207 BC",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2180,7 +2180,7 @@
   {
     "key": "three-kingdoms",
     "text": "Tam Quốc 220-280 CN",
-    "english": "Three kingdoms 220-280 CE",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2198,7 +2198,7 @@
   {
     "key": "sixteen-kingdoms",
     "text": "Ngũ Hồ thập lục quốc 304-439 CN",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 Wu Zhou",
+    "text": "690-705 Võ Chu",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2269,8 +2269,8 @@
   },
   {
     "key": "gonghe",
-    "text": "Chu Thiệu cộng hòa 841-828 TCN",
-    "english": "Gonghe Regency 841-828 BC",
+    "text": "Chu Triệu cộng hòa 841-828 TCN",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2288,7 +2288,7 @@
   {
     "key": "Ashoka",
     "text": "A-dục vương (khoảng 304-232 TCN) quảng bá Phật giáo",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "Ê-xê-chia mở rộng đường hầm Siloam",
+    "text": "Ê-xê-chia mở rộng đường hầm Si-lô-am",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2324,7 +2324,7 @@
   {
     "key": "Angloamerica2",
     "text": "Anh - Mỹ tượng trưng cho bàn chân bằng sắt trộn với đất sét theo lời tiên tri sách Đa-ni-ên 2:33, 41-43",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "Sự hủy diệt Ba-by-lôn Lớn (Khải Huyền 17:3, 15-18; 18:9, 10)",
+    "text": "Sự hủy diệt Ba-by-lôn Lớn (Khải huyền 17:3, 15-18; 18:9, 10)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "Cuộc tấn công của Gót ở xứ Ma-gót (Êxê 38:1, 2, 9-12, 18-23)",
+    "text": "Cuộc tấn công của Gót ở xứ Ma-gót (Ê-xê-chi-ên 38:1, 2, 9-12, 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2430,7 +2430,7 @@
     "category": "text"
   },
   {
-    "key": "annointed",
+    "key": "anointed",
     "text": "Những tín đồ được xức dầu còn sót lại sẽ được thu nhóm về trời (Ma-thi-ơ 24:31; 1 Cô-rinh-tô 15:50-53; 1 Tê-sa-lô-ni-ca 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
@@ -2466,8 +2466,8 @@
     "category": "text"
   },
   {
-    "key": "millenium",
-    "text": "Nước Đức Chúa Trời bắt đầu trị vì 1.000 năm (Khải Huyền 5:9, 10; 20:4, 6)",
+    "key": "millennium",
+    "text": "Nước Đức Chúa Trời bắt đầu trị vì 1.000 năm (Khải huyền 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "Một đám đông sống sót sau Ha-ma-ghê-đôn (Khải huyền 7:9, 14; Thi thiên 37:9-11)",
+    "text": "Một đám đông lớn sống sót qua Ha-ma-ghê-đôn (Khải huyền 7:9, 14; Thi thiên 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2611,8 +2611,8 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "Thành phố lớn nhất châu Mỹ, xây dựng kim tự tháp c. 200 CN",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "text": "Thành phố lớn nhất châu Mỹ, các kim tự tháp được xây dựng khoảng 200 CN",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Dionysius Exiguus, nhà phát minh của Anno Domini",
+    "text": "Dionysius Exiguus, người khởi xướng cách tính Công Nguyên (Anno Domini)",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III Dynasty 𒋀𒀕𒆠",
+    "text": "Triều đại Ur III 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2720,7 +2720,7 @@
   {
     "key": "al-azhar",
     "text": "Đại học Al-Azhar được thành lập tại Cairo",
-    "english": "Al-Azhar University is established in Cairo",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": "tuổi thọ trung bình 75 năm",
+    "text": "Tuổi thọ trung bình 75 năm",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "tính ngày bắt đầu của lịch Maya là ngày 11 tháng 8 năm 3114 TCN.",
+    "text": "Khởi điểm được tính toán của lịch Maya: ngày 11 tháng 8 năm 3114 TCN",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,8 +2809,8 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "khoảng năm 2070 – khoảng năm 1600 trước Công nguyên, những đề cập sớm nhất trong thời kỳ Tây Chu",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "text": "khoảng 2070–1600 TCN; thời kỳ lần đầu được đề cập vào thời Tây Chu",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "False",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "Chân sắt từ Daniel 2",
+    "text": "Chân sắt từ Đa-ni-ên 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex argenteus c. 505",
+    "text": "Codex Argenteus khoảng 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2989,7 +2989,7 @@
   },
   {
     "key": "meiji_c",
-    "text": "Meiji",
+    "text": "Minh Trị",
     "english": "Meiji",
     "notes": "2025-09-20",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Aleppo Codex c. 920",
+    "text": "Aleppo Codex khoảng 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3061,8 +3061,8 @@
   },
   {
     "key": "francia",
-    "text": "c. 481/509 – 843, Vương triều Meroving đến 751, sau đó là Carolingian",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "text": "khoảng 481/509 – 843, triều Merovingian đến 751, sau đó là Carolingian",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "True",
@@ -3116,7 +3116,7 @@
   {
     "key": "black_death",
     "text": "Cái Chết Đen 1346–1353",
-    "english": "Black death 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "True",
@@ -3188,7 +3188,7 @@
   {
     "key": "timeline_created",
     "text": "Dòng thời gian này được tạo ra vào năm 2023, năm nóng nhất trong lịch sử nhân loại và trong 125.000 năm qua",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "True",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "Kê-sết, Ha-xô",
+    "text": "Kê-sết, Ha-xô,",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
+    "key": "Shammah",
     "text": "Sam-ma",
-    "english": "Schammah",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "True",
@@ -5599,7 +5599,7 @@
   },
   {
     "key": "life-expectancy2",
-    "text": "(Thi Thiên 90:10)",
+    "text": "(Thi thiên 90:10)",
     "english": "(Psalm 90:10)",
     "notes": "Psalm 90:10",
     "tag": "bible",
@@ -6230,7 +6230,7 @@
   {
     "key": "Ham_fn",
     "text": "1) Người Ai Cập: Thi thiên 105:23",
-    "english": "1) Egyptians: Psalms 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "True",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) Người Phi-li-tia: 1 Sư Ký 1:12",
+    "text": "6) Người Phi-li-tia: 1 Sử ký 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6338,7 +6338,7 @@
   {
     "key": "Cush_fn",
     "text": "7) Ê-thi-ô-bi [Cút-sơ]: 2 Các vua 19:9",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "True",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8) Người Ê-đôm: Dân số ký 20:14-17",
+    "text": "8) Người Ê-đôm: Dân số 20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) Dân Mô-áp: Phục 23:3, 4",
+    "text": "9) Dân Mô-áp: Phục truyền luật lệ 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) Người Ê-đôm: Dân số ký 20:14-17",
+    "text": "10) Dân Am-môn: Giô-suê 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "Giê-hô-a-cha",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "True",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "Giê-hô-a-cha và Giê-hô-ách",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "True",
@@ -7327,7 +7327,7 @@
   },
   {
     "key": "Ahaz",
-    "text": "A-cha-xia",
+    "text": "A-cha",
     "english": "Ahaz",
     "notes": "",
     "tag": "A6-B",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
+    "key": "Shallum",
     "text": "Sa-lum",
-    "english": "Schallum",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "True",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "Ha-ba-cúc",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "True",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "Công vụ 7:6",
     "english": "Acts 7:6",
     "notes": "",
@@ -8336,7 +8336,7 @@
   {
     "key": "eastern-zhou",
     "text": "770-256 TCN",
-    "english": "770-256 BC",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "True",
@@ -8372,7 +8372,7 @@
   {
     "key": "eastern-han",
     "text": "25-220 CN",
-    "english": "25-220 CE",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "True",
@@ -8390,7 +8390,7 @@
   {
     "key": "northern-dynasties",
     "text": "368-581 CN",
-    "english": "368-581 CE",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "True",
@@ -8407,8 +8407,8 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 CN ",
-    "english": "420-589 CE",
+    "text": "420-589 CN",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "True",
@@ -8984,7 +8984,7 @@
   {
     "key": "inca_empire_c",
     "text": "Đế quốc Inca",
-    "english": "Inca empire",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "True",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "Kinh thánh Wulfila",
+    "text": "Kinh Thánh Wulfila",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9164,7 +9164,7 @@
   {
     "key": "seljuk_empire_c",
     "text": "Đế quốc Seljuk",
-    "english": "Seljuk empire",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "True",

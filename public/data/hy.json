@@ -20,7 +20,7 @@
   {
     "key": "pdf_subject",
     "text": "Մարդկության ժամանակացույց",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "False",
@@ -398,7 +398,7 @@
   {
     "key": "jesus_service",
     "text": "Հիսուսի ծառայության 3.5 տարի, մահապատժի ենթարկված Նիսան 14-րդ, 33 C.E:",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "Երեսուն տարվա պատերազմ Եվրոպայում 1618-1648",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -614,7 +614,7 @@
   {
     "key": "missionary2",
     "text": "Երկրորդ միսիոներական ճանապարհորդություն գ. 49-52 C.E Silas- ի հետ (Silvanus)",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -722,7 +722,7 @@
   {
     "key": "event_division_kingdom",
     "text": "Իսրայելի բաժին 997 մ.թ.",
-    "english": "Division of Israel 997 BCE",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -866,7 +866,7 @@
   {
     "key": "vulgate",
     "text": "Վուլգատն ավարտեց Jerome (Աստվածաշնչի լատինական թարգմանությունը) գ. 405 C.E.",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -974,7 +974,7 @@
   {
     "key": "69weeks3",
     "text": "Հիսուսը սկսում է իր ծառայությունը ԵԽ 29-ին (Ղուկաս 3: 1, 21)",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1028,7 +1028,7 @@
   {
     "key": "columbus",
     "text": "1492-ում գտնվող նախա-կոլումբիական շրջանի ավարտը",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "Ամերիկայում 13 գաղութների անկախության հռչակագիր 1776",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1118,7 +1118,7 @@
   {
     "key": "watchtower",
     "text": "«Սիոնի ժամացույցի աշտարակի եւ Քրիստոսի ներկայության հերոս» -ի առաջին համարը լույս է տեսել 1879 թվականին",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1262,7 +1262,7 @@
   {
     "key": "leningrad_codex",
     "text": "Leningrad Codex գրված է Կահիրեում 1008-ում",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1280,7 +1280,7 @@
   {
     "key": "john",
     "text": "John ոնը գրում է «Հայտնություն», իսկ աքսորվել է Patmos 96-98 C.E- ում:",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1298,7 +1298,7 @@
   {
     "key": "buddha",
     "text": "Բուդդա - Սիդհարթա Գաուտամա C.563-C.483 B.C.E",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1352,7 +1352,7 @@
   {
     "key": "confucius",
     "text": "Confucius C.551-C.479 B.C.E.",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1370,7 +1370,7 @@
   {
     "key": "hijrah",
     "text": "Hijrah - Journey անապարհորդություն Մեքքա Մեդինա 16 հուլիսի 622",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "1513 B.C.e Եգիպտոսը ստանում է 10 պատուհաս",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1424,7 +1424,7 @@
   {
     "key": "joseph_sold",
     "text": "Հովսեփը ոզեֆը վաճառվել է որպես ստրուկ 17 տարեկան հասակում - Gen 37: 2",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
+    "key": "affliction",
     "text": "400 տարվա բռնություն (Գործք 7: 6) - Իսմայել 1913 B.C.e",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1478,7 +1478,7 @@
   {
     "key": "persia",
     "text": "Cyrus the Great, Cambyses II, Darius I 490 մ.թ.ա., Xerxes I 480 մ.թ.ա. (Եսթեր, Դանիել 11: 2)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1532,7 +1532,7 @@
   {
     "key": "king_south",
     "text": "Ptolemy I, II, III, IV (V11, 12), v (v15, 16) մարտական ​​ակտուալ actium 31 b.c.e.",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1710,7 +1710,7 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
+    "key": "suryavarman2",
     "text": "King Suryavarman II- ը կառուցում է Angkor Wat 1113-1150- ը",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
+    "key": "affliction1",
     "text": "400 տարվա բռնություն",
-    "english": "400 year infliction",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "False",
@@ -1856,7 +1856,7 @@
   {
     "key": "Herodotus",
     "text": "Herodotus c. 484 - գ. 425 մ.թ.ա., գրում է պատմությունները",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "False",
@@ -1874,7 +1874,7 @@
   {
     "key": "Aristotle",
     "text": "Aristotle 384 - 322 մ.թ.ա.",
-    "english": "Aristotle 384 – 322 BC",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "False",
@@ -1892,7 +1892,7 @@
   {
     "key": "Ptolemy",
     "text": "Ptoleme C 100 - C. 170 C.E.",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1910,7 +1910,7 @@
   {
     "key": "Pythagoras",
     "text": "Pythagoras գ. 570 - գ. 495 մ.թ.ա.",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1928,7 +1928,7 @@
   {
     "key": "Plato",
     "text": "Պլատո գ. 427 - գ. 348 մ.թ.ա.",
-    "english": "Plato c. 427 – c. 348 BC",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1946,7 +1946,7 @@
   {
     "key": "Socrates",
     "text": "Սոկրատես գ. 470 - գ. 399 մ.թ.ա.",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2108,7 +2108,7 @@
   {
     "key": "shang-dynasty",
     "text": "գ. 1600-1046 մ.թ.ա.",
-    "english": "c. 1600-1046 BC",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2126,7 +2126,7 @@
   {
     "key": "western-zhou",
     "text": "գ. 1046-771 մ.թ.ա.",
-    "english": "c. 1046-771 BC",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2144,7 +2144,7 @@
   {
     "key": "qin-dynasty",
     "text": "Qin 221-207 մ.թ.ա.",
-    "english": "Qin 221-207 BC",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2180,7 +2180,7 @@
   {
     "key": "three-kingdoms",
     "text": "Երեք թագավորություն 220-280 մ.թ.",
-    "english": "Three kingdoms 220-280 CE",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2198,7 +2198,7 @@
   {
     "key": "sixteen-kingdoms",
     "text": "Վաթսուն թագավորություններ 304-439 մ.թ.",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2270,7 +2270,7 @@
   {
     "key": "gonghe",
     "text": "Gonghe Regency 841-828 մ.թ.ա.",
-    "english": "Gonghe Regency 841-828 BC",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2288,7 +2288,7 @@
   {
     "key": "Ashoka",
     "text": "Աշոկա (գ. 304-232 մ.թ.ա.) Խթանում է բուդդիզմը",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2324,7 +2324,7 @@
   {
     "key": "Angloamerica2",
     "text": "Անգլո-ամերիկացին խորհրդանշում է Դանիելում 2:33, 41-43-ում մարգարեության մեջ խառնած երկաթի ոտքերով",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2430,7 +2430,7 @@
     "category": "text"
   },
   {
-    "key": "annointed",
+    "key": "anointed",
     "text": "Թագավորության տիրակալների հավաքում (Մատթեոս 24:31; 1 Կորնթացիներ 15: 50-53; 1 Թեսաղոնիկեցիներ 4: 15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
@@ -2466,7 +2466,7 @@
     "category": "text"
   },
   {
-    "key": "millenium",
+    "key": "millennium",
     "text": "Աստծո Թագավորությունը սկսում է իր 1000-ամյա թագավորությունը (Հայտնություն 5: 9, 10; 20: 4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
@@ -2612,7 +2612,7 @@
   {
     "key": "Teotihuacan",
     "text": "Ամերիկայի ամենամեծ քաղաքը, բուրգերը կառուցում են գ. 200 C.E.",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2720,7 +2720,7 @@
   {
     "key": "al-azhar",
     "text": "Կահիրեում ստեղծվում է ալ-Ազարի համալսարան",
-    "english": "Al-Azhar University is established in Cairo",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2810,7 +2810,7 @@
   {
     "key": "xia-dynasty2",
     "text": "գ. 2070 - գ. Մ.թ.ա. 1600; ERA- ն առաջին անգամ ակնարկեց արեւմտյան Ժոու շրջանում",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "False",
@@ -3062,7 +3062,7 @@
   {
     "key": "francia",
     "text": "գ. 481/509 – 843, Մերովինգյան մինչև 751, ապա Կարոլինգյան",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "False",
@@ -3116,7 +3116,7 @@
   {
     "key": "black_death",
     "text": "Սև մահ 1346-1353 թթ",
-    "english": "Black death 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "False",
@@ -3188,7 +3188,7 @@
   {
     "key": "timeline_created",
     "text": "Այս ժամանակացույցը ստեղծվում է 2023 թվականին, մարդկության պատմության ամենաթեժ տարին եւ վերջին 125,000 տարիները",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
+    "key": "Shammah",
     "text": "Շամմ",
-    "english": "Schammah",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "False",
@@ -6230,7 +6230,7 @@
   {
     "key": "Ham_fn",
     "text": "1) Եգիպտացիներ՝ Սաղմոս 105։23",
-    "english": "1) Egyptians: Psalms 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "False",
@@ -6338,7 +6338,7 @@
   {
     "key": "Cush_fn",
     "text": "7) Եթովպացի [քուշի]՝ 2 Թագավորներ 19։9",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "False",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "Հովաքազ",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "True",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "Հովաքազ և Հովաս",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "True",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
+    "key": "Shallum",
     "text": "Սեղում",
-    "english": "Schallum",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "True",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "Ամբակում",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "True",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "Գործեր 7: 6",
     "english": "Acts 7:6",
     "notes": "",
@@ -8336,7 +8336,7 @@
   {
     "key": "eastern-zhou",
     "text": "770-256 մ.թ.ա.",
-    "english": "770-256 BC",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "False",
@@ -8372,7 +8372,7 @@
   {
     "key": "eastern-han",
     "text": "25-220 մ",
-    "english": "25-220 CE",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8390,7 +8390,7 @@
   {
     "key": "northern-dynasties",
     "text": "368-581 CE",
-    "english": "368-581 CE",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8408,7 +8408,7 @@
   {
     "key": "southern-dynasties",
     "text": "420-589 մ",
-    "english": "420-589 CE",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8984,7 +8984,7 @@
   {
     "key": "inca_empire_c",
     "text": "Inca Empire",
-    "english": "Inca empire",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9164,7 +9164,7 @@
   {
     "key": "seljuk_empire_c",
     "text": "Սելջուկյան կայսրություն",
-    "english": "Seljuk empire",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "False",

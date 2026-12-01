@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6,000 ປີປະຫວັດສາດຂອງມະນຸດເຫັນ",
+    "text": "6,000 ປີແຫ່ງປະຫວັດສາດຂອງມະນຸດ — ເສັ້ນເວລາ",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,8 +19,8 @@
   },
   {
     "key": "pdf_subject",
-    "text": "ໄລຍະເວລາຂອງມະນຸດ",
-    "english": "Timeline of human history from 4000 BCE to present",
+    "text": "ເສັ້ນເວລາປະຫວັດສາດຂອງມະນຸດຕັ້ງແຕ່ປີ 4000 ກ່ອນ ຄ.ສ. ຈົນເຖິງປັດຈຸບັນ",
+    "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
     "checked": "False",
@@ -145,7 +145,7 @@
   },
   {
     "key": "to",
-    "text": "ກັບ",
+    "text": "ເຖິງ",
     "english": "to",
     "notes": "",
     "tag": "text",
@@ -163,7 +163,7 @@
   },
   {
     "key": "Deluge",
-    "text": "ນໍ້າຖ້ວມ",
+    "text": "ນ້ຳຖ້ວມໂລກ",
     "english": "Deluge",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "ນີຊານ 1513 ກ່ອນ ຄ.ສ. ເຖິງ Ziv 1034 B.C.E.",
+    "text": "ນີຊານ 1513 ກ່ອນ ຄ.ສ. ເຖິງ ຊີບ 1034 ກ່ອນ ຄ.ສ.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "ພະ​ເຍຊູ​ຮັບ​ບັບເຕມາ​ໃນ​ລະດູ​ໃບ​ໄມ້​ປົ່ງ​ໃນ​ປີ 29 ສ.",
+    "text": "ພະເຍຊູຮັບບັບເຕມາໃນລະດູໃບໄມ້ຫຼົ່ນ ປີ 29 ຄ.ສ.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "ອິດ​ສະ​ຣາ​ເອນ​ໃນ​ຖິ່ນ​ແຫ້ງ​ແລ້ງ​ກັນ​ດານ 1513 ຫາ 1473 BC. – 40 ປີ",
+    "text": "ອິດສະຣາເອນໃນຖິ່ນແຫ້ງແລ້ງກັນດານ 1513 ຫາ 1473 ກ່ອນ ຄ.ສ. – 40 ປີ",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "ເວລາຂອງຜູ້ພິພາກສາ",
+    "text": "ສະໄໝຂອງພວກຜູ້ຕັດສິນ",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 ປີ​ຈົນ​ກວ່າ​ການ​ສ້າງ​ພຣະ​ວິຫານ—1 ກະສັດ 6:1",
+    "text": "479 ປີ ຈົນເຖິງການກໍ່ສ້າງວິຫານ – 1 ກະສັດ 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "69 ອາທິດ​ຕໍ່​ພຣະ​ເມ​ຊີ​ອາ—ດານຽນ 9:25",
+    "text": "69 ອາທິດ ຈົນເຖິງພະເມຊີອາ – ດານີເອນ 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,8 +397,8 @@
   },
   {
     "key": "jesus_service",
-    "text": "3.5 ປີ​ຂອງ​ການ​ຮັບໃຊ້​ພະ​ເຍຊູ, ຖືກ​ປະຫານ​ຊີວິດ​ໃນ​ວັນ​ທີ 14 ເດືອນ​ນີຊານ, 33 ສ.",
-    "english": "3.5 years of Jesus service, executed Nisan 14th, 33 C.E.",
+    "text": "ການຮັບໃຊ້ຂອງພະເຍຊູ 3.5 ປີ, ຖືກປະຫານຊີວິດໃນວັນທີ 14 ເດືອນນີຊານ ປີ 33 ຄ.ສ.",
+    "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "ພະ​ເຍຊູ​ເກີດ 2 ປີ ກ່ອນ ຄ.",
+    "text": "ພະເຍຊູເກີດ 2 ກ່ອນ ຄ.ສ.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 ຫາ 537 ກ່ອນ ຄ.ສ. — 70 ປີ (ເຢ​ເລ​ມີ 25:11)",
+    "text": "607 ຫາ 537 ກ່ອນ ຄ.ສ. – 70 ປີ (ເຢເຣມີຢາ 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -451,7 +451,7 @@
   },
   {
     "key": "exile2",
-    "text": "ເນລະເທດ",
+    "text": "ການເນລະເທດ",
     "english": "Exile",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 ຄັ້ງ – 2520 ປີ​ເຖິງ​ລາຊະອານາຈັກ​ເມຊີ​ໃນ​ປີ 1914 CE (ດາ​ນີ​ເອນ 4:23)",
+    "text": "7 ວາລະ – 2520 ປີ ຈົນເຖິງລາຊະອານາຈັກຂອງພະເມຊີອາ ປີ 1914 ຄ.ສ. (ດານີເອນ 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -524,7 +524,7 @@
   {
     "key": "30_year_war",
     "text": "ສົງຄາມສາມສິບປີໃນເອີຣົບ 1618-1648",
-    "english": "Thirty Years' War in Europe 1618-1648",
+    "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "ການເດີນທາງເຜີຍແຜ່ຄັ້ງທໍາອິດຂອງໂປໂລ, ຄ. 47-48 CE ກັບ Barnabas ແລະ John Mark",
+    "text": "ການເດີນທາງເຜີຍແຜ່ຄັ້ງທຳອິດຂອງໂປໂລ, ປະມານ 47-48 ຄ.ສ. ຮ່ວມກັບບານາບາ ແລະ ໂຢຮັນ ມາຣະໂກ",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "ບັນຫາ​ຕັດ​ສິນ​ຢູ່​ເມືອງ​ອັນຕີອົກ, ກອງ​ປະຊຸມ​ໃນ​ນະຄອນ​ເຢຣູຊາເລັມ ຄ. 49 ຄ.ສ.",
+    "text": "ບັນຫາເລື່ອງການເຂົ້າສຸໜັດຢູ່ເມືອງອັນຕີອົກ, ກອງປະຊຸມຢູ່ເຢຣູຊາເລັມ ປະມານ 49 ຄ.ສ.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,8 +613,8 @@
   },
   {
     "key": "missionary2",
-    "text": "ການເດີນທາງເຜີຍແຜ່ຄັ້ງທີສອງ ຄ. 49-52 C.E ກັບ Silas (Silvanus)",
-    "english": "Second Missionary Journey c. 49-52 C.E with Silas (Silvanus)",
+    "text": "ການເດີນທາງເຜີຍແຜ່ຄັ້ງທີສອງ ປະມານ 49-52 ຄ.ສ. ຮ່ວມກັບຊີລາ (ຊີລະວາໂນ)",
+    "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "ການເດີນທາງເຜີຍແຜ່ຄັ້ງທີສາມ ຄ. 52-56 ຄ.ສ.",
+    "text": "ການເດີນທາງເຜີຍແຜ່ຄັ້ງທີສາມ ປະມານ 52-56 ຄ.ສ.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "ໂປໂລ​ຖືກ​ຄຸມ​ຂັງ​ຢູ່​ໃນ​ເມືອງ Caesarea ຄ. 56-58 ຄ.ສ.",
+    "text": "ໂປໂລຖືກຄຸມຂັງຢູ່ເມືອງເຊຊາເຣຍ ປະມານ 56-58 ຄ.ສ.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "ການ​ຈໍາ​ຄຸກ​ຄັ້ງ​ທໍາ​ອິດ​ຂອງ​ໂປ​ໂລ​ໃນ Rome ຄ. 59-61 ຄ.ສ.",
+    "text": "ໂປໂລຖືກຈຳຄຸກຄັ້ງທຳອິດຢູ່ກຸງໂຣມ ປະມານ 59-61 ຄ.ສ.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "ການ​ຈໍາ​ຄຸກ​ຄັ້ງ​ທີ​ສອງ​ຂອງ​ໂປ​ໂລ​ໃນ Rome ຄ. 65 CE, 2 ຕີໂມເຕຂຽນ, ໂປໂລໄດ້ປະຫານຊີວິດ",
+    "text": "ໂປໂລຖືກຈຳຄຸກຄັ້ງທີສອງຢູ່ກຸງໂຣມ ປະມານ 65 ຄ.ສ., ຂຽນ 2 ຕີໂມທຽວ, ໂປໂລຖືກປະຫານຊີວິດ",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -721,8 +721,8 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "ການ​ແບ່ງ​ແຍກ​ອິດ​ສະ​ຣາ​ເອນ 997 BC",
-    "english": "Division of Israel 997 BCE",
+    "text": "ການແບ່ງແຍກອິດສະຣາເອນ 997 ກ່ອນ ຄ.ສ.",
+    "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "ການທໍາລາຍຊາມາເລຍ 740 ກ່ອນ ຄ.ສ. ໂດຍ ອັດ ຊີ ເຣຍ",
+    "text": "ການທຳລາຍເມືອງຊາມາເຣຍ 740 ກ່ອນ ຄ.ສ. ໂດຍອັດຊີເຣຍ",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "ການທໍາລາຍເຢຣູຊາເລັມ 607 ກ່ອນ ຄ.ສ. ໂດຍ Babylon, 390 ປີ​ຫຼັງ​ຈາກ​ການ​ແບ່ງ​ປັນ​ຂອງ​ອາ​ນາ​ຈັກ (Ezekiel 4:5​)",
+    "text": "ການທຳລາຍເຢຣູຊາເລັມ 607 ກ່ອນ ຄ.ສ. ໂດຍບາບີໂລນ, 390 ປີ ຫຼັງຈາກການແບ່ງແຍກລາຊະອານາຈັກ (ເອເຊກຽນ 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "ວິຫານ​ໃນ​ນະຄອນ​ເຢຣູຊາເລັມ​ໄດ້​ສ້າງ​ຂຶ້ນ​ໃໝ່​ໃນ​ປີ 515 ກ່ອນ ຄ.ສ.",
+    "text": "ວິຫານໃນນະຄອນເຢຣູຊາເລັມໄດ້ສ້າງຂຶ້ນໃໝ່ໃນປີ 515 ກ່ອນ ຄ.ສ.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "ກໍາ​ແພງ​ເຢ​ຣູ​ຊາ​ເລັມ​ໄດ້​ສ້າງ​ຂຶ້ນ​ໃຫມ່​ໃນ 455 BC.",
+    "text": "ກຳແພງເຢຣູຊາເລັມຖືກສ້າງຂຶ້ນໃໝ່ 455 ກ່ອນ ຄ.ສ.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "ການທໍາລາຍເຢຣູຊາເລັມ 70 CE ໂດຍ Rome ພາຍໃຕ້ Titus",
+    "text": "ການທຳລາຍເຢຣູຊາເລັມ 70 ຄ.ສ. ໂດຍໂຣມພາຍໃຕ້ການນຳຂອງຕີຕຸດ",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "ສິ້ນ​ສຸດ​ເວລາ​ຂອງ​ຊາດ (ລືກາ 21:24), ລາຊະອານາຈັກ​ຂອງ​ພະເຈົ້າ​ເລີ່ມ​ປົກຄອງ​ໃນ​ສະຫວັນ​ໃນ​ປີ 1914 ຈ.ສ.",
+    "text": "ສິ້ນສຸດຍຸກສະໄໝຂອງຊົນຕ່າງຊາດ (ລູກາ 21:24), ລາຊະອານາຈັກຂອງພະເຈົ້າເລີ່ມປົກຄອງໃນສະຫວັນ ປີ 1914 ຄ.ສ.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,8 +865,8 @@
   },
   {
     "key": "vulgate",
-    "text": "Vulgate ສໍາເລັດໂດຍ Jerome (ຄໍາແປລາຕິນຂອງຄໍາພີໄບເບິນ) ຄ. 405 ຄ.ສ.",
-    "english": "Vulgate completed by Jerome (Latin translation of the bible) c. 405 C.E.",
+    "text": "ຄຳພີວັນເກດ (Vulgate) ສຳເລັດໂດຍເຈໂຣມ (ສະບັບແປພາສາລາຕິນຂອງຄຳພີໄບເບິນ) ປະມານ 405 ຄ.ສ.",
+    "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "ຄໍາພີ Gutenberg ພິມໃນປີ 1455",
+    "text": "ຄຳພີໄບເບິນກູເຕັນເບີກຖືກພິມຂຶ້ນ ປີ 1455",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "ຂໍ້​ຄວາມ​ຂອງ​ພະ​ຄຳພີ​ຄລິດສະຕຽນ​ພາສາ​ເກັຣກ​ທີ່​ພິມ​ຈຳໜ່າຍ​ໂດຍ Desiderius Erasmus ແຫ່ງ Rotterdam ປີ 1516",
+    "text": "ພະຄຳພີຄລິດສະຕຽນພາກພາສາກຣີກສະບັບພາສາກຣີກ ຈັດພິມໂດຍ ເດຊີເດຣີອຸສ ເອຣາສມຸສ ແຫ່ງຣອດເຕີດຳ ປີ 1516",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -919,7 +919,7 @@
   },
   {
     "key": "luther",
-    "text": "ການແປພຣະຄໍາພີ Luther ໃນເດືອນກັນຍາ 1522",
+    "text": "ຄຳພີໄບເບິນສະບັບແປຂອງລູເທີ ໃນເດືອນກັນຍາ 1522",
     "english": "Luther Bible translation in September 1522",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "ການ​ແປ​ພາ​ສາ​ອັງ​ກິດ​ພະ​ຄໍາ​ພີ​ໂດຍ Tyndale 1536​",
+    "text": "ຄຳພີໄບເບິນສະບັບແປພາສາອັງກິດໂດຍທິນເດລ ປີ 1536",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King James Bible 1611",
+    "text": "ຄຳພີໄບເບິນສະບັບຄິງເຈມສ໌ (King James Bible) 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,8 +973,8 @@
   },
   {
     "key": "69weeks3",
-    "text": "ພະ​ເຍຊູ​ເລີ່ມ​ຮັບໃຊ້​ໃນ​ປີ 29 ສ.ສ. (ລືກາ 3:1, 21)",
-    "english": "Jesus starts his service 29 CE (Luke 3:1, 21)",
+    "text": "ພະເຍຊູເລີ່ມການຮັບໃຊ້ໃນປີ 29 ຄ.ສ. (ລູກາ 3:1, 21)",
+    "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "ໃນ​ກາງ​ອາ​ທິດ “ການ​ເສຍ​ສະ​ລະ​ເພື່ອ​ຢຸດ” ດາ​ນີ​ເອນ 9:27",
+    "text": "ເຄິ່ງອາທິດ “ການຖວາຍເຄື່ອງບູຊາຈະຢຸດເຊົາ” ດານີເອນ 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "ໂຄເນເລຍ​ໄດ້​ຮັບ​ບັບເຕມາ​ໃນ​ຕອນ​ທ້າຍ​ຂອງ 70 ອາ​ທິດ (ດາ​ນີ​ເອນ 9:24) ໃນ 36 CE.",
+    "text": "ໂກເນລີໂອຮັບບັບເຕມາໃນຕອນທ້າຍຂອງ 70 ອາທິດ (ດານີເອນ 9:24) ໃນປີ 36 ຄ.ສ.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1027,8 +1027,8 @@
   },
   {
     "key": "columbus",
-    "text": "ການສິ້ນສຸດຂອງຍຸກກ່ອນໂຄລໍາເບຍໃນອາເມລິກາ 1492",
-    "english": "End of the pre-columbian period in the Americas 1492",
+    "text": "ສິ້ນສຸດຍຸກກ່ອນໂຄລຳບັສໃນທະວີບອາເມຣິກາ 1492",
+    "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1046,7 +1046,7 @@
   {
     "key": "declaration_independence",
     "text": "ປະກາດເອກະລາດຂອງ 13 ອານານິຄົມໃນອາເມລິກາ 1776",
-    "english": "Declaration of independence of 13 colonies in America 1776",
+    "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf ຄົ້ນພົບ Codex Sinaiticus ຈາກສະຕະວັດທີ 4 ໃນປີ 1844",
+    "text": "ທິສເຊນດອຟ ຄົ້ນພົບໂຄເດັກ ຊີໄນຕິຄຸສ (Codex Sinaiticus) ຈາກສະຕະວັດທີ 4 ໃນປີ 1844",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1081,7 +1081,7 @@
   },
   {
     "key": "dead_sea_scrolls",
-    "text": "Dead Sea Scrolls ຂຽນ",
+    "text": "ມ້ວນໜັງສືທະເລຕາຍຖືກຂຽນຂຶ້ນ",
     "english": "Dead Sea Scrolls written",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "Septuagint LXX ແປ",
+    "text": "ສະບັບແປເຊັບຕົວຈິນ (Septuagint LXX) ຖືກແປຂຶ້ນ",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,8 +1117,8 @@
   },
   {
     "key": "watchtower",
-    "text": "ສະບັບ​ທຳອິດ​ຂອງ “ຫໍສັງເກດການ​ແຫ່ງ​ຊີໂອນ ແລະ​ການ​ປະກາດ​ການ​ມີ​ຢູ່​ຂອງ​ພະ​ຄລິດ” ຖືກ​ພິມ​ໃນ​ປີ 1879.",
-    "english": "The first issue of “Zion’s Watch Tower and Herald of Christ’s Presence” is published in 1879",
+    "text": "ສະບັບທຳອິດຂອງ “ຫໍສັງເກດການແຫ່ງຊີໂອນ ແລະການປະກາດການມີຢູ່ຂອງພະຄລິດ” ຖືກພິມໃນປີ 1879.",
+    "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "ນັກ​ສຶກສາ​ຄຳພີ​ໄບເບິນ​ຮັບ​ເອົາ​ຊື່​ໃໝ່​ຄື: ພະຍານ​ພະ​ເຢໂຫວາ (ເອຊາອີ 43:10, 12) ໃນ​ເມືອງ​ໂຄລຳ​ບັສ ລັດ​ໂອ​ໄຮ​ໂອ, ປີ 1931.",
+    "text": "ນັກສຶກສາຄຳພີໄບເບິນຮັບເອົາຊື່ໃໝ່ຄື: ພະຍານພະເຢໂຫວາ (ເອຊາຢາ 43:10, 12) ໃນເມືອງໂຄລຳບັສ ລັດໂອໄຮໂອ, ປີ 1931",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "ໂຮງ​ຮຽນ Watchtower Bible of Gilead ເລີ່ມ​ຕົ້ນ​ໃນ​ວັນ​ຈັນ ທີ 1 ກຸມພາ 1943",
+    "text": "ໂຮງຮຽນຄຳພີໄບເບິນກິລຽດຂອງຫໍສັງເກດການເລີ່ມຕົ້ນໃນວັນຈັນ ທີ 1 ກຸມພາ 1943",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "“ຄຳພີ​ໄບເບິນ​ສະບັບ​ແປ​ໂລກ​ໃໝ່” ທີ່​ພິມ​ຈຳໜ່າຍ​ໃນ​ເມືອງ​ແມນເຊັສເຕີ ປະ​ເທດ​ອັງກິດ​ໃນ​ວັນ​ທີ 18 ມິຖຸນາ 1960 ໂດຍ​ນຳ​ເອົາ​ຊື່​ຂອງ​ພະ​ເຢໂຫວາ​ຄືນ​ມາ​ໃນ​ຫຼາຍ​ພາກ​ຂອງ​ຄຳພີ​ໄບເບິນ.",
+    "text": "“ຄຳພີໄບເບິນ ສະບັບແປໂລກໃໝ່” ຖືກເຜີຍແຜ່ທີ່ເມືອງແມນເຊັດສະເຕີ ປະເທດອັງກິດ ໃນວັນທີ 18 ມິຖຸນາ 1960 ໂດຍນຳເອົາຊື່ຂອງພະເຢໂຫວາກັບຄືນມາໃນຫຼາຍພາກສ່ວນຂອງຄຳພີໄບເບິນ",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "ສະບັບປັບປຸງ “ສະບັບແປໂລກໃໝ່ຂອງພະຄຳພີບໍລິສຸດ” ທີ່ອອກໃນກອງປະຊຸມປະຈຳປີ 2013, ປັບປຸງໃຫ້ເໝາະສົມເພື່ອໃຊ້ທາງດິຈິຕອລ ແລະທາງອິນເຕີເນັດ.",
+    "text": "“ຄຳພີໄບເບິນ ສະບັບແປໂລກໃໝ່” ສະບັບປັບປຸງ ຖືກເຜີຍແຜ່ໃນກອງປະຊຸມປະຈຳປີ 2013, ປັບປຸງໃຫ້ເໝາະສົມສຳລັບການນຳໃຊ້ທາງດິຈິຕອນ ແລະ ອອນລາຍ",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "ສະ​ຖາ​ນະ​ການ​ທາງ​ພູ​ມິ​ສາດ​ການ​ເມືອງ​ທີ່​ມີ​ຊື່ \"ສົງ​ຄາມ​ເຢັນ​\" 1945-1991​",
+    "text": "ສະຖານະການທາງພູມິສາດການເມືອງທີ່ມີຊື່ \"ສົງຄາມເຢັນ\" 1945-1991",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "Codex Sinaiticus ຂຽນ",
+    "text": "ໂຄເດັກ ຊີໄນຕິຄຸສ (Codex Sinaiticus) ຖືກຂຽນຂຶ້ນ",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "Codex Vaticanus ຂຽນ",
+    "text": "ໂຄເດັກ ວາຕິການຸສ (Codex Vaticanus) ຖືກຂຽນຂຶ້ນ",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,8 +1261,8 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex ຂຽນໃນ Cairo AD 1008",
-    "english": "Leningrad Codex written in Cairo AD 1008",
+    "text": "ໂຄເດັກ ເລນິນກຣາດ (Leningrad Codex) ຖືກຂຽນຂຶ້ນທີ່ກຸງໄຄໂຣ ຄ.ສ. 1008",
+    "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1279,8 +1279,8 @@
   },
   {
     "key": "john",
-    "text": "ໂຢຮັນ​ຂຽນ “ການ​ເປີດ​ເຜີຍ” ໃນ​ຂະນະ​ທີ່​ຖືກ​ເນລະ​ເທດ​ໃນ​ວັນ​ທີ 96-98 ​ສ.",
-    "english": "John writes “revelation” while exiled on Patmos 96-98 C.E.",
+    "text": "ໂຢຮັນຂຽນ “ຄຳປາກົດ” ໃນຂະນະທີ່ຖືກເນລະເທດຢູ່ເກາະປັດໂມ 96-98 ຄ.ສ.",
+    "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1297,8 +1297,8 @@
   },
   {
     "key": "buddha",
-    "text": "ພຣະພຸດທະເຈົ້າ - Siddhartha Gautama c.563-c.483 B.C.E",
-    "english": "The Buddha – Siddhartha Gautama c.563-c.483 B.C.E",
+    "text": "ພະພຸດທະເຈົ້າ – ສິດທັດຖະ ໂຄຕະມະ ປະມານ 563-ປະມານ 483 ກ່ອນ ຄ.ສ.",
+    "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "ພຣະພຸດທະອົງໃນທາງກົງກັນຂ້າມ ຄ. 480-400 ກ່ອນ ຄ.ສ.",
+    "text": "ພະພຸດທະເຈົ້າ ອີກທັດສະນະໜຶ່ງ ປະມານ 480-400 ກ່ອນ ຄ.ສ.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Mohammed ຄ. 570-632",
+    "text": "ມູຮຳມັດ ປະມານ 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,8 +1351,8 @@
   },
   {
     "key": "confucius",
-    "text": "ຂົງຈື້ ຄ.551-c.479 ກ່ອນ ຄ.ສ.",
-    "english": "Confucius c.551-c.479 B.C.E.",
+    "text": "ຂົງຈື້ ປະມານ 551-ປະມານ 479 ກ່ອນ ຄ.ສ.",
+    "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1369,8 +1369,8 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Journey Mecca to Medina 16 ກໍລະກົດ 622",
-    "english": "Hijrah - Journey Mecca to Medina 16 July 622",
+    "text": "ຮິດຈະເຣາະ (Hijrah) – ການເດີນທາງຈາກເມັກກາໄປເມດີນາ 16 ກໍລະກົດ 622",
+    "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 ກ່ອນ ຄ.ສ. ໂມເຊ​ຕ້ອງ​ໜີ​ອອກ​ຈາກ​ເອຢິບ—ອົບພະຍົບ 2:15, ກິດຈະການ 7:23",
+    "text": "1553 ກ່ອນ ຄ.ສ. ໂມເຊຕ້ອງໜີອອກຈາກເອຢິບ—ອົບພະຍົບ 2:15, ກິດຈະການ 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1406,7 +1406,7 @@
   {
     "key": "10plagues",
     "text": "ປີ 1513 ກ່ອນ ຄ.ສ. ປະເທດເອຢິບໄດ້ຮັບໄພພິບັດ 10 ອັນ",
-    "english": "1513 B.C.E Egypt receives 10 plagues",
+    "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1423,8 +1423,8 @@
   },
   {
     "key": "joseph_sold",
-    "text": "ໂຢເຊບ​ຖືກ​ຂາຍ​ເປັນ​ທາດ​ຕອນ​ອາຍຸ 17 ປີ—ປຖກ 37:2",
-    "english": "Joseph sold as slave at the age of 17 – Gen 37:2",
+    "text": "ໂຢເຊັບຖືກຂາຍເປັນທາດຕອນອາຍຸ 17 ປີ – ປຖກ 37:2",
+    "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1440,9 +1440,9 @@
     "category": "text"
   },
   {
-    "key": "infliction",
-    "text": "ການ​ຂົ່ມ​ຂູ່ 400 ປີ (ກິດ​ຈະ​ການ 7:6) – ອິດ​ຊະ​ມາ​ເອນ 1913 BC.",
-    "english": "400 year infliction (Acts 7:6) – Ishmael 1913 B.C.E",
+    "key": "affliction",
+    "text": "ການຖືກຂົ່ມເຫັງ 400 ປີ (ກິດຈະການ 7:6) – ອິດຊະມາເອນ 1913 ກ່ອນ ຄ.ສ.",
+    "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "ອາ​ເລັກ​ຊັນ​ເດີ​ຜູ້​ຍິ່ງ​ໃຫຍ່ (ດາ​ນີ​ເອນ 11:3)",
+    "text": "ອາເລັກຊັນເດີຜູ້ຍິ່ງໃຫຍ່ (ດານີເອນ 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,8 +1477,8 @@
   },
   {
     "key": "persia",
-    "text": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (ຜົວ​ຂອງ Esther, Daniel 11:2)",
-    "english": "Cyrus the Great, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (husband of Esther, Daniel 11:2)",
+    "text": "ໄຊຣັສມະຫາລາດ, ແຄມໄບຊີສທີ II, ດາຣີອຸສທີ I 490 ກ່ອນ ຄ.ສ., ເຊີກຊີສທີ I 480 ກ່ອນ ຄ.ສ. (ສາມີຂອງເອສະເທີ, ດານີເອນ 11:2)",
+    "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (v5) Syria ເຖິງ Antiochus III (v10) ແລະ Seleucus IV (v18, 19) ລົງໄປ Octavian (v20) ແລະ Tiberius (v21-24)",
+    "text": "ເຊລູຄຸສທີ I ນິເຄເຕີ (ຂໍ້ 5) ຊີເຣຍ ເຖິງ ອັນຕີໂອຄຸສທີ III (ຂໍ້ 10) ແລະ ເຊລູຄຸສທີ IV (ຂໍ້ 18, 19) ລົງມາເຖິງ ອອກຕາວຽນ (ຂໍ້ 20) ແລະ ຕີເບຣີອຸສ (ຂໍ້ 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1513,7 +1513,7 @@
   },
   {
     "key": "king_north1",
-    "text": "ກະສັດ​ແຫ່ງ​ພາກ​ເໜືອ",
+    "text": "ກະສັດແຫ່ງພາກເໜືອ",
     "english": "King of the North",
     "notes": "",
     "tag": "text",
@@ -1531,8 +1531,8 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) ກັບຮົບ Actium 31 B.C.E.",
-    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the battle Actium 31 B.C.E.",
+    "text": "ປໂຕເລມີທີ I, II, III, IV (ຂໍ້ 11, 12), V (ຂໍ້ 15, 16) ຈົນເຖິງສົງຄາມອັກຕີອຸມ 31 ກ່ອນ ຄ.ສ.",
+    "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "ເຢຍລະມັນກັບ Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "ເຢຍລະມັນ ພາຍໃຕ້ຈັກກະພັດວິນລຽມທີ I ປີ 1871 (ຂໍ້ 28), 1914 (ຂໍ້ 29), 1935 (ຂໍ້ 30ຂ), 1939 (ຂໍ້ 31ກ)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "ສະຫະພາບໂຊວຽດ 1945-1991 (ດານຽນ 11:32-39, 40b, 41)",
+    "text": "ສະຫະພາບໂຊວຽດ 1945-1991 (ດານີເອນ 11:32-39, 40ຂ, 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "ການ​ສະ​ຖິດ​ຢູ່​ຂອງ​ພຣະ​ຄຣິດ, ສະ​ຫຼຸບ​ຂອງ​ລະ​ບົບ​ຂອງ​ສິ່ງ​ຕ່າງໆ (ມັດ​ທາຍ 24:3), ຍຸກ​ສຸດ​ທ້າຍ (2 ຕີ​ໂມ​ທຽວ 3:1).",
+    "text": "ການປະທັບຂອງພະຄຣິດ, ຊ່ວງສຸດທ້າຍຂອງລະບົບໂລກນີ້ (ມັດທາຍ 24:3), ສະໄໝສຸດທ້າຍ (2 ຕີໂມທຽວ 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1693,7 +1693,7 @@
   },
   {
     "key": "time_of_end2",
-    "text": "ມື້ສຸດທ້າຍ",
+    "text": "ສະໄໝສຸດທ້າຍ",
     "english": "Last days",
     "notes": "",
     "tag": "text",
@@ -1710,8 +1710,8 @@
     "category": "text"
   },
   {
-    "key": "suryavaman2",
-    "text": "ພະເຈົ້າສຸລິຍະຈັກກະພັດ 2 ສ້າງອັງກໍວັດ 1113-1150",
+    "key": "suryavarman2",
+    "text": "ພະເຈົ້າສຸລິຍະວໍລະມັນທີ II ສ້າງນະຄອນວັດ 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1729,7 +1729,7 @@
   },
   {
     "key": "notre-dame",
-    "text": "Notre-Dame de Paris ສ້າງ 1163-1260",
+    "text": "ມະຫາວິຫານນອດເຕີ-ດາມ ແຫ່ງປາຣີ ຖືກສ້າງຂຶ້ນ 1163-1260",
     "english": "Notre-Dame de Paris built 1163-1260",
     "notes": "",
     "tag": "text",
@@ -1747,7 +1747,7 @@
   },
   {
     "key": "babel",
-    "text": "ສ້າງ Tower of Babel",
+    "text": "ຫໍຄອຍບາເບນຖືກສ້າງຂຶ້ນ",
     "english": "Tower of Babel built",
     "notes": "",
     "tag": "text",
@@ -1764,9 +1764,9 @@
     "category": "text"
   },
   {
-    "key": "infliction1",
-    "text": "ຄວາມ​ເສຍ​ຫາຍ 400 ປີ",
-    "english": "400 year infliction",
+    "key": "affliction1",
+    "text": "ການຖືກຂົ່ມເຫັງ 400 ປີ",
+    "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
     "checked": "False",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "ຫີນ Rosetta 196 ກ່ອນ ຄ.ສ.",
+    "text": "ສີລາຈາລຶກໂຣເຊັດຕາ 196 ກ່ອນ ຄ.ສ.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,8 +1855,8 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodotus ຄ. 484 – ຄ. 425 BC, ຂຽນປະຫວັດສາດ",
-    "english": "Herodotus c. 484 – c. 425 BC, writes The Histories",
+    "text": "ເຮໂຣໂດຕຸສ ປະມານ 484 – ປະມານ 425 ກ່ອນ ຄ.ສ., ຂຽນໜັງສືປະຫວັດສາດ",
+    "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
     "checked": "False",
@@ -1873,8 +1873,8 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristotle 384 – 322 BC",
-    "english": "Aristotle 384 – 322 BC",
+    "text": "ອາຣິສໂຕເຕິນ 384 – 322 ກ່ອນ ຄ.ສ.",
+    "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
     "checked": "False",
@@ -1891,8 +1891,8 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptolemy ຄ 100 – ຄ. 170 ຄ.ສ.",
-    "english": "Ptolemy c 100 – c. 170 C.E.",
+    "text": "ປໂຕເລມີ ປະມານ 100 – ປະມານ 170 ຄ.ສ.",
+    "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1909,8 +1909,8 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras ຄ. 570 – ຄ.ສ. 495 ປີ ກ່ອນ ຄ.ສ",
-    "english": "Pythagoras c. 570 – c. 495 BC",
+    "text": "ປີທາໂກຣັສ ປະມານ 570 – ປະມານ 495 ກ່ອນ ຄ.ສ.",
+    "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1927,8 +1927,8 @@
   },
   {
     "key": "Plato",
-    "text": "Plato ຄ. 427 – ຄ. 348 BC",
-    "english": "Plato c. 427 – c. 348 BC",
+    "text": "ເພລໂຕ ປະມານ 427 – ປະມານ 348 ກ່ອນ ຄ.ສ.",
+    "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1945,8 +1945,8 @@
   },
   {
     "key": "Socrates",
-    "text": "Socrates ຄ. 470 – ຄ. 399 BC",
-    "english": "Socrates c. 470 – c. 399 BC",
+    "text": "ໂຊຄຣາຕີສ ປະມານ 470 – ປະມານ 399 ກ່ອນ ຄ.ສ.",
+    "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "ໂຢເຊບ ຄ. 37 – ຄ. 100 ຄ.ສ.",
+    "text": "ໂຢເຊຟຸສ ປະມານ 37 – ປະມານ 100 ຄ.ສ.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Cicero 106–43 BC",
+    "text": "ຊີເຊໂຣ 106–43 ກ່ອນ ຄ.ສ.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "ຕົວອັກສອນ Lachish ຄ. 590 ກ່ອນ ຄ.ສ.",
+    "text": "ຈົດໝາຍລາຄີດ ປະມານ 590 ກ່ອນ ຄ.ສ.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "ການບັນເທົາທຸກ Lachish ຄ. 681 ກ່ອນ ຄ.ສ.",
+    "text": "ພາບແກະສະຫຼັກລາຄີດ ປະມານ 681 ກ່ອນ ຄ.ສ.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Mesha Stele (ຫີນ Moabite) ຄ. 840 ກ່ອນ ຄ.ສ.",
+    "text": "ສີລາຈາລຶກເມຊາ (ສີລາໂມອາບ) ປະມານ 840 ກ່ອນ ຄ.ສ.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2053,7 +2053,7 @@
   },
   {
     "key": "gilgamesh",
-    "text": "Gilgamesh ແລະ Aga 𒇽𒆥𒀝𒂵",
+    "text": "ກິລກາເມຊ ແລະ ອາກາ 𒇽𒆥𒄄𒀀𒀝𒂵",
     "english": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "notes": "",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
+    "text": "ມະຫາກາບກິລກາເມຊ (ຊິນ-ເລຄີ-ອຸນນິນນີ)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2089,7 +2089,7 @@
   },
   {
     "key": "gregorian",
-    "text": "ປະຕິທິນ Gregorian 1582",
+    "text": "ປະຕິທິນເກຣກໍຣຽນ 1582",
     "english": "Gregorian calendar 1582",
     "notes": "",
     "tag": "text",
@@ -2107,8 +2107,8 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "ຄ. 1600-1046 ກ່ອນ ຄ.ສ",
-    "english": "c. 1600-1046 BC",
+    "text": "ປະມານ 1600-1046 ກ່ອນ ຄ.ສ.",
+    "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2125,8 +2125,8 @@
   },
   {
     "key": "western-zhou",
-    "text": "ຄ. 1046-771 BC",
-    "english": "c. 1046-771 BC",
+    "text": "ປະມານ 1046-771 ກ່ອນ ຄ.ສ.",
+    "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2143,8 +2143,8 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Qin 221-207 BC",
-    "english": "Qin 221-207 BC",
+    "text": "ສິນ 221-207 ກ່ອນ ຄ.ສ.",
+    "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 ກ່ອນ ຄ.ສ. – 9 ສ.ສ",
+    "text": "207 ກ່ອນ ຄ.ສ. – 9 ຄ.ສ.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,8 +2179,8 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "ສາມອານາຈັກ 220-280 CE",
-    "english": "Three kingdoms 220-280 CE",
+    "text": "ສາມກົກ 220-280 ຄ.ສ.",
+    "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2197,8 +2197,8 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "ສິບຫົກອານາຈັກ 304-439 CE",
-    "english": "Sixteen kingdoms 304-439 CE",
+    "text": "ສິບຫົກແຄວ້ນ 304-439 ຄ.ສ.",
+    "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 Wu Zhou",
+    "text": "690-705 ອູ່ໂຈວ",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2251,7 +2251,7 @@
   },
   {
     "key": "tang-dynasty1_c",
-    "text": "ຕັງ",
+    "text": "ຖັງ",
     "english": "Tang",
     "notes": "",
     "tag": "text",
@@ -2269,8 +2269,8 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe Regency 841-828 BC",
-    "english": "Gonghe Regency 841-828 BC",
+    "text": "ຍຸກຜູ້ສຳເລັດລາຊະການກົງເຫີ 841-828 ກ່ອນ ຄ.ສ.",
+    "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2287,8 +2287,8 @@
   },
   {
     "key": "Ashoka",
-    "text": "ອະໂສກ (ຄ.ສ 304-232 ກ່ອນ ຄ.ສ.) ສົ່ງເສີມພຸດທະສາສະໜາ",
-    "english": "Ashoka (c. 304-232 BC) promotes Buddhism",
+    "text": "ພະເຈົ້າອະໂສກ (ປະມານ 304-232 ກ່ອນ ຄ.ສ.) ສົ່ງເສີມພຸດທະສາສະໜາ",
+    "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "ເອເຊເກຍເຊຂະຫຍາຍອຸໂມງສີໂລອາມ",
+    "text": "ເຮເຊກີຢາຂະຫຍາຍອຸໂມງຊີໂລອາມ",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,8 +2323,8 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Anglo-American ແມ່ນສັນຍາລັກໂດຍຕີນຂອງທາດເຫຼັກປະສົມກັບດິນເຜົາໃນຄໍາພະຍາກອນໃນດານີເອນ 2: 33, 41-43.",
-    "english": "Anglo-American is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
+    "text": "ອັງກິດ-ອາເມຣິກາ ຖືກເປັນສັນຍາລັກດ້ວຍຕີນທີ່ເຮັດດ້ວຍເຫຼັກປົນດິນໜຽວໃນຄຳພະຍາກອນໃນດານີເອນ 2:33, 41-43",
+    "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "Manetho ຂຽນ Aegyptiaca",
+    "text": "ມາເນໂທ ຂຽນໜັງສື ແອກິບຕີອາກາ (Aegyptiaca)",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "ການ​ທຳລາຍ​ບາບີໂລນ​ໃຫຍ່ (ພະນິມິດ 17:3, 15-18; 18:9, 10)",
+    "text": "ການທຳລາຍບາບີໂລນໃຫຍ່ (ຄຳປາກົດ 17:3, 15-18; 18:9, 10)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "\"ສັນຕິພາບແລະຄວາມປອດໄພ!\" (1 ເທຊະໂລນີກ 5:3, ນີ້ແມ່ນຄວາມເປັນໄປໄດ້ຫນຶ່ງ, QfR 26/2, 25/11)",
+    "text": "“ສັນຕິພາບ ແລະ ຄວາມປອດໄພ!” (1 ເທຊະໂລນີກ 5:3, ນີ້ແມ່ນຄວາມເປັນໄປໄດ້ຢ່າງໜຶ່ງ, ຄຳຖາມຈາກຜູ້ອ່ານ 26/2, 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "ການ​ໂຈມ​ຕີ​ຂອງ​ໂກກ​ຂອງ​ມາໂກກ (ເອເຊກຽນ 38:1, 2, 9-12, 18-23)",
+    "text": "ການໂຈມຕີຂອງໂກກຂອງມາໂກກ (ເອເຊກຽນ 38:1, 2, 9-12, 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "ຜູ້​ອາ​ໄສ​ຢູ່​ໃນ​ໂລກ​ຖືກ​ພິ​ພາກ​ສາ, ແຍກ​ແກະ​ແລະ​ແບ້ (ມັດ​ທາຍ 25:31-33)",
+    "text": "ຜູ້ອາໄສຢູ່ໃນໂລກຖືກພິພາກສາ, ແຍກແກະແລະແບ້ (ມັດທາຍ 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2430,8 +2430,8 @@
     "category": "text"
   },
   {
-    "key": "annointed",
-    "text": "ການ​ເຕົ້າ​ໂຮມ​ຜູ້​ປົກຄອງ​ຂອງ​ລາຊະອານາຈັກ (ມັດທາຍ 24:31; 1 ໂກລິນໂທ 15:50-53; 1 ເທຊະໂລນີກ 4:15-17)",
+    "key": "anointed",
+    "text": "ການເຕົ້າໂຮມຜູ້ປົກຄອງຂອງລາຊະອານາຈັກ (ມັດທາຍ 24:31; 1 ໂກຣິນໂທ 15:50-53; 1 ເທຊະໂລນີກ 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "ຮົບ​ຂອງ Armageddon (ພະ​ນິມິດ 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
+    "text": "ສົງຄາມອະລະມະເຄໂດນ (ຄຳປາກົດ 16:14, 16; ເອຊາຢາ 13:9; 2 ເປໂຕ 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2466,8 +2466,8 @@
     "category": "text"
   },
   {
-    "key": "millenium",
-    "text": "ລາຊະອານາຈັກ​ຂອງ​ພະເຈົ້າ​ເລີ່ມ​ປົກຄອງ 1000 ປີ (ຄຳປາກົດ 5:9, 10; 20:4, 6)",
+    "key": "millennium",
+    "text": "ລາຊະອານາຈັກຂອງພະເຈົ້າເລີ່ມປົກຄອງ 1000 ປີ (ຄຳປາກົດ 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "ຝູງ​ຄົນ​ເປັນ​ຈຳນວນ​ຫລວງຫລາຍ​ລອດ​ຊີວິດ​ຈາກ​ອະລະມະເຄໂດນ (ຄຳປາກົດ 7:9, 14; ຄຳເພງ 37:9-11)",
+    "text": "ຝູງຄົນເປັນຈຳນວນຫລວງຫລາຍລອດຊີວິດຈາກອະລະມະເຄໂດນ (ຄຳປາກົດ 7:9, 14; ຄຳເພງ 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "ປະຊາກອນໂລກຫຼາຍຕື້ຄົນໃນ 2000 ປີທີ່ຜ່ານມາ",
+    "text": "ປະຊາກອນໂລກເປັນພັນລ້ານຄົນໃນຮອບ 2000 ປີທີ່ຜ່ານມາ",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2521,7 +2521,7 @@
   },
   {
     "key": "khmer_empire_c",
-    "text": "ອານາຈັກຂະເໝນ - ສະໄໝອັງກໍ",
+    "text": "ຈັກກະພັດຂະເໝນ – ສະໄໝອັງກໍ",
     "english": "Khmer Empire - Angkor period",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "ຈັກກະພັດໂຣມັນບໍລິສຸດ - ເປັນທີ່ຮູ້ຈັກໃນນາມຈັກກະພັດໂລມັນບໍລິສຸດຂອງຊາດເຢຍລະມັນຫຼັງປີ 1512",
+    "text": "ຈັກກະພັດໂຣມັນອັນສັກສິດ – ເປັນທີ່ຮູ້ຈັກໃນນາມຈັກກະພັດໂຣມັນອັນສັກສິດແຫ່ງຊາດເຢຍລະມັນ ຫຼັງປີ 1512",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "ອານາຈັກມົງໂກນ 1206 – 1294",
+    "text": "ຈັກກະພັດມົງໂກນ 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": "ພົນລະເຮືອນ Maya - ໄລຍະເວລາຄລາສສິກ",
+    "text": "ອາລະຍະທຳມາຢາ – ສະໄໝຄລາສສິກ",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "ອາ​ລະ​ຍະ​ທໍາ Maya – ໄລ​ຍະ​ເວ​ລາ Postclassic​",
+    "text": "ອາລະຍະທຳມາຢາ – ສະໄໝຫຼັງຄລາສສິກ",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,8 +2611,8 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "ເມືອງທີ່ໃຫຍ່ທີ່ສຸດໃນອາເມລິກາ, pyramids ກໍ່ສ້າງ c. 200 ຄ.ສ.",
-    "english": "Largest city in the Americas, pyramids build c. 200 C.E.",
+    "text": "ເມືອງທີ່ໃຫຍ່ທີ່ສຸດໃນທະວີບອາເມຣິກາ, ພີຣາມິດຖືກສ້າງຂຶ້ນ ປະມານ 200 ຄ.ສ.",
+    "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Dionysius Exiguus, ຜູ້ປະດິດສ້າງຂອງ Anno Domini",
+    "text": "ດີໂອນີຊີອຸສ ເອັກຊີກູອຸສ, ຜູ້ຄິດຄົ້ນປີ ຄ.ສ. (Anno Domini)",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "Umayyad",
+    "text": "ອຸໄມຢັດ",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "ລາຊະວົງ Ur III 𒋀𒀕𒆠",
+    "text": "ລາຊະວົງອູຣ໌ທີ III 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
+    "text": "ຮຳມູຣາບີ 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "al-Khwarizmi ຂຽນ Al-Jabr (Algebra)",
+    "text": "ອານ-ຄວາຣິຊມີ ຂຽນໜັງສື ອານ-ຈາບ (Al-Jabr, ພຶດຊະຄະນິດ)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,8 +2719,8 @@
   },
   {
     "key": "al-azhar",
-    "text": "ມະຫາວິທະຍາໄລ Al-Azhar ຖືກສ້າງຕັ້ງຂຶ້ນໃນ Cairo",
-    "english": "Al-Azhar University is established in Cairo",
+    "text": "ມະຫາວິທະຍາໄລອານ-ອັສຮາ ຖືກສ້າງຕັ້ງຂຶ້ນທີ່ກຸງໄຄໂຣ",
+    "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": "Ibn Sina ຫຼື Avicenna",
+    "text": "ອິບນ໌ ຊີນາ ຫຼື ອາວີເຊນນາ",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": "ອາຍຸຍືນ 75 ປີ",
+    "text": "ອາຍຸຍືນສະເລ່ຍ 75 ປີ",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430 ປີ: Exodus 12:41, Galatians 3:17",
+    "text": "430 ປີ: ອົບພະຍົບ 12:41, ຄາລາເຕຍ 3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "ການ​ຄິດ​ໄລ່​ການ​ເລີ່ມ​ຕົ້ນ​ຂອງ​ປະ​ຕິ​ທິນ Maya ເດືອນ​ສິງ​ຫາ 11, 3114 B.C.E.",
+    "text": "ຈຸດເລີ່ມຕົ້ນທີ່ຄຳນວນໄດ້ຂອງປະຕິທິນມາຢາ ວັນທີ 11 ສິງຫາ 3114 ກ່ອນ ຄ.ສ.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,8 +2809,8 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "ຄ. 2070 – ຄ. 1600 BC; ຍຸກ​ທຳອິດ​ເວົ້າ​ເຖິງ​ສະໄໝ​ໂຈ່​ວຕາເວັນຕົກ",
-    "english": "c. 2070 – c. 1600 BC; Era first alluded during the Western Zhou period",
+    "text": "ປະມານ 2070 – ປະມານ 1600 ກ່ອນ ຄ.ສ.; ຍຸກສະໄໝທີ່ຖືກກ່າວເຖິງຄັ້ງທຳອິດໃນສະໄໝໂຈວຕາເວັນຕົກ",
+    "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
     "checked": "False",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "ລາຊະວົງ Xia ໃນປະເທດຈີນ",
+    "text": "ລາຊະວົງເຊຍໃນປະເທດຈີນ",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "ໂຢເຊບ​ແລະ​ຢາໂຄບ​ໄດ້​ເຕົ້າ​ໂຮມ​ກັນ​ອີກ​ໃນ​ປະເທດ​ເອຢິບ—ປີ 1728 ກ່ອນ ຄ.ສ. (ປະຖົມມະການ 45:11; 47:9)",
+    "text": "ໂຢເຊັບ ແລະ ຢາໂຄບໄດ້ພົບກັນອີກໃນເອຢິບ – 1728 ກ່ອນ ຄ.ສ. (ປະຖົມມະການ 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "ກະສັດ​ແຫ່ງ​ພາກ​ເໜືອ​ຈາກ​ດານີເອນ 11",
+    "text": "ກະສັດແຫ່ງພາກເໜືອຈາກດານີເອນ 11",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "ຂາທາດເຫຼັກຈາກ Daniel 2",
+    "text": "ຂາເຫຼັກຈາກດານີເອນ 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus ຄ. 505",
+    "text": "ໂຄເດັກ ອາເຈນເຕອຸສ (Codex Argenteus) ປະມານ 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2971,7 +2971,7 @@
   },
   {
     "key": "edo_c",
-    "text": "ໄລຍະ Edo ໃນຍີ່ປຸ່ນ",
+    "text": "ສະໄໝເອໂດະໃນປະເທດຍີ່ປຸ່ນ",
     "english": "Edo period in Japan",
     "notes": "Edo period (Tokugawa shogunate)",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Aleppo Codex ຄ. 920",
+    "text": "ໂຄເດັກ ອາເລັບໂປ (Aleppo Codex) ປະມານ 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "ອານາຈັກຂອງ Vandals ແລະ Alans 435 – 534",
+    "text": "ລາຊະອານາຈັກຂອງຊາວແວນດັລ ແລະ ອາລັນ 435 – 534",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,8 +3061,8 @@
   },
   {
     "key": "francia",
-    "text": "ຄ. 481/509 – 843, Merovingian ຈົນເຖິງ 751, ຈາກນັ້ນ Carolingian",
-    "english": "c. 481/509 – 843, Merovingian till 751, then Carolingian",
+    "text": "ປະມານ 481/509 – 843, ລາຊະວົງເມໂຣແວັງຈຽນ ຈົນເຖິງ 751, ຈາກນັ້ນ ກາໂຣແລັງຈຽນ",
+    "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
     "checked": "False",
@@ -3079,7 +3079,7 @@
   },
   {
     "key": "francia_c",
-    "text": "ອານາຈັກຂອງ Franks ໄດ້",
+    "text": "ລາຊະອານາຈັກຂອງຊາວແຟຣັງ",
     "english": "Kingdom of the Franks",
     "notes": "",
     "tag": "text",
@@ -3115,8 +3115,8 @@
   },
   {
     "key": "black_death",
-    "text": "ການເສຍຊີວິດສີດໍາ 1346-1353",
-    "english": "Black death 1346-1353",
+    "text": "ກາລະໂລກລະບາດ 1346-1353",
+    "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
     "checked": "False",
@@ -3133,7 +3133,7 @@
   },
   {
     "key": "sui_dynasty",
-    "text": "581-618 ລາຊະວົງ Sui",
+    "text": "581-618 ລາຊະວົງສຸຍ",
     "english": "581-618 Sui dynasty",
     "notes": "2025-11-09",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "ຄວາມ​ທຸກ​ລຳບາກ​ຄັ້ງ​ໃຫຍ່ (ມາລະໂກ 13:19; ດານີເອນ 12:1; ມັດທາຍ 24:21, 22)",
+    "text": "ຄວາມທຸກລຳບາກຄັ້ງໃຫຍ່ (ມາລະໂກ 13:19; ດານີເອນ 12:1; ມັດທາຍ 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,8 +3187,8 @@
   },
   {
     "key": "timeline_created",
-    "text": "ໄລຍະເວລານີ້ຖືກສ້າງຂື້ນໃນປີ 2023 ເຊິ່ງເປັນປີທີ່ຮ້ອນທີ່ສຸດໃນປະຫວັດສາດຂອງມະນຸດ ແລະ 125,000 ປີຜ່ານມາ.",
-    "english": "This timeline is created in 2023, the hottest year in human history and the last 125,000 years",
+    "text": "ເສັ້ນເວລານີ້ຖືກສ້າງຂຶ້ນໃນປີ 2023 ເຊິ່ງເປັນປີທີ່ຮ້ອນທີ່ສຸດໃນປະຫວັດສາດຂອງມະນຸດ ແລະ ໃນຮອບ 125,000 ປີທີ່ຜ່ານມາ",
+    "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
     "checked": "False",
@@ -3259,7 +3259,7 @@
   },
   {
     "key": "Kenan",
-    "text": "ເຄນານ (ເຄນານ)",
+    "text": "ເຄນານ (ໄຄນານ)",
     "english": "Kenan (Cainan)",
     "notes": "Genesis 5:12; Luke 3:37",
     "tag": "bible",
@@ -3403,7 +3403,7 @@
   },
   {
     "key": "Arpachshad",
-    "text": "ອາ​ປາ​ຊ​ຊາດ",
+    "text": "ອາປັກຊັດ",
     "english": "Arpachshad",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3439,7 +3439,7 @@
   },
   {
     "key": "Eber",
-    "text": "ອີເບີ",
+    "text": "ເອເບີ",
     "english": "Eber",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3457,7 +3457,7 @@
   },
   {
     "key": "Peleg",
-    "text": "Pleg",
+    "text": "ເປເລັກ",
     "english": "Peleg",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3475,7 +3475,7 @@
   },
   {
     "key": "Reu",
-    "text": "ຣູ",
+    "text": "ເຣອູ",
     "english": "Reu",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3493,7 +3493,7 @@
   },
   {
     "key": "Serug",
-    "text": "Serug",
+    "text": "ເຊຣຸກ",
     "english": "Serug",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3601,7 +3601,7 @@
   },
   {
     "key": "Joseph",
-    "text": "ໂຈເຊັບ",
+    "text": "ໂຢເຊັບ",
     "english": "Joseph",
     "notes": "Genesis 37:2",
     "tag": "bible",
@@ -3763,7 +3763,7 @@
   },
   {
     "key": "Jephthah",
-    "text": "ເຢບເທ",
+    "text": "ເຢັບທາ",
     "english": "Jephthah",
     "notes": "Judges 11:1",
     "tag": "bible",
@@ -3799,7 +3799,7 @@
   },
   {
     "key": "Elon",
-    "text": "Elon",
+    "text": "ເອໂລນ",
     "english": "Elon",
     "notes": "Judges 12:11",
     "tag": "bible",
@@ -3817,7 +3817,7 @@
   },
   {
     "key": "Abdon",
-    "text": "Abdon",
+    "text": "ອັບໂດນ",
     "english": "Abdon",
     "notes": "Judges 12:13",
     "tag": "bible",
@@ -3871,7 +3871,7 @@
   },
   {
     "key": "Saul",
-    "text": "ໂຊໂລ",
+    "text": "ຊາອູນ",
     "english": "Saul",
     "notes": "1 Samuel 9:2",
     "tag": "bible",
@@ -3943,7 +3943,7 @@
   },
   {
     "key": "Ruth",
-    "text": "Ruth",
+    "text": "ຣູດ",
     "english": "Ruth",
     "notes": "Ruth 1:4; bible book ",
     "tag": "bible",
@@ -4015,7 +4015,7 @@
   },
   {
     "key": "Job",
-    "text": "ວຽກ",
+    "text": "ໂຢບ",
     "english": "Job",
     "notes": "Job 1:1; bible book ",
     "tag": "bible",
@@ -4069,7 +4069,7 @@
   },
   {
     "key": "caleb2",
-    "text": "Caleb",
+    "text": "ກາເລັບ",
     "english": "Caleb",
     "notes": "Numbers 13:30",
     "tag": "bible",
@@ -4087,7 +4087,7 @@
   },
   {
     "key": "Augustus",
-    "text": "Augustus",
+    "text": "ອອກກຸສຕຸສ",
     "english": "Augustus",
     "notes": "Luke 2:1",
     "tag": "bible",
@@ -4105,7 +4105,7 @@
   },
   {
     "key": "Tiberius",
-    "text": "ທິເບຣີສ",
+    "text": "ຕີເບຣີອຸສ",
     "english": "Tiberius",
     "notes": "Luke 3:1",
     "tag": "bible",
@@ -4123,7 +4123,7 @@
   },
   {
     "key": "Claudius",
-    "text": "Claudius",
+    "text": "ຄລໍດີອຸສ",
     "english": "Claudius",
     "notes": "Acts 11:28",
     "tag": "bible",
@@ -4159,7 +4159,7 @@
   },
   {
     "key": "jehoiada",
-    "text": "ເຢໂຮຍອາດາ",
+    "text": "ເຢໂຮຢາດາ",
     "english": "Jehoiada",
     "notes": "2 Kings 11:4",
     "tag": "bible",
@@ -4177,7 +4177,7 @@
   },
   {
     "key": "Haggai",
-    "text": "ແຮກກີ",
+    "text": "ຮັກກາຍ",
     "english": "Haggai",
     "notes": "Haggai 1:1; bible book",
     "tag": "bible",
@@ -4195,7 +4195,7 @@
   },
   {
     "key": "Zerubbabel",
-    "text": "ເຊຣູ​ບາ​ເບນ (ລູກາ 3:27)",
+    "text": "ເຊຣູບາເບນ (ລູກາ 3:27)",
     "english": "Zerubbabel (Luke 3:27)",
     "notes": "Luke 3:27",
     "tag": "bible",
@@ -4303,7 +4303,7 @@
   },
   {
     "key": "Reumah",
-    "text": "ຣູມາ",
+    "text": "ເຣອູມາ",
     "english": "Reumah",
     "notes": "Genesis 22:24; Concubine – 4 sons",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "ຫຼາຍ",
+    "text": "ໂລດ",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4483,7 +4483,7 @@
   },
   {
     "key": "Zilpah",
-    "text": "Zilpah",
+    "text": "ຊິນປາ",
     "english": "Zilpah",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4699,7 +4699,7 @@
   },
   {
     "key": "Ephraim",
-    "text": "ແລະ Ephraim)",
+    "text": "ແລະ ເອຟຣາອິມ)",
     "english": "and Ephraim)",
     "notes": "Genesis 41:52",
     "tag": "bible",
@@ -4735,7 +4735,7 @@
   },
   {
     "key": "Dan",
-    "text": "ແດນ",
+    "text": "ດານ",
     "english": "Dan",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "Uz, Buz, Kemuel,",
+    "text": "ອຸດ, ບຸດ, ເຄມູເອນ,",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "Chesed, Hazo,",
+    "text": "ເຄເຊັດ, ຮາໂຊ,",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Pildash, Jidlaph",
+    "text": "ປິນດັດ, ຢິດລັບ",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "ມະຫາລາດ/",
+    "text": "ມາຮາລັດ/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "ເບສມາດ",
+    "text": "ບາເຊມັດ",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "Reuel",
+    "text": "ເຣອູເອນ",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -5022,9 +5022,9 @@
     "category": "bible"
   },
   {
-    "key": "Schammah",
+    "key": "Shammah",
     "text": "ແຊມມາ",
-    "english": "Schammah",
+    "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
     "checked": "False",
@@ -5095,7 +5095,7 @@
   },
   {
     "key": "Teman",
-    "text": "ເຕແມນ",
+    "text": "ເທມານ",
     "english": "Teman",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "Kenaz",
+    "text": "ເຄນັດ",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": "ໂຄຣາ, ກາດມ",
+    "text": "ໂຄຣາ, ກາທຳ",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "ເຢຊ",
+    "text": "ເຢອຸດ",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "ຈາລາມ",
+    "text": "ຢາລຳ",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5275,7 +5275,7 @@
   },
   {
     "key": "Nebaioth",
-    "text": "Nebaioth",
+    "text": "ເນບາໂຢດ",
     "english": "Nebaioth",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "Adbeel, Mibsam",
+    "text": "ອັດເບເອນ, ມິບຊຳ",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": "Dumah, Massa",
+    "text": "ດູມາ, ມັດຊາ",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "ຮາດ",
+    "text": "ຮາດັດ",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "Jetur",
+    "text": "ເຢທູ",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "Keturah",
+    "text": "ເຄທູຣາ",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "ໂຈຊານ",
+    "text": "ໂຢກຊານ",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5527,7 +5527,7 @@
   },
   {
     "key": "Midian",
-    "text": "ມີເດຍ",
+    "text": "ມີດຽນ",
     "english": "Midian",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": "Ishbak",
+    "text": "ອິດສະບັກ",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "Ham",
+    "text": "ຮາມ",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5689,7 +5689,7 @@
   },
   {
     "key": "Jebusite",
-    "text": "Jebusite",
+    "text": "ຊາວເຢບຸດ",
     "english": "Jebusite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": "Amorite",
+    "text": "ຊາວອາໂມຣີ",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "Girgashite",
+    "text": "ຊາວກີກາຊີ",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "Hivite",
+    "text": "ຊາວຮີວີ",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "Arkite",
+    "text": "ຊາວອາຄີ",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "Sinite",
+    "text": "ຊາວຊີນີ",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "Arvadite",
+    "text": "ຊາວອາວາດີ",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "ເຊມາຣີດ",
+    "text": "ຊາວເຊມາຣີ",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "ຮາມາທິ",
+    "text": "ຊາວຮາມັດ",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5851,7 +5851,7 @@
   },
   {
     "key": "Cush",
-    "text": "Cush",
+    "text": "ຄູດ",
     "english": "Cush",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5887,7 +5887,7 @@
   },
   {
     "key": "Mizraim",
-    "text": "Mizraim",
+    "text": "ມິດສະຣາອິມ",
     "english": "Mizraim",
     "notes": "Genesis 10:13",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "Casluh",
+    "text": "ຄັດສະລູຮິມ",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5941,7 +5941,7 @@
   },
   {
     "key": "Asshur",
-    "text": "ແອສເຊີ",
+    "text": "ອັດຊູ",
     "english": "Asshur",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6013,7 +6013,7 @@
   },
   {
     "key": "Joktan",
-    "text": "ໂຈຕັນ",
+    "text": "ໂຢກທານ",
     "english": "Joktan",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6031,7 +6031,7 @@
   },
   {
     "key": "Almodad",
-    "text": "Almodad",
+    "text": "ອັນໂມດັດ",
     "english": "Almodad",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6049,7 +6049,7 @@
   },
   {
     "key": "Sheleph",
-    "text": "Sheleph",
+    "text": "ເຊເລັບ",
     "english": "Sheleph",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "ຮາຊາມາເຣັດ",
+    "text": "ຮາຊາມາເວັດ",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6121,7 +6121,7 @@
   },
   {
     "key": "Uzal",
-    "text": "Uzal",
+    "text": "ອູຊານ",
     "english": "Uzal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "Diklah, Obal",
+    "text": "ດິກລາ, ໂອບານ",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6229,8 +6229,8 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) ຊາວ​ເອຢິບ: ຄຳເພງ 105:23",
-    "english": "1) Egyptians: Psalms 105:23",
+    "text": "1) ຊາວເອຢິບ: ຄຳເພງ 105:23",
+    "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
     "checked": "False",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2) ຊາວ​ການາອານ: ໂຢຊວຍ 13:3",
+    "text": "2) ຊາວການາອານ: ໂຢຊວຍ 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) ອາຣາມ: ໂຮເສອາ 12:12",
+    "text": "3) ຊາວອາຣາມ: ໂຮເຊອາ 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "4) ເອລາມີ: ເອຊະຣາ 4:9",
+    "text": "4) ຊາວເອລາມ: ເອສະຣາ 4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "5) ອັດຊີເຣຍ: ເອເຊກຽນ 27:23",
+    "text": "5) ຊາວອັດຊີເຣຍ: ເອເຊກຽນ 27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) ຟີລິດສະຕິນ: 1 ຂ່າວຄາວ 1:12",
+    "text": "6) ຊາວຟີລິດສະຕິນ: 1 ຂ່າວຄາວ 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,8 +6337,8 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) ເອ​ທິ​ໂອ​ເປຍ [ກູ​ຊີ]: 2 ກະສັດ 19:9",
-    "english": "7) Ethiopian [Cushite]: 2 Kings 19:9",
+    "text": "7) ຊາວເອທິໂອເປຍ [ຊາວຄູດ]: 2 ກະສັດ 19:9",
+    "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
     "checked": "False",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8) ເອໂດມ: ຈົດເຊັນບັນຊີ 20:14-17",
+    "text": "8) ຊາວເອໂດມ: ຈົດເຊັນບັນຊີ 20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) ໂມອາບ: ພຣະບັນຍັດສອງ 23:3, 4",
+    "text": "9) ຊາວໂມອາບ: ພະບັນຍັດ 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) ຊາວ​ອຳໂມນ: ໂຢຊວຍ 12:2",
+    "text": "10) ຊາວອຳໂມນ: ໂຢຊວຍ 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": "11) ມີເດຍ: ຈົດເຊັນບັນຊີ 31:2, 3",
+    "text": "11) ຊາວມີດຽນ: ຈົດເຊັນບັນຊີ 31:2, 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) ຊາວ​ອາມາລີ: 1 ຊາມູເອນ 15:2",
+    "text": "12) ຊາວອາມາເລັກ: 1 ຊາມູເອນ 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) ຊາວ​ເຕມານ: ໂຢບ 42:7",
+    "text": "13) ຊາວເຕມານ: ໂຢບ 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "14) ຊີໂດເນຍ: ຊາກາຣີຢາ 9:2",
+    "text": "14) ຊາວຊີໂດນ: ຊາກາຣີຢາ 9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6481,7 +6481,7 @@
   },
   {
     "key": "Heth_fn",
-    "text": "15) ຊາວຮິດຕີ: ຕົ້ນເດີມ 15:20",
+    "text": "15) ຊາວຮິດຕີ: ປະຖົມມະການ 15:20",
     "english": "15) Hittites: Genesis 15:20",
     "notes": "Genesis 15:20",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) ເຢບຸດ: ໂຢຊວຍ 15:63",
+    "text": "16) ຊາວເຢບຸດ: ໂຢຊວຍ 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "Judith?",
+    "text": "ຢູດິດ?",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) ລີດຽນ: 1 ຂ່າວຄາວ 1:17",
+    "text": "17) ຊາວລີເດຍ: 1 ຂ່າວຄາວ 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": "18) ອິດຊະມາເອນ: ຕົ້ນເດີມ 37:27",
+    "text": "18) ຊາວອິດຊະມາເອນ: ປະຖົມມະການ 37:27",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) ອາໂມຣີດ: ຜູ້ຕັດສິນ 6:10",
+    "text": "19) ຊາວອາໂມຣີ: ຜູ້ຕັດສິນ 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) ຮີວີ [ກີເບໂອນ]: ໂຢຊວຍ 9:3, 7",
+    "text": "20) ຊາວຮີວີ [ກີເບໂອນ]: ໂຢຊວຍ 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6625,7 +6625,7 @@
   },
   {
     "key": "Abel",
-    "text": "ອາເບວ",
+    "text": "ອາເບນ",
     "english": "Abel",
     "notes": "Genesis 4:2",
     "tag": "bible",
@@ -6643,7 +6643,7 @@
   },
   {
     "key": "Irad",
-    "text": "ໄອຣາດ",
+    "text": "ອີຣາດ",
     "english": "Irad",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "ຈາບານ",
+    "text": "ຢາບານ",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "Jubal",
+    "text": "ຢູບານ",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "Zillah",
+    "text": "ຊິນລາ",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": "Tubal-cain",
+    "text": "ທູບານ-ກາອິນ",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -6805,7 +6805,7 @@
   },
   {
     "key": "Abijah",
-    "text": "ອາບີຢາ (ອາບີຢາ)",
+    "text": "ອາບີຢາ (ອາບີຢຳ)",
     "english": "Abijah (Abijam)",
     "notes": "3 years, also Abijam",
     "tag": "A6-A",
@@ -7003,7 +7003,7 @@
   },
   {
     "key": "Baasha",
-    "text": "ບາຊາ",
+    "text": "ບາອາຊາ",
     "english": "Baasha",
     "notes": "",
     "tag": "A6-A",
@@ -7057,7 +7057,7 @@
   },
   {
     "key": "OmriTibni",
-    "text": "Omri ແລະ Tibni ຮ່ວມກັນ",
+    "text": "ອອມຣີ ແລະ ທິບນີ ຮ່ວມກັນ",
     "english": "Omri and Tibni together",
     "notes": "4 years Omri and Tibni",
     "tag": "A6-A",
@@ -7075,7 +7075,7 @@
   },
   {
     "key": "Omri",
-    "text": "ໂອມຣີ (ຄົນດຽວ)",
+    "text": "ອອມຣີ (ອົງດຽວ)",
     "english": "Omri (alone)",
     "notes": "from 947 Omri alone",
     "tag": "A6-A",
@@ -7146,9 +7146,9 @@
     "category": "A6"
   },
   {
-    "key": "Jeoahaz",
+    "key": "Jehoahaz2",
     "text": "ໂຢອາຮາດ",
-    "english": "Jeoahaz",
+    "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
     "checked": "False",
@@ -7164,9 +7164,9 @@
     "category": "A6"
   },
   {
-    "key": "JeoahazJehoash",
+    "key": "JehoahazJehoash",
     "text": "ໂຢອາຮາດ ແລະໂຢອາດ",
-    "english": "Jeoahaz and Jehoash",
+    "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
     "checked": "False",
@@ -7183,7 +7183,7 @@
   },
   {
     "key": "Jehoash2",
-    "text": "ໂຢອາດ (ຜູ້ດຽວ)",
+    "text": "ໂຢອາດ (ອົງດຽວ)",
     "english": "Jehoash (alone)",
     "notes": "Jehoash (alone)",
     "tag": "A6-A",
@@ -7345,7 +7345,7 @@
   },
   {
     "key": "Hezekiah",
-    "text": "ເອເຊເກຍເຊ",
+    "text": "ເຮເຊກີຢາ",
     "english": "Hezekiah",
     "notes": "",
     "tag": "A6-B",
@@ -7435,7 +7435,7 @@
   },
   {
     "key": "Jehoiakim",
-    "text": "ເຢໂຮຍອາກິມ",
+    "text": "ເຢໂຮຢາຄິມ",
     "english": "Jehoiakim",
     "notes": "",
     "tag": "A6-B",
@@ -7506,9 +7506,9 @@
     "category": "A6"
   },
   {
-    "key": "Schallum",
-    "text": "Schallum",
-    "english": "Schallum",
+    "key": "Shallum",
+    "text": "ຊັນລູມ",
+    "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
     "checked": "False",
@@ -7704,9 +7704,9 @@
     "category": "A6"
   },
   {
-    "key": "Habakuk",
+    "key": "Habakkuk",
     "text": "ຮາບາກຸກ",
-    "english": "Habakuk",
+    "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
     "checked": "False",
@@ -7903,7 +7903,7 @@
   },
   {
     "key": "Greece_c",
-    "text": "ປະເທດເກຣັກ",
+    "text": "ເກຣັກ",
     "english": "Greece",
     "notes": "",
     "tag": "B9",
@@ -7921,7 +7921,7 @@
   },
   {
     "key": "Rome_c",
-    "text": "ໂລມ",
+    "text": "ໂຣມ",
     "english": "Rome",
     "notes": "",
     "tag": "B9",
@@ -7939,7 +7939,7 @@
   },
   {
     "key": "Angloamerica_c",
-    "text": "Anglo-America",
+    "text": "ອັງກິດ-ອາເມຣິກາ",
     "english": "Anglo-America",
     "notes": "",
     "tag": "B9",
@@ -8011,7 +8011,7 @@
   },
   {
     "key": "daniel2_4",
-    "text": "ລັດຖະດຳລັດຂອງໄຊຣັດກັບຄືນມາ",
+    "text": "ໄຊຣັສອອກລາຊະໂອງການໃຫ້ກັບຄືນ",
     "english": "Cyrus decrees return",
     "notes": "537 BCE",
     "tag": "B9",
@@ -8029,7 +8029,7 @@
   },
   {
     "key": "daniel2_5",
-    "text": "ຂອງ​ຊາວ​ຢິວ​ກັບ​ເຢ​ຣູ​ຊາ​ເລັມ​",
+    "text": "ຂອງຊາວຢິວໄປເຢຣູຊາເລັມ",
     "english": "of Jews to Jerusalem",
     "notes": "",
     "tag": "B9",
@@ -8047,7 +8047,7 @@
   },
   {
     "key": "daniel2_6",
-    "text": "Alexander the Great",
+    "text": "ອາເລັກຊານເດີມະຫາລາດ",
     "english": "Alexander the Great",
     "notes": "331 BCE",
     "tag": "B9",
@@ -8065,7 +8065,7 @@
   },
   {
     "key": "daniel2_7",
-    "text": "ເອົາ​ຊະ​ນະ Persia​",
+    "text": "ພິຊິດເປີເຊຍ",
     "english": "conquers Persia",
     "notes": "",
     "tag": "B9",
@@ -8083,7 +8083,7 @@
   },
   {
     "key": "daniel2_8",
-    "text": "ກົດ​ລະ​ບຽບ​ຂອງ​ອິດ​ສະ​ຣາ​ເອນ​",
+    "text": "ປົກຄອງອິດສະຣາເອນ",
     "english": "Rules over Israel",
     "notes": "63 BCE",
     "tag": "B9",
@@ -8155,7 +8155,7 @@
   },
   {
     "key": "daniel2_12",
-    "text": "ມາເປັນ",
+    "text": "ໄດ້ກຳເນີດຂຶ້ນ",
     "english": "comes into being",
     "notes": "End 4.2",
     "tag": "B9",
@@ -8245,7 +8245,7 @@
   },
   {
     "key": "63BCE",
-    "text": "63 ປີ ຄ.ສ.",
+    "text": "63 ກ່ອນ ຄ.ສ.",
     "english": "63 B.C.E.",
     "notes": "prior to the year",
     "tag": "B9",
@@ -8316,7 +8316,7 @@
     "category": "other"
   },
   {
-    "key": "infliction2",
+    "key": "affliction2",
     "text": "ກິດຈະການ 7:6",
     "english": "Acts 7:6",
     "notes": "",
@@ -8335,8 +8335,8 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 ກ່ອນ ຄ.ສ",
-    "english": "770-256 BC",
+    "text": "770-256 ກ່ອນ ຄ.ສ.",
+    "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
     "checked": "False",
@@ -8371,8 +8371,8 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 ສ.ສ",
-    "english": "25-220 CE",
+    "text": "25-220 ຄ.ສ.",
+    "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8389,8 +8389,8 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 ສ.ສ",
-    "english": "368-581 CE",
+    "text": "368-581 ຄ.ສ.",
+    "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8407,8 +8407,8 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 ສ.ສ",
-    "english": "420-589 CE",
+    "text": "420-589 ຄ.ສ.",
+    "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
     "checked": "False",
@@ -8425,7 +8425,7 @@
   },
   {
     "key": "Julius",
-    "text": "Julius",
+    "text": "ຈູລຽສ",
     "english": "Julius",
     "notes": "https://en.wikipedia.org/wiki/Julius_Caesar",
     "tag": "wiki",
@@ -8443,7 +8443,7 @@
   },
   {
     "key": "Caligula",
-    "text": "Caligula",
+    "text": "ຄາລີກູລາ",
     "english": "Caligula",
     "notes": "https://en.wikipedia.org/wiki/Caligula",
     "tag": "wiki",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Galba, Otho ແລະ Vitellius (ປີຂອງສີ່ Emperors)",
+    "text": "ກາລບາ, ໂອໂທ ແລະ ວິເທລລີອຸສ (ປີແຫ່ງສີ່ຈັກກະພັດ)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8497,7 +8497,7 @@
   },
   {
     "key": "Vespasian",
-    "text": "ວີສະປາຊຽນ",
+    "text": "ເວສປາຊຽນ",
     "english": "Vespasian",
     "notes": "https://en.wikipedia.org/wiki/Vespasian",
     "tag": "wiki",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "ສະພາທໍາອິດຂອງ Nicaea",
+    "text": "ສະພາສັງຄາຍະນາແຫ່ງນີເຊຍຄັ້ງທີໜຶ່ງ",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus Papyri",
+    "text": "ເອກະສານປາປີຣຸສອັອກຊີຣິນຄຸສ (Oxyrhynchus Papyri)",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8569,7 +8569,7 @@
   },
   {
     "key": "p52",
-    "text": "Papyrus P52",
+    "text": "ປາປີຣຸສ P52",
     "english": "Papyrus P52",
     "notes": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
     "tag": "wiki",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "ລາຊະວົງ Ming ໃນຈັກກະພັດຈີນ",
+    "text": "ລາຊະວົງໝິງໃນຈັກກະພັດຈີນ",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "ເພງພາກໃຕ້",
+    "text": "ຊົ້ງໃຕ້",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "ເພງພາກເຫນືອ",
+    "text": "ຊົ້ງເໜືອ",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "ຕາເວັນຕົກ Xia",
+    "text": "ເຊຍຕາເວັນຕົກ",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8695,7 +8695,7 @@
   },
   {
     "key": "Copernicus",
-    "text": "Nicolaus Copernicus",
+    "text": "ນິໂຄລັສ ໂຄເປີນິຄັສ",
     "english": "Nicolaus Copernicus",
     "notes": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
     "tag": "wiki",
@@ -8713,7 +8713,7 @@
   },
   {
     "key": "Galileo",
-    "text": "ກາລິເລໂອ ຄາລີເລ",
+    "text": "ກາລິເລໂອ ກາລິເລອີ",
     "english": "Galileo Galilei",
     "notes": "https://en.wikipedia.org/wiki/Galileo_Galilei",
     "tag": "wiki",
@@ -8731,7 +8731,7 @@
   },
   {
     "key": "Newton",
-    "text": "ອີຊາກ ນິວຕັນ",
+    "text": "ໄອແຊັກ ນິວຕັນ",
     "english": "Isaac Newton",
     "notes": "https://en.wikipedia.org/wiki/Isaac_Newton",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "ຕາເວັນຕົກ Zhou",
+    "text": "ໂຈວຕາເວັນຕົກ",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "Zhou ຕາ​ເວັນ​ອອກ​",
+    "text": "ໂຈວຕາເວັນອອກ",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "ຕາເວັນຕົກ Han",
+    "text": "ຮັ້ນຕາເວັນຕົກ",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "ຕາເວັນອອກ Han",
+    "text": "ຮັ້ນຕາເວັນອອກ",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8911,7 +8911,7 @@
   },
   {
     "key": "tang-dynasty2_c",
-    "text": "ລາຊະວົງ Tang",
+    "text": "ລາຊະວົງຖັງ",
     "english": "Tang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tang_dynasty",
     "tag": "wiki",
@@ -8929,7 +8929,7 @@
   },
   {
     "key": "byzantine_empire_c",
-    "text": "ອານາຈັກ Byzantine",
+    "text": "ຈັກກະພັດໄບແຊນທາຍ",
     "english": "Byzantine Empire",
     "notes": "https://en.wikipedia.org/wiki/Byzantine_Empire",
     "tag": "wiki",
@@ -8947,7 +8947,7 @@
   },
   {
     "key": "ottoman_empire_c",
-    "text": "ອານາຈັກ Ottoman",
+    "text": "ຈັກກະພັດອອດໂຕມັນ",
     "english": "Ottoman Empire",
     "notes": "https://en.wikipedia.org/wiki/Ottoman_Empire",
     "tag": "wiki",
@@ -8965,7 +8965,7 @@
   },
   {
     "key": "Genghis",
-    "text": "Genghis Khan",
+    "text": "ເຈງກິສ ຂ່ານ",
     "english": "Genghis Khan",
     "notes": "https://en.wikipedia.org/wiki/Genghis_Khan",
     "tag": "wiki",
@@ -8983,8 +8983,8 @@
   },
   {
     "key": "inca_empire_c",
-    "text": "ອານາຈັກ Inca",
-    "english": "Inca empire",
+    "text": "ຈັກກະພັດອິນຄາ",
+    "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "ຈັກກະພັດ Gupta",
+    "text": "ຈັກກະພັດຄຸບຕະ",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9019,7 +9019,7 @@
   },
   {
     "key": "Teotihuacan_c",
-    "text": "Teotihuacan",
+    "text": "ເຕໂອຕີວາກັນ",
     "english": "Teotihuacan",
     "notes": "https://en.wikipedia.org/wiki/Teotihuacan",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "Abbasid Caliphate",
+    "text": "ກາຫຼິບອັບບາຊິດ",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9055,7 +9055,7 @@
   },
   {
     "key": "Mamluk_c",
-    "text": "ມຳລັກ ສຸນທານີ",
+    "text": "ລັດສຸລຕ່ານມຳລຸກ",
     "english": "Mamluk Sultanate",
     "notes": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
     "tag": "wiki",
@@ -9073,7 +9073,7 @@
   },
   {
     "key": "Al-Ghazali",
-    "text": "Al-Ghazali",
+    "text": "ອານ-ກາຊາລີ",
     "english": "Al-Ghazali",
     "notes": "https://en.wikipedia.org/wiki/Al-Ghazali",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "Wulfila ພະຄໍາພີ",
+    "text": "ຄຳພີໄບເບິນວຸລຟິລາ (Wulfila Bible)",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "ເຈົ້ານາຍ Trunh ແລະເຈົ້ານາຍ Nguyễn",
+    "text": "ຂຸນນາງຈິ້ງ ແລະ ຂຸນນາງຫງວຽນ",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,8 +9163,8 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "ອານາຈັກເຊລຈູກ",
-    "english": "Seljuk empire",
+    "text": "ຈັກກະພັດເຊລຈຸກ",
+    "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
     "checked": "False",
@@ -9181,7 +9181,7 @@
   },
   {
     "key": "vandals_c",
-    "text": "Vandals",
+    "text": "ຊາວແວນດັລ",
     "english": "Vandals",
     "notes": "https://en.wikipedia.org/wiki/Vandals",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "ອານາຈັກ Lombard",
+    "text": "ລາຊະອານາຈັກລອມບາດ",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",
