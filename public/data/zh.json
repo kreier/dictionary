@@ -3,7 +3,7 @@
     "key": "pdf_title",
     "text": "6000年的人类历史可视化",
     "english": "6,000 Years of Human History — A Timeline",
-    "notes": "2026-11-24",
+    "notes": "2026-12-01",
     "tag": "text",
     "checked": "False",
     "checked_by": "Matthias",
@@ -14,6 +14,7 @@
     "gemini": "人类历史6000年——时间表",
     "claude": "人类历史6000年——时间轴",
     "deepl": "6,000年人类历史——时间轴",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -31,6 +32,7 @@
     "gemini": "公元前4000年至今的人类历史时间表",
     "claude": "从公元前4000年至今的人类历史时间轴",
     "deepl": "从公元前4000年至现在的世界历史年表",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -48,6 +50,7 @@
     "gemini": "公元前",
     "claude": "公元前",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -65,6 +68,7 @@
     "gemini": "公元",
     "claude": "公元",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -82,6 +86,7 @@
     "gemini": "月",
     "claude": "个月",
     "deepl": "月",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -99,6 +104,7 @@
     "gemini": "个月",
     "claude": "个月",
     "deepl": "几个月",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -116,6 +122,7 @@
     "gemini": "日",
     "claude": "天",
     "deepl": "天",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -133,6 +140,7 @@
     "gemini": "天",
     "claude": "天",
     "deepl": "天",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -150,6 +158,7 @@
     "gemini": "至",
     "claude": "至",
     "deepl": "到",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -167,6 +176,7 @@
     "gemini": "大洪水",
     "claude": "大洪水",
     "deepl": "大洪水",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -184,6 +194,7 @@
     "gemini": "公元前1593年至公元前1473年——120年",
     "claude": "公元前1593年至公元前1473年——120年",
     "deepl": "公元前1593年至公元前1473年——120年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -201,6 +212,7 @@
     "gemini": "公元前1513年尼散月至公元前1034年西弗月",
     "claude": "公元前1513年尼散月至公元前1034年细乌月",
     "deepl": "公元前1513年尼桑月至公元前1034年西夫月",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -218,6 +230,7 @@
     "gemini": "耶稣于公元29年秋季受浸",
     "claude": "耶稣于公元29年秋天受洗",
     "deepl": "公元29年秋，耶稣受洗。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -235,6 +248,7 @@
     "gemini": "年",
     "claude": "年",
     "deepl": "年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -252,6 +266,7 @@
     "gemini": "年",
     "claude": "年",
     "deepl": "年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -269,6 +284,7 @@
     "gemini": "年",
     "claude": "年",
     "deepl": "年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -286,6 +302,7 @@
     "gemini": "岁即位",
     "claude": " ",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -303,6 +320,7 @@
     "gemini": "以色列人在旷野：公元前1513年至公元前1473年——40年",
     "claude": "以色列在旷野 公元前1513年至公元前1473年——40年",
     "deepl": "以色列人在旷野的岁月：公元前1513年至1473年——40年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -320,6 +338,7 @@
     "gemini": "公元前1473年至公元前1117年——356年",
     "claude": "公元前1473年至公元前1117年——356年",
     "deepl": "公元前1473年至公元前1117年——356年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -337,6 +356,7 @@
     "gemini": "士师时代",
     "claude": "士师时期",
     "deepl": "法官时代",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -354,6 +374,7 @@
     "gemini": "直到圣殿建造完成共479年——列王纪上6:1",
     "claude": "距圣殿建成479年——列王纪上6:1",
     "deepl": "距离圣殿建造还有479年——《列王纪上》6:1",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -371,6 +392,7 @@
     "gemini": "达到弥赛亚的69个七——但以理书9:25",
     "claude": "69个七至弥赛亚——但以理书9:25",
     "deepl": "距离弥赛亚还有69周——《但以理书》9:25",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -388,6 +410,7 @@
     "gemini": "耶稣传道3.5年，于公元33年尼散月14日被处决",
     "claude": "耶稣服务3.5年，于公元33年尼散月14日被处死",
     "deepl": "耶稣传道3.5年，于公元33年尼散月14日被处决。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -405,6 +428,7 @@
     "gemini": "耶稣出生于公元前2年",
     "claude": "耶稣生于公元前2年",
     "deepl": "耶稣出生于公元前2年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -422,6 +446,7 @@
     "gemini": "公元前607年至公元前537年——70年（耶利米书25:11）",
     "claude": "公元前607年至公元前537年——70年（耶利米书25:11）",
     "deepl": "公元前607年至公元前537年——70年（耶利米书 25:11）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -439,6 +464,7 @@
     "gemini": "被掳时期",
     "claude": "流亡",
     "deepl": "流放",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -456,6 +482,7 @@
     "gemini": "7期——至弥赛亚王国建立的2520年，即公元1914年（但以理书4:23）",
     "claude": "7个时期——2520年至弥赛亚王国公元1914年（但以理书4:23）",
     "deepl": "7倍——距公元1914年的弥赛亚王国还有2520年（但以理书 4:23）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -473,6 +500,7 @@
     "gemini": "第一次世界大战——1914-1918年",
     "claude": "第一次世界大战——1914—1918年",
     "deepl": "第一次世界大战——1914–1918",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -490,6 +518,7 @@
     "gemini": "第二次世界大战——1939-1945年",
     "claude": "第二次世界大战——1939—1945年",
     "deepl": "第二次世界大战——1939–1945",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -507,6 +536,7 @@
     "gemini": "欧洲三十年战争 1618-1648年",
     "claude": "欧洲三十年战争 1618—1648年",
     "deepl": "1618-1648年欧洲三十年战争",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -524,6 +554,7 @@
     "gemini": "110年",
     "claude": "110年",
     "deepl": "110年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -541,6 +572,7 @@
     "gemini": "超过85年",
     "claude": "超过85年",
     "deepl": "超过85年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -558,6 +590,7 @@
     "gemini": "保罗的第一次传道旅程，约公元47-48年，与巴拿巴和约翰马可同行",
     "claude": "保罗第一次传教旅程，约公元47—48年，与巴拿巴和约翰·马可同行",
     "deepl": "保罗的第一次传教之旅，公元47-48年左右，与巴拿巴和约翰·马可同行",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -575,6 +608,7 @@
     "gemini": "安提阿的割礼问题，约公元49年在耶路撒冷召开会议",
     "claude": "安提阿割礼问题，约公元49年在耶路撒冷召开会议",
     "deepl": "安提阿的割礼问题，约公元49年在耶路撒冷举行的会议。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -592,6 +626,7 @@
     "gemini": "第二次传道旅程，约公元49-52年，与西拉（西瓦诺）同行",
     "claude": "第二次传教旅程，约公元49—52年，与西拉（西勒瓦努）同行",
     "deepl": "第二次传教之旅，约公元49-52年，与西拉（西尔瓦努斯）同行",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -609,6 +644,7 @@
     "gemini": "第三次传道旅程，约公元52-56年",
     "claude": "第三次传教旅程，约公元52—56年",
     "deepl": "第三次传教之旅，约公元52-56年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -626,6 +662,7 @@
     "gemini": "保罗在凯撒利亚被拘留，约公元56-58年",
     "claude": "保罗在该撒利亚被羁押，约公元56—58年",
     "deepl": "公元56至58年左右，保罗在凯撒利亚被羁押。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -643,6 +680,7 @@
     "gemini": "保罗在罗马的第一次监禁，约公元59-61年",
     "claude": "保罗在罗马第一次被囚，约公元59—61年",
     "deepl": "保罗在罗马的第一次被囚，约公元59-61年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -660,6 +698,7 @@
     "gemini": "保罗在罗马的第二次监禁，约公元65年，写下提摩太后书，保罗被处决",
     "claude": "保罗在罗马第二次被囚，约公元65年，提摩太后书写成，保罗被处死",
     "deepl": "公元65年左右，保罗第二次在罗马被囚，《提摩太后书》写成，保罗被处决",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -677,6 +716,7 @@
     "gemini": "公元前1513年尼散月14日离开埃及",
     "claude": "公元前1513年尼散月14日出埃及",
     "deepl": "公元前1513年尼桑月14日，以色列人出埃及。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -694,6 +734,7 @@
     "gemini": "以色列分裂 公元前997年",
     "claude": "以色列分裂 公元前997年",
     "deepl": "公元前997年以色列分裂",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -711,6 +752,7 @@
     "gemini": "公元前740年，亚述摧毁撒马利亚",
     "claude": "亚述于公元前740年摧毁撒马利亚",
     "deepl": "公元前740年，亚述摧毁撒玛利亚",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -728,6 +770,7 @@
     "gemini": "公元前607年，巴比伦摧毁耶路撒冷，王国分裂后390年（以西结书4:5）",
     "claude": "巴比伦于公元前607年摧毁耶路撒冷，距王国分裂390年（以西结书4:5）",
     "deepl": "公元前607年，巴比伦摧毁耶路撒冷，此时距王国分裂已过去390年（《以西结书》4:5）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -745,6 +788,7 @@
     "gemini": "公元前515年，耶路撒冷的圣殿重建",
     "claude": "耶路撒冷圣殿于公元前515年重建",
     "deepl": "耶路撒冷圣殿于公元前515年重建。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -762,6 +806,7 @@
     "gemini": "公元前455年，耶路撒冷的城墙重建",
     "claude": "耶路撒冷城墙于公元前455年重建",
     "deepl": "公元前455年，耶路撒冷城墙得以重建。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -779,6 +824,7 @@
     "gemini": "公元70年，罗马在提图斯的统帅下摧毁耶路撒冷",
     "claude": "罗马在提多统领下于公元70年摧毁耶路撒冷",
     "deepl": "公元70年，提图斯率领的罗马军队摧毁了耶路撒冷",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -796,6 +842,7 @@
     "gemini": "外邦人的日期结束（路加福音21:24），上帝的王国于公元1914年开始在天上掌权",
     "claude": "列国时代终结（路加福音21:24），上帝王国于公元1914年开始在天上统治",
     "deepl": "列国时代结束（路加福音 21:24），公元 1914 年，上帝的王国开始在天上掌权。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -813,6 +860,7 @@
     "gemini": " ",
     "claude": "登基时年龄",
     "deepl": "在……岁时登基",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -830,6 +878,7 @@
     "gemini": "约公元405年，杰罗姆完成《通俗拉丁文本圣经》（拉丁语圣经译本）",
     "claude": "耶柔米约于公元405年完成武加大译本（圣经拉丁文译本）",
     "deepl": "约尔根于公元405年左右完成了《武加大译本》（《圣经》的拉丁文译本）。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -847,6 +896,7 @@
     "gemini": "1455年，古腾堡圣经印刷",
     "claude": "古腾堡圣经于1455年印刷",
     "deepl": "1455年印制的《古腾堡圣经》",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -864,6 +914,7 @@
     "gemini": "1516年，鹿特丹的德西德里乌斯·伊拉斯谟出版《希腊语经卷》的希腊语文本",
     "claude": "鹿特丹的德西德里乌斯·伊拉斯谟于1516年出版基督教希腊语圣经的希腊文文本",
     "deepl": "1516年由鹿特丹的德西德里乌斯·伊拉斯谟出版的《基督教希腊文圣经》的希腊文文本",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -881,6 +932,7 @@
     "gemini": "1522年9月，路德圣经译本出版",
     "claude": "路德圣经译本于1522年9月出版",
     "deepl": "1522年9月的路德版《圣经》译本",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -898,6 +950,7 @@
     "gemini": "1536年，丁道尔的英语圣经译本",
     "claude": "廷代尔英文圣经译本于1536年出版",
     "deepl": "廷代尔于1536年完成的英文圣经译本",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -915,6 +968,7 @@
     "gemini": "1611年，《英王钦定本圣经》",
     "claude": "钦定版圣经（詹姆士王圣经）1611年",
     "deepl": "1611年版《詹姆士王版圣经》",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -932,6 +986,7 @@
     "gemini": "公元29年，耶稣开始传道工作（路加福音3:1, 21）",
     "claude": "耶稣于公元29年开始服务（路加福音3:1，21）",
     "deepl": "公元29年，耶稣开始传道（路加福音3：1、21）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -949,6 +1004,7 @@
     "gemini": "七十个七的中间，“祭物必止息”（但以理书9:27）",
     "claude": "七年中间\"祭祀止息\"但以理书9:27",
     "deepl": "“停祭”发生在周中 《但以理书》9:27",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -966,6 +1022,7 @@
     "gemini": "公元36年，在七十个七结束时，哥尼流受浸（但以理书9:24）",
     "claude": "哥尼流于公元36年70个七结束时受洗（但以理书9:24）",
     "deepl": "科尼利厄斯在“七十个七”期满时（但以理书 9:24）——即公元36年——受了洗。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -983,6 +1040,7 @@
     "gemini": "1492年，美洲前哥伦布时期结束",
     "claude": "美洲前哥伦布时代终结于1492年",
     "deepl": "美洲前哥伦布时期的结束 1492年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1000,6 +1058,7 @@
     "gemini": "1776年，美国13个殖民地宣布独立",
     "claude": "美国13个殖民地于1776年宣告独立",
     "deepl": "1776年美洲13个殖民地的《独立宣言》",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1017,6 +1076,7 @@
     "gemini": "1844年，蒂申多夫发现4世纪的《西奈抄本》",
     "claude": "蒂申多夫于1844年发现4世纪的西奈抄本",
     "deepl": "1844年，蒂申多夫发现了这部可追溯至4世纪的《西奈抄本》",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1034,6 +1094,7 @@
     "gemini": "死海古卷成书",
     "claude": "死海古卷写成",
     "deepl": "《死海古卷》的书写",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1051,6 +1112,7 @@
     "gemini": "《七十子译本》（LXX）翻译完成",
     "claude": "七十士译本LXX翻译",
     "deepl": "《七十士译本》（LXX）译为",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1068,6 +1130,7 @@
     "gemini": "1879年，第一期《锡安的守望台与基督临在的先声》出版",
     "claude": "《锡安守望台及基督临在先驱》第一期于1879年出版",
     "deepl": "1879年，《锡安的望塔与基督临在的先驱》第一期出版",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1085,6 +1148,7 @@
     "gemini": "1931年，圣经研究者在俄亥俄州哥伦布市采用新名称——耶和华见证人（以赛亚书43:10, 12）",
     "claude": "圣经研究生采用新名称——耶和华见证人（以赛亚书43:10，12），1931年于俄亥俄州哥伦布市",
     "deepl": "1931年，俄亥俄州哥伦布市的“圣经研究者”改名为“耶和华见证人”（以赛亚书43:10、12）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1102,6 +1166,7 @@
     "gemini": "1943年2月1日星期一，守望台基列圣经学校开学",
     "claude": "守望台基列圣经学校于1943年2月1日（星期一）开办",
     "deepl": "基列守望台圣经学校将于1943年2月1日星期一开学",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1119,6 +1184,7 @@
     "gemini": "1960年6月18日，《圣经新世界译本》在英国曼彻斯特发行，在圣经许多部分重新使用了耶和华这个名字",
     "claude": "《新世界译本·圣经》于1960年6月18日在英国曼彻斯特发行，将耶和华之名重新引入圣经许多部分",
     "deepl": "1960年6月18日在英国曼彻斯特出版的《新世界译本圣经》，在《圣经》的许多部分重新引入了“耶和华”这一名称",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1136,6 +1202,7 @@
     "gemini": "2013年，修订版《圣经新世界译本》在年度大会上发行，优化为数字和在线使用",
     "claude": "修订版《新世界译本·圣经》于2013年周年大会发行，经优化可供数字及网络使用",
     "deepl": "修订版《新世界译本圣经》于2013年年会发布，经过优化，更适合数字化和在线使用",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1153,6 +1220,7 @@
     "gemini": "1945-1991年，地缘政治局势被称为“冷战”",
     "claude": "被称为\"冷战\"的地缘政治局势 1945—1991年",
     "deepl": "1945年至1991年被称为“冷战”的地缘政治局势",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1170,6 +1238,7 @@
     "gemini": "《西奈抄本》成书",
     "claude": "西奈抄本写成",
     "deepl": "《西奈抄本》的撰写",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1187,6 +1256,7 @@
     "gemini": "《梵蒂冈抄本》成书",
     "claude": "梵蒂冈抄本写成",
     "deepl": "《梵蒂冈抄本》的成书",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1204,6 +1274,7 @@
     "gemini": "公元1008年，《列宁格勒抄本》在开罗成书",
     "claude": "列宁格勒抄本于公元1008年在开罗写成",
     "deepl": "公元1008年于开罗撰写的《列宁格勒抄本》",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1221,6 +1292,7 @@
     "gemini": "公元96-98年，约翰在拔摩岛流放期间写下《启示录》",
     "claude": "约翰在被流放至拔摩岛期间写成\"启示录\"，公元96—98年",
     "deepl": "约翰于公元96至98年流放帕特莫斯岛期间写下了《启示录》。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1238,6 +1310,7 @@
     "gemini": "佛陀——悉达多·乔达摩，约公元前563-约公元前483年",
     "claude": "佛陀——悉达多·乔达摩，约公元前563年—约公元前483年",
     "deepl": "佛陀——悉达多·乔达摩，约公元前563年至约公元前483年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1255,6 +1328,7 @@
     "gemini": "另一观点认为佛陀生卒年约为公元前480-前400年",
     "claude": "另一说法，佛陀约公元前480—400年",
     "deepl": "佛陀，又作约公元前480—400年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1272,6 +1346,7 @@
     "gemini": "穆罕默德，约公元570-632年",
     "claude": "穆罕默德，约570—632年",
     "deepl": "穆罕默德，约公元570—632年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1289,6 +1364,7 @@
     "gemini": "孔子，约公元前551-约公元前479年",
     "claude": "孔子，约公元前551年—约公元前479年",
     "deepl": "孔子（约公元前551年—约公元前479年）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1306,6 +1382,7 @@
     "gemini": "希吉拉——从麦加迁往麦地那，622年7月16日",
     "claude": "徙志——从麦加到麦地那的旅程，622年7月16日",
     "deepl": "希吉拉——从麦加迁徙至麦地那，公元622年7月16日",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1323,6 +1400,7 @@
     "gemini": "公元前1553年，摩西被迫逃离埃及——出埃及记2:15，使徒行传7:23",
     "claude": "公元前1553年摩西被迫逃离埃及——出埃及记2:15，使徒行传7:23",
     "deepl": "公元前1553年，摩西不得不逃离埃及——《出埃及记》2:15，《使徒行传》7:23",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1340,6 +1418,7 @@
     "gemini": "公元前1513年，埃及遭受十灾",
     "claude": "公元前1513年埃及遭受十灾",
     "deepl": "公元前1513年，埃及遭遇了十灾",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1357,6 +1436,7 @@
     "gemini": "约瑟17岁时被卖为奴——创世记37:2",
     "claude": "约瑟17岁时被卖为奴——创世记37:2",
     "deepl": "约瑟17岁时被卖为奴——《创世记》37:2",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1374,6 +1454,7 @@
     "gemini": "400年的苦待（使徒行传7:6）——以实玛利，公元前1913年",
     "claude": "400年苦难（使徒行传7:6）——以实玛利 公元前1913年",
     "deepl": "400年的苦难（《使徒行传》7:6）——以实玛利，公元前1913年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1391,6 +1472,7 @@
     "gemini": "亚历山大大帝（但以理书11:3）",
     "claude": "亚历山大大帝（但以理书11:3）",
     "deepl": "亚历山大大帝（但以理书 11:3）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1408,6 +1490,7 @@
     "gemini": "居鲁士大帝、冈比西斯二世、大流士一世（公元前490年）、薛西斯一世（公元前480年，以斯帖的丈夫，但以理书11:2）",
     "claude": "居鲁士大帝、冈比西斯二世、大流士一世（公元前490年）、薛西斯一世（公元前480年）（以斯帖的丈夫，但以理书11:2）",
     "deepl": "居鲁士大帝、坎比塞斯二世、大流士一世（公元前490年）、薛西斯一世（公元前480年）（以斯帖的丈夫，《但以理书》11:2）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1425,6 +1508,7 @@
     "gemini": "塞琉古一世（第5节）叙利亚至安条克三世（第10节）及塞琉古四世（第18、19节），直到屋大维（第20节）和提庇留（第21-24节）",
     "claude": "西流古一世尼卡托（节5）叙利亚至安提阿古三世（节10）和西流古四世（节18，19），直至屋大维（节20）和提庇留（节21—24）",
     "deepl": "塞琉古一世·尼卡托尔（第5节）的叙利亚，到安条克三世（第10节）和塞琉古四世（第18、19节），再到屋大维（第20节）和提比略（第21-24节）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1442,6 +1526,7 @@
     "gemini": "北方王",
     "claude": "北方王",
     "deepl": "北境之王",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1459,6 +1544,7 @@
     "gemini": "托勒密一世、二世、三世、四世（第11、12节）、五世（第15、16节）至公元前31年亚克兴战役",
     "claude": "托勒密一世、二世、三世、四世（节11，12）、五世（节15，16），至公元前31年亚克兴战役",
     "deepl": "托勒密一世、二世、三世、四世（第11、12卷）、五世（第15、16卷）至公元前31年的阿克提乌姆海战。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1476,6 +1562,7 @@
     "gemini": "南方王",
     "claude": "南方王",
     "deepl": "南方之王",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1493,6 +1580,7 @@
     "gemini": "大英帝国（1870年）、自1914年起的英美世界霸权",
     "claude": "大英帝国1870年，英美世界强国自1914年起",
     "deepl": "1870年的大英帝国，1914年以来英美世界霸权",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1510,6 +1598,7 @@
     "gemini": "南方王",
     "claude": "南方王",
     "deepl": "南方之王",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1527,6 +1616,7 @@
     "gemini": "德国及威廉一世皇帝（1871年，第28节）、1914年（第29节）、1935年（第30节下）、1939年（第31节上）",
     "claude": "德国与威廉一世皇帝 1871年（节28）、1914年（节29）、1935年（节30b）、1939年（节31a）",
     "deepl": "德意志帝国：威廉一世皇帝时期 1871年（v28）、1914年（v29）、1935年（v30b）、1939年（v31a）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1544,6 +1634,7 @@
     "gemini": "北方",
     "claude": "北方",
     "deepl": "北",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1561,6 +1652,7 @@
     "gemini": "苏联（1945-1991年，但以理书11:32-39、40节下、41节）",
     "claude": "苏联 1945—1991年（但以理书11:32—39，40b，41）",
     "deepl": "苏联 1945-1991（但以理书 11:32-39、40b、41）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1578,6 +1670,7 @@
     "gemini": "俄罗斯（自2017年起，2020年5月守望台）",
     "claude": "俄罗斯自2017年起（w20年5月）",
     "deepl": "俄罗斯自2017年以来（截至5月20日）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1595,6 +1688,7 @@
     "gemini": "基督临在、事物制度的终结（马太福音24:3）、末世（提摩太后书3:1）",
     "claude": "基督临在，这个制度的结束（马太福音24:3），末后的日子（提摩太后书3:1）",
     "deepl": "基督的临在、现今时代的终结（马太福音 24:3）、末世（提摩太后书 3:1）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1612,6 +1706,7 @@
     "gemini": "末世",
     "claude": "末后的日子",
     "deepl": "最后几天",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1629,6 +1724,7 @@
     "gemini": "苏利耶跋摩二世国王建造吴哥窟（1113-1150年）",
     "claude": "苏利耶跋摩二世于1113—1150年建造吴哥窟",
     "deepl": "苏利耶跋摩二世于1113年至1150年间建造了吴哥窟",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1646,6 +1742,7 @@
     "gemini": "巴黎圣母院建造（1163-1260年）",
     "claude": "巴黎圣母院建于1163—1260年",
     "deepl": "巴黎圣母院建于1163年至1260年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1663,6 +1760,7 @@
     "gemini": "巴别塔建造",
     "claude": "巴别塔建造",
     "deepl": "巴别塔建成",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1680,6 +1778,7 @@
     "gemini": "400年的苦待",
     "claude": "400年苦难",
     "deepl": "400年的苦难",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1697,6 +1796,7 @@
     "gemini": "罗得之妻",
     "claude": "罗得的妻子",
     "deepl": "罗得的妻子",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1714,6 +1814,7 @@
     "gemini": "罗得的女儿们",
     "claude": "罗得的女儿们",
     "deepl": "罗得的女儿们",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1731,6 +1832,7 @@
     "gemini": "摩押（长女）",
     "claude": "摩押（年长的女儿）",
     "deepl": "摩押（大女儿）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1748,6 +1850,7 @@
     "gemini": "罗塞塔石碑（公元前196年）",
     "claude": "罗塞塔石碑 公元前196年",
     "deepl": "罗塞塔石碑，公元前196年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1765,6 +1868,7 @@
     "gemini": "希罗多德（约公元前484–约公元前425年），著有《历史》",
     "claude": "希罗多德，约公元前484年—约公元前425年，著有《历史》",
     "deepl": "希罗多德（约公元前484年—约公元前425年），著有《历史》",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1782,6 +1886,7 @@
     "gemini": "亚里士多德（公元前384–前322年）",
     "claude": "亚里士多德，公元前384—322年",
     "deepl": "亚里士多德 公元前384年 – 公元前322年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1799,6 +1904,7 @@
     "gemini": "托勒密（约公元100–约公元170年）",
     "claude": "托勒密，约公元100年—约170年",
     "deepl": "托勒密 约公元100年 – 约公元170年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1816,6 +1922,7 @@
     "gemini": "毕达哥拉斯（约公元前570–约公元前495年）",
     "claude": "毕达哥拉斯，约公元前570年—约公元前495年",
     "deepl": "毕达哥拉斯 约公元前570年 – 约公元前495年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1833,6 +1940,7 @@
     "gemini": "柏拉图（约公元前427–约公元前348年）",
     "claude": "柏拉图，约公元前427年—约公元前348年",
     "deepl": "柏拉图 约公元前427年 – 约公元前348年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1850,6 +1958,7 @@
     "gemini": "苏格拉底（约公元前470–约公元前399年）",
     "claude": "苏格拉底，约公元前470年—约公元前399年",
     "deepl": "苏格拉底 约公元前470年 – 约公元前399年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1867,6 +1976,7 @@
     "gemini": "约瑟夫斯（约公元37–约公元100年）",
     "claude": "约瑟夫斯，约公元37年—约100年",
     "deepl": "约瑟夫斯，约公元37年—约公元100年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1884,6 +1994,7 @@
     "gemini": "西塞罗（公元前106–前43年）",
     "claude": "西塞罗，公元前106—43年",
     "deepl": "西塞罗 公元前106–43年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1901,6 +2012,7 @@
     "gemini": "拉吉书信（约公元前590年）",
     "claude": "拉吉什书信，约公元前590年",
     "deepl": "拉基什书信，约公元前590年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1918,6 +2030,7 @@
     "gemini": "拉吉浮雕（约公元前681年）",
     "claude": "拉吉什浮雕，约公元前681年",
     "deepl": "拉基什浮雕，约公元前681年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1935,6 +2048,7 @@
     "gemini": "米沙石碑（摩押石碑，约公元前840年）",
     "claude": "米沙石碑（摩押石碑），约公元前840年",
     "deepl": "梅沙石碑（摩押石碑），约公元前840年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1952,6 +2066,7 @@
     "gemini": "吉尔伽美什与阿伽（苏美尔语铭文）",
     "claude": "吉尔伽美什与阿迦 𒇽𒆥𒄄𒀀𒀝𒂵",
     "deepl": "吉尔伽美什与阿加 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1969,6 +2084,7 @@
     "gemini": "吉尔伽美什史诗（辛-勒克-乌宁尼版）",
     "claude": "吉尔伽美什史诗（辛-利奇-温尼尼）",
     "deepl": "《吉尔伽美什史诗》（辛-莱基-乌宁尼）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1986,6 +2102,7 @@
     "gemini": "格里历（1582年）",
     "claude": "格里高利历 1582年",
     "deepl": "公历1582年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2003,6 +2120,7 @@
     "gemini": "约公元前1600-1046年",
     "claude": "约公元前1600—1046年",
     "deepl": "约公元前1600年至1046年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2020,6 +2138,7 @@
     "gemini": "约公元前1046-771年",
     "claude": "约公元前1046—771年",
     "deepl": "约公元前1046—771年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2037,6 +2156,7 @@
     "gemini": "秦朝（公元前221-前207年）",
     "claude": "秦，公元前221—207年",
     "deepl": "秦朝 公元前221-207年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2054,6 +2174,7 @@
     "gemini": "公元前207年–公元9年",
     "claude": "公元前207年—公元9年",
     "deepl": "公元前207年 – 公元9年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2071,6 +2192,7 @@
     "gemini": "三国时期 220-280年",
     "claude": "三国，公元220—280年",
     "deepl": "三国时期（公元220年至280年）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2088,6 +2210,7 @@
     "gemini": "十六国时期 304-439年",
     "claude": "十六国，公元304—439年",
     "deepl": "十六国时期（公元304—439年）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2105,6 +2228,7 @@
     "gemini": "618-690年，705-907年",
     "claude": "618—690年，705—907年",
     "deepl": "618-690，705-907",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2122,6 +2246,7 @@
     "gemini": "690-705年 武周",
     "claude": "690—705年 武周",
     "deepl": "690-705 武周",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2139,6 +2264,7 @@
     "gemini": "唐朝",
     "claude": "唐",
     "deepl": "唐",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2156,6 +2282,7 @@
     "gemini": "共和摄政 841-828年（公元前）",
     "claude": "共和行政 公元前841—828年",
     "deepl": "共和摄政时期 公元前841—828年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2173,6 +2300,7 @@
     "gemini": "阿育王（约公元前304-232年）弘扬佛教",
     "claude": "阿育王（约公元前304—232年）弘扬佛教",
     "deepl": "阿育王（约公元前304—232年）推广佛教",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2190,6 +2318,7 @@
     "gemini": "希西家王扩建西罗亚水道",
     "claude": "希西家延伸西罗亚隧道",
     "deepl": "希西家扩建了西罗亚隧道",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2207,6 +2336,7 @@
     "gemini": "英美世界霸权由但以理书2:33, 41-43预言中铁和泥混合的脚象征",
     "claude": "英美在但以理书2:33，41—43的预言中以铁与泥混合的脚来象征",
     "deepl": "在《但以理书》第2章第33节、第41-43节的预言中，英美帝国被象征为铁与泥混合而成的双脚。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2224,6 +2354,7 @@
     "gemini": "曼涅托撰写《埃及史》",
     "claude": "曼涅托著《埃及史》",
     "deepl": "马涅托撰写了《埃及史》",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2241,6 +2372,7 @@
     "gemini": "大巴比伦的毁灭（启示录17:3, 15-18；18:9, 10）",
     "claude": "大巴比伦被毁（启示录17:3，15—18；18:9，10）",
     "deepl": "大巴比伦的毁灭（《启示录》17：3、15-18；18：9、10）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2258,6 +2390,7 @@
     "gemini": "“平安稳妥！”（帖撒罗尼迦前书5:3，这是一种可能性，QfR 26/2, 25/11）",
     "claude": "\"平安稳妥！\"（帖撒罗尼迦前书5:3，这是一种可能，读者问答 26/2，25/11）",
     "deepl": "“平安与安全！”（《帖撒罗尼迦前书》5:3，这是一种可能的解释，QfR 26/2, 25/11）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2275,6 +2408,7 @@
     "gemini": "玛各地的歌革发动攻击（以西结书38:1, 2, 9-12, 18-23）",
     "claude": "玛各的歌革发动攻击（以西结书38:1，2，9—12，18—23）",
     "deepl": "玛各的歌革之战（以西结书 38:1、2、9-12、18-23）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2292,6 +2426,7 @@
     "gemini": "地上的居民受审判，绵羊与山羊被分开（马太福音25:31-33）",
     "claude": "地上的居民受审判，绵羊与山羊分开（马太福音25:31—33）",
     "deepl": "地球上的居民将接受审判，羊与山羊将被分开（马太福音 25:31-33）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2309,6 +2444,7 @@
     "gemini": "王国统治者被召集（马太福音24:31；哥林多前书15:50-53；帖撒罗尼迦前书4:15-17）",
     "claude": "王国统治者被聚集（马太福音24:31；哥林多前书15:50—53；帖撒罗尼迦前书4:15—17）",
     "deepl": "各王国的统治者大集结（马太福音 24:31；哥林多前书 15:50-53；帖撒罗尼迦前书 4:15-17）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2326,6 +2462,7 @@
     "gemini": "哈米吉多顿大战（启示录16:14, 16；以赛亚书13:9；彼得后书3:12）",
     "claude": "哈米吉多顿之战（启示录16:14，16；以赛亚书13:9；彼得后书3:12）",
     "deepl": "哈米吉多顿之战（《启示录》16:14、16；《以赛亚书》13:9；《彼得后书》3:12）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2343,6 +2480,7 @@
     "gemini": "上帝的王国开始其千年统治（启示录5:9, 10；20:4, 6）",
     "claude": "上帝王国开始其1000年的统治（启示录5:9，10；20:4，6）",
     "deepl": "上帝的王国开始其一千年的统治（《启示录》5：9、10；20：4、6）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2360,6 +2498,7 @@
     "gemini": "大群人渡过哈米吉多顿（启示录7:9, 14；诗篇37:9-11）",
     "claude": "一大群人在哈米吉多顿中存活（启示录7:9，14；诗篇37:9—11）",
     "deepl": "一大群人从哈米吉多顿之战中幸存下来（《启示录》7:9、14；《诗篇》37:9-11）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2377,6 +2516,7 @@
     "gemini": "过去2000年世界人口（以十亿计）",
     "claude": "过去2000年世界人口（单位：十亿）",
     "deepl": "过去2000年间世界人口（单位：十亿）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2394,6 +2534,7 @@
     "gemini": "高棉帝国 - 吴哥时期",
     "claude": "高棉帝国——吴哥时期",
     "deepl": "高棉帝国——吴哥时期",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2411,6 +2552,7 @@
     "gemini": "神圣罗马帝国 – 1512年后称为德意志民族神圣罗马帝国",
     "claude": "神圣罗马帝国——1512年后称德意志民族神圣罗马帝国",
     "deepl": "神圣罗马帝国——1512年后被称为“德意志民族的神圣罗马帝国”",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2428,6 +2570,7 @@
     "gemini": "蒙古帝国 1206-1294年",
     "claude": "蒙古帝国 1206—1294年",
     "deepl": "蒙古帝国 1206 – 1294",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2445,6 +2588,7 @@
     "gemini": "玛雅文明 – 古典期",
     "claude": "玛雅文明——古典时期",
     "deepl": "玛雅文明——古典时期",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2462,6 +2606,7 @@
     "gemini": "玛雅文明 – 后古典期",
     "claude": "玛雅文明——后古典时期",
     "deepl": "玛雅文明——后古典时期",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2479,6 +2624,7 @@
     "gemini": "美洲最大的城市，金字塔始建于公元200年左右",
     "claude": "美洲最大城市，金字塔约建于公元200年",
     "deepl": "美洲最大的城市，金字塔建于公元200年左右。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2496,6 +2642,7 @@
     "gemini": "狄奥尼修斯·伊希格斯，“公元”纪年的发明者",
     "claude": "狄奥尼修斯·伊希格斯，公元纪年的发明者",
     "deepl": "狄奥尼修斯·埃克西古斯，“公元”纪年的发明者",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2513,6 +2660,7 @@
     "gemini": "倭马亚王朝",
     "claude": "倭马亚",
     "deepl": "倭马亚",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2530,6 +2678,7 @@
     "gemini": "乌尔第三王朝",
     "claude": "乌尔第三王朝 𒋀𒀕𒆠",
     "deepl": "乌尔第三王朝 𒋀𒀕𒆠",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2547,6 +2696,7 @@
     "gemini": "汉摩拉比",
     "claude": "汉谟拉比 𒄩𒄠𒈬𒊏𒁉",
     "deepl": "汉穆拉比 𒄩𒄠𒈬𒊏𒁉",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2564,6 +2714,7 @@
     "gemini": "花拉子米撰写《代数学》",
     "claude": "花拉子密著《代数学》",
     "deepl": "阿尔-霍瓦里兹米撰写了《代数》（Al-Jabr）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2581,6 +2732,7 @@
     "gemini": "开罗爱资哈尔大学建立",
     "claude": "爱资哈尔大学在开罗建立",
     "deepl": "开罗大学在开罗成立",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2598,6 +2750,7 @@
     "gemini": "伊本·西那或阿维森纳",
     "claude": "伊本·西那（阿维森纳）",
     "deepl": "伊本·西纳或阿维森纳",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2615,6 +2768,7 @@
     "gemini": "平均寿命75岁",
     "claude": "预期寿命75年",
     "deepl": "预期寿命为75岁",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2632,6 +2786,7 @@
     "gemini": "430年：出埃及记12:41，加拉太书3:17",
     "claude": "430年：出埃及记12:41，加拉太书3:17",
     "deepl": "430年：《出埃及记》12:41，《加拉太书》3:17",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2649,6 +2804,7 @@
     "gemini": "玛雅历法推算的起始日期：公元前3114年8月11日",
     "claude": "玛雅历法推算开始于公元前3114年8月11日",
     "deepl": "据推算，玛雅历法始于公元前3114年8月11日。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2666,6 +2822,7 @@
     "gemini": "约公元前2070 – 约公元前1600年；该时期最早于西周时期提及",
     "claude": "约公元前2070年—约公元前1600年；该时代首次在西周时期被提及",
     "deepl": "约公元前2070年至约公元前1600年；该时代最早在西周时期被提及",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2683,6 +2840,7 @@
     "gemini": "中国夏朝",
     "claude": "中国夏朝",
     "deepl": "中国的夏朝",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2700,6 +2858,7 @@
     "gemini": "公元前32年9月3日",
     "claude": "公元前32年9月3日",
     "deepl": "公元前32年9月3日",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2717,6 +2876,7 @@
     "gemini": "约瑟与雅各在埃及团聚 – 公元前1728年（创世记45:11；47:9）",
     "claude": "约瑟与雅各在埃及重聚——公元前1728年（创45:11；47:9）",
     "deepl": "约瑟与雅各在埃及重逢——公元前1728年（创世记 45:11；47:9）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2734,6 +2894,7 @@
     "gemini": "但以理书11章中的南方王",
     "claude": "但以理书11章中的南方王",
     "deepl": "《但以理书》第11章中的“南方王”",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2751,6 +2912,7 @@
     "gemini": "但以理书第11章中的北方王",
     "claude": "但以理书11章中的北方王",
     "deepl": "《但以理书》第11章中的“北方王”",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2768,6 +2930,7 @@
     "gemini": "但以理书第2章中的铁腿",
     "claude": "但以理书2章中的铁腿",
     "deepl": "《但以理书》第2章中的铁腿",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2785,6 +2948,7 @@
     "gemini": "银色法典，约公元505年",
     "claude": "银色抄本，约公元505年",
     "deepl": "《银色法典》，约公元505年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2802,6 +2966,7 @@
     "gemini": "阮朝",
     "claude": "阮氏",
     "deepl": "阮",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2819,6 +2984,7 @@
     "gemini": "日本江户时代",
     "claude": "日本江户时代",
     "deepl": "日本江户时代",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2836,6 +3002,7 @@
     "gemini": "明治维新",
     "claude": "明治",
     "deepl": "明治",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2853,6 +3020,7 @@
     "gemini": "美国南北战争，1861-1865年",
     "claude": "美国内战 1861—1865年",
     "deepl": "美国内战 1861-1865",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2870,6 +3038,7 @@
     "gemini": "阿勒颇抄本，约公元920年",
     "claude": "阿勒颇抄本，约公元920年",
     "deepl": "《阿勒颇抄本》，约公元920年",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2887,6 +3056,7 @@
     "gemini": "汪达尔-阿兰王国，公元435-534年",
     "claude": "汪达尔人与阿兰人王国 435—534年",
     "deepl": "汪达尔人和阿兰人王国 435 – 534",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2904,6 +3074,7 @@
     "gemini": "约公元481/509-843年，墨洛温王朝至751年，其后为加洛林王朝",
     "claude": "约481/509—843年，墨洛温王朝至751年，之后为加洛林王朝",
     "deepl": "约481/509年—843年，751年前为墨洛温王朝时期，此后为加洛林王朝时期",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2921,6 +3092,7 @@
     "gemini": "法兰克王国",
     "claude": "法兰克王国",
     "deepl": "法兰克王国",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2938,6 +3110,7 @@
     "gemini": "百年战争，1337-1453年",
     "claude": "百年战争 1337—1453年",
     "deepl": "百年战争 1337 – 1453",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2955,6 +3128,7 @@
     "gemini": "黑死病，1346-1353年",
     "claude": "黑死病 1346—1353年",
     "deepl": "黑死病 1346-1353",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2972,6 +3146,7 @@
     "gemini": "581-618年，隋朝",
     "claude": "581—618年 隋朝",
     "deepl": "581-618 隋朝",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2989,6 +3164,7 @@
     "gemini": "隋朝",
     "claude": "隋",
     "deepl": "隋",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3006,6 +3182,7 @@
     "gemini": "大灾难（马可福音13:19；但以理书12:1；马太福音24:21, 22）",
     "claude": "大患难（马可福音13:19；但以理书12:1；马太福音24:21，22）",
     "deepl": "大灾难（马可福音 13:19；但以理书 12:1；马太福音 24:21、22）",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3023,6 +3200,7 @@
     "gemini": "本时间线创建于2023年，这是人类历史上及过去12.5万年以来最热的一年",
     "claude": "此时间轴创建于2023年，该年是人类历史及过去125,000年中最热的一年",
     "deepl": "该时间轴制作于2023年，这一年是人类历史上以及过去12.5万年来最热的一年。",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3040,6 +3218,7 @@
     "gemini": "亚当",
     "claude": "亚当",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3057,6 +3236,7 @@
     "gemini": "塞特",
     "claude": "塞特",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3074,6 +3254,7 @@
     "gemini": "以挪士",
     "claude": "以挪士",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3091,6 +3272,7 @@
     "gemini": "该南",
     "claude": "基南（该南）",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3108,6 +3290,7 @@
     "gemini": "玛勒列",
     "claude": "玛哈拉利（玛勒利）",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3125,6 +3308,7 @@
     "gemini": "雅列",
     "claude": "雅列",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3142,6 +3326,7 @@
     "gemini": "以诺",
     "claude": "以诺",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3159,6 +3344,7 @@
     "gemini": "玛土撒拉",
     "claude": "玛土撒拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3176,6 +3362,7 @@
     "gemini": "拉麦",
     "claude": "拉麦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3193,6 +3380,7 @@
     "gemini": "挪亚",
     "claude": "挪亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3210,6 +3398,7 @@
     "gemini": "闪",
     "claude": "闪",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3227,6 +3416,7 @@
     "gemini": "亚法撒",
     "claude": "亚法撒",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3244,6 +3434,7 @@
     "gemini": "沙拉",
     "claude": "沙拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3261,6 +3452,7 @@
     "gemini": "希伯",
     "claude": "希伯",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3278,6 +3470,7 @@
     "gemini": "法勒",
     "claude": "法勒",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3295,6 +3488,7 @@
     "gemini": "拉吴",
     "claude": "拉吴",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3312,6 +3506,7 @@
     "gemini": "西鹿",
     "claude": "西鹿",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3329,6 +3524,7 @@
     "gemini": "拿鹤",
     "claude": "拿鹤",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3346,6 +3542,7 @@
     "gemini": "他拉",
     "claude": "他拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3363,6 +3560,7 @@
     "gemini": "亚伯拉罕",
     "claude": "亚伯拉罕",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3380,6 +3578,7 @@
     "gemini": "以撒",
     "claude": "以撒",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3397,6 +3596,7 @@
     "gemini": "雅各",
     "claude": "雅各",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3414,6 +3614,7 @@
     "gemini": "约瑟",
     "claude": "约瑟",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3431,6 +3632,7 @@
     "gemini": "摩西",
     "claude": "摩西",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3448,6 +3650,7 @@
     "gemini": "俄陀聂",
     "claude": "俄陀聂",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3465,6 +3668,7 @@
     "gemini": "以笏",
     "claude": "以笏",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3482,6 +3686,7 @@
     "gemini": "珊迦",
     "claude": "珊迦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3499,6 +3704,7 @@
     "gemini": "巴拉、底波拉、雅亿",
     "claude": "巴拉、底波拉、雅亿",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3516,6 +3722,7 @@
     "gemini": "基甸",
     "claude": "基甸",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3533,6 +3740,7 @@
     "gemini": "陀拉",
     "claude": "陀拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3550,6 +3758,7 @@
     "gemini": "睚珥",
     "claude": "睚珥",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3567,6 +3776,7 @@
     "gemini": "耶弗他",
     "claude": "耶弗他",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3584,6 +3794,7 @@
     "gemini": "以比赞",
     "claude": "以比赞",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3601,6 +3812,7 @@
     "gemini": "以伦",
     "claude": "以伦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3618,6 +3830,7 @@
     "gemini": "押顿",
     "claude": "押顿",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3635,6 +3848,7 @@
     "gemini": "参孙",
     "claude": "参孙",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3652,6 +3866,7 @@
     "gemini": "撒母耳",
     "claude": "撒母耳",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3669,6 +3884,7 @@
     "gemini": "扫罗",
     "claude": "扫罗",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3686,6 +3902,7 @@
     "gemini": "大卫",
     "claude": "大卫",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3703,6 +3920,7 @@
     "gemini": "所罗门",
     "claude": "所罗门",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3720,6 +3938,7 @@
     "gemini": "玛拉基",
     "claude": "玛拉基",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3737,6 +3956,7 @@
     "gemini": "路得",
     "claude": "路得",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3754,6 +3974,7 @@
     "gemini": "以斯拉",
     "claude": "以斯拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3771,6 +3992,7 @@
     "gemini": "尼希米",
     "claude": "尼希米",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3788,6 +4010,7 @@
     "gemini": "以斯帖",
     "claude": "以斯帖",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3805,6 +4028,7 @@
     "gemini": "约伯",
     "claude": "约伯",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3822,6 +4046,7 @@
     "gemini": "摩西",
     "claude": "摩西",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3839,6 +4064,7 @@
     "gemini": "约书亚",
     "claude": "约书亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3856,6 +4082,7 @@
     "gemini": "迦勒",
     "claude": "迦勒",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3873,6 +4100,7 @@
     "gemini": "奥古斯都",
     "claude": "奥古斯都",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3890,6 +4118,7 @@
     "gemini": "提庇留",
     "claude": "提庇留",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3907,6 +4136,7 @@
     "gemini": "克劳狄",
     "claude": "克劳狄",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3924,6 +4154,7 @@
     "gemini": "波斯",
     "claude": "波斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3941,6 +4172,7 @@
     "gemini": "耶何耶大",
     "claude": "耶何耶大",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3958,6 +4190,7 @@
     "gemini": "哈该",
     "claude": "哈该",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3975,6 +4208,7 @@
     "gemini": "所罗巴伯（路加福音 3:27）",
     "claude": "所罗巴伯（路加福音3:27）",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3992,6 +4226,7 @@
     "gemini": "雅各",
     "claude": "雅各/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4009,6 +4244,7 @@
     "gemini": "以色列",
     "claude": "以色列",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4026,6 +4262,7 @@
     "gemini": "撒拉",
     "claude": "撒拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4043,6 +4280,7 @@
     "gemini": "夏甲",
     "claude": "夏甲",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4060,6 +4298,7 @@
     "gemini": "哈兰",
     "claude": "哈兰",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4077,6 +4316,7 @@
     "gemini": "利玛",
     "claude": "流玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4094,6 +4334,7 @@
     "gemini": "米迦",
     "claude": "密迦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4111,6 +4352,7 @@
     "gemini": "罗得",
     "claude": "罗得",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4128,6 +4370,7 @@
     "gemini": "便亚米（亚扪）",
     "claude": "便亚米（亚扪）",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4145,6 +4388,7 @@
     "gemini": "彼土利",
     "claude": "彼土利",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4162,6 +4406,7 @@
     "gemini": "利百加",
     "claude": "利百加",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4179,6 +4424,7 @@
     "gemini": "拉班",
     "claude": "拉班",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4196,6 +4442,7 @@
     "gemini": "利亚",
     "claude": "利亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4213,6 +4460,7 @@
     "gemini": "拉结",
     "claude": "拉结",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4230,6 +4478,7 @@
     "gemini": "辟拉",
     "claude": "辟拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4247,6 +4496,7 @@
     "gemini": "悉帕",
     "claude": "悉帕",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4264,6 +4514,7 @@
     "gemini": "流便",
     "claude": "流便",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4281,6 +4532,7 @@
     "gemini": "西缅",
     "claude": "西缅",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4298,6 +4550,7 @@
     "gemini": "利未",
     "claude": "利未",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4315,6 +4568,7 @@
     "gemini": "犹大",
     "claude": "犹大",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4332,6 +4586,7 @@
     "gemini": "以萨迦",
     "claude": "以萨迦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4349,6 +4604,7 @@
     "gemini": "西布伦",
     "claude": "西布伦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4366,6 +4622,7 @@
     "gemini": "底拿",
     "claude": "底拿",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4383,6 +4640,7 @@
     "gemini": "以扫",
     "claude": "以扫/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4400,6 +4658,7 @@
     "gemini": "以东",
     "claude": "以东",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4417,6 +4676,7 @@
     "gemini": "以实玛利",
     "claude": "以实玛利",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4434,6 +4694,7 @@
     "gemini": "玛拿西",
     "claude": "（玛拿西",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4451,6 +4712,7 @@
     "gemini": "和以法莲",
     "claude": "和以法莲）",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4468,6 +4730,7 @@
     "gemini": "便雅悯",
     "claude": "便雅悯",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4485,6 +4748,7 @@
     "gemini": "但",
     "claude": "但",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4502,6 +4766,7 @@
     "gemini": "拿弗他利",
     "claude": "拿弗他利",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4519,6 +4784,7 @@
     "gemini": "迦得",
     "claude": "迦得",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4536,6 +4802,7 @@
     "gemini": "亚设",
     "claude": "亚设",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4553,6 +4820,7 @@
     "gemini": "乌斯、布斯、基母利",
     "claude": "乌斯、布斯、基母利、",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4570,6 +4838,7 @@
     "gemini": "基薛、哈琐",
     "claude": "基薛、哈琐、",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4587,6 +4856,7 @@
     "gemini": "必达、益拉",
     "claude": "毗勒大、益拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4604,6 +4874,7 @@
     "gemini": "提巴",
     "claude": "提八",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4621,6 +4892,7 @@
     "gemini": "迦含",
     "claude": "加含",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4638,6 +4910,7 @@
     "gemini": "他辖",
     "claude": "他辖",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4655,6 +4928,7 @@
     "gemini": "玛迦",
     "claude": "玛迦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4672,6 +4946,7 @@
     "gemini": "玛哈拉",
     "claude": "玛哈拉/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4689,6 +4964,7 @@
     "gemini": "巴实抹",
     "claude": "巴实抹",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4706,6 +4982,7 @@
     "gemini": "流珥",
     "claude": "流珥",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4723,6 +5000,7 @@
     "gemini": "拿哈",
     "claude": "拿哈",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4740,6 +5018,7 @@
     "gemini": "谢拉",
     "claude": "谢拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4757,6 +5036,7 @@
     "gemini": "沙玛",
     "claude": "沙玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4774,6 +5054,7 @@
     "gemini": "米撒",
     "claude": "米撒",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4791,6 +5072,7 @@
     "gemini": "阿大",
     "claude": "亚大",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4808,6 +5090,7 @@
     "gemini": "以利法",
     "claude": "以利法",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4825,6 +5108,7 @@
     "gemini": "提幔",
     "claude": "提幔",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4842,6 +5126,7 @@
     "gemini": "阿抹",
     "claude": "俄玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4859,6 +5144,7 @@
     "gemini": "洗坡",
     "claude": "西弗",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4876,6 +5162,7 @@
     "gemini": "基纳斯",
     "claude": "基纳斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4893,6 +5180,7 @@
     "gemini": "可拉",
     "claude": "可拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4910,6 +5198,7 @@
     "gemini": "可拉、迦坦",
     "claude": "可拉、迦坦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4927,6 +5216,7 @@
     "gemini": "亚玛力",
     "claude": "亚玛力",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4944,6 +5234,7 @@
     "gemini": "阿何利巴幔",
     "claude": "阿何利巴玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4961,6 +5252,7 @@
     "gemini": "耶乌施",
     "claude": "耶乌施",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4978,6 +5270,7 @@
     "gemini": "雅兰",
     "claude": "雅兰",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4995,6 +5288,7 @@
     "gemini": "尼拜约",
     "claude": "尼拜约",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5012,6 +5306,7 @@
     "gemini": "基达",
     "claude": "基达",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5029,6 +5324,7 @@
     "gemini": "米施玛",
     "claude": "米施玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5046,6 +5342,7 @@
     "gemini": "亚德别、米比衫",
     "claude": "亚底别、米比萨",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5063,6 +5360,7 @@
     "gemini": "杜玛、玛撒",
     "claude": "度玛、玛撒",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5080,6 +5378,7 @@
     "gemini": "哈达",
     "claude": "哈达",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5097,6 +5396,7 @@
     "gemini": "提玛",
     "claude": "提玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5114,6 +5414,7 @@
     "gemini": "捷突",
     "claude": "伊突",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5131,6 +5432,7 @@
     "gemini": "拿非什",
     "claude": "拿非施",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5148,6 +5450,7 @@
     "gemini": "基底玛",
     "claude": "基底玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5165,6 +5468,7 @@
     "gemini": "基土拉",
     "claude": "基土拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5182,6 +5486,7 @@
     "gemini": "洗兰",
     "claude": "心兰",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5199,6 +5504,7 @@
     "gemini": "约珊",
     "claude": "约珊",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5216,6 +5522,7 @@
     "gemini": "米但",
     "claude": "米但",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5233,6 +5540,7 @@
     "gemini": "米甸",
     "claude": "米甸",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5250,6 +5558,7 @@
     "gemini": "伊施巴",
     "claude": "以实巴",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5267,6 +5576,7 @@
     "gemini": "书亚",
     "claude": "书亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5284,6 +5594,7 @@
     "gemini": "亭纳",
     "claude": "亭纳",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5301,6 +5612,7 @@
     "gemini": "（诗篇90:10）",
     "claude": "（诗篇90:10）",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5318,6 +5630,7 @@
     "gemini": "含",
     "claude": "含",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5335,6 +5648,7 @@
     "gemini": "迦南",
     "claude": "迦南",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5352,6 +5666,7 @@
     "gemini": "西顿",
     "claude": "西顿",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5369,6 +5684,7 @@
     "gemini": "赫",
     "claude": "赫",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5386,6 +5702,7 @@
     "gemini": "耶布斯人",
     "claude": "耶布斯人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5403,6 +5720,7 @@
     "gemini": "亚摩利人",
     "claude": "亚摩利人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5420,6 +5738,7 @@
     "gemini": "革迦撒人",
     "claude": "革迦撒人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5437,6 +5756,7 @@
     "gemini": "希未人",
     "claude": "希未人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5454,6 +5774,7 @@
     "gemini": "亚基人",
     "claude": "亚基人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5471,6 +5792,7 @@
     "gemini": "西尼人",
     "claude": "西尼人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5488,6 +5810,7 @@
     "gemini": "亚瓦底人",
     "claude": "亚瓦底人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5505,6 +5828,7 @@
     "gemini": "洗玛利人",
     "claude": "洗玛利人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5522,6 +5846,7 @@
     "gemini": "哈马人",
     "claude": "哈马人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5539,6 +5864,7 @@
     "gemini": "古实",
     "claude": "古实",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5556,6 +5882,7 @@
     "gemini": "宁录",
     "claude": "宁录",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5573,6 +5900,7 @@
     "gemini": "麦西",
     "claude": "麦西",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5590,6 +5918,7 @@
     "gemini": "加斯路希",
     "claude": "加斯路希人",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5607,6 +5936,7 @@
     "gemini": "雅弗",
     "claude": "雅弗",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5624,6 +5954,7 @@
     "gemini": "亚述",
     "claude": "亚述",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5641,6 +5972,7 @@
     "gemini": "路德",
     "claude": "路德",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5658,6 +5990,7 @@
     "gemini": "亚兰",
     "claude": "亚兰",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5675,6 +6008,7 @@
     "gemini": "以拦",
     "claude": "以拦",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5692,6 +6026,7 @@
     "gemini": "约坍",
     "claude": "约坍",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5709,6 +6044,7 @@
     "gemini": "阿摩大",
     "claude": "阿摩达",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5726,6 +6062,7 @@
     "gemini": "沙列",
     "claude": "沙列",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5743,6 +6080,7 @@
     "gemini": "哈萨玛非",
     "claude": "哈萨玛非",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5760,6 +6098,7 @@
     "gemini": "耶拉",
     "claude": "耶拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5777,6 +6116,7 @@
     "gemini": "哈多兰",
     "claude": "哈多兰",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5794,6 +6134,7 @@
     "gemini": "乌萨",
     "claude": "乌萨",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5811,6 +6152,7 @@
     "gemini": "底拉、俄巴勒",
     "claude": "底拉、俄巴",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5828,6 +6170,7 @@
     "gemini": "亚比玛利",
     "claude": "亚比玛利",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5845,6 +6188,7 @@
     "gemini": "示巴、俄斐",
     "claude": "示巴、阿斐",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5862,6 +6206,7 @@
     "gemini": "哈腓拉",
     "claude": "哈腓拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5879,6 +6224,7 @@
     "gemini": "约巴",
     "claude": "约巴",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5896,6 +6242,7 @@
     "gemini": "1) 埃及人：诗篇 105:23",
     "claude": "1）埃及人：诗篇105:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5913,6 +6260,7 @@
     "gemini": "2) 迦南人：约书亚记 13:3",
     "claude": "2）迦南人：约书亚记13:3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5930,6 +6278,7 @@
     "gemini": "3) 亚兰人：何西阿书 12:12",
     "claude": "3）亚兰人：何西阿书12:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5947,6 +6296,7 @@
     "gemini": "4) 以拦人：以斯拉记 4:9",
     "claude": "4）以拦人：以斯拉记4:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5964,6 +6314,7 @@
     "gemini": "5) 亚述人：以西结书 27:23",
     "claude": "5）亚述人：以西结书27:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5981,6 +6332,7 @@
     "gemini": "6) 非利士人：历代志上 1:12",
     "claude": "6）非利士人：历代志上1:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5998,6 +6350,7 @@
     "gemini": "7) 古实人：列王纪下 19:9",
     "claude": "7）埃提阿伯人〔古实人〕：列王纪下19:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6015,6 +6368,7 @@
     "gemini": "8) 以东人：民数记 20:14-17",
     "claude": "8）以东人：民数记20:14—17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6032,6 +6386,7 @@
     "gemini": "9) 摩押人：申命记 23:3, 4",
     "claude": "9）摩押人：申命记23:3，4",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6049,6 +6404,7 @@
     "gemini": "10) 亚扪人：约书亚记 12:2",
     "claude": "10）亚扪人：约书亚记12:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6066,6 +6422,7 @@
     "gemini": "11) 米甸人：民数记 31:2, 3",
     "claude": "11）米甸人：民数记31:2，3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6083,6 +6440,7 @@
     "gemini": "12) 亚玛力人：撒母耳记上 15:2",
     "claude": "12）亚玛力人：撒母耳记上15:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6100,6 +6458,7 @@
     "gemini": "13) 提幔人：约伯记 42:7",
     "claude": "13）提幔人：约伯记42:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6117,6 +6476,7 @@
     "gemini": "14) 西顿人：撒迦利亚书 9:2",
     "claude": "14）西顿人：撒迦利亚书9:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6134,6 +6494,7 @@
     "gemini": "15) 赫人：创世记 15:20",
     "claude": "15）赫人：创世记15:20",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6151,6 +6512,7 @@
     "gemini": "16) 耶布斯人：约书亚记 15:63",
     "claude": "16）耶布斯人：约书亚记15:63",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6168,6 +6530,7 @@
     "gemini": "犹滴？",
     "claude": "犹滴？",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6185,6 +6548,7 @@
     "gemini": "17) 路德人：历代志上 1:17",
     "claude": "17）吕底亚人：历代志上1:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6202,6 +6566,7 @@
     "gemini": "18) 以实玛利人：创世记 37:27",
     "claude": "18）以实玛利人：创世记37:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6219,6 +6584,7 @@
     "gemini": "19) 亚摩利人：士师记 6:10",
     "claude": "19）亚摩利人：士师记6:10",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6236,6 +6602,7 @@
     "gemini": "20) 希未人 [基遍]：约书亚记 9:3, 7",
     "claude": "20）希未人〔基遍〕：约书亚记9:3，7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6253,6 +6620,7 @@
     "gemini": "该隐",
     "claude": "该隐",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6270,6 +6638,7 @@
     "gemini": "亚伯",
     "claude": "亚伯",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6287,6 +6656,7 @@
     "gemini": "以拿",
     "claude": "以拿",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6304,6 +6674,7 @@
     "gemini": "米户雅利",
     "claude": "米雨雅利",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6321,6 +6692,7 @@
     "gemini": "玛土撒利",
     "claude": "米土沙利",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6338,6 +6710,7 @@
     "gemini": "雅八",
     "claude": "雅八",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6355,6 +6728,7 @@
     "gemini": "犹八",
     "claude": "犹八",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6372,6 +6746,7 @@
     "gemini": "洗拉",
     "claude": "洗拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6389,6 +6764,7 @@
     "gemini": "土八该隐",
     "claude": "土八该隐",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6406,6 +6782,7 @@
     "gemini": "洗拉",
     "claude": "拿玛",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6423,6 +6800,7 @@
     "gemini": "罗波安",
     "claude": "罗波安",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6440,6 +6818,7 @@
     "gemini": "亚比雅（亚比央）",
     "claude": "亚比雅（亚比央）",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6457,6 +6836,7 @@
     "gemini": "亚撒",
     "claude": "亚撒",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6474,6 +6854,7 @@
     "gemini": "约沙法",
     "claude": "约沙法",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6491,6 +6872,7 @@
     "gemini": "约兰",
     "claude": "约兰",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6508,6 +6890,7 @@
     "gemini": "亚哈谢",
     "claude": "亚哈谢",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6525,6 +6908,7 @@
     "gemini": "亚他利雅女王",
     "claude": "亚他利雅王后",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6542,6 +6926,7 @@
     "gemini": "约阿施",
     "claude": "约阿施",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6559,6 +6944,7 @@
     "gemini": "亚玛谢",
     "claude": "亚玛谢",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6576,6 +6962,7 @@
     "gemini": "乌西雅（亚撒利雅）",
     "claude": "乌西雅（亚撒利雅）",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6593,6 +6980,7 @@
     "gemini": "耶罗波安",
     "claude": "耶罗波安",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6610,6 +6998,7 @@
     "gemini": "拿答",
     "claude": "拿答",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6627,6 +7016,7 @@
     "gemini": "巴沙",
     "claude": "巴沙",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6644,6 +7034,7 @@
     "gemini": "以拉",
     "claude": "以拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6661,6 +7052,7 @@
     "gemini": "心利",
     "claude": "心利",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6678,6 +7070,7 @@
     "gemini": "暗利与提比尼共治",
     "claude": "暗利与提比尼同时在位",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6695,6 +7088,7 @@
     "gemini": "暗利（独掌王权）",
     "claude": "暗利（单独）",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6712,6 +7106,7 @@
     "gemini": "亚哈",
     "claude": "亚哈",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6729,6 +7124,7 @@
     "gemini": "约兰",
     "claude": "约兰",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6746,6 +7142,7 @@
     "gemini": "耶户",
     "claude": "耶户",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6763,6 +7160,7 @@
     "gemini": "约哈斯",
     "claude": "约哈斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6780,6 +7178,7 @@
     "gemini": "约哈斯与约阿施",
     "claude": "约哈斯与约阿施",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6797,6 +7196,7 @@
     "gemini": "约阿施（独掌王权）",
     "claude": "约阿施（单独）",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6814,6 +7214,7 @@
     "gemini": "耶罗波安二世",
     "claude": "耶罗波安二世",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6831,6 +7232,7 @@
     "gemini": "以利亚",
     "claude": "以利亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6848,6 +7250,7 @@
     "gemini": "以利沙",
     "claude": "以利沙",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6865,6 +7268,7 @@
     "gemini": "约拿",
     "claude": "约拿",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6882,6 +7286,7 @@
     "gemini": "阿摩司",
     "claude": "阿摩司",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6899,6 +7304,7 @@
     "gemini": "约珥",
     "claude": "约珥",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6916,6 +7322,7 @@
     "gemini": "约坦",
     "claude": "约坦",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6933,6 +7340,7 @@
     "gemini": "亚哈斯",
     "claude": "亚哈斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6950,6 +7358,7 @@
     "gemini": "希西家",
     "claude": "希西家",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6967,6 +7376,7 @@
     "gemini": "玛拿西",
     "claude": "玛拿西",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6984,6 +7394,7 @@
     "gemini": "亚们",
     "claude": "亚们",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7001,6 +7412,7 @@
     "gemini": "约西亚",
     "claude": "约西亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7018,6 +7430,7 @@
     "gemini": "约哈斯",
     "claude": "约哈斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7035,6 +7448,7 @@
     "gemini": "约雅敬",
     "claude": "约雅敬",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7052,6 +7466,7 @@
     "gemini": "约雅斤",
     "claude": "约雅斤",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7069,6 +7484,7 @@
     "gemini": "西底家",
     "claude": "西底家",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7086,6 +7502,7 @@
     "gemini": "撒迦利亚",
     "claude": "撒迦利亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7103,6 +7520,7 @@
     "gemini": "沙龙",
     "claude": "沙龙",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7120,6 +7538,7 @@
     "gemini": "米拿现",
     "claude": "米拿现",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7137,6 +7556,7 @@
     "gemini": "比加辖",
     "claude": "比加辉",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7154,6 +7574,7 @@
     "gemini": "比加",
     "claude": "比加",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7171,6 +7592,7 @@
     "gemini": "何细亚",
     "claude": "何细亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7188,6 +7610,7 @@
     "gemini": "何西阿",
     "claude": "何西阿",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7205,6 +7628,7 @@
     "gemini": "以赛亚",
     "claude": "以赛亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7222,6 +7646,7 @@
     "gemini": "弥迦",
     "claude": "弥迦",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7239,6 +7664,7 @@
     "gemini": "西番雅",
     "claude": "西番雅",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7256,6 +7682,7 @@
     "gemini": "那鸿",
     "claude": "那鸿",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7273,6 +7700,7 @@
     "gemini": "耶利米",
     "claude": "耶利米",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7290,6 +7718,7 @@
     "gemini": "哈巴谷",
     "claude": "哈巴谷",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7307,6 +7736,7 @@
     "gemini": "但以理",
     "claude": "但以理",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7324,6 +7754,7 @@
     "gemini": "以西结",
     "claude": "以西结",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7341,6 +7772,7 @@
     "gemini": "俄巴底亚",
     "claude": "俄巴底亚",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7358,6 +7790,7 @@
     "gemini": "但以理书 2:32, 36-38; 7:4",
     "claude": "但以理书2:32，36—38；7:4",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7375,6 +7808,7 @@
     "gemini": "但以理书 2:32, 39; 7:5",
     "claude": "但以理书2:32，39；7:5",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7392,6 +7826,7 @@
     "gemini": "但以理书 2:32, 39; 7:6",
     "claude": "但以理书2:32，39；7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7409,6 +7844,7 @@
     "gemini": "但以理书 2:33, 40; 7:7",
     "claude": "但以理书2:33，40；7:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7426,6 +7862,7 @@
     "gemini": "但以理书 2:33, 41-43",
     "claude": "但以理书2:33，41—43",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7443,6 +7880,7 @@
     "gemini": "巴比伦",
     "claude": "巴比伦",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7460,6 +7898,7 @@
     "gemini": "玛代波斯",
     "claude": "玛代—波斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7477,6 +7916,7 @@
     "gemini": "希腊",
     "claude": "希腊",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7494,6 +7934,7 @@
     "gemini": "罗马",
     "claude": "罗马",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7511,6 +7952,7 @@
     "gemini": "英美世界霸权",
     "claude": "英美",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7528,6 +7970,7 @@
     "gemini": "尼布甲尼撒王",
     "claude": "尼布甲尼撒王",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7545,6 +7988,7 @@
     "gemini": "摧毁耶路撒冷",
     "claude": "摧毁耶路撒冷",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7562,6 +8006,7 @@
     "gemini": "征服巴比伦",
     "claude": "征服巴比伦",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7579,6 +8024,7 @@
     "gemini": "居鲁士颁布法令",
     "claude": "居鲁士颁令允许回归",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7596,6 +8042,7 @@
     "gemini": "犹太人回归耶路撒冷",
     "claude": "犹太人返回耶路撒冷",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7613,6 +8060,7 @@
     "gemini": "亚历山大大帝",
     "claude": "亚历山大大帝",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7630,6 +8078,7 @@
     "gemini": "征服波斯",
     "claude": "征服波斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7647,6 +8096,7 @@
     "gemini": "统治以色列",
     "claude": "统治以色列",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7664,6 +8114,7 @@
     "gemini": "摧毁耶路撒冷",
     "claude": "摧毁耶路撒冷",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7681,6 +8132,7 @@
     "gemini": "第一次世界大战期间",
     "claude": "第一次世界大战期间，",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7698,6 +8150,7 @@
     "gemini": "英美世界霸权",
     "claude": "英美世界强国",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7715,6 +8168,7 @@
     "gemini": "形成",
     "claude": "诞生",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7732,6 +8186,7 @@
     "gemini": "公元前607年",
     "claude": "公元前607年",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7749,6 +8204,7 @@
     "gemini": "公元前539年",
     "claude": "公元前539年",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7766,6 +8222,7 @@
     "gemini": "公元前537年",
     "claude": "公元前537年",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7783,6 +8240,7 @@
     "gemini": "公元前331年",
     "claude": "公元前331年",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7800,6 +8258,7 @@
     "gemini": "公元前63年",
     "claude": "公元前63年",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7817,6 +8276,7 @@
     "gemini": "公元70年",
     "claude": "公元70年",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7834,6 +8294,7 @@
     "gemini": "公元1914-1918年",
     "claude": "公元1914—1918年",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7851,6 +8312,7 @@
     "gemini": "启示录 12:9",
     "claude": "启示录12:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7868,6 +8330,7 @@
     "gemini": "使徒行传 7:6",
     "claude": "使徒行传7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7885,6 +8348,7 @@
     "gemini": "公元前770-256年",
     "claude": "公元前770—256年",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7902,6 +8366,7 @@
     "gemini": "公元前1943-1513年",
     "claude": "公元前1943—1513年",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7919,6 +8384,7 @@
     "gemini": "公元25-220年",
     "claude": "公元25—220年",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7936,6 +8402,7 @@
     "gemini": "公元368-581年",
     "claude": "公元368—581年",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7953,6 +8420,7 @@
     "gemini": "公元420-589年",
     "claude": "公元420—589年",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7970,6 +8438,7 @@
     "gemini": "朱利叶斯",
     "claude": "尤利乌斯",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -7987,6 +8456,7 @@
     "gemini": "卡利古拉",
     "claude": "卡利古拉",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8004,6 +8474,7 @@
     "gemini": "尼禄",
     "claude": "尼禄",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8021,6 +8492,7 @@
     "gemini": "加尔巴、奥托和维特里乌斯（四帝之年）",
     "claude": "加尔巴、奥托与维泰利乌斯（四帝之年）",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8038,6 +8510,7 @@
     "gemini": "韦斯巴芗",
     "claude": "韦斯巴芗",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8055,6 +8528,7 @@
     "gemini": "2019冠状病毒病",
     "claude": "新冠肺炎",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8072,6 +8546,7 @@
     "gemini": "第一次尼西亚公会议",
     "claude": "第一次尼西亚公会议",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8089,6 +8564,7 @@
     "gemini": "奥克西林库斯莎草纸文献",
     "claude": "俄克喜林库斯纸草文献",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8106,6 +8582,7 @@
     "gemini": "P52号莎草纸",
     "claude": "纸草文献P52",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8123,6 +8600,7 @@
     "gemini": "清朝",
     "claude": "清朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8140,6 +8618,7 @@
     "gemini": "中国明朝",
     "claude": "中华帝国明朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8157,6 +8636,7 @@
     "gemini": "元朝",
     "claude": "元",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8174,6 +8654,7 @@
     "gemini": "南宋",
     "claude": "南宋",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8191,6 +8672,7 @@
     "gemini": "北宋",
     "claude": "北宋",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8208,6 +8690,7 @@
     "gemini": "西夏",
     "claude": "西夏",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8225,6 +8708,7 @@
     "gemini": "尼古拉·哥白尼",
     "claude": "尼古拉·哥白尼",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8242,6 +8726,7 @@
     "gemini": "伽利略·伽利莱",
     "claude": "伽利略·伽利莱",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8259,6 +8744,7 @@
     "gemini": "艾萨克·牛顿",
     "claude": "艾萨克·牛顿",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8276,6 +8762,7 @@
     "gemini": "商朝",
     "claude": "商朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8293,6 +8780,7 @@
     "gemini": "西周",
     "claude": "西周",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8310,6 +8798,7 @@
     "gemini": "东周",
     "claude": "东周",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8327,6 +8816,7 @@
     "gemini": "西汉",
     "claude": "西汉",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8344,6 +8834,7 @@
     "gemini": "东汉",
     "claude": "东汉",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8361,6 +8852,7 @@
     "gemini": "中国",
     "claude": "中国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8378,6 +8870,7 @@
     "gemini": "中国",
     "claude": "中国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8395,6 +8888,7 @@
     "gemini": "北朝",
     "claude": "北朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8412,6 +8906,7 @@
     "gemini": "南朝",
     "claude": "南朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8429,6 +8924,7 @@
     "gemini": "唐朝",
     "claude": "唐朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8446,6 +8942,7 @@
     "gemini": "拜占庭帝国",
     "claude": "拜占庭帝国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8463,6 +8960,7 @@
     "gemini": "奥斯曼帝国",
     "claude": "奥斯曼帝国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8480,6 +8978,7 @@
     "gemini": "成吉思汗",
     "claude": "成吉思汗",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8497,6 +8996,7 @@
     "gemini": "印加帝国",
     "claude": "印加帝国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8514,6 +9014,7 @@
     "gemini": "笈多帝国",
     "claude": "笈多帝国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8531,6 +9032,7 @@
     "gemini": "特奥蒂瓦坎",
     "claude": "特奥蒂瓦坎",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8548,6 +9050,7 @@
     "gemini": "阿拔斯哈里发国",
     "claude": "阿拔斯哈里发国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8565,6 +9068,7 @@
     "gemini": "马木留克苏丹国",
     "claude": "马木留克苏丹国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8582,6 +9086,7 @@
     "gemini": "安萨里",
     "claude": "安萨里",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8599,6 +9104,7 @@
     "gemini": "乌尔菲拉圣经",
     "claude": "乌菲拉圣经",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8616,6 +9122,7 @@
     "gemini": "陈朝",
     "claude": "陈朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8633,6 +9140,7 @@
     "gemini": "黎朝",
     "claude": "黎朝",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8650,6 +9158,7 @@
     "gemini": "郑主与阮主",
     "claude": "郑主与阮主",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8667,6 +9176,7 @@
     "gemini": "塞尔柱帝国",
     "claude": "塞尔柱帝国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8684,6 +9194,7 @@
     "gemini": "汪达尔人",
     "claude": "汪达尔人",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8701,6 +9212,7 @@
     "gemini": "伦巴底王国",
     "claude": "伦巴第王国",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   }
 ]

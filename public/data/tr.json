@@ -3,7 +3,7 @@
     "key": "pdf_title",
     "text": "6,000 Years of Human History — A Timeline",
     "english": "6,000 Years of Human History — A Timeline",
-    "notes": "2026-11-24",
+    "notes": "2026-12-01",
     "tag": "text",
     "checked": "False",
     "checked_by": " ",
@@ -14,6 +14,7 @@
     "gemini": "İnsanlık Tarihinin 6.000 Yılı — Bir Zaman Çizelgesi",
     "claude": "İnsanlık Tarihinin 6.000 Yılı — Bir Zaman Çizelgesi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -31,6 +32,7 @@
     "gemini": "MÖ 4000'den günümüze insanlık tarihi zaman çizelgesi",
     "claude": "M.Ö. 4000'den günümüze insanlık tarihinin zaman çizelgesi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -48,6 +50,7 @@
     "gemini": "MÖ (Milattan Önce)",
     "claude": "M.Ö.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -65,6 +68,7 @@
     "gemini": "MS (Milattan Sonra)",
     "claude": "M.S.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -82,6 +86,7 @@
     "gemini": "ay",
     "claude": "ay",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -99,6 +104,7 @@
     "gemini": "ay",
     "claude": "ay",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -116,6 +122,7 @@
     "gemini": "gün",
     "claude": "gün",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -133,6 +140,7 @@
     "gemini": "gün",
     "claude": "gün",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -150,6 +158,7 @@
     "gemini": "-e kadar",
     "claude": "ile",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -167,6 +176,7 @@
     "gemini": "Tufan",
     "claude": "Tufan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -184,6 +194,7 @@
     "gemini": "MÖ 1593 - 1473 arası – 120 yıl",
     "claude": "M.Ö. 1593'ten 1473'e kadar – 120 yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -201,6 +212,7 @@
     "gemini": "Nisan MÖ 1513 ile Ziv MÖ 1034 arası",
     "claude": "M.Ö. 1513 Nisan ayından M.Ö. 1034 Ziv ayına kadar",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -218,6 +230,7 @@
     "gemini": "İsa'nın vaftiz edilmesi, sonbahar MS 29",
     "claude": "İsa M.S. 29 sonbaharında vaftiz edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -235,6 +248,7 @@
     "gemini": "yıl",
     "claude": "yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -252,6 +266,7 @@
     "gemini": "yıl",
     "claude": "yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -269,6 +284,7 @@
     "gemini": "yıl",
     "claude": "yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -286,6 +302,7 @@
     "gemini": "yaşında kral oldu",
     "claude": " ",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -303,6 +320,7 @@
     "gemini": "İsrailoğullarının çölde geçirdiği dönem: MÖ 1513 - 1473 – 40 yıl",
     "claude": "İsrail çölde M.Ö. 1513'ten 1473'e kadar – 40 yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -320,6 +338,7 @@
     "gemini": "MÖ 1473 - 1117 arası – 356 yıl",
     "claude": "M.Ö. 1473'ten 1117'ye kadar – 356 yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -337,6 +356,7 @@
     "gemini": "Hakimler dönemi",
     "claude": "Hâkimler dönemi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -354,6 +374,7 @@
     "gemini": "Tapınak yapımına kadar 479 yıl – 1. Krallar 6:1",
     "claude": "Tapınağın inşasına kadar 479 yıl – 1. Krallar 6:1",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -371,6 +392,7 @@
     "gemini": "Mesih'e kadar 69 hafta – Daniel 9:25",
     "claude": "Mesih'e kadar 69 hafta – Daniel 9:25",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -388,6 +410,7 @@
     "gemini": "İsa'nın 3,5 yıllık hizmeti, MS 33 yılının 14 Nisan günü idamı",
     "claude": "İsa'nın 3,5 yıllık hizmeti, M.S. 33'te Nisan ayının 14'ünde idam edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -405,6 +428,7 @@
     "gemini": "İsa'nın doğumu MÖ 2",
     "claude": "İsa M.Ö. 2'de doğdu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -422,6 +446,7 @@
     "gemini": "MÖ 607 - 537 arası – 70 yıl (Yeremya 25:11)",
     "claude": "M.Ö. 607'den 537'ye kadar – 70 yıl (Yeremya 25:11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -439,6 +464,7 @@
     "gemini": "Sürgün",
     "claude": "Sürgün",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -456,6 +482,7 @@
     "gemini": "7 vakit – Mesih Krallığına kadar 2520 yıl, MS 1914 (Daniel 4:23)",
     "claude": "7 dönem – Mesih Krallığı'na kadar 2520 yıl, M.S. 1914 (Daniel 4:23)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -473,6 +500,7 @@
     "gemini": "I. Dünya Savaşı – 1914–1918",
     "claude": "I. Dünya Savaşı – 1914–1918",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -490,6 +518,7 @@
     "gemini": "II. Dünya Savaşı – 1939–1945",
     "claude": "II. Dünya Savaşı – 1939–1945",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -507,6 +536,7 @@
     "gemini": "Avrupa'da Otuz Yıl Savaşları 1618-1648",
     "claude": "Avrupa'da Otuz Yıl Savaşları 1618-1648",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -524,6 +554,7 @@
     "gemini": "110 yıl",
     "claude": "110 yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -541,6 +572,7 @@
     "gemini": "85 yıldan fazla",
     "claude": "85 yıldan fazla",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -558,6 +590,7 @@
     "gemini": "Pavlus'un Birinci Müjdeleme Yolculuğu, yaklaşık MS 47-48, Barnaba ve Yuhanna Markos ile",
     "claude": "Pavlus'un Barnaba ve Yuhanna Markos ile birlikte yaptığı Birinci Misyonerlik Yolculuğu, yaklaşık M.S. 47-48",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -575,6 +608,7 @@
     "gemini": "Antakya'daki sünnet meselesi, Yeruşalim'deki toplantı, yaklaşık MS 49",
     "claude": "Antakya'da sünnet sorunu, Yeruşalim'de yaklaşık M.S. 49'da toplantı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -592,6 +626,7 @@
     "gemini": "İkinci Müjdeleme Yolculuğu, yaklaşık MS 49-52, Silas (Silvanus) ile",
     "claude": "Silas (Silvanus) ile birlikte yaklaşık M.S. 49-52'de İkinci Misyonerlik Yolculuğu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -609,6 +644,7 @@
     "gemini": "Üçüncü Müjdeleme Yolculuğu, yaklaşık MS 52-56",
     "claude": "Yaklaşık M.S. 52-56'da Üçüncü Misyonerlik Yolculuğu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -626,6 +662,7 @@
     "gemini": "Pavlus'un Kayseri'de tutukluluğu, yaklaşık MS 56-58",
     "claude": "Pavlus yaklaşık M.S. 56-58'de Sezare'de tutuklu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -643,6 +680,7 @@
     "gemini": "Pavlus'un Roma'daki ilk tutukluluğu, yaklaşık MS 59-61",
     "claude": "Pavlus'un Roma'daki birinci tutukluluğu yaklaşık M.S. 59-61",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -660,6 +698,7 @@
     "gemini": "Pavlus'un Roma'daki ikinci tutukluluğu, yaklaşık MS 65, 2. Timoteos'un yazılması, Pavlus'un idamı",
     "claude": "Pavlus'un Roma'daki ikinci tutukluluğu yaklaşık M.S. 65, 2. Timoteos yazıldı, Pavlus idam edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -677,6 +716,7 @@
     "gemini": "Mısır'dan çıkış, 14 Nisan MÖ 1513",
     "claude": "M.Ö. 1513'te Nisan ayının 14'ünde Mısır'dan Çıkış",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -694,6 +734,7 @@
     "gemini": "İsrail'in bölünmesi, MÖ 997",
     "claude": "İsrail'in bölünmesi M.Ö. 997",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -711,6 +752,7 @@
     "gemini": "Samiriye'nin Asur tarafından yıkılışı M.Ö. 740",
     "claude": "Samiriye'nin M.Ö. 740'ta Asur tarafından yıkılması",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -728,6 +770,7 @@
     "gemini": "Yeruşalim'in Babil tarafından yıkılışı M.Ö. 607, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)",
     "claude": "Yeruşalim'in M.Ö. 607'de Babil tarafından yıkılması, krallığın bölünmesinden 390 yıl sonra (Hezekiel 4:5)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -745,6 +788,7 @@
     "gemini": "Yeruşalim'deki tapınağın yeniden inşası M.Ö. 515",
     "claude": "Yeruşalim'deki tapınak M.Ö. 515'te yeniden inşa edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -762,6 +806,7 @@
     "gemini": "Yeruşalim surlarının yeniden inşası M.Ö. 455",
     "claude": "Yeruşalim surları M.Ö. 455'te yeniden inşa edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -779,6 +824,7 @@
     "gemini": "Yeruşalim'in Roma tarafından Titus komutasında yıkılışı M.S. 70",
     "claude": "Yeruşalim'in M.S. 70'te Titus komutasındaki Roma tarafından yıkılması",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -796,6 +842,7 @@
     "gemini": "Milletlerin zamanının sonu (Luka 21:24), Tanrı'nın Krallığı'nın gökte hüküm sürmeye başlaması M.S. 1914",
     "claude": "Ulusların zamanının sonu (Luka 21:24), Tanrı'nın Krallığı M.S. 1914'te gökte yönetmeye başladı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -813,6 +860,7 @@
     "gemini": " ",
     "claude": "yaşında kral oldu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -830,6 +878,7 @@
     "gemini": "Vulgate'in Jerome tarafından tamamlanması (Kutsal Kitabın Latince çevirisi) yaklaşık M.S. 405",
     "claude": "Yeronimus tarafından tamamlanan Vulgate (İncilin Latince çevirisi) yaklaşık M.S. 405",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -847,6 +896,7 @@
     "gemini": "Gutenberg Kutsal Kitabı'nın basılması 1455",
     "claude": "Gutenberg İncili 1455'te basıldı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -864,6 +914,7 @@
     "gemini": "Hristiyan Yunanca Yazıların Yunanca metninin Rotterdamlı Desiderius Erasmus tarafından yayımlanması 1516",
     "claude": "Hristiyan Yunan Yazıları'nın Yunanca metni Desiderius Erasmus tarafından 1516'da yayımlandı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -881,6 +932,7 @@
     "gemini": "Luther Kutsal Kitap çevirisi Eylül 1522",
     "claude": "Luther İncili Eylül 1522'de çevrildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -898,6 +950,7 @@
     "gemini": "Tyndale tarafından İngilizce Kutsal Kitap çevirisi 1536",
     "claude": "Tyndale tarafından İngilizce İncil çevirisi 1536",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -915,6 +968,7 @@
     "gemini": "Kral James Kutsal Kitabı 1611",
     "claude": "Kral James İncili 1611",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -932,6 +986,7 @@
     "gemini": "İsa'nın hizmetine başlaması M.S. 29 (Luka 3:1, 21)",
     "claude": "İsa M.S. 29'da hizmetine başladı (Luka 3:1, 21)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -949,6 +1004,7 @@
     "gemini": "Haftanın ortası “kurbanı sona erdirecek” Daniel 9:27",
     "claude": "Haftanın ortasında \"kurban sunmaya son verilecek\" Daniel 9:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -966,6 +1022,7 @@
     "gemini": "Kornelius'un 70 haftanın sonunda (Daniel 9:24) M.S. 36'da vaftiz edilmesi",
     "claude": "Kornelyus 70 haftanın sonunda (Daniel 9:24) M.S. 36'da vaftiz edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -983,6 +1040,7 @@
     "gemini": "Amerika kıtasında Kolomb öncesi dönemin sonu 1492",
     "claude": "Amerika'da Kolomb öncesi dönemin sonu 1492",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1000,6 +1058,7 @@
     "gemini": "Amerika'daki 13 koloninin bağımsızlık bildirgesi 1776",
     "claude": "Amerika'daki 13 koloninin bağımsızlık bildirisi 1776",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1017,6 +1076,7 @@
     "gemini": "Tischendorf'un 4. yüzyıla ait Codex Sinaiticus'u keşfetmesi 1844",
     "claude": "Tischendorf 1844'te 4. yüzyıldan kalma Codex Sinaiticus'u keşfetti",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1034,6 +1094,7 @@
     "gemini": "Ölü Deniz Parşömenleri'nin yazılması",
     "claude": "Ölü Deniz Tomarları yazıldı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1051,6 +1112,7 @@
     "gemini": "Septuagint LXX çevirisi",
     "claude": "Septuagint LXX çevrildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1068,6 +1130,7 @@
     "gemini": "\"Zion’s Watch Tower and Herald of Christ’s Presence\" dergisinin ilk sayısının yayımlanması 1879",
     "claude": "\"Siyon'un Gözetleme Kulesi ve Mesih'in Varlığının Habercisi\"nin ilk sayısı 1879'da yayımlandı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1085,6 +1148,7 @@
     "gemini": "Kutsal Kitap Öğrencileri'nin yeni bir isim alması – Yehova'nın Şahitleri (Yeşaya 43:10, 12), Columbus, Ohio, 1931",
     "claude": "Kutsal Kitap Öğrencileri Columbus, Ohio'da 1931'de yeni bir isim benimsedi – Yehova'nın Şahitleri (Yeşaya 43:10, 12)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1102,6 +1166,7 @@
     "gemini": "Gilead Gözcü Kulesi Kutsal Kitap Okulu'nun başlaması, Pazartesi, 1 Şubat 1943",
     "claude": "Gilead Watchtower Kutsal Kitap Okulu Pazartesi, 1 Şubat 1943'te başladı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1119,6 +1184,7 @@
     "gemini": "\"Kutsal Yazıların Yeni Dünya Çevirisi\"nin Manchester, İngiltere'de 18 Haziran 1960'ta yayımlanması ve Yehova ismini Kutsal Kitabın birçok kısmına geri kazandırması",
     "claude": "\"Kutsal Yazıların Yeni Dünya Çevirisi\" 18 Haziran 1960'ta İngiltere'nin Manchester şehrinde yayımlandı ve İncil'in birçok bölümüne Yehova adını yeniden kazandırdı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1136,6 +1202,7 @@
     "gemini": "Gözden geçirilmiş \"Kutsal Yazıların Yeni Dünya Çevirisi\"nin yıllık toplantıda 2013 yılında yayımlanması, dijital ve çevrimiçi kullanım için optimize edilmesi",
     "claude": "Yıllık toplantıda 2013'te yayımlanan gözden geçirilmiş \"Kutsal Yazıların Yeni Dünya Çevirisi\", dijital ve çevrimiçi kullanım için optimize edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1153,6 +1220,7 @@
     "gemini": "\"Soğuk Savaş\" olarak adlandırılan jeopolitik durum 1945-1991",
     "claude": "Jeopolitik durum \"Soğuk Savaş\" olarak adlandırıldı 1945-1991",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1170,6 +1238,7 @@
     "gemini": "Codex Sinaiticus'un yazılması",
     "claude": "Codex Sinaiticus yazıldı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1187,6 +1256,7 @@
     "gemini": "Codex Vaticanus'un yazılması",
     "claude": "Codex Vaticanus yazıldı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1204,6 +1274,7 @@
     "gemini": "Leningrad Kodeksi'nin Kahire'de M.S. 1008'de yazılması",
     "claude": "Leningrad Kodeksi M.S. 1008'de Kahire'de yazıldı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1221,6 +1292,7 @@
     "gemini": "Yuhanna'nın Patmos'ta sürgündeyken \"Vahiy\" kitabını yazması M.S. 96-98",
     "claude": "Yuhanna, sürgünde Patmos'tayken M.S. 96-98'de \"vahiy\"i yazdı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1238,6 +1310,7 @@
     "gemini": "Buda – Siddhartha Gautama yaklaşık M.Ö. 563-M.Ö. 483",
     "claude": "Buda – Siddhartha Gautama yaklaşık M.Ö. 563 – yaklaşık M.Ö. 483",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1255,6 +1328,7 @@
     "gemini": "Buda'nın alternatif dönemi yaklaşık M.Ö. 480-400",
     "claude": "Buda alternatif olarak yaklaşık M.Ö. 480-400",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1272,6 +1346,7 @@
     "gemini": "Muhammed yaklaşık 570-632",
     "claude": "Muhammed yaklaşık 570-632",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1289,6 +1364,7 @@
     "gemini": "Konfüçyüs yaklaşık M.Ö. 551-M.Ö. 479",
     "claude": "Konfüçyüs yaklaşık M.Ö. 551 – yaklaşık M.Ö. 479",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1306,6 +1382,7 @@
     "gemini": "Hicret - Mekke'den Medine'ye yolculuk 16 Temmuz 622",
     "claude": "Hicret – Mekke'den Medine'ye Yolculuk 16 Temmuz 622",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1323,6 +1400,7 @@
     "gemini": "M.Ö. 1553 Musa'nın Mısır'dan kaçmak zorunda kalması – Çıkış 2:15, Elçilerin İşleri 7:23",
     "claude": "M.Ö. 1553 Musa Mısır'dan kaçmak zorunda kaldı – Çıkış 2:15, Elçilerin İşleri 7:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1340,6 +1418,7 @@
     "gemini": "M.Ö. 1513 Mısır'ın 10 belaya uğraması",
     "claude": "M.Ö. 1513 Mısır 10 belaya uğradı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1357,6 +1436,7 @@
     "gemini": "Yusuf'un 17 yaşında köle olarak satılması – Yaratılış 37:2",
     "claude": "Yusuf 17 yaşında köle olarak satıldı – Yar 37:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1374,6 +1454,7 @@
     "gemini": "400 yıllık çile (Elçilerin İşleri 7:6) – İsmail M.Ö. 1913",
     "claude": "400 yıllık baskı (Elçilerin İşleri 7:6) – İsmail M.Ö. 1913",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1391,6 +1472,7 @@
     "gemini": "Büyük İskender (Daniel 11:3)",
     "claude": "Büyük İskender (Daniel 11:3)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1408,6 +1490,7 @@
     "gemini": "Büyük Koreş, Kambises II, Darius I MÖ 490, Kserkses I MÖ 480 (Ester'in eşi, Daniel 11:2)",
     "claude": "Büyük Kiros, II. Kambises, I. Darius M.Ö. 490, Kserkses I M.Ö. 480 (Ester'in kocası, Daniel 11:2)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1425,6 +1508,7 @@
     "gemini": "Selevkos I Nikator (v5), Suriye'den III. Antiokhos'a (v10) ve IV. Selevkos'a (v18, 19), oradan Oktavian'a (v20) ve Tiberius'a (v21-24) kadar",
     "claude": "I. Seleukos Nikator (5. ayet) Suriye'den III. Antiokhos'a (10. ayet) ve IV. Seleukos'a (18, 19. ayetler) Octavianus'a (20. ayet) ve Tiberius'a (21-24. ayetler) kadar",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1442,6 +1526,7 @@
     "gemini": "Kuzey Kralı",
     "claude": "Kuzey Kralı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1459,6 +1544,7 @@
     "gemini": "Batlamyus I, II, III, IV (v11, 12), V (v15, 16) ve MÖ 31 Aktium savaşına kadar",
     "claude": "I., II., III., IV. Ptolemaios (11, 12. ayetler), V. Ptolemaios (15, 16. ayetler) M.Ö. 31'deki Aktium Savaşı'na kadar",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1476,6 +1562,7 @@
     "gemini": "Güney Kralı",
     "claude": "Güney Kralı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1493,6 +1580,7 @@
     "gemini": "Britanya İmparatorluğu 1870, 1914'ten beri Anglo-Amerikan Dünya Gücü",
     "claude": "1870'te Britanya İmparatorluğu, 1914'ten itibaren Anglo-Amerikan Dünya Gücü",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1510,6 +1598,7 @@
     "gemini": "Güney Kralı",
     "claude": "Güney Kralı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1527,6 +1616,7 @@
     "gemini": "Almanya, İmparator I. William ile 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "claude": "I. Kaiser Wilhelm ile birlikte Almanya 1871 (28. ayet), 1914 (29. ayet), 1935 (30b. ayet), 1939 (31a. ayet)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1544,6 +1634,7 @@
     "gemini": "Kuzey",
     "claude": "Kuzey",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1561,6 +1652,7 @@
     "gemini": "Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "claude": "Sovyetler Birliği 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1578,6 +1670,7 @@
     "gemini": "Rusya 2017'den beri (w20 Mayıs)",
     "claude": "2017'den bu yana Rusya (w20 Mayıs)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1595,6 +1688,7 @@
     "gemini": "Mesih'in hazır bulunuşu, ortamın sonu (Matta 24:3), son günler (2. Timoteos 3:1)",
     "claude": "Mesih'in varlığı, düzenlerin sonu (Matta 24:3), son günler (2. Timoteos 3:1)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1612,6 +1706,7 @@
     "gemini": "Son günler",
     "claude": "Son günler",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1629,6 +1724,7 @@
     "gemini": "Kral Suryavarman II, Angkor Vat'ı inşa eder 1113-1150",
     "claude": "Kral II. Suryavarman Angkor Wat'ı 1113-1150'de inşa etti",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1646,6 +1742,7 @@
     "gemini": "Notre-Dame de Paris'in inşası 1163-1260",
     "claude": "Paris Notre-Dame Katedrali 1163-1260'ta inşa edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1663,6 +1760,7 @@
     "gemini": "Babil Kulesi'nin inşası",
     "claude": "Babil Kulesi inşa edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1680,6 +1778,7 @@
     "gemini": "400 yıllık çile",
     "claude": "400 yıllık baskı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1697,6 +1796,7 @@
     "gemini": "Lut'un karısı",
     "claude": "Lut'un karısı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1714,6 +1814,7 @@
     "gemini": "Lut'un kızları",
     "claude": "Lut'un kızları",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1731,6 +1832,7 @@
     "gemini": "Moav (büyük kız)",
     "claude": "Moab (büyük kız)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1748,6 +1850,7 @@
     "gemini": "Rosetta Taşı MÖ 196",
     "claude": "Rosetta Taşı M.Ö. 196",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1765,6 +1868,7 @@
     "gemini": "Heredot yaklaşık MÖ 484 – MÖ 425, Tarih adlı eseri yazar",
     "claude": "Herodotos yaklaşık M.Ö. 484 – yaklaşık M.Ö. 425, Tarihler'i yazdı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1782,6 +1886,7 @@
     "gemini": "Aristoteles MÖ 384 – 322",
     "claude": "Aristoteles M.Ö. 384 – 322",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1799,6 +1904,7 @@
     "gemini": "Batlamyus yaklaşık MS 100 – 170",
     "claude": "Ptolemaios yaklaşık M.S. 100 – yaklaşık M.S. 170",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1816,6 +1922,7 @@
     "gemini": "Pisagor yaklaşık MÖ 570 – 495",
     "claude": "Pisagor yaklaşık M.Ö. 570 – yaklaşık M.Ö. 495",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1833,6 +1940,7 @@
     "gemini": "Platon yaklaşık MÖ 427 – 348",
     "claude": "Platon yaklaşık M.Ö. 427 – yaklaşık M.Ö. 348",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1850,6 +1958,7 @@
     "gemini": "Sokrates yaklaşık MÖ 470 – 399",
     "claude": "Sokrates yaklaşık M.Ö. 470 – yaklaşık M.Ö. 399",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1867,6 +1976,7 @@
     "gemini": "Flavius Josephus yaklaşık MS 37 – 100",
     "claude": "Josephus yaklaşık M.S. 37 – yaklaşık M.S. 100",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1884,6 +1994,7 @@
     "gemini": "Çiçero MÖ 106-43",
     "claude": "Cicero M.Ö. 106-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1901,6 +2012,7 @@
     "gemini": "Lakiş mektupları yaklaşık MÖ 590",
     "claude": "Laşiş mektupları yaklaşık M.Ö. 590",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1918,6 +2030,7 @@
     "gemini": "Lakiş kabartmaları yaklaşık MÖ 681",
     "claude": "Laşiş rölyefleri yaklaşık M.Ö. 681",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1935,6 +2048,7 @@
     "gemini": "Meşa Yazıtı (Moav Taşı) yaklaşık MÖ 840",
     "claude": "Meşa Steli (Moab Taşı) yaklaşık M.Ö. 840",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1952,6 +2066,7 @@
     "gemini": "Gılgamış ve Agga",
     "claude": "Gılgamış ve Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1969,6 +2084,7 @@
     "gemini": "Gılgamış Destanı (Sîn-lēqi-unninni)",
     "claude": "Gılgamış Destanı (Sîn-lēqi-unninni)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1986,6 +2102,7 @@
     "gemini": "Gregoryen takvimi 1582",
     "claude": "Gregoryen takvimi 1582",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2003,6 +2120,7 @@
     "gemini": "yaklaşık MÖ 1600-1046",
     "claude": "yaklaşık M.Ö. 1600-1046",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2020,6 +2138,7 @@
     "gemini": "yaklaşık MÖ 1046-771",
     "claude": "yaklaşık M.Ö. 1046-771",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2037,6 +2156,7 @@
     "gemini": "Çin Hanedanı MÖ 221-207",
     "claude": "Qin M.Ö. 221-207",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2054,6 +2174,7 @@
     "gemini": "MÖ 207 – MS 9",
     "claude": "M.Ö. 207 – M.S. 9",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2071,6 +2192,7 @@
     "gemini": "Üç Krallık 220-280 MS",
     "claude": "Üç Krallık M.S. 220-280",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2088,6 +2210,7 @@
     "gemini": "On Altı Krallık 304-439 MS",
     "claude": "On Altı Krallık M.S. 304-439",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2105,6 +2228,7 @@
     "gemini": "618-690, 705-907",
     "claude": "618-690, 705-907",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2122,6 +2246,7 @@
     "gemini": "690-705 Wu Zhou",
     "claude": "690-705 Wu Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2139,6 +2264,7 @@
     "gemini": "Tang",
     "claude": "Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2156,6 +2282,7 @@
     "gemini": "Gonghe Dönemi 841-828 MÖ",
     "claude": "Gonghe Naipliği M.Ö. 841-828",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2173,6 +2300,7 @@
     "gemini": "Ashoka (yaklaşık 304-232 MÖ) Budizmi teşvik eder",
     "claude": "Aşoka (yaklaşık M.Ö. 304-232) Budizmi yaydı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2190,6 +2318,7 @@
     "gemini": "Hizkiya, Siloam tünelini genişletir",
     "claude": "Hizkiya, Şiloah tünelini genişletti",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2207,6 +2336,7 @@
     "gemini": "Anglo-Amerikan, Daniel 2:33, 41-43'teki peygamberlikte demirle karışık kille sembolize edilir",
     "claude": "Anglo-Amerika, Daniel 2:33, 41-43'teki kehanette demir ile kilden yapılmış ayaklar simgesiyle temsil edilir",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2224,6 +2354,7 @@
     "gemini": "Manetho, Aegyptiaca eserini yazar",
     "claude": "Manetho Aegyptiaca'yı yazdı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2241,6 +2372,7 @@
     "gemini": "Büyük Babil'in yıkımı (Vahiy 17:3, 15-18; 18:9, 10)",
     "claude": "Büyük Babil'in yıkılması (Vahiy 17:3, 15-18; 18:9, 10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2258,6 +2390,7 @@
     "gemini": "“Esenlik ve güvenlik!” (1. Selanikliler 5:3, bu bir ihtimaldir, QfR 26/2, 25/11)",
     "claude": "\"Esenlik ve güvenlik!\" (1. Selanikliler 5:3, bu bir olasılıktır, Okuyuculardan Sorular 26/2, 25/11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2275,6 +2408,7 @@
     "gemini": "Magog'lu Gog'un saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)",
     "claude": "Yecüc ve Mecüc'ün saldırısı (Hezekiel 38:1, 2, 9-12, 18-23)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2292,6 +2426,7 @@
     "gemini": "Yeryüzünde yaşayanlar yargılanır, koyunlar ve keçiler ayrılır (Matta 25:31-33)",
     "claude": "Yeryüzü sakinlerinin yargılanması, koyunların ve keçilerin ayrılması (Matta 25:31-33)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2309,6 +2444,7 @@
     "gemini": "Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17)",
     "claude": "Krallık yöneticilerinin toplanması (Matta 24:31; 1. Korintliler 15:50-53; 1. Selanikliler 4:15-17)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2326,6 +2462,7 @@
     "gemini": "Armagedon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)",
     "claude": "Armageddon Savaşı (Vahiy 16:14, 16; Yeşaya 13:9; 2. Petrus 3:12)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2343,6 +2480,7 @@
     "gemini": "Tanrı'nın Krallığı 1000 yıllık yönetimine başlar (Vahiy 5:9, 10; 20:4, 6)",
     "claude": "Tanrı'nın Krallığı 1.000 yıllık hükümdarlığına başlar (Vahiy 5:9, 10; 20:4, 6)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2360,6 +2498,7 @@
     "gemini": "Büyük bir kalabalık Armagedon'dan sağ çıkar (Vahiy 7:9, 14; Mezmur 37:9-11)",
     "claude": "Büyük bir kalabalık Armageddon'dan kurtulur (Vahiy 7:9, 14; Mezmur 37:9-11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2377,6 +2516,7 @@
     "gemini": "Son 2000 yılda dünya nüfusu (milyar olarak)",
     "claude": "Son 2000 yılda milyar cinsinden dünya nüfusu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2394,6 +2534,7 @@
     "gemini": "Khmer İmparatorluğu - Angkor dönemi",
     "claude": "Khmer İmparatorluğu – Angkor dönemi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2411,6 +2552,7 @@
     "gemini": "Kutsal Roma İmparatorluğu – 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak bilinir",
     "claude": "Kutsal Roma İmparatorluğu – 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak bilinir",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2428,6 +2570,7 @@
     "gemini": "Moğol İmparatorluğu 1206 – 1294",
     "claude": "Moğol İmparatorluğu 1206 – 1294",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2445,6 +2588,7 @@
     "gemini": "Maya medeniyeti – Klasik dönem",
     "claude": "Maya medeniyeti – Klasik dönem",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2462,6 +2606,7 @@
     "gemini": "Maya medeniyeti – Klasik sonrası dönem",
     "claude": "Maya medeniyeti – Klasik Sonrası dönem",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2479,6 +2624,7 @@
     "gemini": "Amerika'daki en büyük şehir, piramitlerin inşası yaklaşık 200 MS",
     "claude": "Amerika'nın en büyük şehri, piramitler yaklaşık M.S. 200'de inşa edildi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2496,6 +2642,7 @@
     "gemini": "Dionysius Exiguus, Anno Domini'nin mucidi",
     "claude": "Anno Domini'nin mucidi Dionysius Exiguus",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2513,6 +2660,7 @@
     "gemini": "Emeviler",
     "claude": "Emeviler",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2530,6 +2678,7 @@
     "gemini": "Ur III Hanedanı 𒋀𒀕𒆠",
     "claude": "III. Ur Hanedanı 𒋀𒀕𒆠",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2547,6 +2696,7 @@
     "gemini": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "claude": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2564,6 +2714,7 @@
     "gemini": "El-Harezmi, Al-Jabr (Cebir) kitabını yazar",
     "claude": "el-Harizmi El-Cebr'i (Cebir) yazdı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2581,6 +2732,7 @@
     "gemini": "Ezher Üniversitesi Kahire'de kurulur",
     "claude": "El-Ezher Üniversitesi Kahire'de kuruldu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2598,6 +2750,7 @@
     "gemini": "İbn-i Sina veya Avicenna",
     "claude": "İbn Sina ya da Avicenna",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2615,6 +2768,7 @@
     "gemini": "Ortalama yaşam süresi 75 yıl",
     "claude": "Ortalama yaşam süresi 75 yıl",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2632,6 +2786,7 @@
     "gemini": "430 yıl: Mısır'dan Çıkış 12:41, Galatyalılar 3:17",
     "claude": "430 yıl: Çıkış 12:41, Galatyalılar 3:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2649,6 +2804,7 @@
     "gemini": "Maya takviminin hesaplanan başlangıcı 11 Ağustos 3114 MÖ",
     "claude": "Maya takviminin hesaplanan başlangıcı M.Ö. 11 Ağustos 3114",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2666,6 +2822,7 @@
     "gemini": "yaklaşık 2070 – yaklaşık 1600 MÖ; Döneme ilk kez Batı Zhou döneminde atıfta bulunulmuştur",
     "claude": "yaklaşık M.Ö. 2070 – yaklaşık M.Ö. 1600; Dönem ilk kez Batı Zhou döneminde anılır",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2683,6 +2840,7 @@
     "gemini": "Çin'de Xia hanedanı",
     "claude": "Çin'de Xia hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2700,6 +2858,7 @@
     "gemini": "3 Eylül 32 MÖ",
     "claude": "M.Ö. 3 Eylül 32",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2717,6 +2876,7 @@
     "gemini": "Yusuf ve Yakup Mısır'da tekrar bir araya gelir – 1728 MÖ (Yaratılış 45:11; 47:9)",
     "claude": "Yusuf ve Yakup Mısır'da yeniden buluştu – M.Ö. 1728 (Yar 45:11; 47:9)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2734,6 +2894,7 @@
     "gemini": "Daniel 11'deki Güney Kralı",
     "claude": "Daniel 11'deki Güney Kralı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2751,6 +2912,7 @@
     "gemini": "Daniel 11'deki Kuzey Kralı",
     "claude": "Daniel 11'deki Kuzey Kralı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2768,6 +2930,7 @@
     "gemini": "Daniel 2'deki demir bacaklar",
     "claude": "Daniel 2'deki demir bacaklar",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2785,6 +2948,7 @@
     "gemini": "Codex Argenteus yaklaşık 505",
     "claude": "Codex Argenteus yaklaşık M.S. 505",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2802,6 +2966,7 @@
     "gemini": "Nguyễn",
     "claude": "Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2819,6 +2984,7 @@
     "gemini": "Japonya'da Edo dönemi",
     "claude": "Japonya'da Edo dönemi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2836,6 +3002,7 @@
     "gemini": "Meiji",
     "claude": "Meiji",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2853,6 +3020,7 @@
     "gemini": "Amerikan İç Savaşı 1861-1865",
     "claude": "Amerikan İç Savaşı 1861-1865",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2870,6 +3038,7 @@
     "gemini": "Halep Kodeksi yaklaşık 920",
     "claude": "Halep Kodeksi yaklaşık M.S. 920",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2887,6 +3056,7 @@
     "gemini": "Vandallar ve Alanlar Krallığı 435 – 534",
     "claude": "Vandal ve Alan Krallığı 435 – 534",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2904,6 +3074,7 @@
     "gemini": "Yaklaşık 481/509 – 843, 751'e kadar Merovenj, sonra Karolenj",
     "claude": "yaklaşık 481/509 – 843, 751'e kadar Merovenj, ardından Karolenj",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2921,6 +3092,7 @@
     "gemini": "Frank Krallığı",
     "claude": "Frank Krallığı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2938,6 +3110,7 @@
     "gemini": "Yüzyıl Savaşları 1337 – 1453",
     "claude": "Yüz Yıl Savaşları 1337 – 1453",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2955,6 +3128,7 @@
     "gemini": "Kara Ölüm 1346-1353",
     "claude": "Veba salgını 1346-1353",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2972,6 +3146,7 @@
     "gemini": "581-618 Sui hanedanı",
     "claude": "581-618 Sui hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2989,6 +3164,7 @@
     "gemini": "Sui",
     "claude": "Sui",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3006,6 +3182,7 @@
     "gemini": "Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)",
     "claude": "Büyük Sıkıntı (Markos 13:19; Daniel 12:1; Matta 24:21, 22)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3023,6 +3200,7 @@
     "gemini": "Bu zaman çizelgesi, insanlık tarihinin ve son 125.000 yılın en sıcak yılı olan 2023'te oluşturulmuştur",
     "claude": "Bu zaman çizelgesi 2023'te, insanlık tarihinin ve son 125.000 yılın en sıcak yılında oluşturuldu",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3040,6 +3218,7 @@
     "gemini": "Adem",
     "claude": "Âdem",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3057,6 +3236,7 @@
     "gemini": "Şit",
     "claude": "Şet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3074,6 +3254,7 @@
     "gemini": "Enoş",
     "claude": "Enoş",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3091,6 +3272,7 @@
     "gemini": "Kenan",
     "claude": "Kenan (Kaynan)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3108,6 +3290,7 @@
     "gemini": "Mahalalel",
     "claude": "Mahalalel (Mahalaleel)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3125,6 +3308,7 @@
     "gemini": "Yeret",
     "claude": "Yared",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3142,6 +3326,7 @@
     "gemini": "Hanok",
     "claude": "Hanok",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3159,6 +3344,7 @@
     "gemini": "Metuşelah",
     "claude": "Metüşelah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3176,6 +3362,7 @@
     "gemini": "Lemek",
     "claude": "Lemek",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3193,6 +3380,7 @@
     "gemini": "Nuh",
     "claude": "Nuh",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3210,6 +3398,7 @@
     "gemini": "Sam",
     "claude": "Sam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3227,6 +3416,7 @@
     "gemini": "Erpakşat",
     "claude": "Arpakşad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3244,6 +3434,7 @@
     "gemini": "Şelah",
     "claude": "Şelah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3261,6 +3452,7 @@
     "gemini": "Eber",
     "claude": "Eber",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3278,6 +3470,7 @@
     "gemini": "Pelek",
     "claude": "Peleg",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3295,6 +3488,7 @@
     "gemini": "Reu",
     "claude": "Regu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3312,6 +3506,7 @@
     "gemini": "Seruk",
     "claude": "Serug",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3329,6 +3524,7 @@
     "gemini": "Nahor",
     "claude": "Nahor",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3346,6 +3542,7 @@
     "gemini": "Terah",
     "claude": "Tera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3363,6 +3560,7 @@
     "gemini": "İbrahim",
     "claude": "İbrahim",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3380,6 +3578,7 @@
     "gemini": "İshak",
     "claude": "İshak",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3397,6 +3596,7 @@
     "gemini": "Yakup",
     "claude": "Yakup",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3414,6 +3614,7 @@
     "gemini": "Yusuf",
     "claude": "Yusuf",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3431,6 +3632,7 @@
     "gemini": "Musa",
     "claude": "Musa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3448,6 +3650,7 @@
     "gemini": "Otniel",
     "claude": "Otniel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3465,6 +3668,7 @@
     "gemini": "Ehud",
     "claude": "Ehud",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3482,6 +3686,7 @@
     "gemini": "Şamgar",
     "claude": "Şamgar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3499,6 +3704,7 @@
     "gemini": "Barak, Debora, Yael",
     "claude": "Barak, Debora, Yael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3516,6 +3722,7 @@
     "gemini": "Gidyon",
     "claude": "Gideon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3533,6 +3740,7 @@
     "gemini": "Tola",
     "claude": "Tola",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3550,6 +3758,7 @@
     "gemini": "Yair",
     "claude": "Yair",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3567,6 +3776,7 @@
     "gemini": "Yiftah",
     "claude": "Yiftah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3584,6 +3794,7 @@
     "gemini": "İbzan",
     "claude": "İbsan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3601,6 +3812,7 @@
     "gemini": "Elon",
     "claude": "Elon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3618,6 +3830,7 @@
     "gemini": "Abdon",
     "claude": "Abdon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3635,6 +3848,7 @@
     "gemini": "Şimşon",
     "claude": "Şimşon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3652,6 +3866,7 @@
     "gemini": "Samuel",
     "claude": "Samuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3669,6 +3884,7 @@
     "gemini": "Saul",
     "claude": "Saul",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3686,6 +3902,7 @@
     "gemini": "Davut",
     "claude": "Davut",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3703,6 +3920,7 @@
     "gemini": "Süleyman",
     "claude": "Süleyman",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3720,6 +3938,7 @@
     "gemini": "Malaki",
     "claude": "Malaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3737,6 +3956,7 @@
     "gemini": "Rut",
     "claude": "Rut",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3754,6 +3974,7 @@
     "gemini": "Ezra",
     "claude": "Ezra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3771,6 +3992,7 @@
     "gemini": "Nehemya",
     "claude": "Nehemya",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3788,6 +4010,7 @@
     "gemini": "Ester",
     "claude": "Ester",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3805,6 +4028,7 @@
     "gemini": "Eyüp",
     "claude": "Eyüp",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3822,6 +4046,7 @@
     "gemini": "Musa",
     "claude": "Musa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3839,6 +4064,7 @@
     "gemini": "Yeşu",
     "claude": "Yeşu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3856,6 +4082,7 @@
     "gemini": "Kaleb",
     "claude": "Kalev",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3873,6 +4100,7 @@
     "gemini": "Avgustus",
     "claude": "Augustus",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3890,6 +4118,7 @@
     "gemini": "Tiberius",
     "claude": "Tiberius",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3907,6 +4136,7 @@
     "gemini": "Klavdiyus",
     "claude": "Klaudyus",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3924,6 +4154,7 @@
     "gemini": "Pers",
     "claude": "Pers",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3941,6 +4172,7 @@
     "gemini": "Yehoyada",
     "claude": "Yehoyada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3958,6 +4190,7 @@
     "gemini": "Hagay",
     "claude": "Hagay",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3975,6 +4208,7 @@
     "gemini": "Zerubbabil (Luka 3:27)",
     "claude": "Zerubbabel (Luka 3:27)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3992,6 +4226,7 @@
     "gemini": "Yakup",
     "claude": "Yakup/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4009,6 +4244,7 @@
     "gemini": "İsrail",
     "claude": "İsrail",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4026,6 +4262,7 @@
     "gemini": "Sara",
     "claude": "Sara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4043,6 +4280,7 @@
     "gemini": "Hacer",
     "claude": "Hacer",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4060,6 +4298,7 @@
     "gemini": "Haran",
     "claude": "Haran",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4077,6 +4316,7 @@
     "gemini": "Reuma",
     "claude": "Reuma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4094,6 +4334,7 @@
     "gemini": "Milka",
     "claude": "Milka",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4111,6 +4352,7 @@
     "gemini": "Lut",
     "claude": "Lut",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4128,6 +4370,7 @@
     "gemini": "Ben-Ammi (Ammon)",
     "claude": "Ben-ammi (Ammon)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4145,6 +4388,7 @@
     "gemini": "Betuel",
     "claude": "Betuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4162,6 +4406,7 @@
     "gemini": "Rebeka",
     "claude": "Rebekka",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4179,6 +4424,7 @@
     "gemini": "Lavan",
     "claude": "Laban",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4196,6 +4442,7 @@
     "gemini": "Lea",
     "claude": "Lea",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4213,6 +4460,7 @@
     "gemini": "Rahel",
     "claude": "Rahel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4230,6 +4478,7 @@
     "gemini": "Bilha",
     "claude": "Bilha",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4247,6 +4496,7 @@
     "gemini": "Zilpa",
     "claude": "Zilpa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4264,6 +4514,7 @@
     "gemini": "Ruben",
     "claude": "Ruben",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4281,6 +4532,7 @@
     "gemini": "Şimon",
     "claude": "Şimeon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4298,6 +4550,7 @@
     "gemini": "Levi",
     "claude": "Levi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4315,6 +4568,7 @@
     "gemini": "Yahuda",
     "claude": "Yahuda",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4332,6 +4586,7 @@
     "gemini": "İssakar",
     "claude": "İssakar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4349,6 +4604,7 @@
     "gemini": "Zevulun",
     "claude": "Zebulun",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4366,6 +4622,7 @@
     "gemini": "Dina",
     "claude": "Dina",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4383,6 +4640,7 @@
     "gemini": "Esav",
     "claude": "Esav/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4400,6 +4658,7 @@
     "gemini": "Edom",
     "claude": "Edom",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4417,6 +4676,7 @@
     "gemini": "İsmail",
     "claude": "İsmail",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4434,6 +4694,7 @@
     "gemini": "Manaşşe",
     "claude": "(Manaşe",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4451,6 +4712,7 @@
     "gemini": "ve Efrayim",
     "claude": "ve Efrayim)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4468,6 +4730,7 @@
     "gemini": "Benyamin",
     "claude": "Benyamin",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4485,6 +4748,7 @@
     "gemini": "Dan",
     "claude": "Dan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4502,6 +4766,7 @@
     "gemini": "Naftali",
     "claude": "Naftali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4519,6 +4784,7 @@
     "gemini": "Gad",
     "claude": "Gad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4536,6 +4802,7 @@
     "gemini": "Aşer",
     "claude": "Aşer",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4553,6 +4820,7 @@
     "gemini": "Uz, Buz, Kemuel",
     "claude": "Uz, Buz, Kemuel,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4570,6 +4838,7 @@
     "gemini": "Kesed, Hazo",
     "claude": "Kesed, Hazo,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4587,6 +4856,7 @@
     "gemini": "Pildaş, Yidlaf",
     "claude": "Pildaş, Yidlaf",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4604,6 +4874,7 @@
     "gemini": "Teba",
     "claude": "Tevah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4621,6 +4892,7 @@
     "gemini": "Gaham",
     "claude": "Gaham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4638,6 +4910,7 @@
     "gemini": "Tahaş",
     "claude": "Tahaş",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4655,6 +4928,7 @@
     "gemini": "Maaka",
     "claude": "Maaka",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4672,6 +4946,7 @@
     "gemini": "Mahalat",
     "claude": "Mahalat/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4689,6 +4964,7 @@
     "gemini": "Basemat",
     "claude": "Basemat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4706,6 +4982,7 @@
     "gemini": "Reuel",
     "claude": "Reuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4723,6 +5000,7 @@
     "gemini": "Nahat",
     "claude": "Nahat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4740,6 +5018,7 @@
     "gemini": "Zerah",
     "claude": "Zerah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4757,6 +5036,7 @@
     "gemini": "Şamma",
     "claude": "Şamma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4774,6 +5054,7 @@
     "gemini": "Mizza",
     "claude": "Mizza",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4791,6 +5072,7 @@
     "gemini": "Ada",
     "claude": "Ada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4808,6 +5090,7 @@
     "gemini": "Elifaz",
     "claude": "Elifaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4825,6 +5108,7 @@
     "gemini": "Teman",
     "claude": "Teman",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4842,6 +5126,7 @@
     "gemini": "Omar",
     "claude": "Omar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4859,6 +5144,7 @@
     "gemini": "Sefo",
     "claude": "Zefо",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4876,6 +5162,7 @@
     "gemini": "Kenaz",
     "claude": "Kenaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4893,6 +5180,7 @@
     "gemini": "Korah",
     "claude": "Korah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4910,6 +5198,7 @@
     "gemini": "Korah, Gatam",
     "claude": "Korah, Gatam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4927,6 +5216,7 @@
     "gemini": "Amalek",
     "claude": "Amalek",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4944,6 +5234,7 @@
     "gemini": "Oholibama",
     "claude": "Oholibama",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4961,6 +5252,7 @@
     "gemini": "Yeuş",
     "claude": "Yeuş",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4978,6 +5270,7 @@
     "gemini": "Yalam",
     "claude": "Yalam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4995,6 +5288,7 @@
     "gemini": "Nevayot",
     "claude": "Nevayot",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5012,6 +5306,7 @@
     "gemini": "Kedar",
     "claude": "Kedar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5029,6 +5324,7 @@
     "gemini": "Mişma",
     "claude": "Mişma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5046,6 +5342,7 @@
     "gemini": "Adbeel, Mibsam",
     "claude": "Adbeel, Mibsam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5063,6 +5360,7 @@
     "gemini": "Duma, Massa",
     "claude": "Duma, Massa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5080,6 +5378,7 @@
     "gemini": "Hadad",
     "claude": "Hadad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5097,6 +5396,7 @@
     "gemini": "Tema",
     "claude": "Tema",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5114,6 +5414,7 @@
     "gemini": "Yetur",
     "claude": "Yetur",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5131,6 +5432,7 @@
     "gemini": "Nafiş",
     "claude": "Nafiş",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5148,6 +5450,7 @@
     "gemini": "Kedema",
     "claude": "Kedemah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5165,6 +5468,7 @@
     "gemini": "Ketura",
     "claude": "Ketura",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5182,6 +5486,7 @@
     "gemini": "Zimran",
     "claude": "Zimran",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5199,6 +5504,7 @@
     "gemini": "Yokşan",
     "claude": "Yokşan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5216,6 +5522,7 @@
     "gemini": "Medan",
     "claude": "Medan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5233,6 +5540,7 @@
     "gemini": "Midyan",
     "claude": "Midyan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5250,6 +5558,7 @@
     "gemini": "İşbak",
     "claude": "Yişbak",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5267,6 +5576,7 @@
     "gemini": "Şuah",
     "claude": "Şuah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5284,6 +5594,7 @@
     "gemini": "Timna",
     "claude": "Timna",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5301,6 +5612,7 @@
     "gemini": "(Mezmur 90:10)",
     "claude": "(Mezmur 90:10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5318,6 +5630,7 @@
     "gemini": "Ham",
     "claude": "Ham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5335,6 +5648,7 @@
     "gemini": "Kenan",
     "claude": "Kenan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5352,6 +5666,7 @@
     "gemini": "Sayda",
     "claude": "Sidon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5369,6 +5684,7 @@
     "gemini": "Het",
     "claude": "Het",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5386,6 +5702,7 @@
     "gemini": "Yevuslu",
     "claude": "Yebusiler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5403,6 +5720,7 @@
     "gemini": "Amorlu",
     "claude": "Amoriler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5420,6 +5738,7 @@
     "gemini": "Girgaşlı",
     "claude": "Girgaşiler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5437,6 +5756,7 @@
     "gemini": "Hivli",
     "claude": "Hiviler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5454,6 +5774,7 @@
     "gemini": "Arklılar",
     "claude": "Arkiler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5471,6 +5792,7 @@
     "gemini": "Sinitler",
     "claude": "Siniler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5488,6 +5810,7 @@
     "gemini": "Arvatlılar",
     "claude": "Arvadiler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5505,6 +5828,7 @@
     "gemini": "Semarlılar",
     "claude": "Zemariler",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5522,6 +5846,7 @@
     "gemini": "Hamatlılar",
     "claude": "Hamatlılar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5539,6 +5864,7 @@
     "gemini": "Kûş",
     "claude": "Kuş",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5556,6 +5882,7 @@
     "gemini": "Nimrot",
     "claude": "Nemrut",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5573,6 +5900,7 @@
     "gemini": "Misrayim",
     "claude": "Mısrayim",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5590,6 +5918,7 @@
     "gemini": "Kasluh",
     "claude": "Kasluhlular",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5607,6 +5936,7 @@
     "gemini": "Yafet",
     "claude": "Yafet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5624,6 +5954,7 @@
     "gemini": "Asur",
     "claude": "Aşur",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5641,6 +5972,7 @@
     "gemini": "Lud",
     "claude": "Lud",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5658,6 +5990,7 @@
     "gemini": "Aram",
     "claude": "Aram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5675,6 +6008,7 @@
     "gemini": "Elam",
     "claude": "Elam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5692,6 +6026,7 @@
     "gemini": "Yoktan",
     "claude": "Yoktan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5709,6 +6044,7 @@
     "gemini": "Almodat",
     "claude": "Almodad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5726,6 +6062,7 @@
     "gemini": "Şelef",
     "claude": "Şelef",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5743,6 +6080,7 @@
     "gemini": "Hasarmavet",
     "claude": "Hatsarmavet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5760,6 +6098,7 @@
     "gemini": "Yerah",
     "claude": "Yerah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5777,6 +6116,7 @@
     "gemini": "Hadoram",
     "claude": "Hadoram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5794,6 +6134,7 @@
     "gemini": "Uzal",
     "claude": "Uzal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5811,6 +6152,7 @@
     "gemini": "Dikla, Oval",
     "claude": "Dikla, Obal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5828,6 +6170,7 @@
     "gemini": "Avimael",
     "claude": "Abimael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5845,6 +6188,7 @@
     "gemini": "Seva, Ofir",
     "claude": "Şeba, Ofir",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5862,6 +6206,7 @@
     "gemini": "Havila",
     "claude": "Havila",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5879,6 +6224,7 @@
     "gemini": "Yovav",
     "claude": "Yobab",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5896,6 +6242,7 @@
     "gemini": "1) Mısırlılar: Mezmurlar 105:23",
     "claude": "1) Mısırlılar: Mezmur 105:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5913,6 +6260,7 @@
     "gemini": "2) Kenanlılar: Yeşu 13:3",
     "claude": "2) Kenanlılar: Yeşu 13:3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5930,6 +6278,7 @@
     "gemini": "3) Aramlılar: Hoşea 12:12",
     "claude": "3) Aramlılar: Hoşea 12:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5947,6 +6296,7 @@
     "gemini": "4) Elamlılar: Ezra 4:9",
     "claude": "4) Elamlılar: Ezra 4:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5964,6 +6314,7 @@
     "gemini": "5) Asurlular: Hezekiel 27:23",
     "claude": "5) Asurlular: Hezekiel 27:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5981,6 +6332,7 @@
     "gemini": "6) Filistliler: 1. Tarihler 1:12",
     "claude": "6) Filistliler: 1. Tarihler 1:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5998,6 +6350,7 @@
     "gemini": "7) Etiyopyalılar [Kûşlular]: 2. Krallar 19:9",
     "claude": "7) Etiyopyalılar [Kuşlular]: 2. Krallar 19:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6015,6 +6368,7 @@
     "gemini": "8) Edomlular: Sayılar 20:14-17",
     "claude": "8) Edomlular: Çölde Sayım 20:14-17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6032,6 +6386,7 @@
     "gemini": "9) Moavlılar: Yasanın Tekrarı 23:3, 4",
     "claude": "9) Moablılar: Yasa'nın Tekrarı 23:3, 4",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6049,6 +6404,7 @@
     "gemini": "10) Ammonlular: Yeşu 12:2",
     "claude": "10) Ammonlular: Yeşu 12:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6066,6 +6422,7 @@
     "gemini": "11) Midyanlılar: Sayılar 31:2, 3",
     "claude": "11) Midyanlılar: Çölde Sayım 31:2, 3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6083,6 +6440,7 @@
     "gemini": "12) Amalekliler: 1. Samuel 15:2",
     "claude": "12) Amalekliler: 1. Samuel 15:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6100,6 +6458,7 @@
     "gemini": "13) Temanlılar: Eyüp 42:7",
     "claude": "13) Temanlılar: Eyüp 42:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6117,6 +6476,7 @@
     "gemini": "14) Saydalılar: Zekeriya 9:2",
     "claude": "14) Sidonlular: Zekeriya 9:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6134,6 +6494,7 @@
     "gemini": "15) Hititliler: Yaratılış 15:20",
     "claude": "15) Hititler: Yaratılış 15:20",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6151,6 +6512,7 @@
     "gemini": "16) Yebusiler: Yeşu 15:63",
     "claude": "16) Yebusiler: Yeşu 15:63",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6168,6 +6530,7 @@
     "gemini": "Yudit?",
     "claude": "Yudit?",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6185,6 +6548,7 @@
     "gemini": "17) Ludlular: 1. Tarihler 1:17",
     "claude": "17) Lidyalılar: 1. Tarihler 1:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6202,6 +6566,7 @@
     "gemini": "18) İsmailoğulları: Yaratılış 37:27",
     "claude": "18) İsmaililer: Yaratılış 37:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6219,6 +6584,7 @@
     "gemini": "19) Amorlular: Hakimler 6:10",
     "claude": "19) Amoriler: Hâkimler 6:10",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6236,6 +6602,7 @@
     "gemini": "20) Hivliler [Givon]: Yeşu 9:3, 7",
     "claude": "20) Hiviler [Givon]: Yeşu 9:3, 7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6253,6 +6620,7 @@
     "gemini": "Kain",
     "claude": "Kain",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6270,6 +6638,7 @@
     "gemini": "Habil",
     "claude": "Habil",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6287,6 +6656,7 @@
     "gemini": "Irad",
     "claude": "İrad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6304,6 +6674,7 @@
     "gemini": "Mehuyael",
     "claude": "Mehuyael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6321,6 +6692,7 @@
     "gemini": "Metuşael",
     "claude": "Metuşael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6338,6 +6710,7 @@
     "gemini": "Yaval",
     "claude": "Yabal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6355,6 +6728,7 @@
     "gemini": "Yuval",
     "claude": "Yubal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6372,6 +6746,7 @@
     "gemini": "Silla",
     "claude": "Zilla",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6389,6 +6764,7 @@
     "gemini": "Tubal-Kain",
     "claude": "Tubal-kain",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6406,6 +6782,7 @@
     "gemini": "Naama",
     "claude": "Naama",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6423,6 +6800,7 @@
     "gemini": "Rehavam",
     "claude": "Rehavam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6440,6 +6818,7 @@
     "gemini": "Aviya (Abiyam)",
     "claude": "Aviya (Aviyam)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6457,6 +6836,7 @@
     "gemini": "Asa",
     "claude": "Asa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6474,6 +6854,7 @@
     "gemini": "Yehoşafat",
     "claude": "Yehoşafat",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6491,6 +6872,7 @@
     "gemini": "Yehoram",
     "claude": "Yehoram",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6508,6 +6890,7 @@
     "gemini": "Ahazya",
     "claude": "Ahazya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6525,6 +6908,7 @@
     "gemini": "Kraliçe Atalya",
     "claude": "Kraliçe Atalya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6542,6 +6926,7 @@
     "gemini": "Yehoaş",
     "claude": "Yehoaş",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6559,6 +6944,7 @@
     "gemini": "Amasya",
     "claude": "Amazya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6576,6 +6962,7 @@
     "gemini": "Uzziya (Azarya)",
     "claude": "Uzziya (Azarya)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6593,6 +6980,7 @@
     "gemini": "Yarovam",
     "claude": "Yeroboam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6610,6 +6998,7 @@
     "gemini": "Nadav",
     "claude": "Nadav",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6627,6 +7016,7 @@
     "gemini": "Baaşa",
     "claude": "Baaşa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6644,6 +7034,7 @@
     "gemini": "Ela",
     "claude": "Ela",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6661,6 +7052,7 @@
     "gemini": "Zimri",
     "claude": "Zimri",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6678,6 +7070,7 @@
     "gemini": "Omri ve Tivni birlikte",
     "claude": "Omri ve Tibni birlikte",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6695,6 +7088,7 @@
     "gemini": "Omri (tek başına)",
     "claude": "Omri (tek başına)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6712,6 +7106,7 @@
     "gemini": "Ahav",
     "claude": "Ahav",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6729,6 +7124,7 @@
     "gemini": "Yehoram",
     "claude": "Yehoram",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6746,6 +7142,7 @@
     "gemini": "Yehu",
     "claude": "Yehu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6763,6 +7160,7 @@
     "gemini": "Yehoahaz",
     "claude": "Yehoahaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6780,6 +7178,7 @@
     "gemini": "Yehoahaz ve Yehoaş",
     "claude": "Yehoahaz ve Yehoaş",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6797,6 +7196,7 @@
     "gemini": "Yehoaş (tek başına)",
     "claude": "Yehoaş (tek başına)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6814,6 +7214,7 @@
     "gemini": "Yarovam II",
     "claude": "II. Yeroboam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6831,6 +7232,7 @@
     "gemini": "İlyas",
     "claude": "Eliya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6848,6 +7250,7 @@
     "gemini": "Elişa",
     "claude": "Elişa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6865,6 +7268,7 @@
     "gemini": "Yunus",
     "claude": "Yunus",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6882,6 +7286,7 @@
     "gemini": "Amos",
     "claude": "Amos",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6899,6 +7304,7 @@
     "gemini": "Yoel",
     "claude": "Yoel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6916,6 +7322,7 @@
     "gemini": "Yotam",
     "claude": "Yotam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6933,6 +7340,7 @@
     "gemini": "Ahaz",
     "claude": "Ahaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6950,6 +7358,7 @@
     "gemini": "Hizkiya",
     "claude": "Hizkiya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6967,6 +7376,7 @@
     "gemini": "Manaşşe",
     "claude": "Manaşe",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6984,6 +7394,7 @@
     "gemini": "Amon",
     "claude": "Amon",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7001,6 +7412,7 @@
     "gemini": "Yoşiya",
     "claude": "Yoşiya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7018,6 +7430,7 @@
     "gemini": "Yehoahaz",
     "claude": "Yehoahaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7035,6 +7448,7 @@
     "gemini": "Yehoyakim",
     "claude": "Yehoyakim",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7052,6 +7466,7 @@
     "gemini": "Yehoyakin",
     "claude": "Yehoyakin",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7069,6 +7484,7 @@
     "gemini": "Sidkiya",
     "claude": "Tsidkiya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7086,6 +7502,7 @@
     "gemini": "Zekeriya",
     "claude": "Zekeriya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7103,6 +7520,7 @@
     "gemini": "Şallum",
     "claude": "Şallum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7120,6 +7538,7 @@
     "gemini": "Menahem",
     "claude": "Menahem",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7137,6 +7556,7 @@
     "gemini": "Pekahya",
     "claude": "Pekahya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7154,6 +7574,7 @@
     "gemini": "Pekah",
     "claude": "Pekah",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7171,6 +7592,7 @@
     "gemini": "Hoşea",
     "claude": "Hoşea",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7188,6 +7610,7 @@
     "gemini": "Hoşea",
     "claude": "Hoşea",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7205,6 +7628,7 @@
     "gemini": "Yeşaya",
     "claude": "Yeşaya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7222,6 +7646,7 @@
     "gemini": "Mika",
     "claude": "Mika",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7239,6 +7664,7 @@
     "gemini": "Sefanya",
     "claude": "Tsefanya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7256,6 +7682,7 @@
     "gemini": "Nahum",
     "claude": "Nahum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7273,6 +7700,7 @@
     "gemini": "Yeremya",
     "claude": "Yeremya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7290,6 +7718,7 @@
     "gemini": "Habakkuk",
     "claude": "Habakkuk",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7307,6 +7736,7 @@
     "gemini": "Daniel",
     "claude": "Daniel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7324,6 +7754,7 @@
     "gemini": "Hezekiel",
     "claude": "Hezekiel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7341,6 +7772,7 @@
     "gemini": "Ovadya",
     "claude": "Ovadya",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7358,6 +7790,7 @@
     "gemini": "Daniel 2:32, 36-38; 7:4",
     "claude": "Daniel 2:32, 36-38; 7:4",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7375,6 +7808,7 @@
     "gemini": "Daniel 2:32, 39; 7:5",
     "claude": "Daniel 2:32, 39; 7:5",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7392,6 +7826,7 @@
     "gemini": "Daniel 2:32, 39; 7:6",
     "claude": "Daniel 2:32, 39; 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7409,6 +7844,7 @@
     "gemini": "Daniel 2:33, 40; 7:7",
     "claude": "Daniel 2:33, 40; 7:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7426,6 +7862,7 @@
     "gemini": "Daniel 2:33, 41-43",
     "claude": "Daniel 2:33, 41-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7443,6 +7880,7 @@
     "gemini": "Babil",
     "claude": "Babil",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7460,6 +7898,7 @@
     "gemini": "Med-Pers",
     "claude": "Med-Pers",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7477,6 +7916,7 @@
     "gemini": "Yunan",
     "claude": "Yunanistan",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7494,6 +7934,7 @@
     "gemini": "Roma",
     "claude": "Roma",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7511,6 +7952,7 @@
     "gemini": "Anglo-Amerika",
     "claude": "Anglo-Amerika",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7528,6 +7970,7 @@
     "gemini": "Kral Nebukadnezar",
     "claude": "Kral Nebukadnetsar",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7545,6 +7988,7 @@
     "gemini": "Yeruşalim'i yıkar",
     "claude": "Yeruşalim'i yıktı",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7562,6 +8006,7 @@
     "gemini": "Babil'i fetheder",
     "claude": "Babil'i fethetti",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7579,6 +8024,7 @@
     "gemini": "Koreş'in fermanıyla Yahudiler",
     "claude": "Kiros, dönüşe izin verdi",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7596,6 +8042,7 @@
     "gemini": "Yeruşalim'e geri döner",
     "claude": "Yahudilerin Yeruşalim'e dönmesi için",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7613,6 +8060,7 @@
     "gemini": "Büyük İskender",
     "claude": "Büyük İskender",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7630,6 +8078,7 @@
     "gemini": "Pers İmparatorluğu'nu fetheder",
     "claude": "Pers'i fethetti",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7647,6 +8096,7 @@
     "gemini": "İsrail üzerinde hüküm sürer",
     "claude": "İsrail üzerinde hüküm sürdü",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7664,6 +8114,7 @@
     "gemini": "Yeruşalim'i yıkar",
     "claude": "Yeruşalim'i yıktı",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7681,6 +8132,7 @@
     "gemini": "I. Dünya Savaşı sırasında,",
     "claude": "I. Dünya Savaşı sırasında,",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7698,6 +8150,7 @@
     "gemini": "Anglo-Amerikan Dünya Gücü",
     "claude": "Anglo-Amerikan Dünya Gücü",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7715,6 +8168,7 @@
     "gemini": "ortaya çıkar",
     "claude": "ortaya çıktı",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7732,6 +8186,7 @@
     "gemini": "M.Ö. 607",
     "claude": "M.Ö. 607",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7749,6 +8204,7 @@
     "gemini": "M.Ö. 539",
     "claude": "M.Ö. 539",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7766,6 +8222,7 @@
     "gemini": "M.Ö. 537",
     "claude": "M.Ö. 537",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7783,6 +8240,7 @@
     "gemini": "M.Ö. 331",
     "claude": "M.Ö. 331",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7800,6 +8258,7 @@
     "gemini": "M.Ö. 63",
     "claude": "M.Ö. 63",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7817,6 +8276,7 @@
     "gemini": "M.S. 70",
     "claude": "M.S. 70",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7834,6 +8294,7 @@
     "gemini": "M.S. 1914-1918",
     "claude": "M.S. 1914-1918",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7851,6 +8312,7 @@
     "gemini": "Vahiy 12:9",
     "claude": "Vahiy 12:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7868,6 +8330,7 @@
     "gemini": "Elçilerin İşleri 7:6",
     "claude": "Elçilerin İşleri 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7885,6 +8348,7 @@
     "gemini": "M.Ö. 770-256",
     "claude": "M.Ö. 770-256",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7902,6 +8366,7 @@
     "gemini": "M.Ö. 1943 – 1513",
     "claude": "M.Ö. 1943 – 1513",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7919,6 +8384,7 @@
     "gemini": "M.S. 25-220",
     "claude": "M.S. 25-220",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7936,6 +8402,7 @@
     "gemini": "M.S. 368-581",
     "claude": "M.S. 368-581",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7953,6 +8420,7 @@
     "gemini": "M.S. 420-589",
     "claude": "M.S. 420-589",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7970,6 +8438,7 @@
     "gemini": "Jül Sezar",
     "claude": "Julius",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -7987,6 +8456,7 @@
     "gemini": "Kaligula",
     "claude": "Caligula",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8004,6 +8474,7 @@
     "gemini": "Neron",
     "claude": "Nero",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8021,6 +8492,7 @@
     "gemini": "Galba, Otho ve Vitellius (Dört İmparator Yılı)",
     "claude": "Galba, Otho ve Vitellius (Dört İmparator Yılı)",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8038,6 +8510,7 @@
     "gemini": "Vespasianus",
     "claude": "Vespasianus",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8055,6 +8528,7 @@
     "gemini": "Covid-19",
     "claude": "Covid-19",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8072,6 +8546,7 @@
     "gemini": "Birinci İznik Konsili",
     "claude": "İznik Birinci Konsili",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8089,6 +8564,7 @@
     "gemini": "Oksirinkus Papirüsleri",
     "claude": "Oxyrhynchus Papirüsleri",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8106,6 +8582,7 @@
     "gemini": "Papirüs P52",
     "claude": "Papirüs P52",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8123,6 +8600,7 @@
     "gemini": "Çing hanedanı",
     "claude": "Qing hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8140,6 +8618,7 @@
     "gemini": "İmparatorluk Çinindeki Ming hanedanı",
     "claude": "İmparatorluk Çin'inde Ming hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8157,6 +8636,7 @@
     "gemini": "Yuan",
     "claude": "Yuan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8174,6 +8654,7 @@
     "gemini": "Güney Song",
     "claude": "Güney Song",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8191,6 +8672,7 @@
     "gemini": "Kuzey Song",
     "claude": "Kuzey Song",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8208,6 +8690,7 @@
     "gemini": "Batı Xia",
     "claude": "Batı Xia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8225,6 +8708,7 @@
     "gemini": "Nicolaus Copernicus",
     "claude": "Nikolaus Kopernik",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8242,6 +8726,7 @@
     "gemini": "Galileo Galilei",
     "claude": "Galileo Galilei",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8259,6 +8744,7 @@
     "gemini": "Isaac Newton",
     "claude": "Isaac Newton",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8276,6 +8762,7 @@
     "gemini": "Shang hanedanı",
     "claude": "Şang hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8293,6 +8780,7 @@
     "gemini": "Batı Zhou",
     "claude": "Batı Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8310,6 +8798,7 @@
     "gemini": "Doğu Zhou",
     "claude": "Doğu Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8327,6 +8816,7 @@
     "gemini": "Batı Han",
     "claude": "Batı Han",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8344,6 +8834,7 @@
     "gemini": "Doğu Han",
     "claude": "Doğu Han",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8361,6 +8852,7 @@
     "gemini": "Çin",
     "claude": "Çin",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8378,6 +8870,7 @@
     "gemini": "Çin",
     "claude": "Çin",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8395,6 +8888,7 @@
     "gemini": "Kuzey hanedanları",
     "claude": "Kuzey hanedanları",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8412,6 +8906,7 @@
     "gemini": "Güney hanedanları",
     "claude": "Güney hanedanları",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8429,6 +8924,7 @@
     "gemini": "Tang hanedanı",
     "claude": "Tang hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8446,6 +8942,7 @@
     "gemini": "Bizans İmparatorluğu",
     "claude": "Bizans İmparatorluğu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8463,6 +8960,7 @@
     "gemini": "Osmanlı İmparatorluğu",
     "claude": "Osmanlı İmparatorluğu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8480,6 +8978,7 @@
     "gemini": "Cengiz Han",
     "claude": "Cengiz Han",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8497,6 +8996,7 @@
     "gemini": "İnka imparatorluğu",
     "claude": "İnka İmparatorluğu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8514,6 +9014,7 @@
     "gemini": "Gupta İmparatorluğu",
     "claude": "Gupta İmparatorluğu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8531,6 +9032,7 @@
     "gemini": "Teotihuacan",
     "claude": "Teotihuacan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8548,6 +9050,7 @@
     "gemini": "Abbasi Halifeliği",
     "claude": "Abbasi Halifeliği",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8565,6 +9068,7 @@
     "gemini": "Memlûk Sultanlığı",
     "claude": "Memlük Sultanlığı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8582,6 +9086,7 @@
     "gemini": "Gazâlî",
     "claude": "el-Gazâlî",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8599,6 +9104,7 @@
     "gemini": "Wulfila İncili",
     "claude": "Wulfila İncili",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8616,6 +9122,7 @@
     "gemini": "Trần hanedanı",
     "claude": "Trần hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8633,6 +9140,7 @@
     "gemini": "Lê hanedanı",
     "claude": "Lê hanedanı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8650,6 +9158,7 @@
     "gemini": "Trịnh beyleri ve Nguyễn beyleri",
     "claude": "Trịnh beyleri ve Nguyễn beyleri",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8667,6 +9176,7 @@
     "gemini": "Selçuklu imparatorluğu",
     "claude": "Selçuklu İmparatorluğu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8684,6 +9194,7 @@
     "gemini": "Vandallar",
     "claude": "Vandaller",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8701,6 +9212,7 @@
     "gemini": "Lombard Krallığı",
     "claude": "Lombard Krallığı",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   }
 ]

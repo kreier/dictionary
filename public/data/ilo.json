@@ -3,7 +3,7 @@
     "key": "pdf_title",
     "text": "Ti panaka-iladawan ti 6000 a tawen a pakasaritaan ti tao",
     "english": "6,000 Years of Human History — A Timeline",
-    "notes": "2026-11-24",
+    "notes": "2026-12-01",
     "tag": "text",
     "checked": "False",
     "checked_by": " ",
@@ -14,6 +14,7 @@
     "gemini": "6,000 a Tawen ti Pakasaritaan ti Tao — Maysa a Timeline",
     "claude": "6,000 Tawen ti Kasaysayan ti Tao — Ania nga Talaan ti Oras",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -31,6 +32,7 @@
     "gemini": "Timeline ti pakasaritaan ti tao manipud 4000 K.K.P. agingga ita",
     "claude": "Talaan ti oras ti kasaysayan ti tao manipud 4000 T.A.K. agingga ita",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -48,6 +50,7 @@
     "gemini": "K.K.P.",
     "claude": "T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -65,6 +68,7 @@
     "gemini": "K.P.",
     "claude": "K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -82,6 +86,7 @@
     "gemini": "bulan",
     "claude": "bulan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -99,6 +104,7 @@
     "gemini": "a bulan",
     "claude": "bulan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -116,6 +122,7 @@
     "gemini": "aldaw",
     "claude": "aldaw",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -133,6 +140,7 @@
     "gemini": "nga aldaw",
     "claude": "aldaw",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -150,6 +158,7 @@
     "gemini": "agingga",
     "claude": "agingga",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -167,6 +176,7 @@
     "gemini": "Layus",
     "claude": "Layus",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -184,6 +194,7 @@
     "gemini": "1593 agingga 1473 K.K.P. – 120 a tawen",
     "claude": "1593 agingga 1473 T.A.K. – 120 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -201,6 +212,7 @@
     "gemini": "Nisan 1513 K.K.P. agingga Ziv 1034 K.K.P.",
     "claude": "Nisan 1513 T.A.K. agingga Ziv 1034 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -218,6 +230,7 @@
     "gemini": "Nabautisaran ni Jesus iti otonio ti 29 K.P.",
     "claude": "Nabautisaran ni Jesus idi taginaw 29 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -235,6 +248,7 @@
     "gemini": "tawen",
     "claude": "tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -252,6 +266,7 @@
     "gemini": "a tawen",
     "claude": "tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -269,6 +284,7 @@
     "gemini": "a tawen",
     "claude": "tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -286,6 +302,7 @@
     "gemini": " ",
     "claude": " ",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -303,6 +320,7 @@
     "gemini": "Israel idiay let-ang 1513 agingga 1473 K.K.P. – 40 a tawen",
     "claude": "Israel iti awan-ayan 1513 agingga 1473 T.A.K. – 40 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -320,6 +338,7 @@
     "gemini": "1473 agingga 1117 K.K.P. – 356 a tawen",
     "claude": "1473 agingga 1117 T.A.K. – 356 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -337,6 +356,7 @@
     "gemini": "Panawen dagiti uk-ukom",
     "claude": "Panawen dagiti husgado",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -354,6 +374,7 @@
     "gemini": "479 a tawen agingga iti pannakaibangon ti templo – 1 Ar-ari 6:1",
     "claude": "479 tawen agingga ti panagpatakder ti templo – 1 Ari 6:1",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -371,6 +392,7 @@
     "gemini": "69 a lawas agingga iti Mesias – Daniel 9:25",
     "claude": "69 lawas agingga ti Mesias – Daniel 9:25",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -388,6 +410,7 @@
     "gemini": "3.5 a tawen a ministerio ni Jesus, napapatay idi Nisan 14, 33 K.P.",
     "claude": "3.5 tawen ti serbisyo ni Jesus, binaggatan iti Nisan 14, 33 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -405,6 +428,7 @@
     "gemini": "Nayanak ni Jesus idi 2 K.K.P.",
     "claude": "Niyanak ni Jesus idi 2 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -422,6 +446,7 @@
     "gemini": "607 agingga 537 K.K.P. – 70 a tawen (Jeremias 25:11)",
     "claude": "607 agingga 537 T.A.K. – 70 tawen (Jeremias 25:11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -439,6 +464,7 @@
     "gemini": "Pannakaidestiero",
     "claude": "Pannakaidestierro",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -456,6 +482,7 @@
     "gemini": "7 a panawen – 2520 a tawen agingga iti Mesianiko a Pagarian 1914 K.P. (Daniel 4:23)",
     "claude": "7 panawen – 2520 tawen agingga ti Pagarian ti Mesias 1914 K.P. (Daniel 4:23)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -473,6 +500,7 @@
     "gemini": "Gubat Sangalubongan I – 1914–1918",
     "claude": "Gubat ti Lubong I – 1914–1918",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -490,6 +518,7 @@
     "gemini": "Gubat Sangalubongan II – 1939–1945",
     "claude": "Gubat ti Lubong II – 1939–1945",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -507,6 +536,7 @@
     "gemini": "Gubat ti Tallopulo a Tawen idiay Europa 1618-1648",
     "claude": "Gubat ti Tallo a Tawen iti Europe 1618-1648",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -524,6 +554,7 @@
     "gemini": "110 a tawen",
     "claude": "110 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -541,6 +572,7 @@
     "gemini": "nasurok a 85 a tawen",
     "claude": "ad-adu ngem 85 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -558,6 +590,7 @@
     "gemini": "Umuna a Panagdaliasat ni Pablo kas Misionero, agarup 47-48 K.P. kaduana da Bernabe ken Juan Marcos",
     "claude": "Umuna a Panagmisyon ni Pablo, mga 47-48 K.P. agraman ni Barnabas ken Juan Marcos",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -575,6 +608,7 @@
     "gemini": "Isyu maipapan iti pannakakugit idiay Antioquia, komperensia idiay Jerusalem agarup 49 K.P.",
     "claude": "Isyu maipanggep ti circuncision iti Antioch, kumperensya iti Jerusalem mga 49 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -592,6 +626,7 @@
     "gemini": "Maikadua a Panagdaliasat kas Misionero agarup 49-52 K.P. kaduana ni Silas (Silvano)",
     "claude": "Maikadua a Panagmisyon mga 49-52 K.P. agraman ni Silas (Silvanus)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -609,6 +644,7 @@
     "gemini": "Maikatlo a Panagdaliasat kas Misionero agarup 52-56 K.P.",
     "claude": "Maikatlo a Panagmisyon mga 52-56 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -626,6 +662,7 @@
     "gemini": "Naibalud ni Pablo idiay Cesarea agarup 56-58 K.P.",
     "claude": "Ni Pablo iti pagbilbilanguan iti Cesarea mga 56-58 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -643,6 +680,7 @@
     "gemini": "Umuna a pannakaibalud ni Pablo idiay Roma agarup 59-61 K.P.",
     "claude": "Umuna a pannakabilang ni Pablo iti Roma mga 59-61 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -660,6 +698,7 @@
     "gemini": "Maikadua a pannakaibalud ni Pablo idiay Roma agarup 65 K.P., naisurat ti 2 Timoteo, napapatay ni Pablo",
     "claude": "Maikadua a pannakabilang ni Pablo iti Roma mga 65 K.P., insurat ti 2 Timoteo, binaggatan ni Pablo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -677,6 +716,7 @@
     "gemini": "Ipapanaw idiay Egipto idi Nisan 14, 1513 K.K.P.",
     "claude": "Eksodo manipud Egipto iti Nisan 14, 1513 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -694,6 +734,7 @@
     "gemini": "Pannakabingay ti Israel 997 K.K.P.",
     "claude": "Pannakabaag ti Israel 997 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -711,6 +752,7 @@
     "gemini": "Pannakadadael ti Samaria idi 740 K.K.P. babaen ti Asiria",
     "claude": "Pannakadadael ti Samaria 740 T.A.K. babaen ti Asiria",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -728,6 +770,7 @@
     "gemini": "Pannakadadael ti Jerusalem idi 607 K.K.P. babaen ti Babilonia, 390 a tawen kalpasan ti pannakabingay ti pagarian (Ezequiel 4:5)",
     "claude": "Pannakadadael ti Jerusalem 607 T.A.K. babaen ti Babilonia, 390 tawen kalpasan ti pannakabaag ti pagarian (Ezekiel 4:5)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -745,6 +788,7 @@
     "gemini": "Naibangon manen ti templo idiay Jerusalem idi 515 K.K.P.",
     "claude": "Naipatakder manen ti templo iti Jerusalem 515 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -762,6 +806,7 @@
     "gemini": "Naibangon manen ti pader ti Jerusalem idi 455 K.K.P.",
     "claude": "Naipatakder manen ti rumengo ti Jerusalem 455 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -779,6 +824,7 @@
     "gemini": "Pannakadadael ti Jerusalem idi 70 K.P. babaen ti Roma iti sidong ni Tito",
     "claude": "Pannakadadael ti Jerusalem 70 K.P. babaen ti Roma iti baba ni Tito",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -796,6 +842,7 @@
     "gemini": "Panagngudo ti naituding a panawen dagiti nasion (Lucas 21:24), nangrugin nga agturay ti Pagarian ti Dios idiay langit 1914 K.P.",
     "claude": "Panungpalan ti panawen dagiti nasion (Lucas 21:24), nagrugi ti Pagarian ti Dios nga agturay iti langit 1914 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -813,6 +860,7 @@
     "gemini": "nagbalin nga ari iti tawen a",
     "claude": "nagari iti tawenna",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -830,6 +878,7 @@
     "gemini": "Nalpas ni Jeronimo ti Vulgate (Latin a patarus ti Biblia) agarup 405 K.P.",
     "claude": "Nalpas ti Vulgata babaen ni Jeronimo (salin ti Latin ti Biblia) mga 405 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -847,6 +896,7 @@
     "gemini": "Nayimprenta ti Biblia a Gutenberg idi 1455",
     "claude": "Naiprinta ti Biblia ni Gutenberg 1455",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -864,6 +914,7 @@
     "gemini": "Impablaak ni Desiderius Erasmus ti Rotterdam ti Griego a teksto ti Kristiano a Griego a Kasuratan idi 1516",
     "claude": "Nailako ti teksto ti Griego ti Nasantuan nga Ibabao iti Griego babaen ni Desiderius Erasmus ti Rotterdam 1516",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -881,6 +932,7 @@
     "gemini": "Patarus ti Biblia ni Luther idi Setiembre 1522",
     "claude": "Salin ti Biblia ni Luther idi Septembre 1522",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -898,6 +950,7 @@
     "gemini": "Ingles a patarus ti Biblia ni Tyndale 1536",
     "claude": "Salin ti Biblia iti Ingles babaen ni Tyndale 1536",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -915,6 +968,7 @@
     "gemini": "Biblia a King James 1611",
     "claude": "Biblia ni Hario Jaime 1611",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -932,6 +986,7 @@
     "gemini": "Inrugi ni Jesus ti ministeriona idi 29 K.P. (Lucas 3:1, 21)",
     "claude": "Nagrugi ni Jesus ti serbisyona 29 K.P. (Lucas 3:1, 21)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -949,6 +1004,7 @@
     "gemini": "Iti tengnga ti lawas “agsardeng ti panagidaton” Daniel 9:27",
     "claude": "Tengnga ti lawas \"sumurot ti ipapatay ti alay\" Daniel 9:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -966,6 +1022,7 @@
     "gemini": "Nabautisaran ni Cornelio iti ngudo ti 70 a lawas (Daniel 9:24) idi 36 K.P.",
     "claude": "Nabautisaran ni Cornelio iti panungpalan ti 70 lawas (Daniel 9:24) idi 36 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -983,6 +1040,7 @@
     "gemini": "Panagngudo ti panawen sakbay ni Columbus idiay America 1492",
     "claude": "Panungpalan ti periodo a sakbay ni Kolumbo iti Amerika 1492",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1000,6 +1058,7 @@
     "gemini": "Deklarasion ti wayawaya ti 13 a kolonia idiay America 1776",
     "claude": "Deklarasyon ti wayawaya dagiti 13 kolonya iti Amerika 1776",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1017,6 +1076,7 @@
     "gemini": "Natakuatan ni Tischendorf ti Codex Sinaiticus manipud maika-4 a siglo idi 1844",
     "claude": "Natuklasan ni Tischendorf ti Codex Sinaiticus manipud iti ika-4 a siglo idi 1844",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1034,6 +1094,7 @@
     "gemini": "Naisurat dagiti Lukot ti Natay a Baybay",
     "claude": "Nasuratan dagiti Rolyo ti Baybay ti Patay",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1051,6 +1112,7 @@
     "gemini": "Naipatarus ti Septuagint LXX",
     "claude": "Nasalin ti Septuagint LXX",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1068,6 +1130,7 @@
     "gemini": "Naipablaak ti umuna a ruar ti “Zion’s Watch Tower and Herald of Christ’s Presence” idi 1879",
     "claude": "Nailako ti umuna a leksion ti \"Zion's Watch Tower and Herald of Christ's Presence\" idi 1879",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1085,6 +1148,7 @@
     "gemini": "Inawat dagiti Estudiante ti Biblia ti baro a nagan – Saksi ni Jehova (Isaias 43:10, 12) idiay Columbus, Ohio, 1931",
     "claude": "Naadoptar dagiti Estudyante ti Biblia ti bago a nagan – Saksi ni Jehova (Isaias 43:10, 12) iti Columbus, Ohio, 1931",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1102,6 +1166,7 @@
     "gemini": "Nangrugi ti Watchtower Bible School of Gilead idi Lunes, Pebrero 1, 1943",
     "claude": "Narugi ti Watchtower Bible School ti Gilead iti Lunes, Pebrero 1, 1943",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1119,6 +1184,7 @@
     "gemini": "Nairuar ti “Baro a Lubong a Patarus ti Nasantuan a Kasuratan” idiay Manchester, England idi Hunio 18, 1960, nga insublina ti nagan a Jehova iti adu a paset ti Biblia",
     "claude": "Nailako ti \"New World Translation of the Holy Scriptures\" iti Manchester, England iti Hunyo 18, 1960, naibalik ti nagan ni Jehova iti adu a paset ti Biblia",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1136,6 +1202,7 @@
     "gemini": "Nairuar ti narebisar a “Baro a Lubong a Patarus ti Nasantuan a Kasuratan” iti tinawen a miting idi 2013, a nadisenio tapno mausar iti gadyet ken online",
     "claude": "Nailako ti binago a \"New World Translation of the Holy Scriptures\" iti tawentawen a mitiing 2013, naoptimalan para gamiton nga digital ken online",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1153,6 +1220,7 @@
     "gemini": "Geopolitikal a kasasaad a naawagan iti “Cold War” 1945-1991",
     "claude": "Sitwasyon ti geopolitiko a naawagan \"Cold War\" 1945-1991",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1170,6 +1238,7 @@
     "gemini": "Naisurat ti Codex Sinaiticus",
     "claude": "Nasuratan ti Codex Sinaiticus",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1187,6 +1256,7 @@
     "gemini": "Naisurat ti Codex Vaticanus",
     "claude": "Nasuratan ti Codex Vaticanus",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1204,6 +1274,7 @@
     "gemini": "Naisurat ti Leningrad Codex idiay Cairo 1008 K.P.",
     "claude": "Nasuratan ti Codex Leningrad iti Cairo AD 1008",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1221,6 +1292,7 @@
     "gemini": "Insurat ni Juan ti “Apocalipsis” bayat a naidestiero idiay Patmos 96-98 K.P.",
     "claude": "Insurat ni Juan ti \"Rebelasion\" iti panagidestierro iti Patmos 96-98 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1238,6 +1310,7 @@
     "gemini": "Ti Buddha – Siddhartha Gautama agarup 563-agarup 483 K.K.P.",
     "claude": "Ti Buddha – Siddhartha Gautama mga 563 – mga 483 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1255,6 +1328,7 @@
     "gemini": "Buddha iti sabali a pattapatta agarup 480-400 K.K.P.",
     "claude": "Buddha maipadpadto mga 480-400 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1272,6 +1346,7 @@
     "gemini": "Mohammed agarup 570-632",
     "claude": "Mohammed mga 570-632",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1289,6 +1364,7 @@
     "gemini": "Confucius agarup 551-agarup 479 K.K.P.",
     "claude": "Confucio mga 551 – mga 479 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1306,6 +1382,7 @@
     "gemini": "Hijrah - Panagbiahe manipud Mecca agturong Medina Hulio 16, 622",
     "claude": "Hijrah - Panagbiahe manipud Meka agingga Medina iti Hulio 16, 622",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1323,6 +1400,7 @@
     "gemini": "1553 K.K.P. Masapul a tumalaw ni Moises idiay Egipto – Exodo 2:15, Aramid 7:23",
     "claude": "1553 T.A.K. napilitan ni Moises a kumalayas manipud Egipto – Exodo 2:15, Aramid 7:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1340,6 +1418,7 @@
     "gemini": "1513 K.K.P. Inawat ti Egipto ti 10 a saplit",
     "claude": "1513 T.A.K. natanggap ti Egipto ti 10 a dakes",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1357,6 +1436,7 @@
     "gemini": "Nailako ni Jose kas adipen iti tawenna a 17 – Gen 37:2",
     "claude": "Nabaliw ni Jose a bimsa iti tawenna a 17 – Gen 37:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1374,6 +1454,7 @@
     "gemini": "400 a tawen a pannakaparigat (Aramid 7:6) – Ismael 1913 K.K.P.",
     "claude": "Pannakasakit ti 400 tawen (Aramid 7:6) – Ismael 1913 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1391,6 +1472,7 @@
     "gemini": "Alejandro a Dakkel (Daniel 11:3)",
     "claude": "Alexander ti Dakkel (Daniel 11:3)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1408,6 +1490,7 @@
     "gemini": "Ciro a Dakkel, Cambyses II, Dario I 490 K.K.P., Xerxes I 480 K.K.P. (asawa ni Ester, Daniel 11:2)",
     "claude": "Cyrus ti Dakkel, Cambises II, Dario I 490 T.A.K., Xerxes I 480 T.A.K. (asawa ni Ester, Daniel 11:2)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1425,6 +1508,7 @@
     "gemini": "Seleucus I Nicator (b. 5) Siria agingga ken Antiochus III (b. 10) ken Seleucus IV (b. 18, 19) agingga kada Octavian (b. 20) ken Tiberio (b. 21-24)",
     "claude": "Seleuco I Nicator (b5) Siria agingga Antioco III (b10) ken Seleuco IV (b18, 19) agingga Octaviano (b20) ken Tiberio (b21-24)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1442,6 +1526,7 @@
     "gemini": "Ari ti Amianan",
     "claude": "Ari ti Amianan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1459,6 +1544,7 @@
     "gemini": "Ptolemy I, II, III, IV (b. 11, 12), V (b. 15, 16) agingga iti gubat idiay Actium 31 K.K.P.",
     "claude": "Ptolemeo I, II, III, IV (b11, 12), V (b15, 16) agingga ti gubat ti Actium 31 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1476,6 +1562,7 @@
     "gemini": "Ari ti Abagatan",
     "claude": "Ari ti Abagatan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1493,6 +1580,7 @@
     "gemini": "Imperio ti Britania 1870, Anglo-Amerikano a Pannakabalin ti Lubong manipud 1914",
     "claude": "Imperio Britaniko 1870, Puersa ti Lubong Anglo-Amerikano sipud 1914",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1510,6 +1598,7 @@
     "gemini": "Ari ti Abagatan",
     "claude": "Ari ti Abagatan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1527,6 +1616,7 @@
     "gemini": "Alemania a kaduana ni Emperador Guillermo I 1871 (b. 28), 1914 (b. 29), 1935 (b. 30b), 1939 (b. 31a)",
     "claude": "Alemanya agraman ni Emperador Guillermo I 1871 (b28), 1914 (b29), 1935 (b30b), 1939 (b31a)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1544,6 +1634,7 @@
     "gemini": "Amianan",
     "claude": "Amianan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1561,6 +1652,7 @@
     "gemini": "Kappon ti Sobiet 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "claude": "Unyon Sobietiko 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1578,6 +1670,7 @@
     "gemini": "Russia manipud 2017 (w20 Mayo)",
     "claude": "Russia sipud 2017 (w20 Mayo)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1595,6 +1688,7 @@
     "gemini": "Kaadda ni Kristo, Panungpalan ti sistema ti bambanag (Mateo 24:3), dagiti maudi nga aldaw (2 Timoteo 3:1)",
     "claude": "Presensya ni Cristo, Panungpalan ti sistema dagiti bambanag (Mateo 24:3), dagiti maudi a aldaw (2 Timoteo 3:1)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1612,6 +1706,7 @@
     "gemini": "Maudi nga al-aldaw",
     "claude": "Maudi a aldaw",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1629,6 +1724,7 @@
     "gemini": "Imbangon ni Ari Suryavarman II ti Angkor Wat 1113-1150",
     "claude": "Nagpatakder ni Hario Suryavarman II ti Angkor Wat 1113-1150",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1646,6 +1742,7 @@
     "gemini": "Naibangon ti Notre-Dame de Paris 1163-1260",
     "claude": "Naipatakder ti Notre-Dame de Paris 1163-1260",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1663,6 +1760,7 @@
     "gemini": "Naibangon ti Torre ti Babel",
     "claude": "Naipatakder ti Tore ti Babel",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1680,6 +1778,7 @@
     "gemini": "400 a tawen a pannakaparigat",
     "claude": "Pannakasakit ti 400 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1697,6 +1796,7 @@
     "gemini": "Asawa ni Lot",
     "claude": "Asawa ni Lot",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1714,6 +1814,7 @@
     "gemini": "Dagiti annak a babbai ni Lot",
     "claude": "Anak ti babai ni Lot",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1731,6 +1832,7 @@
     "gemini": "Moab (inauna nga anak a babai)",
     "claude": "Moab (nauti a babai)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1748,6 +1850,7 @@
     "gemini": "Bato a Rosetta 196 K.K.P.",
     "claude": "Bato ti Roseta 196 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1765,6 +1868,7 @@
     "gemini": "Herodotus agarup 484 – agarup 425 K.K.P., insuratna ti Dagiti Pakasaritaan",
     "claude": "Herodoto mga 484 – mga 425 T.A.K., insurat ti The Histories",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1782,6 +1886,7 @@
     "gemini": "Aristotle 384 – 322 K.K.P.",
     "claude": "Aristoteles 384 – 322 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1799,6 +1904,7 @@
     "gemini": "Ptolemy agarup 100 – agarup 170 K.P.",
     "claude": "Ptolemeo mga 100 – mga 170 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1816,6 +1922,7 @@
     "gemini": "Pythagoras agarup 570 – agarup 495 K.K.P.",
     "claude": "Pitagoras mga 570 – mga 495 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1833,6 +1940,7 @@
     "gemini": "Plato agarup 427 – agarup 348 K.K.P.",
     "claude": "Platon mga 427 – mga 348 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1850,6 +1958,7 @@
     "gemini": "Socrates agarup 470 – agarup 399 K.K.P.",
     "claude": "Socrates mga 470 – mga 399 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1867,6 +1976,7 @@
     "gemini": "Josephus agarup 37 – agarup 100 K.P.",
     "claude": "Josefus mga 37 – mga 100 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1884,6 +1994,7 @@
     "gemini": "Cicero 106–43 K.K.P.",
     "claude": "Ciceron 106–43 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1901,6 +2012,7 @@
     "gemini": "Dagiti surat ti Laquis agarup 590 K.K.P.",
     "claude": "Sulat ti Lachish mga 590 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1918,6 +2030,7 @@
     "gemini": "Dagiti kinitikitan iti Laquis agarup 681 K.K.P.",
     "claude": "Dagiti reliebe ti Lachish mga 681 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1935,6 +2048,7 @@
     "gemini": "Estela ni Mesa (bato dagiti Moabita) agarup 840 K.K.P.",
     "claude": "Stele ni Mesha (bato ti Moab) mga 840 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1952,6 +2066,7 @@
     "gemini": "Gilgamesh ken Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "claude": "Gilgamesh ken Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1969,6 +2084,7 @@
     "gemini": "Epiko ni Gilgamesh (Sîn-lēqi-unninni)",
     "claude": "Epiko ni Gilgamesh (Sîn-lēqi-unninni)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1986,6 +2102,7 @@
     "gemini": "Kalendario a Gregoriano 1582",
     "claude": "Kalendaryo Gregoriano 1582",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2003,6 +2120,7 @@
     "gemini": "agarup 1600-1046 K.K.P.",
     "claude": "mga 1600-1046 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2020,6 +2138,7 @@
     "gemini": "agarup 1046-771 K.K.P.",
     "claude": "mga 1046-771 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2037,6 +2156,7 @@
     "gemini": "Qin 221-207 K.K.P.",
     "claude": "Qin 221-207 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2054,6 +2174,7 @@
     "gemini": "207 K.K.P. – 9 K.P.",
     "claude": "207 T.A.K. – 9 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2071,6 +2192,7 @@
     "gemini": "Tallo a pagarian 220-280 K.P.",
     "claude": "Tallo a Pagarian 220-280 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2088,6 +2210,7 @@
     "gemini": "Sangapulo ket innem a pagarian 304-439 K.P.",
     "claude": "Sangapulo ket Ono a Pagarian 304-439 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2105,6 +2228,7 @@
     "gemini": "618-690, 705-907",
     "claude": "618-690, 705-907",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2122,6 +2246,7 @@
     "gemini": "690-705 Wu Zhou",
     "claude": "690-705 Wu Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2139,6 +2264,7 @@
     "gemini": "Tang",
     "claude": "Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2156,6 +2282,7 @@
     "gemini": "Rehensia a Gonghe 841-828 K.K.P.",
     "claude": "Regency ti Gonghe 841-828 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2173,6 +2300,7 @@
     "gemini": "Inruar ni Ashoka (agarup 304-232 K.K.P.) ti Budismo",
     "claude": "Ashoka (mga 304-232 T.A.K.) nagpropromover ti Budismo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2190,6 +2318,7 @@
     "gemini": "Pinatiddog ni Ezequias ti usok ti Siloam",
     "claude": "Pinalawig ni Hezekias ti tunel ti Siloam",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2207,6 +2336,7 @@
     "gemini": "Ti Anglo-Amerikano ket iladawan dagiti saka a landok a nalaokan iti pila iti padto iti Daniel 2:33, 41-43",
     "claude": "Anglo-Amerikano narepresentaran babaen dagiti saka ti puthaw a naitipon iti tuno iti propesiya iti Daniel 2:33, 41-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2224,6 +2354,7 @@
     "gemini": "Insurat ni Manetho ti Aegyptiaca",
     "claude": "Insurat ni Manetho ti Aegyptiaca",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2241,6 +2372,7 @@
     "gemini": "Pannakadadael ti Babilonia a Dakkel (Apocalipsis 17:3, 15-18; 18:9, 10)",
     "claude": "Pannakadadael ti Dakkel a Babilonia (Rebelasion 17:3, 15-18; 18:9, 10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2258,6 +2390,7 @@
     "gemini": "“Talna ken talged!” (1 Tesalonica 5:3, maysa daytoy a posibilidad, QfR 26/2, 25/11)",
     "claude": "\"Kappia ken seguridad!\" (1 Tesalonica 5:3, daytoy maysa a posibilidad, QfR 26/2, 25/11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2275,6 +2408,7 @@
     "gemini": "Panangraut ni Gog ti Magog (Ezequiel 38:1, 2, 9-12, 18-23)",
     "claude": "Atake ni Gog ti Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2292,6 +2426,7 @@
     "gemini": "Maukom dagiti agnanaed iti daga, a mailasin dagiti karnero ken kalding (Mateo 25:31-33)",
     "claude": "Naikeddeng dagiti nakatudtudi iti daga, naiparabur dagiti karnero ken kalding (Mateo 25:31-33)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2309,6 +2444,7 @@
     "gemini": "Pannakaurnong dagiti agturay iti Pagarian (Mateo 24:31; 1 Corinto 15:50-53; 1 Tesalonica 4:15-17)",
     "claude": "Panagtitipon dagiti mangituray ti Pagarian (Mateo 24:31; 1 Corinto 15:50-53; 1 Tesalonica 4:15-17)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2326,6 +2462,7 @@
     "gemini": "Gubat ti Armagedon (Apocalipsis 16:14, 16; Isaias 13:9; 2 Pedro 3:12)",
     "claude": "Gubat ti Armagedon (Rebelasion 16:14, 16; Isaias 13:9; 2 Pedro 3:12)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2343,6 +2480,7 @@
     "gemini": "Rugian ti Pagarian ti Dios ti 1,000 a tawen a panagturayna (Apocalipsis 5:9, 10; 20:4, 6)",
     "claude": "Nagrugi ti Pagarian ti Dios ti panagturaynan ti 1000 tawen (Rebelasion 5:9, 10; 20:4, 6)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2360,6 +2498,7 @@
     "gemini": "Maysa a dakkel a bunggoy ti makalasat iti Armagedon (Apocalipsis 7:9, 14; Salmo 37:9-11)",
     "claude": "Dakkel a grupo ti nakaliklik iti Armagedon (Rebelasion 7:9, 14; Salmo 37:9-11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2377,6 +2516,7 @@
     "gemini": "Populasion ti lubong iti binilion iti napalabas a 2000 a tawen",
     "claude": "Populasion ti lubong iti bilion iti napalabas a 2000 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2394,6 +2534,7 @@
     "gemini": "Imperio a Khmer - panawen ti Angkor",
     "claude": "Imperio Khmer - periodo ti Angkor",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2411,6 +2552,7 @@
     "gemini": "Nasantuan nga Imperio a Romano – naam-ammuan kas Nasantuan nga Imperio a Romano ti Nasion nga Aleman kalpasan ti 1512",
     "claude": "Sagrado nga Imperio Romano – naammuan kas Sagrado nga Imperio Romano ti Nasion Alemanyo kalpasan 1512",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2428,6 +2570,7 @@
     "gemini": "Imperio a Mongol 1206 – 1294",
     "claude": "Imperio Mongolyo 1206 – 1294",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2445,6 +2588,7 @@
     "gemini": "Sibilisasion a Maya – Klasiko a panawen",
     "claude": "Sibildisasion Maya – Klasiko a periodo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2462,6 +2606,7 @@
     "gemini": "Sibilisasion a Maya – Postklasiko a panawen",
     "claude": "Sibildisasion Maya – Posklasiko a periodo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2479,6 +2624,7 @@
     "gemini": "Kadakkelan a siudad iti America, naibangon dagiti piramide agarup 200 K.P.",
     "claude": "Kadakkelan a siudad iti Amerika, naipatakder dagiti piramide mga 200 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2496,6 +2642,7 @@
     "gemini": "Dionysius Exiguus, nangimbento iti Anno Domini",
     "claude": "Dionysius Exiguus, mannakaisalaysay ti Anno Domini",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2513,6 +2660,7 @@
     "gemini": "Umayyad",
     "claude": "Umayyad",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2530,6 +2678,7 @@
     "gemini": "Dinastia nga Ur III 𒋀𒀕𒆠",
     "claude": "Dinasta Ur III 𒋀𒀕𒆠",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2547,6 +2696,7 @@
     "gemini": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "claude": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2564,6 +2714,7 @@
     "gemini": "insurat ni al-Khwarizmi ti Al-Jabr (Algebra)",
     "claude": "Insurat ni al-Khwarizmi ti Al-Jabr (Algebra)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2581,6 +2732,7 @@
     "gemini": "Naibangon ti Unibersidad ti Al-Azhar idiay Cairo",
     "claude": "Naitakder ti Unibersidad Al-Azhar iti Cairo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2598,6 +2750,7 @@
     "gemini": "Ibn Sina wenno Avicenna",
     "claude": "Ibn Sina wenno Avicenna",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2615,6 +2768,7 @@
     "gemini": "Manamnama a kapaut ti biag 75 a tawen",
     "claude": "Inasupetar ti biag 75 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2632,6 +2786,7 @@
     "gemini": "430 a tawen: Exodo 12:41, Galacia 3:17",
     "claude": "430 tawen: Exodo 12:41, Galacia 3:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2649,6 +2804,7 @@
     "gemini": "Nakarkulo a pangrugian ti kalendario a Maya Agosto 11, 3114 K.K.P.",
     "claude": "Kalkulado a nagrugi ti kalendaryo Maya Agosto 11, 3114 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2666,6 +2822,7 @@
     "gemini": "agarup 2070 – agarup 1600 K.K.P.; Panawen a damo a nadakamat kabayatan ti panawen ti Laud a Zhou",
     "claude": "mga 2070 – mga 1600 T.A.K.; Naungpis ti periodo idi nauna a nabangon iti panawen ti Zhou ti Laud",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2683,6 +2840,7 @@
     "gemini": "Dinastia a Xia idiay China",
     "claude": "Dinasta Xia iti China",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2700,6 +2858,7 @@
     "gemini": "Setiembre 3, 32 K.K.P.",
     "claude": "Septembre 3, 32 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2717,6 +2876,7 @@
     "gemini": "Nagkita manen da Jose ken Jacob idiay Egipto – 1728 K.K.P. (Gen 45:11; 47:9)",
     "claude": "Nagtitipon manen ni Jose ken Jacob iti Egipto – 1728 T.A.K. (Gen 45:11; 47:9)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2734,6 +2894,7 @@
     "gemini": "Ari ti Abagatan manipud Daniel 11",
     "claude": "Ari ti Abagatan manipud Daniel 11",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2751,6 +2912,7 @@
     "gemini": "Ari ti Amianan manipud Daniel 11",
     "claude": "Ari ti Amianan manipud Daniel 11",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2768,6 +2930,7 @@
     "gemini": "Dagiti landok a luppo manipud Daniel 2",
     "claude": "Saka ti puthaw manipud Daniel 2",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2785,6 +2948,7 @@
     "gemini": "Codex Argenteus agarup 505",
     "claude": "Codex Argenteus mga 505",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2802,6 +2966,7 @@
     "gemini": "Nguyễn",
     "claude": "Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2819,6 +2984,7 @@
     "gemini": "Panawen ti Edo idiay Japan",
     "claude": "Periodo Edo iti Japan",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2836,6 +3002,7 @@
     "gemini": "Meiji",
     "claude": "Meiji",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2853,6 +3020,7 @@
     "gemini": "Gubat Sibil ti Amerika 1861-1865",
     "claude": "Gubat Sibil ti Amerika 1861-1865",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2870,6 +3038,7 @@
     "gemini": "Aleppo Codex agarup 920",
     "claude": "Codex Aleppo mga 920",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2887,6 +3056,7 @@
     "gemini": "Pagarian dagiti Vandalo ken Alano 435 – 534",
     "claude": "Pagarian dagiti Vandalo ken Alan 435 – 534",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2904,6 +3074,7 @@
     "gemini": "agarup 481/509 – 843, Merovingio agingga 751, kalpasanna Carolingio",
     "claude": "mga 481/509 – 843, Merovingiano agingga 751, kalpasanna Carolingiano",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2921,6 +3092,7 @@
     "gemini": "Pagarian dagiti Franco",
     "claude": "Pagarian dagiti Franco",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2938,6 +3110,7 @@
     "gemini": "Gubat ti Sangagasut a Tawen 1337 – 1453",
     "claude": "Gubat ti Sangagasut a Tawen 1337 – 1453",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2955,6 +3128,7 @@
     "gemini": "Nangisit nga Ipapatay 1346-1353",
     "claude": "Nangisit a Patay 1346-1353",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2972,6 +3146,7 @@
     "gemini": "581-618 Dinastia a Sui",
     "claude": "581-618 Dinasta Sui",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2989,6 +3164,7 @@
     "gemini": "Sui",
     "claude": "Sui",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3006,6 +3182,7 @@
     "gemini": "Ti Dakkel a Rigat (Marcos 13:19; Daniel 12:1; Mat 24:21, 22)",
     "claude": "Ti Dakkel a Pagriribuk (Marcos 13:19; Daniel 12:1; Mateo 24:21, 22)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3023,6 +3200,7 @@
     "gemini": "Naparsua daytoy a timeline idi 2023, ti kapudotan a tawen iti pakasaritaan ti tao ken iti napalabas a 125,000 a tawen",
     "claude": "Napatakder daytoy a talaan ti oras idi 2023, ti umiso a nasaang a tawen iti kasaysayan ti tao ken iti napalabas a 125,000 tawen",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3040,6 +3218,7 @@
     "gemini": "Adan",
     "claude": "Adan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3057,6 +3236,7 @@
     "gemini": "Set",
     "claude": "Set",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3074,6 +3254,7 @@
     "gemini": "Enos",
     "claude": "Enos",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3091,6 +3272,7 @@
     "gemini": "Kenan (Cainan)",
     "claude": "Kenan (Cainan)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3108,6 +3290,7 @@
     "gemini": "Mahalalel (Mahalaleel)",
     "claude": "Mahalalel (Mahalaleel)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3125,6 +3308,7 @@
     "gemini": "Jared",
     "claude": "Jared",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3142,6 +3326,7 @@
     "gemini": "Enoc",
     "claude": "Enoc",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3159,6 +3344,7 @@
     "gemini": "Matusalem",
     "claude": "Matusala",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3176,6 +3362,7 @@
     "gemini": "Lamec",
     "claude": "Lamec",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3193,6 +3380,7 @@
     "gemini": "Noe",
     "claude": "Noe",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3210,6 +3398,7 @@
     "gemini": "Sem",
     "claude": "Sem",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3227,6 +3416,7 @@
     "gemini": "Arpacsad",
     "claude": "Arpaxad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3244,6 +3434,7 @@
     "gemini": "Sela",
     "claude": "Sela",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3261,6 +3452,7 @@
     "gemini": "Eber",
     "claude": "Eber",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3278,6 +3470,7 @@
     "gemini": "Peleg",
     "claude": "Peleg",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3295,6 +3488,7 @@
     "gemini": "Reu",
     "claude": "Reu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3312,6 +3506,7 @@
     "gemini": "Serug",
     "claude": "Serug",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3329,6 +3524,7 @@
     "gemini": "Nacor",
     "claude": "Naor",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3346,6 +3542,7 @@
     "gemini": "Tare",
     "claude": "Tera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3363,6 +3560,7 @@
     "gemini": "Abraham",
     "claude": "Abraham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3380,6 +3578,7 @@
     "gemini": "Isaac",
     "claude": "Isaac",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3397,6 +3596,7 @@
     "gemini": "Jacob",
     "claude": "Jacob",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3414,6 +3614,7 @@
     "gemini": "Jose",
     "claude": "Jose",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3431,6 +3632,7 @@
     "gemini": "Moises",
     "claude": "Moises",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3448,6 +3650,7 @@
     "gemini": "Otniel",
     "claude": "Otniel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3465,6 +3668,7 @@
     "gemini": "Ehud",
     "claude": "Ehud",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3482,6 +3686,7 @@
     "gemini": "Samgar",
     "claude": "Samgar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3499,6 +3704,7 @@
     "gemini": "Barac, Debora, Jael",
     "claude": "Barac, Debora, Jael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3516,6 +3722,7 @@
     "gemini": "Gideon",
     "claude": "Gideon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3533,6 +3740,7 @@
     "gemini": "Tola",
     "claude": "Tola",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3550,6 +3758,7 @@
     "gemini": "Jair",
     "claude": "Jair",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3567,6 +3776,7 @@
     "gemini": "Jefte",
     "claude": "Jefta",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3584,6 +3794,7 @@
     "gemini": "Ibzan",
     "claude": "Ibzan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3601,6 +3812,7 @@
     "gemini": "Elon",
     "claude": "Elon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3618,6 +3830,7 @@
     "gemini": "Abdon",
     "claude": "Abdon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3635,6 +3848,7 @@
     "gemini": "Samson",
     "claude": "Samson",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3652,6 +3866,7 @@
     "gemini": "Samuel",
     "claude": "Samuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3669,6 +3884,7 @@
     "gemini": "Saul",
     "claude": "Saul",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3686,6 +3902,7 @@
     "gemini": "David",
     "claude": "David",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3703,6 +3920,7 @@
     "gemini": "Solomon",
     "claude": "Solomon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3720,6 +3938,7 @@
     "gemini": "Malakias",
     "claude": "Malaquias",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3737,6 +3956,7 @@
     "gemini": "Ruth",
     "claude": "Rut",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3754,6 +3974,7 @@
     "gemini": "Esdras",
     "claude": "Esdras",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3771,6 +3992,7 @@
     "gemini": "Nehemias",
     "claude": "Nehemias",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3788,6 +4010,7 @@
     "gemini": "Ester",
     "claude": "Ester",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3805,6 +4028,7 @@
     "gemini": "Job",
     "claude": "Job",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3822,6 +4046,7 @@
     "gemini": "Moises",
     "claude": "Moises",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3839,6 +4064,7 @@
     "gemini": "Josue",
     "claude": "Josue",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3856,6 +4082,7 @@
     "gemini": "Caleb",
     "claude": "Caleb",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3873,6 +4100,7 @@
     "gemini": "Agusto",
     "claude": "Augusto",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3890,6 +4118,7 @@
     "gemini": "Tiberio",
     "claude": "Tiberio",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3907,6 +4136,7 @@
     "gemini": "Claudio",
     "claude": "Claudio",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3924,6 +4154,7 @@
     "gemini": "Persia",
     "claude": "Persia",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3941,6 +4172,7 @@
     "gemini": "Joiada",
     "claude": "Joyada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3958,6 +4190,7 @@
     "gemini": "Haggeo",
     "claude": "Hageo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3975,6 +4208,7 @@
     "gemini": "Zorobabel (Lucas 3:27)",
     "claude": "Zorobabel (Lucas 3:27)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3992,6 +4226,7 @@
     "gemini": "Jacob/",
     "claude": "Jacob/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4009,6 +4244,7 @@
     "gemini": "Israel",
     "claude": "Israel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4026,6 +4262,7 @@
     "gemini": "Sara",
     "claude": "Sara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4043,6 +4280,7 @@
     "gemini": "Agar",
     "claude": "Agar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4060,6 +4298,7 @@
     "gemini": "Haran",
     "claude": "Haran",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4077,6 +4316,7 @@
     "gemini": "Reuma",
     "claude": "Reuma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4094,6 +4334,7 @@
     "gemini": "Milca",
     "claude": "Milca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4111,6 +4352,7 @@
     "gemini": "Lot",
     "claude": "Lot",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4128,6 +4370,7 @@
     "gemini": "Ben-ammi (Ammon)",
     "claude": "Ben-ami (Amon)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4145,6 +4388,7 @@
     "gemini": "Betuel",
     "claude": "Betuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4162,6 +4406,7 @@
     "gemini": "Rebeca",
     "claude": "Rebeca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4179,6 +4424,7 @@
     "gemini": "Laban",
     "claude": "Laban",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4196,6 +4442,7 @@
     "gemini": "Lea",
     "claude": "Lea",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4213,6 +4460,7 @@
     "gemini": "Raquel",
     "claude": "Raquel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4230,6 +4478,7 @@
     "gemini": "Bilha",
     "claude": "Bilha",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4247,6 +4496,7 @@
     "gemini": "Zilpa",
     "claude": "Zilpa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4264,6 +4514,7 @@
     "gemini": "Ruben",
     "claude": "Ruben",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4281,6 +4532,7 @@
     "gemini": "Simeon",
     "claude": "Simeon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4298,6 +4550,7 @@
     "gemini": "Levi",
     "claude": "Levi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4315,6 +4568,7 @@
     "gemini": "Juda",
     "claude": "Juda",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4332,6 +4586,7 @@
     "gemini": "Isacar",
     "claude": "Isacar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4349,6 +4604,7 @@
     "gemini": "Zabulon",
     "claude": "Zabulon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4366,6 +4622,7 @@
     "gemini": "Dina",
     "claude": "Dina",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4383,6 +4640,7 @@
     "gemini": "Esau/",
     "claude": "Esau/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4400,6 +4658,7 @@
     "gemini": "Edom",
     "claude": "Edom",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4417,6 +4676,7 @@
     "gemini": "Ismael",
     "claude": "Ismael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4434,6 +4694,7 @@
     "gemini": " (Manases",
     "claude": "(Manases",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4451,6 +4712,7 @@
     "gemini": "ken Efraim)",
     "claude": "ken Efraim)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4468,6 +4730,7 @@
     "gemini": "Benjamin",
     "claude": "Benjamin",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4485,6 +4748,7 @@
     "gemini": "Dan",
     "claude": "Dan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4502,6 +4766,7 @@
     "gemini": "Neftali",
     "claude": "Neftali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4519,6 +4784,7 @@
     "gemini": "Gad",
     "claude": "Gad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4536,6 +4802,7 @@
     "gemini": "Aser",
     "claude": "Aser",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4553,6 +4820,7 @@
     "gemini": "Uz, Buz, Kemuel,",
     "claude": "Uz, Buz, Kemuel,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4570,6 +4838,7 @@
     "gemini": "Kesed, Hazo,",
     "claude": "Quesed, Hazo,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4587,6 +4856,7 @@
     "gemini": "Pildas, Jidlaf",
     "claude": "Pildas, Jidlaf",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4604,6 +4874,7 @@
     "gemini": "Teba",
     "claude": "Teba",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4621,6 +4892,7 @@
     "gemini": "Gaham",
     "claude": "Gaham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4638,6 +4910,7 @@
     "gemini": "Tahas",
     "claude": "Taas",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4655,6 +4928,7 @@
     "gemini": "Maaca",
     "claude": "Maaca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4672,6 +4946,7 @@
     "gemini": "Mahalat/",
     "claude": "Mahalat/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4689,6 +4964,7 @@
     "gemini": "Basemat",
     "claude": "Basemat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4706,6 +4982,7 @@
     "gemini": "Reuel",
     "claude": "Reuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4723,6 +5000,7 @@
     "gemini": "Nahat",
     "claude": "Nahat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4740,6 +5018,7 @@
     "gemini": "Zera",
     "claude": "Zera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4757,6 +5036,7 @@
     "gemini": "Samma",
     "claude": "Sama",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4774,6 +5054,7 @@
     "gemini": "Mizza",
     "claude": "Miza",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4791,6 +5072,7 @@
     "gemini": "Ada",
     "claude": "Ada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4808,6 +5090,7 @@
     "gemini": "Elifaz",
     "claude": "Elifaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4825,6 +5108,7 @@
     "gemini": "Teman",
     "claude": "Teman",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4842,6 +5126,7 @@
     "gemini": "Omar",
     "claude": "Omar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4859,6 +5144,7 @@
     "gemini": "Zefo",
     "claude": "Zefo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4876,6 +5162,7 @@
     "gemini": "Kenaz",
     "claude": "Kenaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4893,6 +5180,7 @@
     "gemini": "Kore",
     "claude": "Core",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4910,6 +5198,7 @@
     "gemini": "Kore, Gatam",
     "claude": "Core, Gatam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4927,6 +5216,7 @@
     "gemini": "Amalec",
     "claude": "Amalec",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4944,6 +5234,7 @@
     "gemini": "Oholibama",
     "claude": "Oholibama",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4961,6 +5252,7 @@
     "gemini": "Jeus",
     "claude": "Jeus",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4978,6 +5270,7 @@
     "gemini": "Jalam",
     "claude": "Jalam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4995,6 +5288,7 @@
     "gemini": "Nebaiot",
     "claude": "Nebayot",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5012,6 +5306,7 @@
     "gemini": "Kedar",
     "claude": "Cedar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5029,6 +5324,7 @@
     "gemini": "Misma",
     "claude": "Misma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5046,6 +5342,7 @@
     "gemini": "Adbeel, Mibsam",
     "claude": "Adbeel, Mibsam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5063,6 +5360,7 @@
     "gemini": "Duma, Massa",
     "claude": "Duma, Masa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5080,6 +5378,7 @@
     "gemini": "Hadad",
     "claude": "Hadad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5097,6 +5396,7 @@
     "gemini": "Tema",
     "claude": "Tema",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5114,6 +5414,7 @@
     "gemini": "Jetur",
     "claude": "Jetur",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5131,6 +5432,7 @@
     "gemini": "Nafis",
     "claude": "Nafis",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5148,6 +5450,7 @@
     "gemini": "Kedema",
     "claude": "Cedema",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5165,6 +5468,7 @@
     "gemini": "Ketura",
     "claude": "Cetura",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5182,6 +5486,7 @@
     "gemini": "Zimran",
     "claude": "Zimran",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5199,6 +5504,7 @@
     "gemini": "Jocsan",
     "claude": "Jocsan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5216,6 +5522,7 @@
     "gemini": "Medan",
     "claude": "Medan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5233,6 +5540,7 @@
     "gemini": "Midian",
     "claude": "Madian",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5250,6 +5558,7 @@
     "gemini": "Isbac",
     "claude": "Isbac",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5267,6 +5576,7 @@
     "gemini": "Sua",
     "claude": "Sua",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5284,6 +5594,7 @@
     "gemini": "Timna",
     "claude": "Timna",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5301,6 +5612,7 @@
     "gemini": "(Salmo 90:10)",
     "claude": "(Salmo 90:10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5318,6 +5630,7 @@
     "gemini": "Ham",
     "claude": "Cam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5335,6 +5648,7 @@
     "gemini": "Canaan",
     "claude": "Canaan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5352,6 +5666,7 @@
     "gemini": "Sidon",
     "claude": "Sidon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5369,6 +5684,7 @@
     "gemini": "Het",
     "claude": "Het",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5386,6 +5702,7 @@
     "gemini": "Jebuseo",
     "claude": "Jebuseo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5403,6 +5720,7 @@
     "gemini": "Amoreo",
     "claude": "Amorreo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5420,6 +5738,7 @@
     "gemini": "Gergeseo",
     "claude": "Gergeseo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5437,6 +5756,7 @@
     "gemini": "Heveo",
     "claude": "Heveo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5454,6 +5774,7 @@
     "gemini": "Arkeo",
     "claude": "Arceo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5471,6 +5792,7 @@
     "gemini": "Sineo",
     "claude": "Sineo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5488,6 +5810,7 @@
     "gemini": "Arvadeo",
     "claude": "Arvadeo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5505,6 +5828,7 @@
     "gemini": "Zemareo",
     "claude": "Zemareo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5522,6 +5846,7 @@
     "gemini": "Hamateo",
     "claude": "Hamateo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5539,6 +5864,7 @@
     "gemini": "Cus",
     "claude": "Cus",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5556,6 +5882,7 @@
     "gemini": "Nimrod",
     "claude": "Nimrod",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5573,6 +5900,7 @@
     "gemini": "Mizraim",
     "claude": "Mizraim",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5590,6 +5918,7 @@
     "gemini": "Casluh",
     "claude": "Casluhim",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5607,6 +5936,7 @@
     "gemini": "Jafet",
     "claude": "Jafet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5624,6 +5954,7 @@
     "gemini": "Asur",
     "claude": "Asur",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5641,6 +5972,7 @@
     "gemini": "Lud",
     "claude": "Lud",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5658,6 +5990,7 @@
     "gemini": "Aram",
     "claude": "Aram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5675,6 +6008,7 @@
     "gemini": "Elam",
     "claude": "Elam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5692,6 +6026,7 @@
     "gemini": "Joctan",
     "claude": "Joctan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5709,6 +6044,7 @@
     "gemini": "Almodad",
     "claude": "Almodad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5726,6 +6062,7 @@
     "gemini": "Selef",
     "claude": "Selef",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5743,6 +6080,7 @@
     "gemini": "Hazarmavet",
     "claude": "Hazarmaveth",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5760,6 +6098,7 @@
     "gemini": "Jera",
     "claude": "Jera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5777,6 +6116,7 @@
     "gemini": "Hadoram",
     "claude": "Hadoram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5794,6 +6134,7 @@
     "gemini": "Uzal",
     "claude": "Uzal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5811,6 +6152,7 @@
     "gemini": "Dicla, Obal",
     "claude": "Dicla, Obal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5828,6 +6170,7 @@
     "gemini": "Abimael",
     "claude": "Abimael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5845,6 +6188,7 @@
     "gemini": "Seba, Ofir",
     "claude": "Seba, Ofir",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5862,6 +6206,7 @@
     "gemini": "Havila",
     "claude": "Havila",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5879,6 +6224,7 @@
     "gemini": "Jobab",
     "claude": "Jobab",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5896,6 +6242,7 @@
     "gemini": "1) Dagiti Egipcio: Salmo 105:23",
     "claude": "1) Dagiti Egipcio: Salmo 105:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5913,6 +6260,7 @@
     "gemini": "2) Dagiti Canaanita: Josue 13:3",
     "claude": "2) Dagiti Cananeo: Josue 13:3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5930,6 +6278,7 @@
     "gemini": "3) Dagiti Arameo: Oseas 12:12",
     "claude": "3) Dagiti Arameo: Oseas 12:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5947,6 +6296,7 @@
     "gemini": "4) Dagiti Elamita: Esdras 4:9",
     "claude": "4) Dagiti Elamita: Esdras 4:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5964,6 +6314,7 @@
     "gemini": "5) Dagiti Asirio: Ezequiel 27:23",
     "claude": "5) Dagiti Asirio: Ezekiel 27:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5981,6 +6332,7 @@
     "gemini": "6) Dagiti Filisteo: 1 Cronicas 1:12",
     "claude": "6) Dagiti Filisteo: 1 Cronica 1:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5998,6 +6350,7 @@
     "gemini": "7) Etiope [Cusita]: 2 Ar-ari 19:9",
     "claude": "7) Etiopiano [Cusita]: 2 Ari 19:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6015,6 +6368,7 @@
     "gemini": "8) Dagiti Edomita: Numeros 20:14-17",
     "claude": "8) Dagiti Edomeo: Bilang 20:14-17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6032,6 +6386,7 @@
     "gemini": "9) Dagiti Moabita: Deuteronomio 23:3, 4",
     "claude": "9) Dagiti Moabita: Deuteronomio 23:3, 4",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6049,6 +6404,7 @@
     "gemini": "10) Dagiti Ammonita: Josue 12:2",
     "claude": "10) Dagiti Amonita: Josue 12:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6066,6 +6422,7 @@
     "gemini": "11) Dagiti Midianita: Numeros 31:2, 3",
     "claude": "11) Dagiti Madianita: Bilang 31:2, 3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6083,6 +6440,7 @@
     "gemini": "12) Dagiti Amalecita: 1 Samuel 15:2",
     "claude": "12) Dagiti Amalecita: 1 Samuel 15:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6100,6 +6458,7 @@
     "gemini": "13) Dagiti Temanita: Job 42:7",
     "claude": "13) Dagiti Temanita: Job 42:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6117,6 +6476,7 @@
     "gemini": "14) Dagiti Sidonio: Zacarias 9:2",
     "claude": "14) Dagiti Sidonio: Zacarias 9:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6134,6 +6494,7 @@
     "gemini": "15) Dagiti Heteo: Genesis 15:20",
     "claude": "15) Dagiti Heteo: Genesis 15:20",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6151,6 +6512,7 @@
     "gemini": "16) Dagiti Jebuseo: Josue 15:63",
     "claude": "16) Dagiti Jebuseo: Josue 15:63",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6168,6 +6530,7 @@
     "gemini": "Judit?",
     "claude": "Judit?",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6185,6 +6548,7 @@
     "gemini": "17) Dagiti Lidio: 1 Cronicas 1:17",
     "claude": "17) Dagiti Lidio: 1 Cronica 1:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6202,6 +6566,7 @@
     "gemini": "18) Dagiti Ismaelita: Genesis 37:27",
     "claude": "18) Dagiti Ismaelita: Genesis 37:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6219,6 +6584,7 @@
     "gemini": "19) Dagiti Amoreo: Uk-ukom 6:10",
     "claude": "19) Dagiti Amorreo: Jueces 6:10",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6236,6 +6602,7 @@
     "gemini": "20) Dagiti Heveo [Gabaon]: Josue 9:3, 7",
     "claude": "20) Dagiti Heveo [Gabaon]: Josue 9:3, 7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6253,6 +6620,7 @@
     "gemini": "Cain",
     "claude": "Cain",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6270,6 +6638,7 @@
     "gemini": "Abel",
     "claude": "Abel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6287,6 +6656,7 @@
     "gemini": "Irad",
     "claude": "Irad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6304,6 +6674,7 @@
     "gemini": "Mehujael",
     "claude": "Mehujael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6321,6 +6692,7 @@
     "gemini": "Metusael",
     "claude": "Metusael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6338,6 +6710,7 @@
     "gemini": "Jabal",
     "claude": "Jabal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6355,6 +6728,7 @@
     "gemini": "Jubal",
     "claude": "Jubal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6372,6 +6746,7 @@
     "gemini": "Zila",
     "claude": "Zila",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6389,6 +6764,7 @@
     "gemini": "Tubal-cain",
     "claude": "Tubalcain",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6406,6 +6782,7 @@
     "gemini": "Naama",
     "claude": "Naama",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6423,6 +6800,7 @@
     "gemini": "Roboam",
     "claude": "Roboam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6440,6 +6818,7 @@
     "gemini": "Abias (Abiam)",
     "claude": "Abias (Abiam)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6457,6 +6836,7 @@
     "gemini": "Asa",
     "claude": "Asa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6474,6 +6854,7 @@
     "gemini": "Josafat",
     "claude": "Josafat",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6491,6 +6872,7 @@
     "gemini": "Joram",
     "claude": "Joram",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6508,6 +6890,7 @@
     "gemini": "Ocozias",
     "claude": "Ocozias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6525,6 +6908,7 @@
     "gemini": "Reyna Atalia",
     "claude": "Reina Atalia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6542,6 +6926,7 @@
     "gemini": "Joas",
     "claude": "Joas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6559,6 +6944,7 @@
     "gemini": "Amasias",
     "claude": "Amasias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6576,6 +6962,7 @@
     "gemini": "Ozias (Azarias)",
     "claude": "Ozias (Azarias)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6593,6 +6980,7 @@
     "gemini": "Jeroboam",
     "claude": "Jeroboam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6610,6 +6998,7 @@
     "gemini": "Nadab",
     "claude": "Nadab",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6627,6 +7016,7 @@
     "gemini": "Baasa",
     "claude": "Baasa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6644,6 +7034,7 @@
     "gemini": "Ela",
     "claude": "Ela",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6661,6 +7052,7 @@
     "gemini": "Zimri",
     "claude": "Zimri",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6678,6 +7070,7 @@
     "gemini": "Agkagiddan da Omri ken Tibni",
     "claude": "Omri ken Tibni a sangsangkamaysa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6695,6 +7088,7 @@
     "gemini": "Omri (agmaymaysa)",
     "claude": "Omri (a maymaysa)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6712,6 +7106,7 @@
     "gemini": "Ahab",
     "claude": "Acab",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6729,6 +7124,7 @@
     "gemini": "Joram",
     "claude": "Joram",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6746,6 +7142,7 @@
     "gemini": "Jehu",
     "claude": "Jehu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6763,6 +7160,7 @@
     "gemini": "Joacaz",
     "claude": "Joacaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6780,6 +7178,7 @@
     "gemini": "Da Joacaz ken Joas",
     "claude": "Joacaz ken Joas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6797,6 +7196,7 @@
     "gemini": "Joas (agmaymaysa)",
     "claude": "Joas (a maymaysa)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6814,6 +7214,7 @@
     "gemini": "Jeroboam II",
     "claude": "Jeroboam II",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6831,6 +7232,7 @@
     "gemini": "Elias",
     "claude": "Elias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6848,6 +7250,7 @@
     "gemini": "Eliseo",
     "claude": "Eliseo",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6865,6 +7268,7 @@
     "gemini": "Jonas",
     "claude": "Jonas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6882,6 +7286,7 @@
     "gemini": "Amos",
     "claude": "Amos",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6899,6 +7304,7 @@
     "gemini": "Joel",
     "claude": "Joel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6916,6 +7322,7 @@
     "gemini": "Jotam",
     "claude": "Jotam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6933,6 +7340,7 @@
     "gemini": "Acaz",
     "claude": "Acaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6950,6 +7358,7 @@
     "gemini": "Ezequias",
     "claude": "Ezequias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6967,6 +7376,7 @@
     "gemini": "Manases",
     "claude": "Manases",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6984,6 +7394,7 @@
     "gemini": "Amon",
     "claude": "Amon",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7001,6 +7412,7 @@
     "gemini": "Josias",
     "claude": "Josias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7018,6 +7430,7 @@
     "gemini": "Joacaz",
     "claude": "Joacaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7035,6 +7448,7 @@
     "gemini": "Joacim",
     "claude": "Joaquim",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7052,6 +7466,7 @@
     "gemini": "Joaquin",
     "claude": "Joaquin",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7069,6 +7484,7 @@
     "gemini": "Sedequias",
     "claude": "Sedequias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7086,6 +7502,7 @@
     "gemini": "Zacarias",
     "claude": "Zacarias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7103,6 +7520,7 @@
     "gemini": "Sallum",
     "claude": "Salum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7120,6 +7538,7 @@
     "gemini": "Menahem",
     "claude": "Menahem",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7137,6 +7556,7 @@
     "gemini": "Pekaia",
     "claude": "Pecaias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7154,6 +7574,7 @@
     "gemini": "Peka",
     "claude": "Peca",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7171,6 +7592,7 @@
     "gemini": "Oseas",
     "claude": "Oseas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7188,6 +7610,7 @@
     "gemini": "Oseas",
     "claude": "Oseas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7205,6 +7628,7 @@
     "gemini": "Isaias",
     "claude": "Isaias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7222,6 +7646,7 @@
     "gemini": "Mikias",
     "claude": "Miqueas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7239,6 +7664,7 @@
     "gemini": "Sofonias",
     "claude": "Sofonias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7256,6 +7682,7 @@
     "gemini": "Nahum",
     "claude": "Nahum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7273,6 +7700,7 @@
     "gemini": "Jeremias",
     "claude": "Jeremias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7290,6 +7718,7 @@
     "gemini": "Habacuc",
     "claude": "Habacuc",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7307,6 +7736,7 @@
     "gemini": "Daniel",
     "claude": "Daniel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7324,6 +7754,7 @@
     "gemini": "Ezequiel",
     "claude": "Ezequiel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7341,6 +7772,7 @@
     "gemini": "Abdias",
     "claude": "Abdias",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7358,6 +7790,7 @@
     "gemini": "Daniel 2:32, 36-38; 7:4",
     "claude": "Daniel 2:32, 36-38; 7:4",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7375,6 +7808,7 @@
     "gemini": "Daniel 2:32, 39; 7:5",
     "claude": "Daniel 2:32, 39; 7:5",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7392,6 +7826,7 @@
     "gemini": "Daniel 2:32, 39; 7:6",
     "claude": "Daniel 2:32, 39; 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7409,6 +7844,7 @@
     "gemini": "Daniel 2:33, 40; 7:7",
     "claude": "Daniel 2:33, 40; 7:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7426,6 +7862,7 @@
     "gemini": "Daniel 2:33, 41-43",
     "claude": "Daniel 2:33, 41-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7443,6 +7880,7 @@
     "gemini": "Babilonia",
     "claude": "Babilonia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7460,6 +7898,7 @@
     "gemini": "Medo-Persia",
     "claude": "Medo-Persia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7477,6 +7916,7 @@
     "gemini": "Grecia",
     "claude": "Grecia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7494,6 +7934,7 @@
     "gemini": "Roma",
     "claude": "Roma",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7511,6 +7952,7 @@
     "gemini": "Anglo-America",
     "claude": "Anglo-Amerika",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7528,6 +7970,7 @@
     "gemini": "Ari Nabucodonosor",
     "claude": "Ari Nabucodonosor",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7545,6 +7988,7 @@
     "gemini": "dadaelenna ti Jerusalem",
     "claude": "pinukaw ti Jerusalem",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7562,6 +8006,7 @@
     "gemini": "Parukmaenna ti Babilonia",
     "claude": "Nanabsog ti Babilonia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7579,6 +8024,7 @@
     "gemini": "Ibilin ni Ciro ti panagsubli",
     "claude": "Inorder ni Ciro ti panagsubli",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7596,6 +8042,7 @@
     "gemini": "dagiti Judio idiay Jerusalem",
     "claude": "dagiti Judio iti Jerusalem",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7613,6 +8060,7 @@
     "gemini": "Alejandro a Dakkel",
     "claude": "Alexander ti Dakkel",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7630,6 +8078,7 @@
     "gemini": "parukmaenna ti Persia",
     "claude": "nanabsog ti Persia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7647,6 +8096,7 @@
     "gemini": "Iturayanna ti Israel",
     "claude": "Nangturay iti Israel",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7664,6 +8114,7 @@
     "gemini": "Dadaelenna ti Jerusalem",
     "claude": "Pinukaw ti Jerusalem",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7681,6 +8132,7 @@
     "gemini": "Kabayatan ti Gubat Sangalubongan I,",
     "claude": "Iti panawen ti Gubat ti Lubong I,",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7698,6 +8150,7 @@
     "gemini": "Ti Anglo-Amerikano a Pannakabalin ti Lubong",
     "claude": "Puersa ti Lubong Anglo-Amerikano",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7715,6 +8168,7 @@
     "gemini": "timmaud",
     "claude": "nagrugi",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7732,6 +8186,7 @@
     "gemini": "607 K.K.P.",
     "claude": "607 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7749,6 +8204,7 @@
     "gemini": "539 K.K.P.",
     "claude": "539 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7766,6 +8222,7 @@
     "gemini": "537 K.K.P.",
     "claude": "537 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7783,6 +8240,7 @@
     "gemini": "331 K.K.P.",
     "claude": "331 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7800,6 +8258,7 @@
     "gemini": "63 K.K.P.",
     "claude": "63 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7817,6 +8276,7 @@
     "gemini": "70 K.P.",
     "claude": "70 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7834,6 +8294,7 @@
     "gemini": "1914-1918 K.P.",
     "claude": "1914-1918 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7851,6 +8312,7 @@
     "gemini": "Apocalipsis 12:9",
     "claude": "Rebelasion 12:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7868,6 +8330,7 @@
     "gemini": "Aramid 7:6",
     "claude": "Aramid 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7885,6 +8348,7 @@
     "gemini": "770-256 K.K.P.",
     "claude": "770-256 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7902,6 +8366,7 @@
     "gemini": "1943 – 1513 K.K.P.",
     "claude": "1943 – 1513 T.A.K.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7919,6 +8384,7 @@
     "gemini": "25-220 K.P.",
     "claude": "25-220 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7936,6 +8402,7 @@
     "gemini": "368-581 K.P.",
     "claude": "368-581 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7953,6 +8420,7 @@
     "gemini": "420-589 K.P.",
     "claude": "420-589 K.P.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7970,6 +8438,7 @@
     "gemini": "Julius",
     "claude": "Julio",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -7987,6 +8456,7 @@
     "gemini": "Caligula",
     "claude": "Caligula",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8004,6 +8474,7 @@
     "gemini": "Nero",
     "claude": "Neron",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8021,6 +8492,7 @@
     "gemini": "Galba, Otho ken Vitellius (Tawen dagiti Uppat nga Emperador)",
     "claude": "Galba, Oton ken Vitelio (Tawen dagiti Uppat a Emperador)",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8038,6 +8510,7 @@
     "gemini": "Vespasian",
     "claude": "Vespasiano",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8055,6 +8528,7 @@
     "gemini": "Covid-19",
     "claude": "Covid-19",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8072,6 +8546,7 @@
     "gemini": "Umuna a Konsilio ti Nicaea",
     "claude": "Umuna a Konseho ti Nicea",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8089,6 +8564,7 @@
     "gemini": "Dagiti Papiro ti Oxyrhynchus",
     "claude": "Papiro ti Oxyrhynchus",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8106,6 +8582,7 @@
     "gemini": "Papiro P52",
     "claude": "Papiro P52",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8123,6 +8600,7 @@
     "gemini": "Dinastia a Qing",
     "claude": "Dinasta Qing",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8140,6 +8618,7 @@
     "gemini": "Dinastia a Ming iti imperio a China",
     "claude": "Dinasta Ming iti imperyal nga China",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8157,6 +8636,7 @@
     "gemini": "Yuan",
     "claude": "Yuan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8174,6 +8654,7 @@
     "gemini": "Abagatan a Song",
     "claude": "Song ti Abagatan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8191,6 +8672,7 @@
     "gemini": "Amianan a Song",
     "claude": "Song ti Amianan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8208,6 +8690,7 @@
     "gemini": "Laud a Xia",
     "claude": "Xia ti Laud",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8225,6 +8708,7 @@
     "gemini": "Nicolaus Copernicus",
     "claude": "Nicolás Copérnico",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8242,6 +8726,7 @@
     "gemini": "Galileo Galilei",
     "claude": "Galileo Galilei",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8259,6 +8744,7 @@
     "gemini": "Isaac Newton",
     "claude": "Isaac Newton",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8276,6 +8762,7 @@
     "gemini": "Dinastia a Shang",
     "claude": "Dinasta Shang",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8293,6 +8780,7 @@
     "gemini": "Laud a Zhou",
     "claude": "Zhou ti Laud",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8310,6 +8798,7 @@
     "gemini": "Daya a Zhou",
     "claude": "Zhou ti Daya",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8327,6 +8816,7 @@
     "gemini": "Laud a Han",
     "claude": "Han ti Laud",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8344,6 +8834,7 @@
     "gemini": "Daya a Han",
     "claude": "Han ti Daya",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8361,6 +8852,7 @@
     "gemini": "China",
     "claude": "China",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8378,6 +8870,7 @@
     "gemini": "China",
     "claude": "China",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8395,6 +8888,7 @@
     "gemini": "Dagiti dinastia iti Amianan",
     "claude": "Dinasta ti Amianan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8412,6 +8906,7 @@
     "gemini": "Dagiti dinastia iti Abagatan",
     "claude": "Dinasta ti Abagatan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8429,6 +8924,7 @@
     "gemini": "Dinastia a Tang",
     "claude": "Dinasta Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8446,6 +8942,7 @@
     "gemini": "Imperio a Bizantino",
     "claude": "Imperio Bizantino",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8463,6 +8960,7 @@
     "gemini": "Imperio nga Otomano",
     "claude": "Imperio Otomano",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8480,6 +8978,7 @@
     "gemini": "Genghis Khan",
     "claude": "Gengis Kan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8497,6 +8996,7 @@
     "gemini": "Imperio nga Inca",
     "claude": "Imperio Inca",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8514,6 +9014,7 @@
     "gemini": "Imperio a Gupta",
     "claude": "Imperio Gupta",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8531,6 +9032,7 @@
     "gemini": "Teotihuacan",
     "claude": "Teotihuacan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8548,6 +9050,7 @@
     "gemini": "Kalipato nga Abbasid",
     "claude": "Califato Abasida",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8565,6 +9068,7 @@
     "gemini": "Sultanato a Mamluk",
     "claude": "Sultanato Mameluco",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8582,6 +9086,7 @@
     "gemini": "Al-Ghazali",
     "claude": "Al-Ghazali",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8599,6 +9104,7 @@
     "gemini": "Biblia a Wulfila",
     "claude": "Biblia ni Wulfila",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8616,6 +9122,7 @@
     "gemini": "Dinastia a Trần",
     "claude": "Dinasta Trần",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8633,6 +9140,7 @@
     "gemini": "Dinastia a Lê",
     "claude": "Dinasta Lê",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8650,6 +9158,7 @@
     "gemini": "Dagiti appo a Trịnh ken dagiti appo a Nguyễn",
     "claude": "Dagiti ginong Trịnh ken dagiti ginong Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8667,6 +9176,7 @@
     "gemini": "Imperio a Seljuk",
     "claude": "Imperio Selyucida",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8684,6 +9194,7 @@
     "gemini": "Dagiti Vandalo",
     "claude": "Vandalo",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8701,6 +9212,7 @@
     "gemini": "Pagarian dagiti Lombardo",
     "claude": "Pagarian ti Lombardo",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   }
 ]

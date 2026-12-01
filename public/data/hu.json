@@ -3,7 +3,7 @@
     "key": "pdf_title",
     "text": "6000 éves emberi történelem vizualizálva",
     "english": "6,000 Years of Human History — A Timeline",
-    "notes": "2026-11-24",
+    "notes": "2026-12-01",
     "tag": "text",
     "checked": "False",
     "checked_by": " ",
@@ -14,6 +14,7 @@
     "gemini": "Az emberi történelem 6000 éve – Idővonal",
     "claude": "Az emberi történelem 6000 éve – Időrend",
     "deepl": "Az emberiség 6000 éves története – Idővonal",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -31,6 +32,7 @@
     "gemini": "Az emberi történelem idővonala i. e. 4000-től napjainkig",
     "claude": "Az emberi történelem időrendje i. e. 4000-től napjainkig",
     "deepl": "Az emberi történelem idővonala i. e. 4000-től napjainkig",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -48,6 +50,7 @@
     "gemini": "i. e.",
     "claude": "i. e.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -65,6 +68,7 @@
     "gemini": "i. sz.",
     "claude": "i. sz.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -82,6 +86,7 @@
     "gemini": "hónap",
     "claude": "hónap",
     "deepl": "hónap",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -99,6 +104,7 @@
     "gemini": "hónapok",
     "claude": "hónap",
     "deepl": "hónapok",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -116,6 +122,7 @@
     "gemini": "nap",
     "claude": "nap",
     "deepl": "nap",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -133,6 +140,7 @@
     "gemini": "napok",
     "claude": "nap",
     "deepl": "napok",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -150,6 +158,7 @@
     "gemini": "–",
     "claude": "tól/től",
     "deepl": "hogy",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -167,6 +176,7 @@
     "gemini": "Vízözön",
     "claude": "Özönvíz",
     "deepl": "Örvén",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -184,6 +194,7 @@
     "gemini": "i. e. 1593-tól i. e. 1473-ig – 120 év",
     "claude": "i. e. 1593-tól i. e. 1473-ig – 120 év",
     "deepl": "Kr. e. 1593–1473 – 120 év",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -201,6 +212,7 @@
     "gemini": "i. e. 1513 niszán havától i. e. 1034 ziv haváig",
     "claude": "i. e. 1513 Niszán hónaptól i. e. 1034 Zív hónapig",
     "deepl": "Kr. e. 1513. niszán – Kr. e. 1034. ziv.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -218,6 +230,7 @@
     "gemini": "Jézus megkeresztelkedése i. sz. 29 őszén",
     "claude": "Jézust i. sz. 29 őszén megkeresztelték",
     "deepl": "Jézus Kr. u. 29 őszén keresztelkedett meg.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -235,6 +248,7 @@
     "gemini": "év",
     "claude": "év",
     "deepl": "év",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -252,6 +266,7 @@
     "gemini": "év",
     "claude": "év",
     "deepl": "évek",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -269,6 +284,7 @@
     "gemini": "év",
     "claude": "év",
     "deepl": "évek",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -286,6 +302,7 @@
     "gemini": "éves korában király lett",
     "claude": " ",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -303,6 +320,7 @@
     "gemini": "Izrael a pusztában i. e. 1513-tól i. e. 1473-ig – 40 év",
     "claude": "Izrael a pusztában i. e. 1513-tól i. e. 1473-ig – 40 év",
     "deepl": "Izrael a pusztában Kr. e. 1513–1473 – 40 év",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -320,6 +338,7 @@
     "gemini": "i. e. 1473-tól i. e. 1117-ig – 356 év",
     "claude": "i. e. 1473-tól i. e. 1117-ig – 356 év",
     "deepl": "Kr. e. 1473–1117 – 356 év",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -337,6 +356,7 @@
     "gemini": "A bírák kora",
     "claude": "A bírák kora",
     "deepl": "A bírák kora",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -354,6 +374,7 @@
     "gemini": "479 év a templom építéséig – 1Királyok 6:1",
     "claude": "479 év a templomépítésig – 1Királyok 6:1",
     "deepl": "479 év a templom építéséig – 1 Királyok 6:1",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -371,6 +392,7 @@
     "gemini": "69 hét a Messiásig – Dániel 9:25",
     "claude": "69 hét a Messiásig – Dániel 9:25",
     "deepl": "69 hét a Messiásig – Dániel 9:25",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -388,6 +410,7 @@
     "gemini": "Jézus 3,5 éves szolgálata, kivégezve i. sz. 33 niszán 14-én",
     "claude": "Jézus 3,5 éves szolgálata, kivégezték i. sz. 33 Niszán 14-én",
     "deepl": "3,5 évnyi Jézus szolgálata, kivégzés: Kr. u. 33. év niszán hónapjának 14. napján.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -405,6 +428,7 @@
     "gemini": "Jézus születése i. e. 2-ben",
     "claude": "Jézus i. e. 2-ben született",
     "deepl": "Jézus i. e. 2-ben született.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -422,6 +446,7 @@
     "gemini": "i. e. 607-től i. e. 537-ig – 70 év (Jeremiás 25:11)",
     "claude": "i. e. 607-től i. e. 537-ig – 70 év (Jeremiás 25:11)",
     "deepl": "Kr. e. 607–537 – 70 év (Jeremiás 25:11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -439,6 +464,7 @@
     "gemini": "Száműzetés",
     "claude": "Fogság",
     "deepl": "Száműzetés",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -456,6 +482,7 @@
     "gemini": "7 idő – 2520 év a Messiási Királyságig, i. sz. 1914 (Dániel 4:23)",
     "claude": "7 idő – 2520 év a Messiási Királyságig i. sz. 1914 (Dániel 4:23)",
     "deepl": "7-szer – 2520 év a Messiási Királyságig, 1914-ben (Dániel 4:23)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -473,6 +500,7 @@
     "gemini": "Első világháború – 1914–1918",
     "claude": "I. világháború – 1914–1918",
     "deepl": "Az első világháború – 1914–1918",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -490,6 +518,7 @@
     "gemini": "Második világháború – 1939–1945",
     "claude": "II. világháború – 1939–1945",
     "deepl": "A második világháború – 1939–1945",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -507,6 +536,7 @@
     "gemini": "Harmincéves háború Európában 1618–1648",
     "claude": "Harmincéves háború Európában 1618–1648",
     "deepl": "A harmincéves háború Európában, 1618–1648",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -524,6 +554,7 @@
     "gemini": "110 év",
     "claude": "110 év",
     "deepl": "110 év",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -541,6 +572,7 @@
     "gemini": "több mint 85 év",
     "claude": "több mint 85 év",
     "deepl": "több mint 85 éve",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -558,6 +590,7 @@
     "gemini": "Pál első misszionárius útja kb. i. sz. 47–48-ban Barnabással és János Márkkal",
     "claude": "Pál első missziós útja kb. i. sz. 47–48, Barnabással és János Márkkal",
     "deepl": "Pál első missziós útja, Kr. u. 47–48 körül, Barnabással és János Márkkal",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -575,6 +608,7 @@
     "gemini": "A körülmetélkedés ügye Antióxiában, zsinat Jeruzsálemben kb. i. sz. 49-ben",
     "claude": "Körülmetélési kérdés Antiókhiában, jeruzsálemi gyűlés kb. i. sz. 49",
     "deepl": "A körülmetélés kérdése Antiochiában, konferencia Jeruzsálemben, Kr. u. 49 körül.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -592,6 +626,7 @@
     "gemini": "Második misszionárius út kb. i. sz. 49–52-ben Silással (Silvánusszal)",
     "claude": "Pál második missziós útja kb. i. sz. 49–52, Silással (Szilvanusz)",
     "deepl": "Második missziós út, Kr. u. 49–52 körül, Silással (Silvánusszal)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -609,6 +644,7 @@
     "gemini": "Harmadik misszionárius út kb. i. sz. 52–56-ban",
     "claude": "Pál harmadik missziós útja kb. i. sz. 52–56",
     "deepl": "Harmadik missziós út, kb. 52–56-ban",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -626,6 +662,7 @@
     "gemini": "Pál őrizetben Caesareában kb. i. sz. 56–58-ban",
     "claude": "Pál fogságban Cézáreában kb. i. sz. 56–58",
     "deepl": "Pál őrizetben Cezáreában, i. sz. 56–58 körül",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -643,6 +680,7 @@
     "gemini": "Pál első római fogsága kb. i. sz. 59–61-ben",
     "claude": "Pál első római fogságban kb. i. sz. 59–61",
     "deepl": "Pál első római fogsága, kb. 59–61-ben",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -660,6 +698,7 @@
     "gemini": "Pál második római fogsága kb. i. sz. 65-ben, a 2. Timóteus megírása, Pál kivégzése",
     "claude": "Pál második római fogsága kb. i. sz. 65, a 2Timóteusz megírva, Pált kivégezték",
     "deepl": "Pál második római fogsága (kb. 65-ben), a 2. Timóteus-levél megírása, Pál kivégzése",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -677,6 +716,7 @@
     "gemini": "Kivonulás Egyiptomból i. e. 1513 niszán 14-én",
     "claude": "Kivonulás Egyiptomból i. e. 1513 Niszán 14-én",
     "deepl": "Kivonulás Egyiptomból Kr. e. 1513. niszán 14-én.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -694,6 +734,7 @@
     "gemini": "Izrael kettészakadása i. e. 997",
     "claude": "Izrael kettészakadása i. e. 997",
     "deepl": "Izrael felosztása i. e. 997-ben",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -711,6 +752,7 @@
     "gemini": "Szamária pusztulása i. e. 740-ben Asszíria által",
     "claude": "Szamária pusztulása i. e. 740-ben Asszíria által",
     "deepl": "Samária elpusztítása Kr. e. 740-ben Asszíria által",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -728,6 +770,7 @@
     "gemini": "Jeruzsálem pusztulása i. e. 607-ben Babilónia által, 390 évvel a királyság megosztása után (Ezékiel 4:5)",
     "claude": "Jeruzsálem pusztulása i. e. 607-ben Babilon által, 390 évvel a királyság kettészakadása után (Ezékiel 4:5)",
     "deepl": "Jeruzsálem elpusztítása Kr. e. 607-ben Babilon által, 390 évvel a királyság felosztása után (Ezékiel 4:5)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -745,6 +788,7 @@
     "gemini": "A jeruzsálemi templom újjáépítése i. e. 515-ben",
     "claude": "A jeruzsálemi templom újjáépítve i. e. 515-ben",
     "deepl": "A jeruzsálemi templomot Kr. e. 515-ben újjáépítették.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -762,6 +806,7 @@
     "gemini": "Jeruzsálem falának újjáépítése i. e. 455-ben",
     "claude": "Jeruzsálem fala újjáépítve i. e. 455-ben",
     "deepl": "Jeruzsálem falát i. e. 455-ben építették újjá.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -779,6 +824,7 @@
     "gemini": "Jeruzsálem pusztulása i. e. 70-ben Róma által Titus vezetésével",
     "claude": "Jeruzsálem pusztulása i. sz. 70-ben Róma által Titus alatt",
     "deepl": "Jeruzsálem elpusztítása Kr. u. 70-ben, amikor Róma Titus vezetésével meghódította a várost",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -796,6 +842,7 @@
     "gemini": "A nemzetek idejének vége (Lukács 21:24), Isten Királyságának uralkodásának kezdete a mennyben i. sz. 1914",
     "claude": "A nemzetek idejének vége (Lukács 21:24), Isten Királysága megkezdi uralmát a mennyben i. sz. 1914",
     "deepl": "A nemzetek korszakának vége (Lukács 21:24), Isten Királysága 1914-ben kezdi meg uralkodását a mennyben.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -813,6 +860,7 @@
     "gemini": " ",
     "claude": "király lesz … éves korában",
     "deepl": "[kor] évesen lesz király",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -830,6 +878,7 @@
     "gemini": "Jeromos befejezi a Vulgátát (a Biblia latin fordítását) i. sz. 405 körül",
     "claude": "A Vulgata elkészül Jeromos által (a Biblia latin fordítása) kb. i. sz. 405",
     "deepl": "A Vulgata, amelyet Jeromos állított össze (a Biblia latin fordítása), i. sz. 405 körül.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -847,6 +896,7 @@
     "gemini": "A Gutenberg-biblia nyomtatása 1455-ben",
     "claude": "A Gutenberg-Biblia kinyomtatva 1455",
     "deepl": "A Gutenberg-Biblia, 1455-ben nyomtatva",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -864,6 +914,7 @@
     "gemini": "A Keresztény Görög Iratok görög szövegét kiadja rotterdami Desiderius Erasmus 1516-ban",
     "claude": "A Keresztény Görög Iratok görög szövegét kiadja Rotterdami Desiderius Erasmus 1516-ban",
     "deepl": "A keresztény görög szentírások görög nyelvű szövege, amelyet Desiderius Erasmus rotterdami kiadott 1516-ban",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -881,6 +932,7 @@
     "gemini": "Luther bibliafordítása 1522 szeptemberében",
     "claude": "Luther Biblia-fordítása 1522 szeptemberében",
     "deepl": "A Luther-féle Bibliafordítás 1522 szeptemberében",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -898,6 +950,7 @@
     "gemini": "Tyndale angol bibliafordítása 1536-ban",
     "claude": "Az angol Biblia-fordítás Tyndale által 1536-ban",
     "deepl": "Tyndale angol nyelvű Bibliafordítása, 1536",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -915,6 +968,7 @@
     "gemini": "Jakab király bibliafordítása 1611-ben",
     "claude": "King James-Biblia 1611",
     "deepl": "Jakab király Bibliája, 1611",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -932,6 +986,7 @@
     "gemini": "Jézus elkezdi szolgálatát i. sz. 29-ben (Lukács 3:1, 21)",
     "claude": "Jézus megkezdi szolgálatát i. sz. 29-ben (Lukács 3:1, 21)",
     "deepl": "Jézus Kr. u. 29-ben kezdi meg szolgálatát (Lukács 3:1, 21)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -949,6 +1004,7 @@
     "gemini": "A hetedik hét közepe: „az áldozat megszűnik” (Dániel 9:27)",
     "claude": "A hét közepe – „az áldozat megszűnik\" Dániel 9:27",
     "deepl": "A hét közepén „az áldozat megszűnik” Dániel 9:27",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -966,6 +1022,7 @@
     "gemini": "Kornéliust megkeresztelik a 70 hét végén (Dániel 9:24), i. sz. 36-ban",
     "claude": "Kornéliuszt megkeresztelték a 70 hét végén (Dániel 9:24) i. sz. 36-ban",
     "deepl": "Cornelius a 70 hét leteltével (Dániel 9:24) keresztelkedett meg, Kr. u. 36-ban.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -983,6 +1040,7 @@
     "gemini": "A Kolumbusz előtti korszak vége Amerikában 1492-ben",
     "claude": "A prekolumbiánus korszak vége Amerikában 1492",
     "deepl": "Az amerikai kontinensen a kolumbusz előtti korszak vége: 1492",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1000,6 +1058,7 @@
     "gemini": "Az amerikai 13 gyarmat függetlenségi nyilatkozata 1776-ban",
     "claude": "13 amerikai gyarmat függetlenségi nyilatkozata 1776",
     "deepl": "Az amerikai 13 kolónia függetlenségi nyilatkozata, 1776",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1017,6 +1076,7 @@
     "gemini": "Tischendorf felfedezi a 4. századból származó Codex Sinaiticust 1844-ben",
     "claude": "Tischendorf felfedezi a 4. századi Codex Sinaiticust 1844-ben",
     "deepl": "Tischendorf 1844-ben fedezi fel a 4. századból származó Codex Sinaiticus-t",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1034,6 +1094,7 @@
     "gemini": "A Holt-tengeri tekercsek megírása",
     "claude": "A Holt-tengeri tekercsek megírva",
     "deepl": "A Holt-tengeri tekercsek megírása",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1051,6 +1112,7 @@
     "gemini": "A Szeptuaginta (LXX) lefordítása",
     "claude": "A Septuaginta (LXX) lefordítva",
     "deepl": "A Septuaginta (LXX) fordítása",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1068,6 +1130,7 @@
     "gemini": "Megjelenik a „Zion’s Watch Tower and Herald of Christ’s Presence” (Sioni Őrtorony és Krisztus Jelenlétének Hírnöke) első száma 1879-ben",
     "claude": "A „Sion Őrtornya és Krisztus jelenlétének hírnöke\" első száma megjelenik 1879-ben",
     "deepl": "A „Zion’s Watch Tower and Herald of Christ’s Presence” című lap első száma 1879-ben jelent meg",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1085,6 +1148,7 @@
     "gemini": "A Bibliakutatók felveszik az új nevet – Jehova Tanúi (Ézsaiás 43:10, 12) az ohiói Columbusban, 1931-ben",
     "claude": "A Bibliatanulók új nevet vesznek fel – Jehova Tanúi (Ézsaiás 43:10, 12) Columbusban, Ohio, 1931",
     "deepl": "A Biblia-tanulmányozók új nevet vesznek fel – Jehova Tanúi (Ézsaiás 43:10, 12) – Columbusban, Ohio államban, 1931-ben",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1102,6 +1166,7 @@
     "gemini": "Az Őrtorony Gileád Bíbliaiskola kezdetének napja: 1943. február 1., hétfő",
     "claude": "A Watchtower Biblia Gileád Iskola hétfőn, 1943. február 1-jén megkezdi működését",
     "deepl": "A Gileád-i Őrtorony Bibliaiskola 1943. február 1-jén, hétfőn kezdődik",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1119,6 +1184,7 @@
     "gemini": "A „Szent Írások Új világ fordítása” kiadása Manchesterben, Angliában 1960. június 18-án, amely a Biblia sok helyén visszaállítja Jehova nevét",
     "claude": "A „Szentírás – Új Világ Fordítása\" közzétéve Manchesterben, Angliában 1960. június 18-án, visszavezeti Jehova nevét a Biblia számos helyére",
     "deepl": "Az 1960. június 18-án az angliai Manchesterben megjelent „A Szentírás Új Világ Fordítása” című kiadvány a Biblia számos részében újra bevezeti a Jehova nevet",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1136,6 +1202,7 @@
     "gemini": "A „Szent Írások Új világ fordítása” átdolgozott kiadása a 2013-as évi találkozón, digitális és online használatra optimalizálva",
     "claude": "A „Szentírás – Új Világ Fordítása\" átdolgozott kiadása megjelenik az éves találkozón 2013-ban, digitálisan és online való használatra optimalizálva",
     "deepl": "A 2013-as éves közgyűlésen bemutatták a „Szentírás új világfordítását” című kiadvány átdolgozott változatát, amelyet digitális és online használatra optimalizáltak",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1153,6 +1220,7 @@
     "gemini": "A geopolitikai helyzet elnevezése: „hidegháború”, 1945–1991",
     "claude": "A „hidegháború\" névvel jelölt geopolitikai helyzet 1945–1991",
     "deepl": "A „hidegháború” néven ismert geopolitikai helyzet 1945–1991",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1170,6 +1238,7 @@
     "gemini": "A Codex Sinaiticus megírása",
     "claude": "Codex Sinaiticus megírva",
     "deepl": "A Codex Sinaiticus megírása",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1187,6 +1256,7 @@
     "gemini": "A Codex Vaticanus megírása",
     "claude": "Codex Vaticanus megírva",
     "deepl": "A Codex Vaticanus megírása",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1204,6 +1274,7 @@
     "gemini": "A Leningrádi kódex megírása Kairóban, i. sz. 1008-ban",
     "claude": "A Leningrádi Kódex megírva Kairóban i. sz. 1008-ban",
     "deepl": "A Leningrádi kódex, amelyet Kr. u. 1008-ban Kairóban írtak",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1221,6 +1292,7 @@
     "gemini": "János megírja a „Jelenések könyvét” a Patmosz szigetén tolmácsolt száműzetése alatt, i. sz. 96–98-ban",
     "claude": "János megírja a „Jelenéseket\" a Patmosz szigetén töltött száműzetés alatt, i. sz. 96–98",
     "deepl": "János a „Jelenések” című művet a Patmosz-szigeten töltött száműzetése alatt írta, Kr. u. 96–98 között.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1238,6 +1310,7 @@
     "gemini": "Buddha – Sziddhárta Gautama i. e. 563 körül – i. e. 483 körül",
     "claude": "Buddha – Sziddhártha Gautama kb. i. e. 563 – kb. i. e. 483",
     "deepl": "A Buddha – Siddhártha Gautama, i. e. kb. 563–kb. 483",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1255,6 +1328,7 @@
     "gemini": "Buddha alternatív korszaka i. e. 480–400 körül",
     "claude": "Buddha alternatív időszámítás szerint kb. i. e. 480–400",
     "deepl": "Buddha (más források szerint i. e. 480–400 körül)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1272,6 +1346,7 @@
     "gemini": "Mohamed i. sz. 570–632 körül",
     "claude": "Mohamed kb. 570–632",
     "deepl": "Mohammed, kb. 570–632",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1289,6 +1364,7 @@
     "gemini": "Konfuciusz i. e. 551 körül – i. e. 479 körül",
     "claude": "Konfuciusz kb. i. e. 551 – kb. i. e. 479",
     "deepl": "Konfuciusz, i. e. 551 körül – i. e. 479 körül",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1306,6 +1382,7 @@
     "gemini": "Hidzsra – Utazás Mekkából Medinába, i. sz. 622. július 16.",
     "claude": "Hidzsra – Utazás Mekkából Medinába 622. július 16-án",
     "deepl": "Hijra – Utazás Mekkából Medinába, 622. július 16.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1323,6 +1400,7 @@
     "gemini": "I. e. 1553 Mózesnek el kell menekülnie Egyiptomból – 2Mózes 2:15, Cselekedetek 7:23",
     "claude": "I. e. 1553 Mózesnek el kell menekülnie Egyiptomból – 2Mózes 2:15; Cselekedetek 7:23",
     "deepl": "Kr. e. 1553. Mózesnek el kell menekülnie Egyiptomból – II. Mózes 2:15, Apostolok cselekedetei 7:23",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1340,6 +1418,7 @@
     "gemini": "I. e. 1513 Egyiptomot sújtja a 10 csapás",
     "claude": "I. e. 1513 Egyiptomot 10 csapás sújtja",
     "deepl": "Kr. e. 1513-ban Egyiptomot 10 csapás éri",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1357,6 +1436,7 @@
     "gemini": "Józsefet 17 éves korában eladják rabszolgának – 1Mózes 37:2",
     "claude": "Józsefet 17 évesen rabszolgaként eladják – 1Mózes 37:2",
     "deepl": "Józsefet 17 éves korában rabszolgának adták el – 1Móz 37:2",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1374,6 +1454,7 @@
     "gemini": "400 éves sanyargatás (Cselekedetek 7:6) – Izmael, i. e. 1913",
     "claude": "400 éves nyomorgatás (Cselekedetek 7:6) – Izmáel i. e. 1913",
     "deepl": "400 éves szenvedés (ApCsel 7:6) – Izmael, i. e. 1913",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1391,6 +1472,7 @@
     "gemini": "Nagy Sándor (Dániel 11:3)",
     "claude": "Nagy Sándor (Dániel 11:3)",
     "deepl": "Nagy Sándor (Dániel 11:3)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1408,6 +1490,7 @@
     "gemini": "Nagy Círus, Kambüszész II., I. Dáriusz i. e. 490, I. Xerxész i. e. 480 (Eszter férje, Dániel 11:2)",
     "claude": "Nagy Kürosz, II. Kambüszész, I. Dareiosz i. e. 490, I. Xerxész i. e. 480 (Eszter férje, Dániel 11:2)",
     "deepl": "Cyrus Nagy, Kambüszész II., Dáriusz I. i. e. 490, Xerxész I. i. e. 480 (Eszter férje, Dániel 11:2)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1425,6 +1508,7 @@
     "gemini": "I. Szeleukosz Nikatór (5. versek) Szíria III. Antiokhoszig (10. versek) és IV. Szeleukoszig (18–19. versek) egészen Oktávianusig (20. vers) és Tibériusig (21–24. versek)",
     "claude": "I. Szeleukosz Nikatór (5. v.) Szíriától III. Antiokhoszig (10. v.) és IV. Szeleukoszig (18–19. v.) egészen Octavianusig (20. v.) és Tiberiusig (21–24. v.)",
     "deepl": "I. Szeleukosz Nikátor (5. vers) – Szíria – III. Antiokhosz (10. vers) és IV. Szeleukosz (18., 19. vers) – egészen Oktaviánusig (20. vers) és Tiberiusig (21–24. vers)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1442,6 +1526,7 @@
     "gemini": "Az észak királya",
     "claude": "Az északi király",
     "deepl": "Az Észak Királya",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1459,6 +1544,7 @@
     "gemini": "I., II., III., IV. Ptolemaiosz (11–12. versek), V. Ptolemaiosz (15–16. versek) az i. e. 31-es actiumi csatáig",
     "claude": "I., II., III., IV. Ptolemaiosz (11–12. v.), V. Ptolemaiosz (15–16. v.) egészen az actiumi csatáig i. e. 31-ben",
     "deepl": "I., II., III., IV. (11., 12.) és V. (15., 16.) Ptolemaiosz az i. e. 31-es actiumi csatáig.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1476,6 +1562,7 @@
     "gemini": "A dél királya",
     "claude": "A déli király",
     "deepl": "A Dél Királya",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1493,6 +1580,7 @@
     "gemini": "Brit Birodalom 1870, angol-amerikai világbirodalom 1914 óta",
     "claude": "A Brit Birodalom 1870, angolszász világhatalom 1914 óta",
     "deepl": "A Brit Birodalom 1870-ben, az angol–amerikai világhatalom 1914 óta",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1510,6 +1598,7 @@
     "gemini": "A dél királya",
     "claude": "A déli király",
     "deepl": "A Dél Királya",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1527,6 +1616,7 @@
     "gemini": "Németország I. Vilmos császárral 1871 (28. vers), 1914 (29. vers), 1935 (30b. vers), 1939 (31a. vers)",
     "claude": "Németország I. Vilmos császárral 1871 (28. v.), 1914 (29. v.), 1935 (30b. v.), 1939 (31a. v.)",
     "deepl": "Németország I. Vilmos császárral: 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1544,6 +1634,7 @@
     "gemini": "Észak",
     "claude": "Észak",
     "deepl": "Észak",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1561,6 +1652,7 @@
     "gemini": "Szovjetunió 1945–1991 (Dániel 11:32–39, 40b, 41)",
     "claude": "Szovjetunió 1945–1991 (Dániel 11:32–39, 40b, 41)",
     "deepl": "Szovjetunió 1945–1991 (Dániel 11:32–39, 40b, 41)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1578,6 +1670,7 @@
     "gemini": "Oroszország 2017 óta (w20 május)",
     "claude": "Oroszország 2017 óta (w20 május)",
     "deepl": "Oroszország 2017 óta (2020. május)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1595,6 +1688,7 @@
     "gemini": "Krisztus jelenléte, a világrendszer vége (Máté 24:3), az utolsó napok (2 Timóteusz 3:1)",
     "claude": "Krisztus jelenléte, a dolgok rendszerének befejezése (Máté 24:3), az utolsó napok (2Timóteusz 3:1)",
     "deepl": "Krisztus jelenléte, a dolgok rendjének vége (Máté 24:3), az utolsó napok (2. Timóteus 3:1)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1612,6 +1706,7 @@
     "gemini": "Utolsó napok",
     "claude": "Utolsó napok",
     "deepl": "Az elmúlt napok",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1629,6 +1724,7 @@
     "gemini": "II. Szurjavarman király felépíti az Angkor Watot 1113–1150",
     "claude": "II. Szúryavarman felépíti Angkor Watot 1113–1150",
     "deepl": "II. Suryavarman király 1113 és 1150 között építtette az Angkor Watot",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1646,6 +1742,7 @@
     "gemini": "A párizsi Notre-Dame építése 1163–1260",
     "claude": "A párizsi Notre-Dame felépítve 1163–1260",
     "deepl": "A párizsi Notre-Dame-székesegyház, építési ideje: 1163–1260",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1663,6 +1760,7 @@
     "gemini": "Bábel tornyának építése",
     "claude": "A bábeli torony felépítve",
     "deepl": "A Bábel-torony felépítése",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1680,6 +1778,7 @@
     "gemini": "400 éves sanyargatás",
     "claude": "400 éves nyomorgatás",
     "deepl": "400 éves szenvedés",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1697,6 +1796,7 @@
     "gemini": "Lót felesége",
     "claude": "Lót felesége",
     "deepl": "Lót felesége",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1714,6 +1814,7 @@
     "gemini": "Lót leányai",
     "claude": "Lót lányai",
     "deepl": "Lót leányai",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1731,6 +1832,7 @@
     "gemini": "Moáb (idősebb leány)",
     "claude": "Móáb (idősebb lány)",
     "deepl": "Moab (idősebb lánya)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1748,6 +1850,7 @@
     "gemini": "Rosette-i kő i. e. 196",
     "claude": "Rosette-i kő i. e. 196",
     "deepl": "Rosetta-kő, Kr. e. 196.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1765,6 +1868,7 @@
     "gemini": "Hérodotosz kb. i. e. 484 – kb. i. e. 425, megírja a Történelem című művét",
     "claude": "Hérodotosz i. e. kb. 484 – kb. 425, megírja A görög-perzsa háborúk történetét",
     "deepl": "Hérodotosz (kb. 484 – kb. 425 e.Kr.) megírja a „Történelem” című művet",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1782,6 +1886,7 @@
     "gemini": "Arisztotelész i. e. 384 – i. e. 322",
     "claude": "Arisztotelész i. e. 384 – 322",
     "deepl": "Arisztotelész, i. e. 384–322",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1799,6 +1904,7 @@
     "gemini": "Ptolemaiosz kb. 100 – kb. 170 i. sz.",
     "claude": "Ptolemaiosz kb. 100 – kb. 170 K.u.",
     "deepl": "Ptolemaiosz, kb. 100 – kb. 170 u. kr.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1816,6 +1922,7 @@
     "gemini": "Püthagorasz kb. i. e. 570 – kb. i. e. 495",
     "claude": "Püthagorasz kb. i. e. 570 – kb. i. e. 495",
     "deepl": "Pitagorasz, i. e. 570 körül – i. e. 495 körül",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1833,6 +1940,7 @@
     "gemini": "Platón kb. i. e. 427 – kb. i. e. 348",
     "claude": "Platón kb. i. e. 427 – kb. i. e. 348",
     "deepl": "Platón, i. e. 427 körül – i. e. 348 körül",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1850,6 +1958,7 @@
     "gemini": "Szókratész kb. i. e. 470 – kb. i. e. 399",
     "claude": "Szókratész kb. i. e. 470 – kb. i. e. 399",
     "deepl": "Szókratész, i. e. 470 körül – i. e. 399 körül",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1867,6 +1976,7 @@
     "gemini": "Josephus Flavius kb. 37 – kb. 100 i. sz.",
     "claude": "Josephus kb. 37 – kb. 100 K.u.",
     "deepl": "Josephus, kb. 37 – kb. 100 u. kr.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1884,6 +1994,7 @@
     "gemini": "Cicero i. e. 106–43",
     "claude": "Cicero i. e. 106–43",
     "deepl": "Cicero, Kr. e. 106–43",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1901,6 +2012,7 @@
     "gemini": "Lákisi levelek kb. i. e. 590",
     "claude": "Lákisi levelek kb. i. e. 590",
     "deepl": "Lakis-levelek, i. e. 590 körül",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1918,6 +2030,7 @@
     "gemini": "Lákisi domborművek kb. i. e. 681",
     "claude": "Lákisi domborművek kb. i. e. 681",
     "deepl": "Lakis domborművei, i. e. 681 körül.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1935,6 +2048,7 @@
     "gemini": "Mésa-sztélé (moáb kő) kb. i. e. 840",
     "claude": "Mésa-sztélé (Moábita kő) kb. i. e. 840",
     "deepl": "A Mesha-sztélé (moáb kő) i. e. 840 körül.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1952,6 +2066,7 @@
     "gemini": "Gilgames és Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "claude": "Gilgames és Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "deepl": "Gilgames és Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1969,6 +2084,7 @@
     "gemini": "Gilgames-eposz (Szin-lék-unyinni)",
     "claude": "Gilgames-eposz (Szín-léqi-unninni)",
     "deepl": "Gilgames-eposz (Sîn-lēqi-unninni)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1986,6 +2102,7 @@
     "gemini": "Gergely-naptár 1582",
     "claude": "Gergely-naptár 1582",
     "deepl": "Gergely-naptár, 1582",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2003,6 +2120,7 @@
     "gemini": "kb. i. e. 1600–1046",
     "claude": "kb. i. e. 1600–1046",
     "deepl": "kb. i. e. 1600–1046",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2020,6 +2138,7 @@
     "gemini": "kb. i. e. 1046–771",
     "claude": "kb. i. e. 1046–771",
     "deepl": "kb. i. e. 1046–771",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2037,6 +2156,7 @@
     "gemini": "Csin-dinasztia i. e. 221–207",
     "claude": "Csin i. e. 221–207",
     "deepl": "Qin, i. e. 221–207",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2054,6 +2174,7 @@
     "gemini": "i. e. 207 – i. sz. 9",
     "claude": "i. e. 207 – 9 K.u.",
     "deepl": "Kr. e. 207 – Kr. u. 9",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2071,6 +2192,7 @@
     "gemini": "Három királyság i. sz. 220–280",
     "claude": "Három királyság 220–280 K.u.",
     "deepl": "A három királyság, 220–280-ban",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2088,6 +2210,7 @@
     "gemini": "Tizenhat királyság i. sz. 304–439",
     "claude": "Tizenhat királyság 304–439 K.u.",
     "deepl": "Tizenhat királyság, 304–439",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2105,6 +2228,7 @@
     "gemini": "618–690, 705–907",
     "claude": "618–690, 705–907",
     "deepl": "618–690, 705–907",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2122,6 +2246,7 @@
     "gemini": "690–705 Vu Csou",
     "claude": "690–705 Wu Csou",
     "deepl": "690–705 Wu Zhou",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2139,6 +2264,7 @@
     "gemini": "Tang-dinasztia",
     "claude": "Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2156,6 +2282,7 @@
     "gemini": "Gonghe régensség i. e. 841–828",
     "claude": "Gonghe-régensség i. e. 841–828",
     "deepl": "Gonghe megye, i. e. 841–828",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2173,6 +2300,7 @@
     "gemini": "Asóka (kb. i. e. 304–232) pártfogolja a buddhizmust",
     "claude": "Asóka (kb. i. e. 304–232) terjeszti a buddhizmust",
     "deepl": "Ashoka (kb. i. e. 304–232) népszerűsítette a buddhizmust",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2190,6 +2318,7 @@
     "gemini": "Ezékiás meghosszabbítja a Siloám-alagutat",
     "claude": "Ezékiás kiterjeszti a Siloám-alagutat",
     "deepl": "Hizkija meghosszabbítja a Siloám-alagutat",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2207,6 +2336,7 @@
     "gemini": "Az angol-amerikai világbirodalmat a Dániel 2:33, 41–43-ban szereplő prófécia vasmal és cseréppel elegyített lábfeje jelképezi",
     "claude": "Az angolszász–amerikai kettős világhatalom a Dániel 2:33, 41–43-ban szereplő jövendölésben az agyaggal kevert vas lábakban van jelképezve",
     "deepl": "Az anglo-amerikai kultúrát a Dániel 2:33, 41–43-ban szereplő próféciában az agyaggal kevert vaslábak szimbolizálják.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2224,6 +2354,7 @@
     "gemini": "Manethón megírja az Aegyptiaca című művét",
     "claude": "Manethón megírja az Aegyptiacát",
     "deepl": "Manetho megírja az *Aegyptiaca* című művet",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2241,6 +2372,7 @@
     "gemini": "A nagy Babilon pusztulása (Jelenések 17:3, 15–18; 18:9, 10)",
     "claude": "Nagy Babilon pusztulása (Jelenések 17:3, 15–18; 18:9, 10)",
     "deepl": "Nagy Babilon pusztulása (Jelenések 17:3, 15–18; 18:9, 10)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2258,6 +2390,7 @@
     "gemini": "„Béke és biztonság!” (1Thesszalonika 5:3, ez egy lehetséges időpont, QfR 26/2, 25/11)",
     "claude": "„Béke és biztonság!\" (1Thesszalonika 5:3, ez egy lehetséges értelmezés)",
     "deepl": "„Béke és biztonság!” (1. Thesszalonikiak 5:3, ez egy lehetséges értelmezés, QfR 26/2, 25/11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2275,6 +2408,7 @@
     "gemini": "Magóg fia Góg támadása (Ezékiel 38:1, 2, 9–12, 18–23)",
     "claude": "Góg, Magóg királya megtámadja Isten népét (Ezékiel 38:1, 2, 9–12, 18–23)",
     "deepl": "Magogból származó Góg támadása (Ezékiel 38:1, 2, 9–12, 18–23)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2292,6 +2426,7 @@
     "gemini": "A föld lakosainak megítélése, a juhok és a kecskék elválasztása (Máté 25:31–33)",
     "claude": "A föld lakóit megítélik, elválasztják a juhokat a kecskéktől (Máté 25:31–33)",
     "deepl": "A Föld lakóit megítélik, és elkülönítik a juhokat a kecskéktől (Máté 25:31–33)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2309,6 +2444,7 @@
     "gemini": "A Királyság uralkodóinak egybegyűjtése (Máté 24:31; 1Korintusz 15:50–53; 1Thesszalonika 4:15–17)",
     "claude": "Az ország uralkodóit összegyűjtik (Máté 24:31; 1Korinthosz 15:50–53; 1Thesszalonika 4:15–17)",
     "deepl": "A Királyság uralkodóinak összegyűlése (Máté 24:31; 1 Korinthus 15:50–53; 1 Thesszaloniki 4:15–17)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2326,6 +2462,7 @@
     "gemini": "Armageddon csatája (Jelenések 16:14, 16; Ésaiás 13:9; 2Péter 3:12)",
     "claude": "Az armagedoni csata (Jelenések 16:14, 16; Ézsaiás 13:9; 2Péter 3:12)",
     "deepl": "Az Armageddon-i csata (Jelenések 16:14, 16; Ézsaiás 13:9; 2. Péter 3:12)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2343,6 +2480,7 @@
     "gemini": "Isten Királysága megkezdi 1000 éves uralmát (Jelenések 5:9, 10; 20:4, 6)",
     "claude": "Isten Királysága megkezdi 1000 éves uralmát (Jelenések 5:9, 10; 20:4, 6)",
     "deepl": "Isten Királysága megkezdi ezeréves uralkodását (Jelenések 5:9, 10; 20:4, 6)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2360,6 +2498,7 @@
     "gemini": "Nagy sokaság éli túl Armageddont (Jelenések 7:9, 14; Zsoltárok 37:9–11)",
     "claude": "Nagy sokaság éli túl Armagedont (Jelenések 7:9, 14; Zsoltárok 37:9–11)",
     "deepl": "Hatalmas sokaság éli túl az Armageddont (Jelenések 7:9, 14; Zsoltárok 37:9–11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2377,6 +2516,7 @@
     "gemini": "A világ népessége milliárdban az elmúlt 2000 évben",
     "claude": "A világ népessége milliárdokban az elmúlt 2000 évben",
     "deepl": "A világ népessége milliárdokban az elmúlt 2000 évben",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2394,6 +2534,7 @@
     "gemini": "Khmer Birodalom – Angkori korszak",
     "claude": "Khmer Birodalom – Angkor-korszak",
     "deepl": "Khmer Birodalom – Angkor-korszak",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2411,6 +2552,7 @@
     "gemini": "Szent Római Birodalom – 1512 után Német Nemzet Szent Római Birodalma néven ismert",
     "claude": "Német-római Birodalom – 1512 után Német Nemzet Szent Római Birodalmaként ismert",
     "deepl": "A Német Nemzet Szent Római Birodalma – 1512 után a Német Nemzet Szent Római Birodalmának nevezték",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2428,6 +2570,7 @@
     "gemini": "Mongol Birodalom 1206 – 1294",
     "claude": "Mongol Birodalom 1206–1294",
     "deepl": "Mongol Birodalom 1206–1294",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2445,6 +2588,7 @@
     "gemini": "Maja civilizáció – Klasszikus korszak",
     "claude": "Maja civilizáció – Klasszikus korszak",
     "deepl": "A maja civilizáció – Klasszikus korszak",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2462,6 +2606,7 @@
     "gemini": "Maja civilizáció – Posztklasszikus korszak",
     "claude": "Maja civilizáció – Posztklasszikus korszak",
     "deepl": "A maja civilizáció – posztklasszikus korszak",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2479,6 +2624,7 @@
     "gemini": "Amerika legnagyobb városa, piramisok építése kb. i. sz. 200-ban",
     "claude": "Az Amerika legnagyobb városa, piramisok épültek kb. 200 K.u.",
     "deepl": "Amerika legnagyobb városa, a piramisokat i. sz. 200 körül építették.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2496,6 +2642,7 @@
     "gemini": "Exiguus Dionüszosz, az időszámításunk szerinti (Krisztus utáni) rendszer feltalálója",
     "claude": "Dionysius Exiguus, az Anno Domini rendszer megalkotója",
     "deepl": "Dionysius Exiguus, az Anno Domini kifejezés megalkotója",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2513,6 +2660,7 @@
     "gemini": "Omajjádok",
     "claude": "Omajjád",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2530,6 +2678,7 @@
     "gemini": "III. uri dinasztia 𒋀𒀕𒆠",
     "claude": "Ur III. dinasztia 𒋀𒀕𒆠",
     "deepl": "Ur III-dinasztia 𒋀𒀕𒆠",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2547,6 +2696,7 @@
     "gemini": "Hammurapi 𒄩𒄠𒈬𒊏𒁉",
     "claude": "Hammurapi 𒄩𒄠𒈬𒊏𒁉",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2564,6 +2714,7 @@
     "gemini": "Al-Hvárizmí megírja az Al-Dzsabr (Algebra) című művét",
     "claude": "al-Hvárizmí megírja az Al-Dzsabrt (algebra)",
     "deepl": "al-Khwarizmi megírja az Al-Jabr (Algebra) című művet",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2581,6 +2732,7 @@
     "gemini": "Az Al-Azhar Egyetem megalapítása Kairóban",
     "claude": "Az Al-Azhar Egyetemet megalapítják Kairóban",
     "deepl": "Kairóban megalapítják az Al-Azhar Egyetemet",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2598,6 +2750,7 @@
     "gemini": "Ibn Szína vagy Avicenna",
     "claude": "Ibn Szína vagy Avicenna",
     "deepl": "Ibn Sina vagy Avicenna",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2615,6 +2768,7 @@
     "gemini": "Várható élettartam 75 év",
     "claude": "Várható élettartam 75 év",
     "deepl": "Várható élettartam: 75 év",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2632,6 +2786,7 @@
     "gemini": "430 év: 2Mózes 12:41, Galátzia 3:17",
     "claude": "430 év: 2Mózes 12:41; Galátzia 3:17",
     "deepl": "430 év: II. Mózes 12:41, Galaták 3:17",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2649,6 +2804,7 @@
     "gemini": "A maja naptár számított kezdete i. e. 3114. augusztus 11.",
     "claude": "A maja naptár kiszámított kezdete i. e. augusztus 11., 3114",
     "deepl": "A maja naptár kezdete: Kr. e. 3114. augusztus 11.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2666,6 +2822,7 @@
     "gemini": "kb. i. e. 2070 – kb. i. e. 1600; A korszakra először a Nyugati Csou-dinasztia idején utaltak",
     "claude": "kb. i. e. 2070 – kb. i. e. 1600; a korszakra először a nyugati Csou-korban utalnak",
     "deepl": "kb. 2070 – kb. 1600 BC; erre a korszakra először a Nyugati Csou-korszakban utaltak",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2683,6 +2840,7 @@
     "gemini": "Hszia-dinasztia Kínában",
     "claude": "Hsia-dinasztia Kínában",
     "deepl": "A Hsia-dinasztia Kínában",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2700,6 +2858,7 @@
     "gemini": "i. e. 32. szeptember 3.",
     "claude": "I. e. szeptember 3., 32",
     "deepl": "Kr. e. 32. szeptember 3.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2717,6 +2876,7 @@
     "gemini": "József és Jákob újra találkozik Egyiptomban – i. e. 1728 (1Móz 45:11; 47:9)",
     "claude": "József és Jákob újra találkoznak Egyiptomban – i. e. 1728 (1Móz 45:11; 47:9)",
     "deepl": "József és Jákób újra találkoztak Egyiptomban – i. e. 1728 (1Móz 45:11; 47:9)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2734,6 +2894,7 @@
     "gemini": "A déli király Dániel 11. fejezetéből",
     "claude": "A Dél királya a Dániel 11-ből",
     "deepl": "A Dél királya a Dániel 11. fejezetéből",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2751,6 +2912,7 @@
     "gemini": "Dániel 11 szerinti északi király",
     "claude": "Az Észak királya a Dániel 11-ből",
     "deepl": "Az Észak Királya a Dániel 11. fejezetéből",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2768,6 +2930,7 @@
     "gemini": "Dániel 2 szerinti vaslábak",
     "claude": "Vasból való lábak a Dániel 2-ből",
     "deepl": "Vaslábak a Dániel 2. fejezetéből",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2785,6 +2948,7 @@
     "gemini": "Ezüstkódex, kb. 505",
     "claude": "Codex Argenteus kb. 505 (Wulfila Bibliájának írott másolata)",
     "deepl": "Codex Argenteus, kb. 505",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2802,6 +2966,7 @@
     "gemini": "Nguyễn",
     "claude": "Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2819,6 +2984,7 @@
     "gemini": "Edo-kor Japánban",
     "claude": "Edo-korszak Japánban",
     "deepl": "Az Edo-korszak Japánban",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2836,6 +3002,7 @@
     "gemini": "Meidzsi",
     "claude": "Meidzsi",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2853,6 +3020,7 @@
     "gemini": "Amerikai polgárháború 1861-1865",
     "claude": "Amerikai polgárháború 1861–1865",
     "deepl": "Az amerikai polgárháború, 1861–1865",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2870,6 +3038,7 @@
     "gemini": "Aleppói kódex, kb. 920",
     "claude": "Aleppói kódex kb. 920",
     "deepl": "Aleppói kódex, kb. 920",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2887,6 +3056,7 @@
     "gemini": "Vandálok és alánok királysága 435 – 534",
     "claude": "A vandálok és alánok királysága 435–534",
     "deepl": "A vandálok és az alánok királysága 435–534",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2904,6 +3074,7 @@
     "gemini": "kb. 481/509 – 843, Merovingok 751-ig, utána a Karolingok",
     "claude": "kb. 481/509–843, meroving 751-ig, majd karoling",
     "deepl": "kb. 481/509 – 843, 751-ig meroving, utána karoling",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2921,6 +3092,7 @@
     "gemini": "Frank királyság",
     "claude": "Frank Királyság",
     "deepl": "A frankok királysága",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2938,6 +3110,7 @@
     "gemini": "Százéves háború 1337 – 1453",
     "claude": "Százéves háború 1337–1453",
     "deepl": "Százéves háború, 1337–1453",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2955,6 +3128,7 @@
     "gemini": "Fekete halál 1346–1353",
     "claude": "Fekete halál 1346–1353",
     "deepl": "A fekete halál 1346–1353",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2972,6 +3146,7 @@
     "gemini": "581-618 Szuj-dinasztia",
     "claude": "581–618 Szuj-dinasztia",
     "deepl": "581–618: Sui-dinasztia",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2989,6 +3164,7 @@
     "gemini": "Szuj",
     "claude": "Szuj",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3006,6 +3182,7 @@
     "gemini": "A nagy nyomorúság (Márk 13:19; Dániel 12:1; Máté 24:21, 22)",
     "claude": "A nagy nyomorúság (Márk 13:19; Dániel 12:1; Máté 24:21, 22)",
     "deepl": "A nagy nyomorúság (Márk 13:19; Dániel 12:1; Máté 24:21, 22)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3023,6 +3200,7 @@
     "gemini": "Ez az idővonal 2023-ban készült, amely az emberiség és az elmúlt 125 000 év legforróbb éve volt",
     "claude": "Ez az idővonal 2023-ban készült, amely az emberiség történetének és az elmúlt 125 000 évnek a legmelegebb éve",
     "deepl": "Ez az idővonal 2023-ban készült, amely az emberiség történelmének legmelegebb éve, és az elmúlt 125 000 év legmelegebb éve is.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3040,6 +3218,7 @@
     "gemini": "Ádám",
     "claude": "Ádám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3057,6 +3236,7 @@
     "gemini": "Séth",
     "claude": "Sét",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3074,6 +3254,7 @@
     "gemini": "Énos",
     "claude": "Enós",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3091,6 +3272,7 @@
     "gemini": "Kénán",
     "claude": "Kenán (Kainán)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3108,6 +3290,7 @@
     "gemini": "Mahalalel",
     "claude": "Mahalalél (Mahalaléel)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3125,6 +3308,7 @@
     "gemini": "Járed",
     "claude": "Járed",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3142,6 +3326,7 @@
     "gemini": "Énok",
     "claude": "Énok",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3159,6 +3344,7 @@
     "gemini": "Metusáleh",
     "claude": "Metuszélah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3176,6 +3362,7 @@
     "gemini": "Lámek",
     "claude": "Lámek",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3193,6 +3380,7 @@
     "gemini": "Noé",
     "claude": "Noé",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3210,6 +3398,7 @@
     "gemini": "Sém",
     "claude": "Sém",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3227,6 +3416,7 @@
     "gemini": "Arpaksád",
     "claude": "Arpaksád",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3244,6 +3434,7 @@
     "gemini": "Sélah",
     "claude": "Sélah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3261,6 +3452,7 @@
     "gemini": "Éber",
     "claude": "Éber",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3278,6 +3470,7 @@
     "gemini": "Peleg",
     "claude": "Péleg",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3295,6 +3488,7 @@
     "gemini": "Reú",
     "claude": "Reú",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3312,6 +3506,7 @@
     "gemini": "Szerug",
     "claude": "Szerug",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3329,6 +3524,7 @@
     "gemini": "Náhor",
     "claude": "Náhor",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3346,6 +3542,7 @@
     "gemini": "Táré",
     "claude": "Terah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3363,6 +3560,7 @@
     "gemini": "Ábrahám",
     "claude": "Ábrahám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3380,6 +3578,7 @@
     "gemini": "Izsák",
     "claude": "Izsák",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3397,6 +3596,7 @@
     "gemini": "Jákob",
     "claude": "Jákob",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3414,6 +3614,7 @@
     "gemini": "József",
     "claude": "József",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3431,6 +3632,7 @@
     "gemini": "Mózes",
     "claude": "Mózes",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3448,6 +3650,7 @@
     "gemini": "Othniél",
     "claude": "Othniel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3465,6 +3668,7 @@
     "gemini": "Ehud",
     "claude": "Éhud",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3482,6 +3686,7 @@
     "gemini": "Samgar",
     "claude": "Samgar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3499,6 +3704,7 @@
     "gemini": "Bárák, Débóra, Jáel",
     "claude": "Bárák, Debóra, Jáél",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3516,6 +3722,7 @@
     "gemini": "Gedeon",
     "claude": "Gedeon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3533,6 +3740,7 @@
     "gemini": "Tóla",
     "claude": "Tóla",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3550,6 +3758,7 @@
     "gemini": "Jaír",
     "claude": "Jaír",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3567,6 +3776,7 @@
     "gemini": "Jefta",
     "claude": "Jeftah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3584,6 +3794,7 @@
     "gemini": "Ibczán",
     "claude": "Ibcán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3601,6 +3812,7 @@
     "gemini": "Élón",
     "claude": "Élon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3618,6 +3830,7 @@
     "gemini": "Abdón",
     "claude": "Abdón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3635,6 +3848,7 @@
     "gemini": "Sámson",
     "claude": "Sámson",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3652,6 +3866,7 @@
     "gemini": "Sámuel",
     "claude": "Sámuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3669,6 +3884,7 @@
     "gemini": "Saul",
     "claude": "Saul",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3686,6 +3902,7 @@
     "gemini": "Dávid",
     "claude": "Dávid",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3703,6 +3920,7 @@
     "gemini": "Salamon",
     "claude": "Salamon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3720,6 +3938,7 @@
     "gemini": "Malakiás",
     "claude": "Malakiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3737,6 +3956,7 @@
     "gemini": "Ruth",
     "claude": "Ruth",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3754,6 +3974,7 @@
     "gemini": "Ezsdrás",
     "claude": "Ezsdrás",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3771,6 +3992,7 @@
     "gemini": "Nehémiás",
     "claude": "Nehémiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3788,6 +4010,7 @@
     "gemini": "Eszter",
     "claude": "Eszter",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3805,6 +4028,7 @@
     "gemini": "Jób",
     "claude": "Jób",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3822,6 +4046,7 @@
     "gemini": "Mózes",
     "claude": "Mózes",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3839,6 +4064,7 @@
     "gemini": "Józsué",
     "claude": "Józsué",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3856,6 +4082,7 @@
     "gemini": "Káleb",
     "claude": "Káleb",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3873,6 +4100,7 @@
     "gemini": "Augustus",
     "claude": "Augusztus",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3890,6 +4118,7 @@
     "gemini": "Tiberius",
     "claude": "Tibériusz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3907,6 +4136,7 @@
     "gemini": "Claudius",
     "claude": "Klaudiusz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3924,6 +4154,7 @@
     "gemini": "Perzsia",
     "claude": "Perzsia",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3941,6 +4172,7 @@
     "gemini": "Jójáda",
     "claude": "Jehojada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3958,6 +4190,7 @@
     "gemini": "Aggeus",
     "claude": "Haggeus",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3975,6 +4208,7 @@
     "gemini": "Zorobábel (Lukács 3:27)",
     "claude": "Zerubbábel (Lukács 3:27)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3992,6 +4226,7 @@
     "gemini": "Jákob/",
     "claude": "Jákob/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4009,6 +4244,7 @@
     "gemini": "Izráel",
     "claude": "Izrael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4026,6 +4262,7 @@
     "gemini": "Sára",
     "claude": "Sára",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4043,6 +4280,7 @@
     "gemini": "Hágár",
     "claude": "Hágár",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4060,6 +4298,7 @@
     "gemini": "Hárán",
     "claude": "Hárán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4077,6 +4316,7 @@
     "gemini": "Reuma",
     "claude": "Reumá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4094,6 +4334,7 @@
     "gemini": "Milka",
     "claude": "Milká",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4111,6 +4352,7 @@
     "gemini": "Lót",
     "claude": "Lót",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4128,6 +4370,7 @@
     "gemini": "Ben-Ammi (Ammon)",
     "claude": "Ben-Ammi (Ammon)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4145,6 +4388,7 @@
     "gemini": "Betuel",
     "claude": "Betúél",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4162,6 +4406,7 @@
     "gemini": "Rebeka",
     "claude": "Rebeka",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4179,6 +4424,7 @@
     "gemini": "Lábán",
     "claude": "Lábán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4196,6 +4442,7 @@
     "gemini": "Lea",
     "claude": "Lea",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4213,6 +4460,7 @@
     "gemini": "Ráhel",
     "claude": "Ráhel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4230,6 +4478,7 @@
     "gemini": "Bilha",
     "claude": "Bilhá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4247,6 +4496,7 @@
     "gemini": "Zilpa",
     "claude": "Zilpá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4264,6 +4514,7 @@
     "gemini": "Rúben",
     "claude": "Rúben",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4281,6 +4532,7 @@
     "gemini": "Simeon",
     "claude": "Simeon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4298,6 +4550,7 @@
     "gemini": "Lévi",
     "claude": "Lévi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4315,6 +4568,7 @@
     "gemini": "Júda",
     "claude": "Júda",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4332,6 +4586,7 @@
     "gemini": "Issakhár",
     "claude": "Issakár",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4349,6 +4604,7 @@
     "gemini": "Zebulun",
     "claude": "Zebulon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4366,6 +4622,7 @@
     "gemini": "Dina",
     "claude": "Dina",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4383,6 +4640,7 @@
     "gemini": "Ézsau/",
     "claude": "Ézsau/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4400,6 +4658,7 @@
     "gemini": "Edom",
     "claude": "Edom",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4417,6 +4676,7 @@
     "gemini": "Ismáel",
     "claude": "Izmáel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4434,6 +4694,7 @@
     "gemini": "(Manassé",
     "claude": "(Manassé",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4451,6 +4712,7 @@
     "gemini": "és Efraim)",
     "claude": "és Efraim)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4468,6 +4730,7 @@
     "gemini": "Benjámín",
     "claude": "Benjámin",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4485,6 +4748,7 @@
     "gemini": "Dán",
     "claude": "Dán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4502,6 +4766,7 @@
     "gemini": "Naftali",
     "claude": "Naftali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4519,6 +4784,7 @@
     "gemini": "Gád",
     "claude": "Gád",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4536,6 +4802,7 @@
     "gemini": "Áser",
     "claude": "Áser",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4553,6 +4820,7 @@
     "gemini": "Úc, Búz, Kemuel,",
     "claude": "Úc, Búz, Kemúél,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4570,6 +4838,7 @@
     "gemini": "Kesed, Házó,",
     "claude": "Kesed, Hazó,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4587,6 +4856,7 @@
     "gemini": "Pildás, Jidláf",
     "claude": "Pildás, Jidláf",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4604,6 +4874,7 @@
     "gemini": "Tebah",
     "claude": "Tébah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4621,6 +4892,7 @@
     "gemini": "Gaham",
     "claude": "Gaham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4638,6 +4910,7 @@
     "gemini": "Tahas",
     "claude": "Tahas",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4655,6 +4928,7 @@
     "gemini": "Maaka",
     "claude": "Maáka",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4672,6 +4946,7 @@
     "gemini": "Mahalat/",
     "claude": "Mahalat/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4689,6 +4964,7 @@
     "gemini": "Bászmat",
     "claude": "Basemat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4706,6 +4982,7 @@
     "gemini": "Rehuel",
     "claude": "Reúél",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4723,6 +5000,7 @@
     "gemini": "Nahat",
     "claude": "Náhat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4740,6 +5018,7 @@
     "gemini": "Zerah",
     "claude": "Zerah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4757,6 +5036,7 @@
     "gemini": "Samma",
     "claude": "Samma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4774,6 +5054,7 @@
     "gemini": "Mizza",
     "claude": "Mizza",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4791,6 +5072,7 @@
     "gemini": "Áda",
     "claude": "Áda",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4808,6 +5090,7 @@
     "gemini": "Elifáz",
     "claude": "Elifáz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4825,6 +5108,7 @@
     "gemini": "Témán",
     "claude": "Témán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4842,6 +5126,7 @@
     "gemini": "Omár",
     "claude": "Omár",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4859,6 +5144,7 @@
     "gemini": "Cefó",
     "claude": "Cefó",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4876,6 +5162,7 @@
     "gemini": "Kenaz",
     "claude": "Kenaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4893,6 +5180,7 @@
     "gemini": "Kóra",
     "claude": "Kórah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4910,6 +5198,7 @@
     "gemini": "Kóra, Gátám",
     "claude": "Kórah, Gatám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4927,6 +5216,7 @@
     "gemini": "Amálek",
     "claude": "Amálek",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4944,6 +5234,7 @@
     "gemini": "Oholibáma",
     "claude": "Oholibáma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4961,6 +5252,7 @@
     "gemini": "Jeús",
     "claude": "Jeús",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4978,6 +5270,7 @@
     "gemini": "Jálám",
     "claude": "Jalám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4995,6 +5288,7 @@
     "gemini": "Nebajót",
     "claude": "Nebájót",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5012,6 +5306,7 @@
     "gemini": "Kédár",
     "claude": "Kedár",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5029,6 +5324,7 @@
     "gemini": "Mismá",
     "claude": "Misma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5046,6 +5342,7 @@
     "gemini": "Adbeél, Mibsám",
     "claude": "Adbéél, Mibsám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5063,6 +5360,7 @@
     "gemini": "Dúma, Massza",
     "claude": "Dúma, Massa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5080,6 +5378,7 @@
     "gemini": "Hadad",
     "claude": "Hadád",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5097,6 +5396,7 @@
     "gemini": "Téma",
     "claude": "Téma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5114,6 +5414,7 @@
     "gemini": "Jetúr",
     "claude": "Jetúr",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5131,6 +5432,7 @@
     "gemini": "Náfis",
     "claude": "Nafis",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5148,6 +5450,7 @@
     "gemini": "Kedéma",
     "claude": "Kedema",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5165,6 +5468,7 @@
     "gemini": "Ketúra",
     "claude": "Ketúra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5182,6 +5486,7 @@
     "gemini": "Zimrán",
     "claude": "Zimrán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5199,6 +5504,7 @@
     "gemini": "Joksán",
     "claude": "Joksán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5216,6 +5522,7 @@
     "gemini": "Médán",
     "claude": "Medán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5233,6 +5540,7 @@
     "gemini": "Midián",
     "claude": "Midián",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5250,6 +5558,7 @@
     "gemini": "Isbak",
     "claude": "Isbák",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5267,6 +5576,7 @@
     "gemini": "Súa",
     "claude": "Súah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5284,6 +5594,7 @@
     "gemini": "Timna",
     "claude": "Timna",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5301,6 +5612,7 @@
     "gemini": "(Zsoltár 90:10)",
     "claude": "(90. zsoltár 10. verse)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5318,6 +5630,7 @@
     "gemini": "Hám",
     "claude": "Hám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5335,6 +5648,7 @@
     "gemini": "Kánaán",
     "claude": "Kánaán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5352,6 +5666,7 @@
     "gemini": "Szidón",
     "claude": "Szidon",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5369,6 +5684,7 @@
     "gemini": "Hét",
     "claude": "Heth",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5386,6 +5702,7 @@
     "gemini": "Jebuzeus",
     "claude": "jebuzita",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5403,6 +5720,7 @@
     "gemini": "Emórius",
     "claude": "emóri",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5420,6 +5738,7 @@
     "gemini": "Girgaseus",
     "claude": "girgási",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5437,6 +5756,7 @@
     "gemini": "Hivveus",
     "claude": "hívvi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5454,6 +5774,7 @@
     "gemini": "Arkeus",
     "claude": "arki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5471,6 +5792,7 @@
     "gemini": "szinitei",
     "claude": "színi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5488,6 +5810,7 @@
     "gemini": "arvádi",
     "claude": "arvádi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5505,6 +5828,7 @@
     "gemini": "cemárai",
     "claude": "cemári",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5522,6 +5846,7 @@
     "gemini": "hamáti",
     "claude": "hamáti",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5539,6 +5864,7 @@
     "gemini": "Kús",
     "claude": "Kús",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5556,6 +5882,7 @@
     "gemini": "Nimród",
     "claude": "Nimród",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5573,6 +5900,7 @@
     "gemini": "Micrajim",
     "claude": "Micraim",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5590,6 +5918,7 @@
     "gemini": "kaszlúhi",
     "claude": "Kasluhi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5607,6 +5936,7 @@
     "gemini": "Jáfet",
     "claude": "Jáfet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5624,6 +5954,7 @@
     "gemini": "Assúr",
     "claude": "Assúr",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5641,6 +5972,7 @@
     "gemini": "Lúd",
     "claude": "Lud",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5658,6 +5990,7 @@
     "gemini": "Arám",
     "claude": "Arám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5675,6 +6008,7 @@
     "gemini": "Élám",
     "claude": "Élám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5692,6 +6026,7 @@
     "gemini": "Joktán",
     "claude": "Joktán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5709,6 +6044,7 @@
     "gemini": "Almódád",
     "claude": "Almodád",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5726,6 +6062,7 @@
     "gemini": "Selef",
     "claude": "Selef",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5743,6 +6080,7 @@
     "gemini": "Hácarmávet",
     "claude": "Hacarmávet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5760,6 +6098,7 @@
     "gemini": "Jerah",
     "claude": "Jerách",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5777,6 +6116,7 @@
     "gemini": "Hádorám",
     "claude": "Hádorám",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5794,6 +6134,7 @@
     "gemini": "Úzál",
     "claude": "Uzál",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5811,6 +6152,7 @@
     "gemini": "Dikla, Obál",
     "claude": "Diklá, Obál",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5828,6 +6170,7 @@
     "gemini": "Abimáel",
     "claude": "Abimáél",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5845,6 +6188,7 @@
     "gemini": "Sába, Ófír",
     "claude": "Séba, Ofír",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5862,6 +6206,7 @@
     "gemini": "Havila",
     "claude": "Havila",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5879,6 +6224,7 @@
     "gemini": "Jóbáb",
     "claude": "Jobáb",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5896,6 +6242,7 @@
     "gemini": "1) Egyiptomiak: Zsoltárok 105:23",
     "claude": "1) Egyiptomiak: 105. zsoltár 23. verse",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5913,6 +6260,7 @@
     "gemini": "2) Kánaániak: Józsua 13:3",
     "claude": "2) Kánaániak: Józsué 13:3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5930,6 +6278,7 @@
     "gemini": "3) Arámiek: Hóseás 12:12",
     "claude": "3) Arámiak: Hóseás 12:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5947,6 +6296,7 @@
     "gemini": "4) Elámiak: Ezsdrás 4:9",
     "claude": "4) Élámiták: Ezsdrás 4:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5964,6 +6314,7 @@
     "gemini": "5) Asszírok: Ezekiel 27:23",
     "claude": "5) Asszírok: Ezékiel 27:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5981,6 +6332,7 @@
     "gemini": "6) Filiszteusok: 1 Krónika 1:12",
     "claude": "6) Filiszteusok: 1 Krónikák 1:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5998,6 +6350,7 @@
     "gemini": "7) Etióp [kúsi]: 2 Királyok 19:9",
     "claude": "7) Etióp [kúsita]: 2 Királyok 19:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6015,6 +6368,7 @@
     "gemini": "8) Edomiták: Mózes IV. könyve 20:14-17",
     "claude": "8) Edomiták: 4 Mózes 20:14–17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6032,6 +6386,7 @@
     "gemini": "9) Móábiták: Mózes V. könyve 23:3, 4",
     "claude": "9) Moábiták: 5 Mózes 23:3, 4",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6049,6 +6404,7 @@
     "gemini": "10) Ammoniták: Józsua 12:2",
     "claude": "10) Ammoniták: Józsué 12:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6066,6 +6422,7 @@
     "gemini": "11) Midiániták: Mózes IV. könyve 31:2, 3",
     "claude": "11) Midiániak: 4 Mózes 31:2, 3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6083,6 +6440,7 @@
     "gemini": "12) Amálekiták: 1 Sámuel 15:2",
     "claude": "12) Amálekiták: 1 Sámuel 15:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6100,6 +6458,7 @@
     "gemini": "13) Témániták: Jób 42:7",
     "claude": "13) Temániak: Jób 42:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6117,6 +6476,7 @@
     "gemini": "14) Szidóniak: Zakariás 9:2",
     "claude": "14) Szidóniak: Zakariás 9:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6134,6 +6494,7 @@
     "gemini": "15) Hettiták: Mózes I. könyve 15:20",
     "claude": "15) Hettiták: 1 Mózes 15:20",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6151,6 +6512,7 @@
     "gemini": "16) Jebuzeusok: Józsua 15:63",
     "claude": "16) Jebuzitáik: Józsué 15:63",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6168,6 +6530,7 @@
     "gemini": "Judit?",
     "claude": "Judit?",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6185,6 +6548,7 @@
     "gemini": "17) Lüdiek: 1 Krónika 1:17",
     "claude": "17) Lüdiaiak: 1 Krónikák 1:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6202,6 +6566,7 @@
     "gemini": "18) Izmaeliták: 1 Mózes 37:27",
     "claude": "18) Izmaeliek: 1 Mózes 37:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6219,6 +6584,7 @@
     "gemini": "19) Emoreusok: Bírák 6:10",
     "claude": "19) Emóriak: Bírák 6:10",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6236,6 +6602,7 @@
     "gemini": "20) Hitteusok [Gibeon]: Józsua 9:3, 7",
     "claude": "20) Hivviták [Gibeon]: Józsué 9:3, 7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6253,6 +6620,7 @@
     "gemini": "Káin",
     "claude": "Káin",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6270,6 +6638,7 @@
     "gemini": "Ábel",
     "claude": "Ábel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6287,6 +6656,7 @@
     "gemini": "Írád",
     "claude": "Irád",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6304,6 +6674,7 @@
     "gemini": "Mehujaél",
     "claude": "Mehujáél",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6321,6 +6692,7 @@
     "gemini": "Metusáél",
     "claude": "Metusáél",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6338,6 +6710,7 @@
     "gemini": "Jábál",
     "claude": "Jábál",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6355,6 +6728,7 @@
     "gemini": "Jubál",
     "claude": "Jubál",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6372,6 +6746,7 @@
     "gemini": "Cilla",
     "claude": "Cilla",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6389,6 +6764,7 @@
     "gemini": "Tubál-Káin",
     "claude": "Tubál-káin",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6406,6 +6782,7 @@
     "gemini": "Naamá",
     "claude": "Naámá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6423,6 +6800,7 @@
     "gemini": "Roboám",
     "claude": "Roboám",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6440,6 +6818,7 @@
     "gemini": "Abija (Abijám)",
     "claude": "Abijá (Abijám)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6457,6 +6836,7 @@
     "gemini": "Áza",
     "claude": "Ásza",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6474,6 +6854,7 @@
     "gemini": "Josafát",
     "claude": "Josafát",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6491,6 +6872,7 @@
     "gemini": "Jórám",
     "claude": "Jorám",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6508,6 +6890,7 @@
     "gemini": "Ahaziah",
     "claude": "Ahazjá",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6525,6 +6908,7 @@
     "gemini": "Athália királynő",
     "claude": "Ataljá királynő",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6542,6 +6926,7 @@
     "gemini": "Jóás",
     "claude": "Joás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6559,6 +6944,7 @@
     "gemini": "Amásia",
     "claude": "Amacjá",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6576,6 +6962,7 @@
     "gemini": "Uzziás (Azáriás)",
     "claude": "Uzziás (Azarjá)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6593,6 +6980,7 @@
     "gemini": "Jeroboám",
     "claude": "Jeroboám",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6610,6 +6998,7 @@
     "gemini": "Nádáb",
     "claude": "Nádáb",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6627,6 +7016,7 @@
     "gemini": "Bása",
     "claude": "Baása",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6644,6 +7034,7 @@
     "gemini": "Éla",
     "claude": "Éla",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6661,6 +7052,7 @@
     "gemini": "Zimri",
     "claude": "Zimri",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6678,6 +7070,7 @@
     "gemini": "Omri és Tibni együtt",
     "claude": "Omri és Tibni együtt",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6695,6 +7088,7 @@
     "gemini": "Omri (egyedül)",
     "claude": "Omri (egyedül)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6712,6 +7106,7 @@
     "gemini": "Acháb",
     "claude": "Akháb",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6729,6 +7124,7 @@
     "gemini": "Jórám",
     "claude": "Jorám",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6746,6 +7142,7 @@
     "gemini": "Jéhu",
     "claude": "Jéhu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6763,6 +7160,7 @@
     "gemini": "Joáház",
     "claude": "Joáház",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6780,6 +7178,7 @@
     "gemini": "Joáház és Jóás",
     "claude": "Joáház és Joás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6797,6 +7196,7 @@
     "gemini": "Jóás (egyedül)",
     "claude": "Joás (egyedül)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6814,6 +7214,7 @@
     "gemini": "II. Jeroboám",
     "claude": "II. Jeroboám",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6831,6 +7232,7 @@
     "gemini": "Illés",
     "claude": "Illés",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6848,6 +7250,7 @@
     "gemini": "Elizeus",
     "claude": "Elizeus",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6865,6 +7268,7 @@
     "gemini": "Jónás",
     "claude": "Jónás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6882,6 +7286,7 @@
     "gemini": "Ámósz",
     "claude": "Ámosz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6899,6 +7304,7 @@
     "gemini": "Jóel",
     "claude": "Jóel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6916,6 +7322,7 @@
     "gemini": "Jótám",
     "claude": "Jótám",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6933,6 +7340,7 @@
     "gemini": "Ádáz",
     "claude": "Áház",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6950,6 +7358,7 @@
     "gemini": "Ezékiás",
     "claude": "Ezékiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6967,6 +7376,7 @@
     "gemini": "Manassé",
     "claude": "Manassé",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6984,6 +7394,7 @@
     "gemini": "Ámon",
     "claude": "Ámon",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7001,6 +7412,7 @@
     "gemini": "Jósiás",
     "claude": "Jósiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7018,6 +7430,7 @@
     "gemini": "Jehoáház",
     "claude": "Joáház",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7035,6 +7448,7 @@
     "gemini": "Jehojákim",
     "claude": "Joákim",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7052,6 +7466,7 @@
     "gemini": "Jehoiachin",
     "claude": "Joákin",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7069,6 +7484,7 @@
     "gemini": "Sedékiás",
     "claude": "Zedékiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7086,6 +7502,7 @@
     "gemini": "Zakariás",
     "claude": "Zakariás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7103,6 +7520,7 @@
     "gemini": "Sallum",
     "claude": "Sallum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7120,6 +7538,7 @@
     "gemini": "Menahem",
     "claude": "Menahem",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7137,6 +7556,7 @@
     "gemini": "Pekahjáh",
     "claude": "Pekahiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7154,6 +7574,7 @@
     "gemini": "Pekah",
     "claude": "Pekah",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7171,6 +7592,7 @@
     "gemini": "Hósea",
     "claude": "Hóseás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7188,6 +7610,7 @@
     "gemini": "Hóseás",
     "claude": "Hóseás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7205,6 +7628,7 @@
     "gemini": "Ésaiás",
     "claude": "Ézsaiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7222,6 +7646,7 @@
     "gemini": "Mikeás",
     "claude": "Mikeás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7239,6 +7664,7 @@
     "gemini": "Zofóniás",
     "claude": "Zofóniás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7256,6 +7682,7 @@
     "gemini": "Náhum",
     "claude": "Náhum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7273,6 +7700,7 @@
     "gemini": "Jeremiás",
     "claude": "Jeremiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7290,6 +7718,7 @@
     "gemini": "Habakuk",
     "claude": "Habakuk",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7307,6 +7736,7 @@
     "gemini": "Dániel",
     "claude": "Dániel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7324,6 +7754,7 @@
     "gemini": "Ezekiel",
     "claude": "Ezékiel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7341,6 +7772,7 @@
     "gemini": "Abdiás",
     "claude": "Abdiás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7358,6 +7790,7 @@
     "gemini": "Dániel 2:32, 36-38; 7:4",
     "claude": "Dániel 2:32, 36–38; 7:4",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7375,6 +7808,7 @@
     "gemini": "Dániel 2:32, 39; 7:5",
     "claude": "Dániel 2:32, 39; 7:5",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7392,6 +7826,7 @@
     "gemini": "Dániel 2:32, 39; 7:6",
     "claude": "Dániel 2:32, 39; 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7409,6 +7844,7 @@
     "gemini": "Dániel 2:33, 40; 7:7",
     "claude": "Dániel 2:33, 40; 7:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7426,6 +7862,7 @@
     "gemini": "Dániel 2:33, 41-43",
     "claude": "Dániel 2:33, 41–43",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7443,6 +7880,7 @@
     "gemini": "Babilon",
     "claude": "Babilon",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7460,6 +7898,7 @@
     "gemini": "Méd-Perzsia",
     "claude": "Médo-Perzsia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7477,6 +7916,7 @@
     "gemini": "Görögország",
     "claude": "Görögország",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7494,6 +7934,7 @@
     "gemini": "Róma",
     "claude": "Róma",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7511,6 +7952,7 @@
     "gemini": "Anglo-Amerika",
     "claude": "Anglo-Amerika",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7528,6 +7970,7 @@
     "gemini": "Nabukodonozor király",
     "claude": "Nebukadneccár király",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7545,6 +7988,7 @@
     "gemini": "elpusztítja Jeruzsálemet",
     "claude": "elpusztítja Jeruzsálemet",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7562,6 +8006,7 @@
     "gemini": "Meghódítja Babilont",
     "claude": "meghódítja Babilont",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7579,6 +8024,7 @@
     "gemini": "Círus rendeletet ad",
     "claude": "Kürosz elrendeli a visszatérést",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7596,6 +8042,7 @@
     "gemini": "a zsidók Jeruzsálembe való visszatéréséről",
     "claude": "a zsidók számára Jeruzsálembe",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7613,6 +8060,7 @@
     "gemini": "Nagy Sándor",
     "claude": "Nagy Sándor",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7630,6 +8078,7 @@
     "gemini": "meghódítja Perzsiát",
     "claude": "meghódítja Perzsiát",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7647,6 +8096,7 @@
     "gemini": "Uralkodik Izrael felett",
     "claude": "uralma alá hajtja Izraelt",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7664,6 +8114,7 @@
     "gemini": "Elpusztítja Jeruzsálemet",
     "claude": "elpusztítja Jeruzsálemet",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7681,6 +8132,7 @@
     "gemini": "Az első világháború alatt",
     "claude": "Az első világháború idején,",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7698,6 +8150,7 @@
     "gemini": "az angol-amerikai világbirodalom",
     "claude": "az angol-amerikai világhatalom",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7715,6 +8168,7 @@
     "gemini": "létrejön",
     "claude": "hatalomra jut",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7732,6 +8186,7 @@
     "gemini": "i. e. 607",
     "claude": "i. e. 607",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7749,6 +8204,7 @@
     "gemini": "i. e. 539",
     "claude": "i. e. 539",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7766,6 +8222,7 @@
     "gemini": "i. e. 537",
     "claude": "i. e. 537",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7783,6 +8240,7 @@
     "gemini": "i. e. 331",
     "claude": "i. e. 331",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7800,6 +8258,7 @@
     "gemini": "i. e. 63",
     "claude": "i. e. 63",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7817,6 +8276,7 @@
     "gemini": "i. sz. 70",
     "claude": "i. sz. 70",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7834,6 +8294,7 @@
     "gemini": "i. sz. 1914–1918",
     "claude": "i. sz. 1914–1918",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7851,6 +8312,7 @@
     "gemini": "Jelenések 12:9",
     "claude": "Jelenések 12:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7868,6 +8330,7 @@
     "gemini": "Cselekedetek 7:6",
     "claude": "Apostolok cselekedetei 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7885,6 +8348,7 @@
     "gemini": "i. e. 770–256",
     "claude": "i. e. 770–256",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7902,6 +8366,7 @@
     "gemini": "i. e. 1943–1513",
     "claude": "i. e. 1943–1513",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7919,6 +8384,7 @@
     "gemini": "i. sz. 25–220",
     "claude": "i. sz. 25–220",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7936,6 +8402,7 @@
     "gemini": "i. sz. 368–581",
     "claude": "i. sz. 368–581",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7953,6 +8420,7 @@
     "gemini": "i. sz. 420–589",
     "claude": "i. sz. 420–589",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7970,6 +8438,7 @@
     "gemini": "Julius",
     "claude": "Julius",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -7987,6 +8456,7 @@
     "gemini": "Caligula",
     "claude": "Caligula",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8004,6 +8474,7 @@
     "gemini": "Nero",
     "claude": "Néró",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8021,6 +8492,7 @@
     "gemini": "Galba, Otho és Vitellius (a négy császár éve)",
     "claude": "Galba, Otho és Vitellius (A négy császár éve)",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8038,6 +8510,7 @@
     "gemini": "Vespasianus",
     "claude": "Vespasianus",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8055,6 +8528,7 @@
     "gemini": "Covid-19",
     "claude": "Covid-19",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8072,6 +8546,7 @@
     "gemini": "I. nikaiai zsinat",
     "claude": "Niceai zsinat",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8089,6 +8564,7 @@
     "gemini": "Oxirhünkhoszi papiruszok",
     "claude": "Oxürhünkhoszi papiruszok",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8106,6 +8582,7 @@
     "gemini": "P52-es papirusz",
     "claude": "P52 papirusz",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8123,6 +8600,7 @@
     "gemini": "Csing-dinasztia",
     "claude": "Csing-dinasztia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8140,6 +8618,7 @@
     "gemini": "Ming-dinasztia a császári Kínában",
     "claude": "Ming-dinasztia a birodalmi Kínában",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8157,6 +8636,7 @@
     "gemini": "Jüan",
     "claude": "Jüan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8174,6 +8654,7 @@
     "gemini": "Déli Szung",
     "claude": "Déli Szung",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8191,6 +8672,7 @@
     "gemini": "Északi Szung-dinasztia",
     "claude": "Északi Szung",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8208,6 +8690,7 @@
     "gemini": "Nyugati Hszia",
     "claude": "Nyugati Hszia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8225,6 +8708,7 @@
     "gemini": "Miklós Kopernikusz",
     "claude": "Nikolausz Kopernikusz",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8242,6 +8726,7 @@
     "gemini": "Galileo Galilei",
     "claude": "Galileo Galilei",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8259,6 +8744,7 @@
     "gemini": "Isaac Newton",
     "claude": "Isaac Newton",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8276,6 +8762,7 @@
     "gemini": "Sang-dinasztia",
     "claude": "Shang-dinasztia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8293,6 +8780,7 @@
     "gemini": "Nyugati Csou",
     "claude": "Nyugati Csou",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8310,6 +8798,7 @@
     "gemini": "Keleti Csou",
     "claude": "Keleti Csou",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8327,6 +8816,7 @@
     "gemini": "Nyugati Han",
     "claude": "Nyugati Han",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8344,6 +8834,7 @@
     "gemini": "Keleti Han",
     "claude": "Keleti Han",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8361,6 +8852,7 @@
     "gemini": "Kína",
     "claude": "Kína",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8378,6 +8870,7 @@
     "gemini": "Kína",
     "claude": "Kína",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8395,6 +8888,7 @@
     "gemini": "Északi dinasztiák",
     "claude": "Északi dinasztiák",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8412,6 +8906,7 @@
     "gemini": "Déli dinasztiák",
     "claude": "Déli dinasztiák",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8429,6 +8924,7 @@
     "gemini": "Tang-dinasztia",
     "claude": "Tang-dinasztia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8446,6 +8942,7 @@
     "gemini": "Bizánci Birodalom",
     "claude": "Bizánci Birodalom",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8463,6 +8960,7 @@
     "gemini": "Oszmán Birodalom",
     "claude": "Oszmán Birodalom",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8480,6 +8978,7 @@
     "gemini": "Dzsingisz kán",
     "claude": "Dzsingisz kán",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8497,6 +8996,7 @@
     "gemini": "Inka birodalom",
     "claude": "Inka Birodalom",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8514,6 +9014,7 @@
     "gemini": "Gupta Birodalom",
     "claude": "Gupta Birodalom",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8531,6 +9032,7 @@
     "gemini": "Teotihuacan",
     "claude": "Teotihuacan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8548,6 +9050,7 @@
     "gemini": "Abbászida Kalifátus",
     "claude": "Abbászida Kalifátus",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8565,6 +9068,7 @@
     "gemini": "Mamlúk Szultanátus",
     "claude": "Mamluk Szultánátus",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8582,6 +9086,7 @@
     "gemini": "Al-Gazáli",
     "claude": "Al-Gázáli",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8599,6 +9104,7 @@
     "gemini": "Wulfila-biblia",
     "claude": "Wulfila-biblia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8616,6 +9122,7 @@
     "gemini": "Trần-dinasztia",
     "claude": "Trần-dinasztia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8633,6 +9140,7 @@
     "gemini": "Lê-dinasztia",
     "claude": "Lê-dinasztia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8650,6 +9158,7 @@
     "gemini": "Trịnh urak és Nguyễn urak",
     "claude": "Trịnh-urak és Nguyễn-urak",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8667,6 +9176,7 @@
     "gemini": "Szeldzsuk birodalom",
     "claude": "Szeldzsuk Birodalom",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8684,6 +9194,7 @@
     "gemini": "Vandálok",
     "claude": "Vandálok",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8701,6 +9212,7 @@
     "gemini": "Longobárd Királyság",
     "claude": "Lombard Királyság",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   }
 ]

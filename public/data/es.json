@@ -3,7 +3,7 @@
     "key": "pdf_title",
     "text": "6000 años de historia humana visualizados",
     "english": "6,000 Years of Human History — A Timeline",
-    "notes": "2026-11-24",
+    "notes": "2026-12-01",
     "tag": "text",
     "checked": "True",
     "checked_by": "Matthias",
@@ -14,6 +14,7 @@
     "gemini": "6.000 años de historia humana: Una línea del tiempo",
     "claude": "6000 años de historia humana — Una línea del tiempo",
     "deepl": "6.000 años de historia de la humanidad: una línea temporal",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -31,6 +32,7 @@
     "gemini": "Línea del tiempo de la historia humana desde 4000 a.e.c. hasta la actualidad",
     "claude": "Línea del tiempo de la historia humana desde el 4000 a.e.c. hasta el presente",
     "deepl": "Cronología de la historia de la humanidad desde el 4000 a. C. hasta la actualidad",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -48,6 +50,7 @@
     "gemini": "a. C. e.",
     "claude": "a.e.c.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -65,6 +68,7 @@
     "gemini": "d. C.",
     "claude": "e.c.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -82,6 +86,7 @@
     "gemini": "mes",
     "claude": "mes",
     "deepl": "mes",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -99,6 +104,7 @@
     "gemini": "meses",
     "claude": "meses",
     "deepl": "meses",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -116,6 +122,7 @@
     "gemini": "día",
     "claude": "día",
     "deepl": "día",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -133,6 +140,7 @@
     "gemini": "días",
     "claude": "días",
     "deepl": "días",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -150,6 +158,7 @@
     "gemini": "a",
     "claude": "a",
     "deepl": "a",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -167,6 +176,7 @@
     "gemini": "Diluvio",
     "claude": "Diluvio",
     "deepl": "Diluvio",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -184,6 +194,7 @@
     "gemini": "1593 a 1473 a.e.c. – 120 años",
     "claude": "1593 a 1473 a.e.c. – 120 años",
     "deepl": "Del 1593 al 1473 a. e. c. – 120 años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -201,6 +212,7 @@
     "gemini": "Nisan de 1513 a.e.c. a Ziv de 1034 a.e.c.",
     "claude": "Nisán 1513 a.e.c. a Ziv 1034 a.e.c.",
     "deepl": "Del 15 de Nisán del 1513 a. C. al 10 de Ziv del 1034 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -218,6 +230,7 @@
     "gemini": "Jesús se bautiza en el otoño de 29 e.c.",
     "claude": "Jesús bautizado en el otoño de 29 e.c.",
     "deepl": "Jesús fue bautizado en otoño del año 29 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -235,6 +248,7 @@
     "gemini": "año",
     "claude": "año",
     "deepl": "año",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -252,6 +266,7 @@
     "gemini": "años",
     "claude": "años",
     "deepl": "años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -269,6 +284,7 @@
     "gemini": "años",
     "claude": "años",
     "deepl": "años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -286,6 +302,7 @@
     "gemini": "años",
     "claude": " ",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -303,6 +320,7 @@
     "gemini": "Israel en el desierto 1513 a 1473 a.e.c. – 40 años",
     "claude": "Israel en el desierto 1513 a 1473 a.e.c. – 40 años",
     "deepl": "Israel en el desierto, del 1513 al 1473 a. e. c. – 40 años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -320,6 +338,7 @@
     "gemini": "1473 a 1117 a.e.c. – 356 años",
     "claude": "1473 a 1117 a.e.c. – 356 años",
     "deepl": "1473 a 1117 a. e. c. – 356 años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -337,6 +356,7 @@
     "gemini": "Época de los jueces",
     "claude": "Época de los jueces",
     "deepl": "La época de los jueces",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -354,6 +374,7 @@
     "gemini": "479 años hasta la construcción del templo – 1 Reyes 6:1",
     "claude": "479 años hasta la construcción del templo – 1 Reyes 6:1",
     "deepl": "Faltan 479 años para la construcción del templo – 1 Reyes 6:1",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -371,6 +392,7 @@
     "gemini": "69 semanas hasta el Mesías – Daniel 9:25",
     "claude": "69 semanas hasta el Mesías – Daniel 9:25",
     "deepl": "69 semanas hasta la llegada del Mesías – Daniel 9:25",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -388,6 +410,7 @@
     "gemini": "3,5 años de servicio de Jesús, ejecutado el 14 de nisan de 33 e.c.",
     "claude": "3,5 años de servicio de Jesús, ejecutado el 14 de Nisán de 33 e.c.",
     "deepl": "3,5 años de ministerio de Jesús, ejecutado el 14 de Nisán del año 33 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -405,6 +428,7 @@
     "gemini": "Jesús nace en 2 a.e.c.",
     "claude": "Jesús nace en el 2 a.e.c.",
     "deepl": "Jesús nació en el año 2 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -422,6 +446,7 @@
     "gemini": "607 a 537 a.e.c. – 70 años (Jeremías 25:11)",
     "claude": "607 a 537 a.e.c. – 70 años (Jeremías 25:11)",
     "deepl": "Del 607 al 537 a. e. c. – 70 años (Jeremías 25:11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -439,6 +464,7 @@
     "gemini": "Exilio",
     "claude": "Exilio",
     "deepl": "Exilio",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -456,6 +482,7 @@
     "gemini": "7 tiempos – 2520 años hasta el Reino Mesiánico 1914 e.c. (Daniel 4:23)",
     "claude": "7 tiempos – 2520 años hasta el Reino mesiánico en 1914 e.c. (Daniel 4:23)",
     "deepl": "7 veces: 2520 años hasta el Reino Mesiánico, 1914 d. C. (Daniel 4:23)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -473,6 +500,7 @@
     "gemini": "Primera Guerra Mundial – 1914–1918",
     "claude": "Primera Guerra Mundial – 1914–1918",
     "deepl": "Primera Guerra Mundial – 1914-1918",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -490,6 +518,7 @@
     "gemini": "Segunda Guerra Mundial – 1939–1945",
     "claude": "Segunda Guerra Mundial – 1939–1945",
     "deepl": "Segunda Guerra Mundial – 1939-1945",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -507,6 +536,7 @@
     "gemini": "Guerra de los Treinta Años en Europa 1618-1648",
     "claude": "Guerra de los Treinta Años en Europa 1618-1648",
     "deepl": "La Guerra de los Treinta Años en Europa, 1618-1648",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -524,6 +554,7 @@
     "gemini": "110 años",
     "claude": "110 años",
     "deepl": "110 años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -541,6 +572,7 @@
     "gemini": "más de 85 años",
     "claude": "más de 85 años",
     "deepl": "más de 85 años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -558,6 +590,7 @@
     "gemini": "Primer viaje misionero de Pablo, c. 47-48 e.c. con Bernabé y Juan Marcos",
     "claude": "Primer viaje misional de Pablo, c. 47-48 e.c., con Bernabé y Juan Marcos",
     "deepl": "Primer viaje misionero de Pablo, hacia los años 47-48 d. C., junto con Bernabé y Juan Marcos",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -575,6 +608,7 @@
     "gemini": "Cuestión de la circuncisión en Antioquía, conferencia en Jerusalén c. 49 e.c.",
     "claude": "Cuestión de la circuncisión en Antioquía, conferencia en Jerusalén c. 49 e.c.",
     "deepl": "La cuestión de la circuncisión en Antioquía; el concilio de Jerusalén, hacia el año 49 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -592,6 +626,7 @@
     "gemini": "Segundo viaje misionero c. 49-52 e.c. con Silas (Silvano)",
     "claude": "Segundo viaje misional c. 49-52 e.c. con Silas (Silvano)",
     "deepl": "Segundo viaje misionero, hacia los años 49-52 d. C., con Silas (Silvano)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -609,6 +644,7 @@
     "gemini": "Tercer viaje misionero c. 52-56 e.c.",
     "claude": "Tercer viaje misional c. 52-56 e.c.",
     "deepl": "Tercer viaje misionero, hacia los años 52-56 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -626,6 +662,7 @@
     "gemini": "Pablo bajo custodia en Cesarea c. 56-58 e.c.",
     "claude": "Pablo bajo custodia en Cesarea c. 56-58 e.c.",
     "deepl": "Pablo bajo custodia en Cesarea, hacia los años 56-58 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -643,6 +680,7 @@
     "gemini": "Primer encarcelamiento de Pablo en Roma c. 59-61 e.c.",
     "claude": "Primer encarcelamiento de Pablo en Roma c. 59-61 e.c.",
     "deepl": "El primer encarcelamiento de Pablo en Roma, hacia los años 59-61 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -660,6 +698,7 @@
     "gemini": "Segundo encarcelamiento de Pablo en Roma c. 65 e.c., se escribe 2 Timoteo, Pablo es ejecutado",
     "claude": "Segundo encarcelamiento de Pablo en Roma c. 65 e.c., se escribe 2 Timoteo, Pablo es ejecutado",
     "deepl": "Segundo encarcelamiento de Pablo en Roma, hacia el año 65 d. C.; redacción de la Segunda Carta a Timoteo; ejecución de Pablo",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -677,6 +716,7 @@
     "gemini": "Éxodo de Egipto el 14 de nisan de 1513 a.e.c.",
     "claude": "Éxodo de Egipto el 14 de Nisán de 1513 a.e.c.",
     "deepl": "Éxodo de Egipto el 14 de Nisán de 1513 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -694,6 +734,7 @@
     "gemini": "División de Israel 997 a.e.c.",
     "claude": "División de Israel en 997 a.e.c.",
     "deepl": "División de Israel, 997 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -711,6 +752,7 @@
     "gemini": "Destrucción de Samaria en 740 a.e.c. por Asiria",
     "claude": "Destrucción de Samaria en 740 a.e.c. por Asiria",
     "deepl": "Destrucción de Samaria en el año 740 a. e. c. a manos de Asiria",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -728,6 +770,7 @@
     "gemini": "Destrucción de Jerusalén en 607 a.e.c. por Babilonia, 390 años después de la división del reino (Ezequiel 4:5)",
     "claude": "Destrucción de Jerusalén en 607 a.e.c. por Babilonia, 390 años después de la división del reino (Ezequiel 4:5)",
     "deepl": "Destrucción de Jerusalén en el año 607 a. e. c. a manos de Babilonia, 390 años después de la división del reino (Ezequiel 4:5)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -745,6 +788,7 @@
     "gemini": "Reconstrucción del templo de Jerusalén en 515 a.e.c.",
     "claude": "El templo de Jerusalén es reconstruido en 515 a.e.c.",
     "deepl": "El templo de Jerusalén fue reconstruido en el año 515 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -762,6 +806,7 @@
     "gemini": "Reconstrucción de la muralla de Jerusalén en 455 a.e.c.",
     "claude": "La muralla de Jerusalén es reconstruida en 455 a.e.c.",
     "deepl": "La muralla de Jerusalén se reconstruyó en el año 455 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -779,6 +824,7 @@
     "gemini": "Destrucción de Jerusalén en 70 e.c. por Roma bajo Tito",
     "claude": "Destrucción de Jerusalén en 70 e.c. por Roma bajo Tito",
     "deepl": "Destrucción de Jerusalén en el año 70 d. C. a manos de Roma, bajo el mando de Tito",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -796,6 +842,7 @@
     "gemini": "Fin del tiempo de las naciones (Lucas 21:24), el Reino de Dios comienza a gobernar en el cielo 1914 e.c.",
     "claude": "Fin de los tiempos de las naciones (Lucas 21:24); el Reino de Dios comienza a gobernar en el cielo en 1914 e.c.",
     "deepl": "Al finalizar el tiempo de las naciones (Lucas 21:24), el Reino de Dios comienza a reinar en el cielo en 1914 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -813,6 +860,7 @@
     "gemini": "se convierte en rey a la edad de",
     "claude": "se convierte en rey a la edad de",
     "deepl": "se convierte en rey a la edad de",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -830,6 +878,7 @@
     "gemini": "Vulgata completada por Jerónimo (traducción al latín de la Biblia) c. 405 e.c.",
     "claude": "La Vulgata es completada por Jerónimo (traducción latina de la Biblia) c. 405 e.c.",
     "deepl": "La Vulgata, completada por Jerónimo (traducción al latín de la Biblia), hacia el año 405 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -847,6 +896,7 @@
     "gemini": "Biblia de Gutenberg impresa en 1455",
     "claude": "La Biblia de Gutenberg es impresa en 1455",
     "deepl": "La Biblia de Gutenberg, impresa en 1455",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -864,6 +914,7 @@
     "gemini": "Texto griego de las Escrituras Griegas Cristianas publicado por Erasmo de Rótterdam en 1516",
     "claude": "El texto griego de las Escrituras Griegas Cristianas es publicado por Desiderio Erasmo de Róterdam en 1516",
     "deepl": "Texto griego de las Escrituras Griegas Cristianas publicado por Desiderio Erasmo de Róterdam en 1516",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -881,6 +932,7 @@
     "gemini": "Traducción de la Biblia de Lutero en septiembre de 1522",
     "claude": "Traducción de la Biblia de Lutero en septiembre de 1522",
     "deepl": "Traducción de la Biblia de Lutero en septiembre de 1522",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -898,6 +950,7 @@
     "gemini": "Traducción de la Biblia al inglés de Tyndale en 1536",
     "claude": "Traducción de la Biblia al inglés por Tyndale en 1536",
     "deepl": "Traducción de la Biblia al inglés realizada por Tyndale en 1536",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -915,6 +968,7 @@
     "gemini": "Biblia del rey Jacobo 1611",
     "claude": "Biblia del Rey Jacobo 1611",
     "deepl": "La Biblia del Rey Jacobo, 1611",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -932,6 +986,7 @@
     "gemini": "Jesús comienza su servicio 29 e.c. (Lucas 3:1, 21)",
     "claude": "Jesús comienza su servicio en el 29 e.c. (Lucas 3:1, 21)",
     "deepl": "Jesús comienza su ministerio en el año 29 d. C. (Lucas 3:1, 21)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -949,6 +1004,7 @@
     "gemini": "A la mitad de la semana \"hará cesar el sacrificio\" Daniel 9:27",
     "claude": "Mitad de la semana, «cesará el sacrificio», Daniel 9:27",
     "deepl": "«El sacrificio cesará» a mitad de la semana. Daniel 9:27",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -966,6 +1022,7 @@
     "gemini": "Cornelio es bautizado al final de las 70 semanas (Daniel 9:24) en 36 e.c.",
     "claude": "Cornelio es bautizado al final de las 70 semanas (Daniel 9:24) en el 36 e.c.",
     "deepl": "Cornelio se bautizó al final de las 70 semanas (Daniel 9:24), en el año 36 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -983,6 +1040,7 @@
     "gemini": "Fin del período precolombino en América 1492",
     "claude": "Fin del período precolombino en América en 1492",
     "deepl": "Fin del período precolombino en América: 1492",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1000,6 +1058,7 @@
     "gemini": "Declaración de independencia de las 13 colonias en América 1776",
     "claude": "Declaración de independencia de las 13 colonias en América en 1776",
     "deepl": "Declaración de independencia de las 13 colonias de América, 1776",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1017,6 +1076,7 @@
     "gemini": "Tischendorf descubre el Códice Sinaítico del siglo IV en 1844",
     "claude": "Tischendorf descubre el Codex Sinaiticus del siglo IV en 1844",
     "deepl": "En 1844, Tischendorf descubre el Códice Sinaítico, que data del siglo IV.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1034,6 +1094,7 @@
     "gemini": "Se escriben los Rollos del Mar Muerto",
     "claude": "Los Rollos del Mar Muerto son escritos",
     "deepl": "Los Rollos del Mar Muerto escritos",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1051,6 +1112,7 @@
     "gemini": "Se traduce la Septuaginta (LXX)",
     "claude": "La Septuaginta (LXX) es traducida",
     "deepl": "La Septuaginta (LXX) tradujo",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1068,6 +1130,7 @@
     "gemini": "Se publica el primer número de “Zion’s Watch Tower and Herald of Christ’s Presence” en 1879",
     "claude": "El primer número de «La Atalaya de Sion y Heraldo de la Presencia de Cristo» se publica en 1879",
     "deepl": "El primer número de «La Atalaya de Sión y Heraldo de la Presencia de Cristo» se publicó en 1879.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1085,6 +1148,7 @@
     "gemini": "Los Estudiantes de la Biblia adoptan un nuevo nombre: Testigos de Jehová (Isaías 43:10, 12) en Columbus, Ohio, 1931",
     "claude": "Los Estudiantes de la Biblia adoptan un nuevo nombre: testigos de Jehová (Isaías 43:10, 12), en Columbus, Ohio, en 1931",
     "deepl": "Los Estudiantes de la Biblia adoptan un nuevo nombre —Testigos de Jehová (Isaías 43:10, 12)— en Columbus (Ohio), en 1931",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1102,6 +1166,7 @@
     "gemini": "La Escuela Bíblica de la Torre de Vigía de Galaad comienza el lunes 1 de febrero de 1943",
     "claude": "La Escuela Bíblica de Galaad de la Watchtower comienza el lunes 1 de febrero de 1943",
     "deepl": "La Escuela Bíblica de la Atalaya de Gilead comienza el lunes 1 de febrero de 1943",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1119,6 +1184,7 @@
     "gemini": "Presentación de la “Traducción del Nuevo Mundo de las Santas Escrituras” en Mánchester, Inglaterra, el 18 de junio de 1960, reintroduce el nombre Jehová en muchas partes de la Biblia",
     "claude": "«Traducción del Nuevo Mundo de las Santas Escrituras» se publica en Mánchester, Inglaterra, el 18 de junio de 1960, y reintroduce el nombre Jehová en muchas partes de la Biblia",
     "deepl": "La «Traducción del Nuevo Mundo de las Sagradas Escrituras», publicada en Mánchester (Inglaterra) el 18 de junio de 1960, reintroduce el nombre de Jehová en muchas partes de la Biblia.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1136,6 +1202,7 @@
     "gemini": "Edición revisada de la “Traducción del Nuevo Mundo de las Santas Escrituras” presentada en la reunión anual de 2013, optimizada para su uso digital y en línea",
     "claude": "Edición revisada de la «Traducción del Nuevo Mundo de las Santas Escrituras» presentada en la reunión anual de 2013, optimizada para uso digital y en línea",
     "deepl": "La «Traducción del Nuevo Mundo de las Sagradas Escrituras», revisada, se presentó en la reunión anual de 2013, optimizada para su uso digital y en línea.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1153,6 +1220,7 @@
     "gemini": "Situación geopolítica denominada “Guerra Fría” 1945-1991",
     "claude": "Situación geopolítica denominada «Guerra Fría» 1945-1991",
     "deepl": "Situación geopolítica conocida como «Guerra Fría», 1945-1991",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1170,6 +1238,7 @@
     "gemini": "Se escribe el Códice Sinaítico",
     "claude": "El Codex Sinaiticus es escrito",
     "deepl": "El Codex Sinaiticus escrito",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1187,6 +1256,7 @@
     "gemini": "Se escribe el Códice Vaticano",
     "claude": "El Codex Vaticanus es escrito",
     "deepl": "El Codex Vaticanus escrito",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1204,6 +1274,7 @@
     "gemini": "Se escribe el Códice de Leningrado en El Cairo en 1008 d.C.",
     "claude": "El Códice de Leningrado es escrito en El Cairo en el año 1008 d.C.",
     "deepl": "Códice de Leningrado, escrito en El Cairo en el año 1008 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1221,6 +1292,7 @@
     "gemini": "Juan escribe el “Apocalipsis” mientras está exiliado en Patmos 96-98 e.c.",
     "claude": "Juan escribe «Revelación» mientras está exiliado en Patmos, 96-98 e.c.",
     "deepl": "Juan escribe el «Apocalipsis» mientras se encuentra exiliado en Patmos, entre los años 96 y 98 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1238,6 +1310,7 @@
     "gemini": "El Buda – Siddhartha Gautama c. 563-c. 483 a.e.c.",
     "claude": "Buda – Siddhartha Gautama c. 563-c. 483 a.e.c.",
     "deepl": "El Buda – Siddhartha Gautama, aprox. 563-aprox. 483 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1255,6 +1328,7 @@
     "gemini": "Buda opcionalmente c. 480-400 a.e.c.",
     "claude": "Buda, alternativamente, c. 480-400 a.e.c.",
     "deepl": "Buda, aproximadamente entre el 480 y el 400 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1272,6 +1346,7 @@
     "gemini": "Mahoma c. 570-632",
     "claude": "Mahoma c. 570-632",
     "deepl": "Mahoma, hacia el 570-632",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1289,6 +1364,7 @@
     "gemini": "Confucio c. 551-c. 479 a.e.c.",
     "claude": "Confucio c. 551-c. 479 a.e.c.",
     "deepl": "Confucio, aprox. 551-aprox. 479 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1306,6 +1382,7 @@
     "gemini": "Hégira - Viaje de La Meca a Medina el 16 de julio de 622",
     "claude": "Héjira: viaje de La Meca a Medina, 16 de julio de 622",
     "deepl": "La Hégira: el viaje de La Meca a Medina, 16 de julio de 622",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1323,6 +1400,7 @@
     "gemini": "1553 a.e.c. Moisés tiene que huir de Egipto – Éxodo 2:15, Hechos 7:23",
     "claude": "1553 a.e.c.: Moisés tiene que huir de Egipto – Éxodo 2:15, Hechos 7:23",
     "deepl": "1553 a. C. Moisés se ve obligado a huir de Egipto — Éxodo 2:15, Hechos 7:23",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1340,6 +1418,7 @@
     "gemini": "1513 a.e.c. Egipto recibe las 10 plagas",
     "claude": "1513 a.e.c.: Egipto recibe 10 plagas",
     "deepl": "1513 a. C. Egipto sufre las diez plagas",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1357,6 +1436,7 @@
     "gemini": "José es vendido como esclavo a los 17 años – Gén. 37:2",
     "claude": "José es vendido como esclavo a los 17 años – Génesis 37:2",
     "deepl": "José fue vendido como esclavo a los 17 años – Génesis 37:2",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1374,6 +1454,7 @@
     "gemini": "400 años de aflicción (Hechos 7:6) – Ismael 1913 a.e.c.",
     "claude": "Aflicción de 400 años (Hechos 7:6) – Ismael 1913 a.e.c.",
     "deepl": "400 años de aflicción (Hechos 7:6) – Ismael, 1913 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1391,6 +1472,7 @@
     "gemini": "Alejandro Magno (Daniel 11:3)",
     "claude": "Alejandro Magno (Daniel 11:3)",
     "deepl": "Alejandro Magno (Daniel 11:3)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1408,6 +1490,7 @@
     "gemini": "Ciro el Grande, Cambises II, Darío I 490 a.e.c., Jerjes I 480 a.e.c. (esposo de Ester, Daniel 11:2)",
     "claude": "Ciro el Grande, Cambises II, Darío I 490 a.e.c., Jerjes I 480 a.e.c. (esposo de Ester, Daniel 11:2)",
     "deepl": "Ciro el Grande, Cambises II, Darío I (490 a. C.), Jerjes I (480 a. C.) (esposo de Ester, Daniel 11:2)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1425,6 +1508,7 @@
     "gemini": "Seleuco I Nicator (v. 5) Siria hasta Antíoco III (v. 10) y Seleuco IV (v. 18, 19) hasta Octaviano (v. 20) y Tiberio (v. 21-24)",
     "claude": "Seleuco I Nicátor (v. 5), Siria, hasta Antíoco III (v. 10) y Seleuco IV (v. 18, 19), hasta Octavio (v. 20) y Tiberio (v. 21-24)",
     "deepl": "Seleuco I Nicátor (v. 5), desde Siria hasta Antíoco III (v. 10) y Seleuco IV (v. 18, 19), hasta Octaviano (v. 20) y Tiberio (v. 21-24)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1442,6 +1526,7 @@
     "gemini": "Rey del Norte",
     "claude": "Rey del Norte",
     "deepl": "El Rey del Norte",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1459,6 +1544,7 @@
     "gemini": "Ptolomeo I, II, III, IV (v. 11, 12), V (v. 15, 16) hasta la batalla de Accio 31 a.e.c.",
     "claude": "Tolomeo I, II, III, IV (v. 11, 12), V (v. 15, 16), hasta la batalla de Actium en 31 a.e.c.",
     "deepl": "Ptolomeo I, II, III, IV (v. 11, 12), V (v. 15, 16) hasta la batalla de Actium, en el año 31 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1476,6 +1562,7 @@
     "gemini": "Rey del Sur",
     "claude": "Rey del Sur",
     "deepl": "El rey del sur",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1493,6 +1580,7 @@
     "gemini": "Imperio británico 1870, potencia mundial angloamericana desde 1914",
     "claude": "Imperio británico en 1870, potencia mundial anglo-estadounidense desde 1914",
     "deepl": "El Imperio Británico en 1870, la potencia mundial angloamericana desde 1914",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1510,6 +1598,7 @@
     "gemini": "Rey del Sur",
     "claude": "Rey del Sur",
     "deepl": "El rey del sur",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1527,6 +1616,7 @@
     "gemini": "Alemania con el emperador Guillermo I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)",
     "claude": "Alemania con el emperador Guillermo I en 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)",
     "deepl": "Alemania con el emperador Guillermo I: 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1544,6 +1634,7 @@
     "gemini": "Norte",
     "claude": "Norte",
     "deepl": "Norte",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1561,6 +1652,7 @@
     "gemini": "Unión Soviética 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "claude": "Unión Soviética 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "deepl": "Unión Soviética, 1945-1991 (Daniel 11:32-39, 40b, 41)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1578,6 +1670,7 @@
     "gemini": "Rusia desde 2017 (w20 mayo)",
     "claude": "Rusia desde 2017 (w20 mayo)",
     "deepl": "Rusia desde 2017 (semana del 20 de mayo)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1595,6 +1688,7 @@
     "gemini": "Presencia de Cristo, conclusión del sistema de cosas (Mateo 24:3), los últimos días (2 Timoteo 3:1)",
     "claude": "Presencia de Cristo, conclusión del sistema de cosas (Mateo 24:3), los últimos días (2 Timoteo 3:1)",
     "deepl": "La presencia de Cristo, el fin del sistema de cosas (Mateo 24:3), los últimos días (2 Timoteo 3:1)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1612,6 +1706,7 @@
     "gemini": "Últimos días",
     "claude": "Últimos días",
     "deepl": "Últimos días",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1629,6 +1724,7 @@
     "gemini": "El rey Suryavarman II construye Angkor Wat 1113-1150",
     "claude": "El rey Suryavarman II construye Angkor Wat 1113-1150",
     "deepl": "El rey Suryavarman II construye Angkor Wat entre 1113 y 1150",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1646,6 +1742,7 @@
     "gemini": "Construcción de Notre-Dame de París 1163-1260",
     "claude": "Notre-Dame de París es construida 1163-1260",
     "deepl": "Notre-Dame de París, construida entre 1163 y 1260",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1663,6 +1760,7 @@
     "gemini": "Construcción de la Torre de Babel",
     "claude": "La Torre de Babel es construida",
     "deepl": "Se construyó la Torre de Babel",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1680,6 +1778,7 @@
     "gemini": "400 años de aflicción",
     "claude": "Aflicción de 400 años",
     "deepl": "400 años de sufrimiento",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1697,6 +1796,7 @@
     "gemini": "La esposa de Lot",
     "claude": "La esposa de Lot",
     "deepl": "La mujer de Lot",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1714,6 +1814,7 @@
     "gemini": "Hijas de Lot",
     "claude": "Hijas de Lot",
     "deepl": "Las hijas de Lot",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1731,6 +1832,7 @@
     "gemini": "Moab (hija mayor)",
     "claude": "Moab (hija mayor)",
     "deepl": "Moab (la hija mayor)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1748,6 +1850,7 @@
     "gemini": "Piedra de Rosetta 196 a.e.c.",
     "claude": "Piedra de Rosetta 196 a.e.c.",
     "deepl": "Piedra de Rosetta, 196 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1765,6 +1868,7 @@
     "gemini": "Heródoto c. 484 – c. 425 a. C., escribe Las Historias",
     "claude": "Heródoto c. 484 – c. 425 a.C., escribe Los nueve libros de la historia",
     "deepl": "Heródoto (h. 484 – h. 425 a. C.) escribe *Las Historias*",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1782,6 +1886,7 @@
     "gemini": "Aristóteles 384 – 322 a. C.",
     "claude": "Aristóteles 384 – 322 a.C.",
     "deepl": "Aristóteles, 384-322 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1799,6 +1904,7 @@
     "gemini": "Ptolomeo c. 100 – c. 170 e. c.",
     "claude": "Ptolomeo c. 100 – c. 170 e.c.",
     "deepl": "Ptolomeo, hacia el año 100 – hacia el año 170 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1816,6 +1922,7 @@
     "gemini": "Pitágoras c. 570 – c. 495 a. C.",
     "claude": "Pitágoras c. 570 – c. 495 a.C.",
     "deepl": "Pitágoras, aprox. 570 – aprox. 495 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1833,6 +1940,7 @@
     "gemini": "Platón c. 427 – c. 348 a. C.",
     "claude": "Platón c. 427 – c. 348 a.C.",
     "deepl": "Platón, aprox. 427 – aprox. 348 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1850,6 +1958,7 @@
     "gemini": "Sócrates c. 470 – c. 399 a. C.",
     "claude": "Sócrates c. 470 – c. 399 a.C.",
     "deepl": "Sócrates, aprox. 470 – aprox. 399 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1867,6 +1976,7 @@
     "gemini": "Josefo c. 37 – c. 100 e. c.",
     "claude": "Josefo c. 37 – c. 100 e.c.",
     "deepl": "Josefo, hacia el año 37 – hacia el año 100 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1884,6 +1994,7 @@
     "gemini": "Cicerón 106–43 a. C.",
     "claude": "Cicerón 106–43 a.C.",
     "deepl": "Cicerón, 106-43 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1901,6 +2012,7 @@
     "gemini": "Cartas de Laquis c. 590 a. e. c.",
     "claude": "Cartas de Laquis c. 590 a.e.c.",
     "deepl": "Cartas de Laquis, hacia el año 590 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1918,6 +2030,7 @@
     "gemini": "Relieves de Laquis c. 681 a. e. c.",
     "claude": "Relieves de Laquis c. 681 a.e.c.",
     "deepl": "Relieves de Laquis, hacia el año 681 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1935,6 +2048,7 @@
     "gemini": "Estela de Mesha (Piedra moabita) c. 840 a. e. c.",
     "claude": "Estela de Mesá (piedra moabita) c. 840 a.e.c.",
     "deepl": "Estela de Mesha (piedra de Moab), hacia el año 840 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1952,6 +2066,7 @@
     "gemini": "Gilgamesh y Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "claude": "Gilgamesh y Agga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "deepl": "Gilgamesh y Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1969,6 +2084,7 @@
     "gemini": "Poema de Gilgamesh (Sîn-lēqi-unninni)",
     "claude": "Epopeya de Gilgamesh (Sîn-lēqi-unninni)",
     "deepl": "La epopeya de Gilgamesh (Sîn-lēqi-unninni)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1986,6 +2102,7 @@
     "gemini": "Calendario gregoriano 1582",
     "claude": "Calendario gregoriano 1582",
     "deepl": "Calendario gregoriano, 1582",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2003,6 +2120,7 @@
     "gemini": "c. 1600-1046 a. C.",
     "claude": "c. 1600-1046 a.C.",
     "deepl": "h. 1600-1046 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2020,6 +2138,7 @@
     "gemini": "c. 1046-771 a. C.",
     "claude": "c. 1046-771 a.C.",
     "deepl": "h. 1046-771 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2037,6 +2156,7 @@
     "gemini": "Qin 221-207 a. C.",
     "claude": "Qin 221-207 a.C.",
     "deepl": "Dinastía Qin, 221-207 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2054,6 +2174,7 @@
     "gemini": "207 a. C. – 9 e. c.",
     "claude": "207 a.C. – 9 e.c.",
     "deepl": "207 a. C. – 9 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2071,6 +2192,7 @@
     "gemini": "Tres reinos 220-280 e. c.",
     "claude": "Tres Reinos 220-280 e.c.",
     "deepl": "Los Tres Reinos, 220-280 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2088,6 +2210,7 @@
     "gemini": "Dieciséis reinos 304-439 e. c.",
     "claude": "Dieciséis Reinos 304-439 e.c.",
     "deepl": "Los dieciséis reinos, 304-439 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2105,6 +2228,7 @@
     "gemini": "618-690, 705-907",
     "claude": "618-690, 705-907",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2122,6 +2246,7 @@
     "gemini": "690-705 Wu Zhou",
     "claude": "690-705 Wu Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2139,6 +2264,7 @@
     "gemini": "Tang",
     "claude": "Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2156,6 +2282,7 @@
     "gemini": "Regencia de Gonghe 841-828 a. C.",
     "claude": "Regencia Gonghe 841-828 a.C.",
     "deepl": "Regencia de Gonghe, 841-828 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2173,6 +2300,7 @@
     "gemini": "Ashoka (c. 304-232 a. C.) promueve el budismo",
     "claude": "Asoka (c. 304-232 a.C.) promueve el budismo",
     "deepl": "Ashoka (h. 304-232 a. C.) promueve el budismo",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2190,6 +2318,7 @@
     "gemini": "Ezequías extiende el túnel de Siloé",
     "claude": "Ezequías extiende el túnel de Siloé",
     "deepl": "Ezequías amplía el túnel de Siloé",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2207,6 +2336,7 @@
     "gemini": "La potencia angloamericana está simbolizada por los pies de hierro mezclado con barro en la profecía de Daniel 2:33, 41-43",
     "claude": "Lo angloestadounidense está simbolizado por los pies de hierro mezclado con barro en la profecía de Daniel 2:33, 41-43",
     "deepl": "El imperio angloamericano está simbolizado por los pies de hierro mezclados con arcilla en la profecía de Daniel 2:33, 41-43.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2224,6 +2354,7 @@
     "gemini": "Manetón escribe Aegyptiaca",
     "claude": "Manetón escribe Aegyptiaca",
     "deepl": "Manetón escribe «Aegyptiaca»",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2241,6 +2372,7 @@
     "gemini": "Destrucción de Babilonia la Grande (Apocalipsis 17:3, 15-18; 18:9, 10)",
     "claude": "Destrucción de Babilonia la Grande (Revelación 17:3, 15-18; 18:9, 10)",
     "deepl": "La destrucción de Babilonia la Grande (Apocalipsis 17:3, 15-18; 18:9, 10)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2258,6 +2390,7 @@
     "gemini": "“¡Paz y seguridad!” (1 Tesalonicenses 5:3, esta es una posibilidad, QfR 26/2, 25/11)",
     "claude": "«¡Paz y seguridad!» (1 Tesalonicenses 5:3; esta es una posibilidad, QfR 26/2, 25/11)",
     "deepl": "«¡Paz y seguridad!» (1 Tesalonicenses 5:3; esta es una posibilidad, QfR 26/2, 25/11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2275,6 +2408,7 @@
     "gemini": "Ataque de Gog de Magog (Ezequiel 38:1, 2, 9-12, 18-23)",
     "claude": "Ataque de Gog de Magog (Ezequiel 38:1, 2, 9-12, 18-23)",
     "deepl": "El ataque de Gog de Magog (Ezequiel 38:1, 2, 9-12, 18-23)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2292,6 +2426,7 @@
     "gemini": "Se juzga a los habitantes de la Tierra, separando a las ovejas de las cabras (Mateo 25:31-33)",
     "claude": "Los habitantes de la Tierra son juzgados, separando las ovejas de las cabras (Mateo 25:31-33)",
     "deepl": "Los habitantes de la Tierra serán juzgados, y se separarán las ovejas de las cabras (Mateo 25:31-33)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2309,6 +2444,7 @@
     "gemini": "Reunión de los gobernantes del Reino (Mateo 24:31; 1 Corintios 15:50-53; 1 Tesalonicenses 4:15-17)",
     "claude": "Reunión de los gobernantes del Reino (Mateo 24:31; 1 Corintios 15:50-53; 1 Tesalonicenses 4:15-17)",
     "deepl": "Reunión de los gobernantes del Reino (Mateo 24:31; 1 Corintios 15:50-53; 1 Tesalonicenses 4:15-17)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2326,6 +2462,7 @@
     "gemini": "Batalla de Armagedón (Apocalipsis 16:14, 16; Isaías 13:9; 2 Pedro 3:12)",
     "claude": "Batalla del Armagedón (Revelación 16:14, 16; Isaías 13:9; 2 Pedro 3:12)",
     "deepl": "Batalla del Armagedón (Apocalipsis 16:14, 16; Isaías 13:9; 2 Pedro 3:12)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2343,6 +2480,7 @@
     "gemini": "El Reino de Dios comienza su reinado de 1000 años (Apocalipsis 5:9, 10; 20:4, 6)",
     "claude": "El Reino de Dios comienza su reinado de 1000 años (Revelación 5:9, 10; 20:4, 6)",
     "deepl": "El Reino de Dios inicia su reinado de mil años (Apocalipsis 5:9, 10; 20:4, 6)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2360,6 +2498,7 @@
     "gemini": "Una gran muchedumbre sobrevive al Armagedón (Apocalipsis 7:9, 14; Salmo 37:9-11)",
     "claude": "Una gran muchedumbre sobrevive al Armagedón (Revelación 7:9, 14; Salmo 37:9-11)",
     "deepl": "Una gran multitud sobrevive al Armagedón (Apocalipsis 7:9, 14; Salmo 37:9-11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2377,6 +2516,7 @@
     "gemini": "Población mundial en miles de millones en los últimos 2000 años",
     "claude": "Población mundial en miles de millones en los últimos 2000 años",
     "deepl": "Población mundial en miles de millones durante los últimos 2000 años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2394,6 +2534,7 @@
     "gemini": "Imperio jemer - Período de Angkor",
     "claude": "Imperio jemer: período de Angkor",
     "deepl": "Imperio jemer: período de Angkor",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2411,6 +2552,7 @@
     "gemini": "Sacro Imperio Romano Germánico – conocido como Sacro Imperio Romano de la Nación Germánica después de 1512",
     "claude": "Sacro Imperio Romano, conocido como Sacro Imperio Romano Germánico después de 1512",
     "deepl": "Sacro Imperio Romano Germánico —conocido como Sacro Imperio Romano Germánico de la Nación Alemana a partir de 1512—",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2428,6 +2570,7 @@
     "gemini": "Imperio mongol 1206 – 1294",
     "claude": "Imperio mongol 1206 – 1294",
     "deepl": "Imperio mongol, 1206-1294",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2445,6 +2588,7 @@
     "gemini": "Civilización maya – Período clásico",
     "claude": "Civilización maya: período Clásico",
     "deepl": "Civilización maya – Período Clásico",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2462,6 +2606,7 @@
     "gemini": "Civilización maya – Período posclásico",
     "claude": "Civilización maya: período Posclásico",
     "deepl": "Civilización maya – Período posclásico",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2479,6 +2624,7 @@
     "gemini": "La ciudad más grande de las Américas, pirámides construidas c. 200 e. c.",
     "claude": "La ciudad más grande de América, pirámides construidas c. 200 e.c.",
     "deepl": "La ciudad más grande de América; pirámides construidas hacia el año 200 d. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2496,6 +2642,7 @@
     "gemini": "Dionisio el Exiguo, inventor del Anno Domini",
     "claude": "Dionisio el Exiguo, creador del sistema Anno Domini",
     "deepl": "Dionisio el Exiguo, creador del «Anno Domini»",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2513,6 +2660,7 @@
     "gemini": "Omeya",
     "claude": "Omeya",
     "deepl": "Omeya",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2530,6 +2678,7 @@
     "gemini": "Dinastía Ur III 𒋀𒀕𒆠",
     "claude": "III Dinastía de Ur 𒋀𒀕𒆠",
     "deepl": "Dinastía de Ur III 𒋀𒀕𒆠",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2547,6 +2696,7 @@
     "gemini": "Hammurabi",
     "claude": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2564,6 +2714,7 @@
     "gemini": "al-Juarismi escribe Al-Jabr (Álgebra)",
     "claude": "Al-Juarismi escribe Al-Jabr (Álgebra)",
     "deepl": "Al-Jabari escribe *Al-Jabr* (Álgebra)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2581,6 +2732,7 @@
     "gemini": "Se establece la Universidad de al-Azhar en El Cairo",
     "claude": "La Universidad Al-Azhar se establece en El Cairo",
     "deepl": "La Universidad de Al-Azhar tiene su sede en El Cairo",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2598,6 +2750,7 @@
     "gemini": "Ibn Sina o Avicena",
     "claude": "Ibn Sina o Avicena",
     "deepl": "Ibn Sina o Avicena",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2615,6 +2768,7 @@
     "gemini": "Esperanza de vida 75 años",
     "claude": "Esperanza de vida: 75 años",
     "deepl": "Esperanza de vida: 75 años",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2632,6 +2786,7 @@
     "gemini": "430 años: Éxodo 12:41, Gálatas 3:17",
     "claude": "430 años: Éxodo 12:41, Gálatas 3:17",
     "deepl": "430 años: Éxodo 12:41, Gálatas 3:17",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2649,6 +2804,7 @@
     "gemini": "Inicio calculado del calendario maya 11 de agosto de 3114 a. C. e.",
     "claude": "Inicio calculado del calendario maya: 11 de agosto de 3114 a.e.c.",
     "deepl": "Inicio calculado del calendario maya: 11 de agosto del 3114 a. e. c.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2666,6 +2822,7 @@
     "gemini": "a. C. 2070 – a. C. 1600; Época aludida por primera vez durante el periodo Zhou occidental",
     "claude": "c. 2070 – c. 1600 a.C.; era mencionada por primera vez durante el período Zhou Occidental",
     "deepl": "h. 2070 – h. 1600 a. C.; época a la que se alude por primera vez durante el periodo Zhou Occidental",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2683,6 +2840,7 @@
     "gemini": "Dinastía Xia en China",
     "claude": "Dinastía Xia en China",
     "deepl": "La dinastía Xia en China",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2700,6 +2858,7 @@
     "gemini": "3 de septiembre de 32 a. C. e.",
     "claude": "3 de septiembre de 32 a.e.c.",
     "deepl": "3 de septiembre del año 32 a. C.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2717,6 +2876,7 @@
     "gemini": "José y Jacob se reencuentran en Egipto – 1728 a. C. e. (Gn 45:11; 47:9)",
     "claude": "José y Jacob se reencuentran en Egipto – 1728 a.e.c. (Gén. 45:11; 47:9)",
     "deepl": "José y Jacob se reunieron en Egipto – 1728 a. e. c. (Génesis 45:11; 47:9)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2734,6 +2894,7 @@
     "gemini": "Rey del Sur de Daniel 11",
     "claude": "Rey del Sur de Daniel 11",
     "deepl": "El rey del Sur, según Daniel 11",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2751,6 +2912,7 @@
     "gemini": "Rey del Norte de Daniel 11",
     "claude": "Rey del Norte de Daniel 11",
     "deepl": "El rey del Norte, según Daniel 11",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2768,6 +2930,7 @@
     "gemini": "Piernas de hierro de Daniel 2",
     "claude": "Piernas de hierro de Daniel 2",
     "deepl": "Las piernas de hierro de Daniel 2",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2785,6 +2948,7 @@
     "gemini": "Códice Argenteo c. 505",
     "claude": "Codex Argenteus c. 505",
     "deepl": "Codex Argenteus, hacia el año 505",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2802,6 +2966,7 @@
     "gemini": "Nguyễn",
     "claude": "Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2819,6 +2984,7 @@
     "gemini": "Período Edo en Japón",
     "claude": "Período Edo en Japón",
     "deepl": "El periodo Edo en Japón",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2836,6 +3002,7 @@
     "gemini": "Meiji",
     "claude": "Meiji",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2853,6 +3020,7 @@
     "gemini": "Guerra de Secesión estadounidense 1861-1865",
     "claude": "Guerra Civil estadounidense 1861-1865",
     "deepl": "Guerra Civil Estadounidense, 1861-1865",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2870,6 +3038,7 @@
     "gemini": "Códice de Alepo c. 920",
     "claude": "Códice de Alepo c. 920",
     "deepl": "Códice de Alepo, hacia el año 920",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2887,6 +3056,7 @@
     "gemini": "Reino de los vándalos y alanos 435 – 534",
     "claude": "Reino de los vándalos y alanos 435 – 534",
     "deepl": "Reino de los vándalos y los alanos, 435-534",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2904,6 +3074,7 @@
     "gemini": "c. 481/509 – 843, merovingios hasta 751, luego carolingios",
     "claude": "c. 481/509 – 843, merovingio hasta 751, luego carolingio",
     "deepl": "h. 481/509 – 843; merovingio hasta el 751, después carolingio",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2921,6 +3092,7 @@
     "gemini": "Reino de los francos",
     "claude": "Reino de los francos",
     "deepl": "Reino de los francos",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2938,6 +3110,7 @@
     "gemini": "Guerra de los Cien Años 1337 – 1453",
     "claude": "Guerra de los Cien Años 1337 – 1453",
     "deepl": "Guerra de los Cien Años, 1337-1453",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2955,6 +3128,7 @@
     "gemini": "Peste negra 1346-1353",
     "claude": "Peste negra 1346-1353",
     "deepl": "La peste negra, 1346-1353",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2972,6 +3146,7 @@
     "gemini": "581-618 Dinastía Sui",
     "claude": "581-618 dinastía Sui",
     "deepl": "581-618, dinastía Sui",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2989,6 +3164,7 @@
     "gemini": "Sui",
     "claude": "Sui",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3006,6 +3182,7 @@
     "gemini": "La gran tribulación (Marcos 13:19; Daniel 12:1; Mateo 24:21, 22)",
     "claude": "La gran tribulación (Marcos 13:19; Daniel 12:1; Mateo 24:21, 22)",
     "deepl": "La Gran Tribulación (Marcos 13:19; Daniel 12:1; Mateo 24:21, 22)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3023,6 +3200,7 @@
     "gemini": "Esta cronología se crea en 2023, el año más caluroso de la historia humana y de los últimos 125 000 años",
     "claude": "Esta línea del tiempo se creó en 2023, el año más caluroso de la historia de la humanidad y de los últimos 125 000 años",
     "deepl": "Esta línea temporal se ha elaborado en 2023, el año más caluroso de la historia de la humanidad y de los últimos 125 000 años.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3040,6 +3218,7 @@
     "gemini": "Adán",
     "claude": "Adán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3057,6 +3236,7 @@
     "gemini": "Set",
     "claude": "Set",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3074,6 +3254,7 @@
     "gemini": "Enós",
     "claude": "Enós",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3091,6 +3272,7 @@
     "gemini": "Cainán",
     "claude": "Cainán (Cainán)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3108,6 +3290,7 @@
     "gemini": "Mahalalel",
     "claude": "Mahalalel (Mahalaleel)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3125,6 +3308,7 @@
     "gemini": "Jared",
     "claude": "Jared",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3142,6 +3326,7 @@
     "gemini": "Enoc",
     "claude": "Enoc",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3159,6 +3344,7 @@
     "gemini": "Matusalén",
     "claude": "Matusalén",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3176,6 +3362,7 @@
     "gemini": "Lamec",
     "claude": "Lamec",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3193,6 +3380,7 @@
     "gemini": "Noé",
     "claude": "Noé",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3210,6 +3398,7 @@
     "gemini": "Sem",
     "claude": "Sem",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3227,6 +3416,7 @@
     "gemini": "Arfaxad",
     "claude": "Arfaxad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3244,6 +3434,7 @@
     "gemini": "Sala",
     "claude": "Sala",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3261,6 +3452,7 @@
     "gemini": "Heber",
     "claude": "Éber",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3278,6 +3470,7 @@
     "gemini": "Peleg",
     "claude": "Péleg",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3295,6 +3488,7 @@
     "gemini": "Reu",
     "claude": "Reú",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3312,6 +3506,7 @@
     "gemini": "Serug",
     "claude": "Serug",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3329,6 +3524,7 @@
     "gemini": "Nacor",
     "claude": "Nacor",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3346,6 +3542,7 @@
     "gemini": "Taré",
     "claude": "Téraj",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3363,6 +3560,7 @@
     "gemini": "Abrahán",
     "claude": "Abraham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3380,6 +3578,7 @@
     "gemini": "Isaac",
     "claude": "Isaac",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3397,6 +3596,7 @@
     "gemini": "Jacob",
     "claude": "Jacob",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3414,6 +3614,7 @@
     "gemini": "José",
     "claude": "José",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3431,6 +3632,7 @@
     "gemini": "Moisés",
     "claude": "Moisés",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3448,6 +3650,7 @@
     "gemini": "Otoniel",
     "claude": "Otoniel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3465,6 +3668,7 @@
     "gemini": "Aod",
     "claude": "Ehúd",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3482,6 +3686,7 @@
     "gemini": "Samgar",
     "claude": "Samgar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3499,6 +3704,7 @@
     "gemini": "Barac, Débora, Jael",
     "claude": "Barac, Débora, Jael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3516,6 +3722,7 @@
     "gemini": "Gedeón",
     "claude": "Gedeón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3533,6 +3740,7 @@
     "gemini": "Tola",
     "claude": "Tolá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3550,6 +3758,7 @@
     "gemini": "Jair",
     "claude": "Jair",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3567,6 +3776,7 @@
     "gemini": "Jefté",
     "claude": "Jefté",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3584,6 +3794,7 @@
     "gemini": "Ibzán",
     "claude": "Ibzán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3601,6 +3812,7 @@
     "gemini": "Elón",
     "claude": "Elón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3618,6 +3830,7 @@
     "gemini": "Abdón",
     "claude": "Abdón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3635,6 +3848,7 @@
     "gemini": "Sansón",
     "claude": "Sansón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3652,6 +3866,7 @@
     "gemini": "Samuel",
     "claude": "Samuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3669,6 +3884,7 @@
     "gemini": "Saúl",
     "claude": "Saúl",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3686,6 +3902,7 @@
     "gemini": "David",
     "claude": "David",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3703,6 +3920,7 @@
     "gemini": "Salomón",
     "claude": "Salomón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3720,6 +3938,7 @@
     "gemini": "Malaquías",
     "claude": "Malaquías",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3737,6 +3956,7 @@
     "gemini": "Rut",
     "claude": "Rut",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3754,6 +3974,7 @@
     "gemini": "Esdras",
     "claude": "Esdras",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3771,6 +3992,7 @@
     "gemini": "Nehemías",
     "claude": "Nehemías",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3788,6 +4010,7 @@
     "gemini": "Ester",
     "claude": "Ester",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3805,6 +4028,7 @@
     "gemini": "Job",
     "claude": "Job",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3822,6 +4046,7 @@
     "gemini": "Moisés",
     "claude": "Moisés",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3839,6 +4064,7 @@
     "gemini": "Josué",
     "claude": "Josué",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3856,6 +4082,7 @@
     "gemini": "Caleb",
     "claude": "Caleb",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3873,6 +4100,7 @@
     "gemini": "Augusto",
     "claude": "Augusto",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3890,6 +4118,7 @@
     "gemini": "Tiberio",
     "claude": "Tiberio",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3907,6 +4136,7 @@
     "gemini": "Claudio",
     "claude": "Claudio",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3924,6 +4154,7 @@
     "gemini": "Persia",
     "claude": "Persia",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3941,6 +4172,7 @@
     "gemini": "Joiada",
     "claude": "Joiada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3958,6 +4190,7 @@
     "gemini": "Hageo",
     "claude": "Hageo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3975,6 +4208,7 @@
     "gemini": "Zorobabel (Lucas 3:27)",
     "claude": "Zorobabel (Lucas 3:27)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3992,6 +4226,7 @@
     "gemini": "Jacob/",
     "claude": "Jacob/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4009,6 +4244,7 @@
     "gemini": "Israel",
     "claude": "Israel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4026,6 +4262,7 @@
     "gemini": "Sara",
     "claude": "Sara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4043,6 +4280,7 @@
     "gemini": "Agar",
     "claude": "Agar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4060,6 +4298,7 @@
     "gemini": "Harán",
     "claude": "Harán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4077,6 +4316,7 @@
     "gemini": "Reúma",
     "claude": "Reumá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4094,6 +4334,7 @@
     "gemini": "Milca",
     "claude": "Milcá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4111,6 +4352,7 @@
     "gemini": "Lot",
     "claude": "Lot",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4128,6 +4370,7 @@
     "gemini": "Ben-amí (Amón)",
     "claude": "Ben-amí (Amón)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4145,6 +4388,7 @@
     "gemini": "Betuel",
     "claude": "Betuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4162,6 +4406,7 @@
     "gemini": "Rebeca",
     "claude": "Rebeca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4179,6 +4424,7 @@
     "gemini": "Labán",
     "claude": "Labán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4196,6 +4442,7 @@
     "gemini": "Lea",
     "claude": "Lea",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4213,6 +4460,7 @@
     "gemini": "Raquel",
     "claude": "Raquel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4230,6 +4478,7 @@
     "gemini": "Bila",
     "claude": "Bilhá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4247,6 +4496,7 @@
     "gemini": "Zilpa",
     "claude": "Zilpá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4264,6 +4514,7 @@
     "gemini": "Rubén",
     "claude": "Rubén",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4281,6 +4532,7 @@
     "gemini": "Simeón",
     "claude": "Simeón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4298,6 +4550,7 @@
     "gemini": "Leví",
     "claude": "Leví",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4315,6 +4568,7 @@
     "gemini": "Judá",
     "claude": "Judá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4332,6 +4586,7 @@
     "gemini": "Isacar",
     "claude": "Isacar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4349,6 +4604,7 @@
     "gemini": "Zabulón",
     "claude": "Zabulón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4366,6 +4622,7 @@
     "gemini": "Dina",
     "claude": "Dina",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4383,6 +4640,7 @@
     "gemini": "Esaú/",
     "claude": "Esaú/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4400,6 +4658,7 @@
     "gemini": "Edom",
     "claude": "Edom",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4417,6 +4676,7 @@
     "gemini": "Ismael",
     "claude": "Ismael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4434,6 +4694,7 @@
     "gemini": "(Manasés",
     "claude": "(Manasés",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4451,6 +4712,7 @@
     "gemini": "y Efraín)",
     "claude": "y Efraín)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4468,6 +4730,7 @@
     "gemini": "Benjamín",
     "claude": "Benjamín",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4485,6 +4748,7 @@
     "gemini": "Dan",
     "claude": "Dan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4502,6 +4766,7 @@
     "gemini": "Neftalí",
     "claude": "Neftalí",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4519,6 +4784,7 @@
     "gemini": "Gad",
     "claude": "Gad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4536,6 +4802,7 @@
     "gemini": "Aser",
     "claude": "Aser",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4553,6 +4820,7 @@
     "gemini": "Uz, Buz, Kemuel,",
     "claude": "Uz, Buz, Kemuel,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4570,6 +4838,7 @@
     "gemini": "Quesed, Jazo,",
     "claude": "Quesed, Hazo,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4587,6 +4856,7 @@
     "gemini": "Pildash, Jidlaf",
     "claude": "Pildas, Jidlaf",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4604,6 +4874,7 @@
     "gemini": "Teba",
     "claude": "Tébaj",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4621,6 +4892,7 @@
     "gemini": "Gaham",
     "claude": "Gaham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4638,6 +4910,7 @@
     "gemini": "Tajas",
     "claude": "Tajas",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4655,6 +4928,7 @@
     "gemini": "Maaca",
     "claude": "Maacá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4672,6 +4946,7 @@
     "gemini": "Mahalat/",
     "claude": "Mahalat/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4689,6 +4964,7 @@
     "gemini": "Basemat",
     "claude": "Basemat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4706,6 +4982,7 @@
     "gemini": "Reuel",
     "claude": "Reuel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4723,6 +5000,7 @@
     "gemini": "Nahat",
     "claude": "Nahat",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4740,6 +5018,7 @@
     "gemini": "Zera",
     "claude": "Zera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4757,6 +5036,7 @@
     "gemini": "Sama",
     "claude": "Samma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4774,6 +5054,7 @@
     "gemini": "Miza",
     "claude": "Mizá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4791,6 +5072,7 @@
     "gemini": "Ada",
     "claude": "Ada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4808,6 +5090,7 @@
     "gemini": "Elifaz",
     "claude": "Elifaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4825,6 +5108,7 @@
     "gemini": "Temán",
     "claude": "Temán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4842,6 +5126,7 @@
     "gemini": "Omar",
     "claude": "Omar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4859,6 +5144,7 @@
     "gemini": "Zefo",
     "claude": "Zefo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4876,6 +5162,7 @@
     "gemini": "Cenaz",
     "claude": "Cenaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4893,6 +5180,7 @@
     "gemini": "Coré",
     "claude": "Coré",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4910,6 +5198,7 @@
     "gemini": "Coré, Gatam",
     "claude": "Coré, Gatam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4927,6 +5216,7 @@
     "gemini": "Amalec",
     "claude": "Amalec",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4944,6 +5234,7 @@
     "gemini": "Aholibama",
     "claude": "Oholibamá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4961,6 +5252,7 @@
     "gemini": "Jehús",
     "claude": "Jeús",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4978,6 +5270,7 @@
     "gemini": "Jalam",
     "claude": "Jalam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4995,6 +5288,7 @@
     "gemini": "Nebaiot",
     "claude": "Nebayot",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5012,6 +5306,7 @@
     "gemini": "Cedar",
     "claude": "Cedar",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5029,6 +5324,7 @@
     "gemini": "Misma",
     "claude": "Misma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5046,6 +5342,7 @@
     "gemini": "Adbeel, Mibsam",
     "claude": "Adbeel, Mibsam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5063,6 +5360,7 @@
     "gemini": "Duma, Masa",
     "claude": "Dumá, Masá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5080,6 +5378,7 @@
     "gemini": "Hadad",
     "claude": "Hadad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5097,6 +5396,7 @@
     "gemini": "Tema",
     "claude": "Temá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5114,6 +5414,7 @@
     "gemini": "Jetur",
     "claude": "Jetur",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5131,6 +5432,7 @@
     "gemini": "Nafis",
     "claude": "Nafis",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5148,6 +5450,7 @@
     "gemini": "Cedema",
     "claude": "Cedema",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5165,6 +5468,7 @@
     "gemini": "Cetura",
     "claude": "Cetura",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5182,6 +5486,7 @@
     "gemini": "Zimrán",
     "claude": "Zimrán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5199,6 +5504,7 @@
     "gemini": "Jocsán",
     "claude": "Jocsan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5216,6 +5522,7 @@
     "gemini": "Medán",
     "claude": "Medán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5233,6 +5540,7 @@
     "gemini": "Madián",
     "claude": "Madián",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5250,6 +5558,7 @@
     "gemini": "Isbac",
     "claude": "Isbac",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5267,6 +5576,7 @@
     "gemini": "Súa",
     "claude": "Súa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5284,6 +5594,7 @@
     "gemini": "Timna",
     "claude": "Timná",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5301,6 +5612,7 @@
     "gemini": "(Salmo 90:10)",
     "claude": "(Salmo 90:10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5318,6 +5630,7 @@
     "gemini": "Cam",
     "claude": "Cam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5335,6 +5648,7 @@
     "gemini": "Canaán",
     "claude": "Canaán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5352,6 +5666,7 @@
     "gemini": "Sidón",
     "claude": "Sidón",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5369,6 +5684,7 @@
     "gemini": "Het",
     "claude": "Het",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5386,6 +5702,7 @@
     "gemini": "Jebuseo",
     "claude": "Jebuseo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5403,6 +5720,7 @@
     "gemini": "Amorreo",
     "claude": "Amorreo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5420,6 +5738,7 @@
     "gemini": "Gergeseo",
     "claude": "Girgaseo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5437,6 +5756,7 @@
     "gemini": "Heveo",
     "claude": "Heveo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5454,6 +5774,7 @@
     "gemini": "Arceo",
     "claude": "Arqueo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5471,6 +5792,7 @@
     "gemini": "Sinea",
     "claude": "Sineo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5488,6 +5810,7 @@
     "gemini": "Arvadita",
     "claude": "Arvadeo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5505,6 +5828,7 @@
     "gemini": "Zemareo",
     "claude": "Zemareo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5522,6 +5846,7 @@
     "gemini": "Hamateo",
     "claude": "Hamatheo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5539,6 +5864,7 @@
     "gemini": "Cus",
     "claude": "Cus",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5556,6 +5882,7 @@
     "gemini": "Nimrod",
     "claude": "Nimrod",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5573,6 +5900,7 @@
     "gemini": "Mizraim",
     "claude": "Mizraím",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5590,6 +5918,7 @@
     "gemini": "Casluj",
     "claude": "Casluhím",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5607,6 +5936,7 @@
     "gemini": "Jafet",
     "claude": "Jafet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5624,6 +5954,7 @@
     "gemini": "Asur",
     "claude": "Asur",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5641,6 +5972,7 @@
     "gemini": "Lud",
     "claude": "Lud",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5658,6 +5990,7 @@
     "gemini": "Aram",
     "claude": "Aram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5675,6 +6008,7 @@
     "gemini": "Elam",
     "claude": "Elam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5692,6 +6026,7 @@
     "gemini": "Joctán",
     "claude": "Joctán",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5709,6 +6044,7 @@
     "gemini": "Almodad",
     "claude": "Almodad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5726,6 +6062,7 @@
     "gemini": "Selef",
     "claude": "Selef",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5743,6 +6080,7 @@
     "gemini": "Hazarmavet",
     "claude": "Hazar-mávet",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5760,6 +6098,7 @@
     "gemini": "Jera",
     "claude": "Jerá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5777,6 +6116,7 @@
     "gemini": "Hadoram",
     "claude": "Adoram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5794,6 +6134,7 @@
     "gemini": "Uzal",
     "claude": "Uzal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5811,6 +6152,7 @@
     "gemini": "Dicla, Ebal",
     "claude": "Diclá, Obal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5828,6 +6170,7 @@
     "gemini": "Abimael",
     "claude": "Abimael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5845,6 +6188,7 @@
     "gemini": "Sabá, Ofir",
     "claude": "Seba, Ofir",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5862,6 +6206,7 @@
     "gemini": "Havila",
     "claude": "Havilá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5879,6 +6224,7 @@
     "gemini": "Jobab",
     "claude": "Jobab",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5896,6 +6242,7 @@
     "gemini": "1) Egipcios: Salmos 105:23",
     "claude": "1) Egipcios: Salmos 105:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5913,6 +6260,7 @@
     "gemini": "2) Cananeos: Josué 13:3",
     "claude": "2) Cananeos: Josué 13:3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5930,6 +6278,7 @@
     "gemini": "3) Arameos: Oseas 12:12",
     "claude": "3) Arameos: Oseas 12:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5947,6 +6296,7 @@
     "gemini": "4) Elamitas: Esdras 4:9",
     "claude": "4) Elamitas: Esdras 4:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5964,6 +6314,7 @@
     "gemini": "5) Asirios: Ezequiel 27:23",
     "claude": "5) Asirios: Ezequiel 27:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5981,6 +6332,7 @@
     "gemini": "6) Filisteos: 1 Crónicas 1:12",
     "claude": "6) Filisteos: 1 Crónicas 1:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5998,6 +6350,7 @@
     "gemini": "7) Etíope [Cusita]: 2 Reyes 19:9",
     "claude": "7) Etíope [Cusita]: 2 Reyes 19:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6015,6 +6368,7 @@
     "gemini": "8) Edomitas: Números 20:14-17",
     "claude": "8) Edomitas: Números 20:14-17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6032,6 +6386,7 @@
     "gemini": "9) Moabitas: Deuteronomio 23:3, 4",
     "claude": "9) Moabitas: Deuteronomio 23:3, 4",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6049,6 +6404,7 @@
     "gemini": "10) Amonitas: Josué 12:2",
     "claude": "10) Amonitas: Josué 12:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6066,6 +6422,7 @@
     "gemini": "11) Madianitas: Números 31:2, 3",
     "claude": "11) Madianitas: Números 31:2, 3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6083,6 +6440,7 @@
     "gemini": "12) Amalecitas: 1 Samuel 15:2",
     "claude": "12) Amalecitas: 1 Samuel 15:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6100,6 +6458,7 @@
     "gemini": "13) Temanitas: Job 42:7",
     "claude": "13) Temanitas: Job 42:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6117,6 +6476,7 @@
     "gemini": "14) Sidonios: Zacarías 9:2",
     "claude": "14) Sidonios: Zacarías 9:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6134,6 +6494,7 @@
     "gemini": "15) Hititas: Génesis 15:20",
     "claude": "15) Hititas: Génesis 15:20",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6151,6 +6512,7 @@
     "gemini": "16) Jebuseos: Josué 15:63",
     "claude": "16) Jebuseos: Josué 15:63",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6168,6 +6530,7 @@
     "gemini": "Judit?",
     "claude": "¿Judit?",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6185,6 +6548,7 @@
     "gemini": "17) Lidios: 1 Crónicas 1:17",
     "claude": "17) Lidios: 1 Crónicas 1:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6202,6 +6566,7 @@
     "gemini": "18) Ismaelitas: Génesis 37:27",
     "claude": "18) Ismaelitas: Génesis 37:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6219,6 +6584,7 @@
     "gemini": "19) Amorreos: Jueces 6:10",
     "claude": "19) Amorreos: Jueces 6:10",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6236,6 +6602,7 @@
     "gemini": "20) Hivitas [Gabaón]: Josué 9:3, 7",
     "claude": "20) Heveos [Gabaón]: Josué 9:3, 7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6253,6 +6620,7 @@
     "gemini": "Caín",
     "claude": "Caín",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6270,6 +6638,7 @@
     "gemini": "Abel",
     "claude": "Abel",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6287,6 +6656,7 @@
     "gemini": "Irad",
     "claude": "Irad",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6304,6 +6674,7 @@
     "gemini": "Mehujael",
     "claude": "Mehujael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6321,6 +6692,7 @@
     "gemini": "Metusael",
     "claude": "Metusael",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6338,6 +6710,7 @@
     "gemini": "Jabal",
     "claude": "Jabal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6355,6 +6728,7 @@
     "gemini": "Jubal",
     "claude": "Jubal",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6372,6 +6746,7 @@
     "gemini": "Sila",
     "claude": "Zilá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6389,6 +6764,7 @@
     "gemini": "Tubal-caín",
     "claude": "Tubal-caín",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6406,6 +6782,7 @@
     "gemini": "Naama",
     "claude": "Naamá",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6423,6 +6800,7 @@
     "gemini": "Roboam",
     "claude": "Roboam",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6440,6 +6818,7 @@
     "gemini": "Abías (Abiam)",
     "claude": "Abías (Abiyam)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6457,6 +6836,7 @@
     "gemini": "Asa",
     "claude": "Asa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6474,6 +6854,7 @@
     "gemini": "Josafat",
     "claude": "Josafat",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6491,6 +6872,7 @@
     "gemini": "Joram",
     "claude": "Jehorán",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6508,6 +6890,7 @@
     "gemini": "Ocozías",
     "claude": "Ocozías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6525,6 +6908,7 @@
     "gemini": "Reina Atalía",
     "claude": "Reina Atalía",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6542,6 +6926,7 @@
     "gemini": "Joás",
     "claude": "Joás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6559,6 +6944,7 @@
     "gemini": "Amasías",
     "claude": "Amasías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6576,6 +6962,7 @@
     "gemini": "Uzías (Azarías)",
     "claude": "Uzías (Azarías)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6593,6 +6980,7 @@
     "gemini": "Jeroboam",
     "claude": "Jeroboán",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6610,6 +6998,7 @@
     "gemini": "Nadab",
     "claude": "Nadab",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6627,6 +7016,7 @@
     "gemini": "Baasa",
     "claude": "Baasá",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6644,6 +7034,7 @@
     "gemini": "Ela",
     "claude": "Elá",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6661,6 +7052,7 @@
     "gemini": "Zimri",
     "claude": "Zimri",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6678,6 +7070,7 @@
     "gemini": "Omri y Tibni juntamente",
     "claude": "Omri y Tibni juntos",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6695,6 +7088,7 @@
     "gemini": "Omri (solo)",
     "claude": "Omri (solo)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6712,6 +7106,7 @@
     "gemini": "Acab",
     "claude": "Acab",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6729,6 +7124,7 @@
     "gemini": "Joram",
     "claude": "Jehorán",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6746,6 +7142,7 @@
     "gemini": "Jehú",
     "claude": "Jehú",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6763,6 +7160,7 @@
     "gemini": "Joacaz",
     "claude": "Joacaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6780,6 +7178,7 @@
     "gemini": "Joacaz y Joás",
     "claude": "Joacaz y Joás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6797,6 +7196,7 @@
     "gemini": "Joás (solo)",
     "claude": "Joás (solo)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6814,6 +7214,7 @@
     "gemini": "Jeroboam II",
     "claude": "Jeroboán II",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6831,6 +7232,7 @@
     "gemini": "Elías",
     "claude": "Elías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6848,6 +7250,7 @@
     "gemini": "Eliseo",
     "claude": "Eliseo",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6865,6 +7268,7 @@
     "gemini": "Jonás",
     "claude": "Jonás",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6882,6 +7286,7 @@
     "gemini": "Amós",
     "claude": "Amós",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6899,6 +7304,7 @@
     "gemini": "Joel",
     "claude": "Joel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6916,6 +7322,7 @@
     "gemini": "Jotam",
     "claude": "Jotán",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6933,6 +7340,7 @@
     "gemini": "Acaz",
     "claude": "Acaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6950,6 +7358,7 @@
     "gemini": "Ezequías",
     "claude": "Ezequías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6967,6 +7376,7 @@
     "gemini": "Manasés",
     "claude": "Manasés",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6984,6 +7394,7 @@
     "gemini": "Amón",
     "claude": "Amón",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7001,6 +7412,7 @@
     "gemini": "Josías",
     "claude": "Josías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7018,6 +7430,7 @@
     "gemini": "Joacaz",
     "claude": "Joacaz",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7035,6 +7448,7 @@
     "gemini": "Joacim",
     "claude": "Joacim",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7052,6 +7466,7 @@
     "gemini": "Joaquín",
     "claude": "Joaquín",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7069,6 +7484,7 @@
     "gemini": "Sedequías",
     "claude": "Sedequías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7086,6 +7502,7 @@
     "gemini": "Zacarías",
     "claude": "Zacarías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7103,6 +7520,7 @@
     "gemini": "Salum",
     "claude": "Salum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7120,6 +7538,7 @@
     "gemini": "Menahem",
     "claude": "Manahem",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7137,6 +7556,7 @@
     "gemini": "Pekaía",
     "claude": "Pecaías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7154,6 +7574,7 @@
     "gemini": "Peka",
     "claude": "Pécaj",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7171,6 +7592,7 @@
     "gemini": "Oseas",
     "claude": "Oseas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7188,6 +7610,7 @@
     "gemini": "Oseas",
     "claude": "Oseas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7205,6 +7628,7 @@
     "gemini": "Isaías",
     "claude": "Isaías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7222,6 +7646,7 @@
     "gemini": "Miqueas",
     "claude": "Miqueas",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7239,6 +7664,7 @@
     "gemini": "Sofonías",
     "claude": "Sofonías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7256,6 +7682,7 @@
     "gemini": "Nahúm",
     "claude": "Nahúm",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7273,6 +7700,7 @@
     "gemini": "Jeremías",
     "claude": "Jeremías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7290,6 +7718,7 @@
     "gemini": "Habacuc",
     "claude": "Habacuc",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7307,6 +7736,7 @@
     "gemini": "Daniel",
     "claude": "Daniel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7324,6 +7754,7 @@
     "gemini": "Ezequiel",
     "claude": "Ezequiel",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7341,6 +7772,7 @@
     "gemini": "Abdías",
     "claude": "Abdías",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7358,6 +7790,7 @@
     "gemini": "Daniel 2:32, 36-38; 7:4",
     "claude": "Daniel 2:32, 36-38; 7:4",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7375,6 +7808,7 @@
     "gemini": "Daniel 2:32, 39; 7:5",
     "claude": "Daniel 2:32, 39; 7:5",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7392,6 +7826,7 @@
     "gemini": "Daniel 2:32, 39; 7:6",
     "claude": "Daniel 2:32, 39; 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7409,6 +7844,7 @@
     "gemini": "Daniel 2:33, 40; 7:7",
     "claude": "Daniel 2:33, 40; 7:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7426,6 +7862,7 @@
     "gemini": "Daniel 2:33, 41-43",
     "claude": "Daniel 2:33, 41-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7443,6 +7880,7 @@
     "gemini": "Babilonia",
     "claude": "Babilonia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7460,6 +7898,7 @@
     "gemini": "Medopersia",
     "claude": "Medo-Persia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7477,6 +7916,7 @@
     "gemini": "Grecia",
     "claude": "Grecia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7494,6 +7934,7 @@
     "gemini": "Roma",
     "claude": "Roma",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7511,6 +7952,7 @@
     "gemini": "Angloamérica",
     "claude": "Anglo-América",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7528,6 +7970,7 @@
     "gemini": "Rey Nabucodonosor",
     "claude": "El rey Nabucodonosor",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7545,6 +7988,7 @@
     "gemini": "destruye Jerusalén",
     "claude": "destruye Jerusalén",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7562,6 +8006,7 @@
     "gemini": "Conquista Babilonia",
     "claude": "Conquista Babilonia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7579,6 +8024,7 @@
     "gemini": "Ciro decreta el regreso",
     "claude": "Ciro decreta el regreso",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7596,6 +8042,7 @@
     "gemini": "de los judíos a Jerusalén",
     "claude": "de los judíos a Jerusalén",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7613,6 +8060,7 @@
     "gemini": "Alejandro Magno",
     "claude": "Alejandro Magno",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7630,6 +8078,7 @@
     "gemini": "conquista Persia",
     "claude": "conquista Persia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7647,6 +8096,7 @@
     "gemini": "Gobierna sobre Israel",
     "claude": "Domina sobre Israel",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7664,6 +8114,7 @@
     "gemini": "Destruye Jerusalén",
     "claude": "Destruye Jerusalén",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7681,6 +8132,7 @@
     "gemini": "Durante la Primera Guerra Mundial,",
     "claude": "Durante la Primera Guerra Mundial,",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7698,6 +8150,7 @@
     "gemini": "la Potencia Mundial Angloamericana",
     "claude": "Potencia Mundial Anglo-Americana",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7715,6 +8168,7 @@
     "gemini": "entra en existencia",
     "claude": "entra en existencia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7732,6 +8186,7 @@
     "gemini": "607 a. e. c.",
     "claude": "607 A.E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7749,6 +8204,7 @@
     "gemini": "539 a. e. c.",
     "claude": "539 A.E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7766,6 +8222,7 @@
     "gemini": "537 a. e. c.",
     "claude": "537 A.E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7783,6 +8240,7 @@
     "gemini": "331 a. e. c.",
     "claude": "331 A.E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7800,6 +8258,7 @@
     "gemini": "63 a. e. c.",
     "claude": "63 A.E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7817,6 +8276,7 @@
     "gemini": "70 e. c.",
     "claude": "70 E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7834,6 +8294,7 @@
     "gemini": "1914-1918 e. c.",
     "claude": "1914-1918 E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7851,6 +8312,7 @@
     "gemini": "Apocalipsis 12:9",
     "claude": "Apocalipsis 12:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7868,6 +8330,7 @@
     "gemini": "Hechos 7:6",
     "claude": "Hechos 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7885,6 +8348,7 @@
     "gemini": "770-256 a. C.",
     "claude": "770-256 a.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7902,6 +8366,7 @@
     "gemini": "1943 – 1513 a. e. c.",
     "claude": "1943 – 1513 A.E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7919,6 +8384,7 @@
     "gemini": "25-220 d. C.",
     "claude": "25-220 E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7936,6 +8402,7 @@
     "gemini": "368-581 d. C.",
     "claude": "368-581 E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7953,6 +8420,7 @@
     "gemini": "420-589 d. C.",
     "claude": "420-589 E.C.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7970,6 +8438,7 @@
     "gemini": "Julio",
     "claude": "Julio",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -7987,6 +8456,7 @@
     "gemini": "Calígula",
     "claude": "Calígula",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8004,6 +8474,7 @@
     "gemini": "Nerón",
     "claude": "Nerón",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8021,6 +8492,7 @@
     "gemini": "Galba, Otón y Vitelio (Año de los cuatro emperadores)",
     "claude": "Galba, Otón y Vitelio (Año de los Cuatro Emperadores)",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8038,6 +8510,7 @@
     "gemini": "Vespasiano",
     "claude": "Vespasiano",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8055,6 +8528,7 @@
     "gemini": "Covid-19",
     "claude": "Covid-19",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8072,6 +8546,7 @@
     "gemini": "Primer Concilio de Nicea",
     "claude": "Primer Concilio de Nicea",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8089,6 +8564,7 @@
     "gemini": "Papiros de Oxirrinco",
     "claude": "Papiros de Oxirrinco",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8106,6 +8582,7 @@
     "gemini": "Papiros P52",
     "claude": "Papiro P52",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8123,6 +8600,7 @@
     "gemini": "Dinastía Qing",
     "claude": "Dinastía Qing",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8140,6 +8618,7 @@
     "gemini": "Dinastía Ming en la China imperial",
     "claude": "Dinastía Ming en la China imperial",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8157,6 +8636,7 @@
     "gemini": "Yuan",
     "claude": "Yuan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8174,6 +8654,7 @@
     "gemini": "Song del Sur",
     "claude": "Song del Sur",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8191,6 +8672,7 @@
     "gemini": "Song del Norte",
     "claude": "Song del Norte",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8208,6 +8690,7 @@
     "gemini": "Xia Occidental",
     "claude": "Xia Occidental",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8225,6 +8708,7 @@
     "gemini": "Nicolás Copérnico",
     "claude": "Nicolás Copérnico",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8242,6 +8726,7 @@
     "gemini": "Galileo Galilei",
     "claude": "Galileo Galilei",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8259,6 +8744,7 @@
     "gemini": "Isaac Newton",
     "claude": "Isaac Newton",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8276,6 +8762,7 @@
     "gemini": "Dinastía Shang",
     "claude": "Dinastía Shang",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8293,6 +8780,7 @@
     "gemini": "Zhou Occidental",
     "claude": "Zhou Occidental",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8310,6 +8798,7 @@
     "gemini": "Zhou Oriental",
     "claude": "Zhou Oriental",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8327,6 +8816,7 @@
     "gemini": "Han Occidental",
     "claude": "Han Occidental",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8344,6 +8834,7 @@
     "gemini": "Han Oriental",
     "claude": "Han Oriental",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8361,6 +8852,7 @@
     "gemini": "China",
     "claude": "China",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8378,6 +8870,7 @@
     "gemini": "China",
     "claude": "China",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8395,6 +8888,7 @@
     "gemini": "Dinastías septentrionales",
     "claude": "Dinastías del Norte",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8412,6 +8906,7 @@
     "gemini": "Dinastías meridionales",
     "claude": "Dinastías del Sur",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8429,6 +8924,7 @@
     "gemini": "Dinastía Tang",
     "claude": "Dinastía Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8446,6 +8942,7 @@
     "gemini": "Imperio bizantino",
     "claude": "Imperio Bizantino",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8463,6 +8960,7 @@
     "gemini": "Imperio otomano",
     "claude": "Imperio Otomano",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8480,6 +8978,7 @@
     "gemini": "Gengis Kan",
     "claude": "Gengis Kan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8497,6 +8996,7 @@
     "gemini": "Imperio inca",
     "claude": "Imperio inca",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8514,6 +9014,7 @@
     "gemini": "Imperio gupta",
     "claude": "Imperio Gupta",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8531,6 +9032,7 @@
     "gemini": "Teotihuacán",
     "claude": "Teotihuacán",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8548,6 +9050,7 @@
     "gemini": "Califato abasí",
     "claude": "Califato Abasí",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8565,6 +9068,7 @@
     "gemini": "Sultanato mameluco",
     "claude": "Sultanato mameluco",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8582,6 +9086,7 @@
     "gemini": "Al-Ghazali",
     "claude": "Al-Gazali",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8599,6 +9104,7 @@
     "gemini": "Biblia de Wulfila",
     "claude": "Biblia de Wulfila",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8616,6 +9122,7 @@
     "gemini": "Dinastía Trần",
     "claude": "Dinastía Trần",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8633,6 +9140,7 @@
     "gemini": "Dinastía Lê",
     "claude": "Dinastía Lê",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8650,6 +9158,7 @@
     "gemini": "Señores Trịnh y señores Nguyễn",
     "claude": "Señores Trịnh y señores Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8667,6 +9176,7 @@
     "gemini": "Imperio selyúcida",
     "claude": "Imperio selyúcida",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8684,6 +9194,7 @@
     "gemini": "Vándalos",
     "claude": "Vándalos",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8701,6 +9212,7 @@
     "gemini": "Reino lombardo",
     "claude": "Reino Lombardo",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   }
 ]

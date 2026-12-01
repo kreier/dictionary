@@ -3,7 +3,7 @@
     "key": "pdf_title",
     "text": "6000 na yabaki ni itukutuku ni kawatamata e raitayaloyalotaki",
     "english": "6,000 Years of Human History — A Timeline",
-    "notes": "2026-11-24",
+    "notes": "2026-12-01",
     "tag": "text",
     "checked": "False",
     "checked_by": " ",
@@ -14,6 +14,7 @@
     "gemini": "6,000 Yabaki ni Istori ni kawatamata — Ai tabacakacaka ni gauna",
     "claude": "Na Yabaki 6,000 ni Tukutuku ni Tamata — Ko Dua na Kalawara",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -31,6 +32,7 @@
     "gemini": "Ai tabacakacaka ni gauna ni kawatamata mai na 4000 B.C.E. ki na gauna oqo",
     "claude": "Kalawara ni tukutuku ni tamata mai na 4000 B.C.E. ki na gauna oqo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -48,6 +50,7 @@
     "gemini": "B.C.E.",
     "claude": "B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -65,6 +68,7 @@
     "gemini": "C.E.",
     "claude": "C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -82,6 +86,7 @@
     "gemini": "vula",
     "claude": "vula",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -99,6 +104,7 @@
     "gemini": "vula",
     "claude": "vula",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -116,6 +122,7 @@
     "gemini": "siga",
     "claude": "siga",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -133,6 +140,7 @@
     "gemini": "siga",
     "claude": "siga",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -150,6 +158,7 @@
     "gemini": "ki na",
     "claude": "ki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -167,6 +176,7 @@
     "gemini": "Waluvu",
     "claude": "Loku",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -184,6 +194,7 @@
     "gemini": "1593 ki na 1473 B.C.E. – 120 na yabaki",
     "claude": "1593 ki na 1473 B.C.E. – na yabaki 120",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -201,6 +212,7 @@
     "gemini": "Nīsani 1513 B.C.E. ki na Sivi 1034 B.C.E.",
     "claude": "Naisani 1513 B.C.E. ki na Zivu 1034 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -218,6 +230,7 @@
     "gemini": "Papitaiso o Jisu ena vakasiga tabu 29 C.E.",
     "claude": "Ko Jisu e vakabito ena tagane 29 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -235,6 +248,7 @@
     "gemini": "yabaki",
     "claude": "yabaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -252,6 +266,7 @@
     "gemini": "yabaki",
     "claude": "yabaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -269,6 +284,7 @@
     "gemini": "yabaki",
     "claude": "yabaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -286,6 +302,7 @@
     "gemini": " ",
     "claude": " ",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -303,6 +320,7 @@
     "gemini": "Isireli ena vanua lala 1513 ki na 1473 B.C.E. – 40 na yabaki",
     "claude": "Ko Isileli e tiko ena veikau 1513 ki na 1473 B.C.E. – na yabaki 40",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -320,6 +338,7 @@
     "gemini": "1473 ki na 1117 B.C.E. – 356 na yabaki",
     "claude": "1473 ki na 1117 B.C.E. – na yabaki 356",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -337,6 +356,7 @@
     "gemini": "Gauna ni draunikula",
     "claude": "Na gauna ni kau turaganitaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -354,6 +374,7 @@
     "gemini": "479 na yabaki me yacova na tara ni valetabu – 1 Tui 6:1",
     "claude": "Na yabaki 479 e liu ni cakacakataki na vale ni lotu – 1 Niu Qele 6:1",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -371,6 +392,7 @@
     "gemini": "69 na wiki me yacova na Mesaia – Taniela 9:25",
     "claude": "Na wiki 69 ki na Mesia – Daniela 9:25",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -388,6 +410,7 @@
     "gemini": "3.5 na yabaki ni cakacaka i Jisu, vakamatei ena Nīsani 14, 33 C.E.",
     "claude": "Na yabaki 3.5 ni veiqaravi ni Jisu, e vakamatea ena Naisani 14, 33 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -405,6 +428,7 @@
     "gemini": "Sucu o Jisu 2 B.C.E.",
     "claude": "Ko Jisu e sucu ena 2 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -422,6 +446,7 @@
     "gemini": "607 ki na 537 B.C.E. – 70 na yabaki (Jeremaia 25:11)",
     "claude": "607 ki na 537 B.C.E. – na yabaki 70 (Jeremia 25:11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -439,6 +464,7 @@
     "gemini": "Vakabobulataki",
     "claude": "Veitataki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -456,6 +482,7 @@
     "gemini": "7 na gauna – 2520 na yabaki ki na Matanitu ni Mesaia 1914 C.E. (Taniela 4:23)",
     "claude": "Na gauna 7 – yabaki 2520 ki na Matanitu ni Mesia 1914 C.E. (Daniela 4:23)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -473,6 +500,7 @@
     "gemini": "Ai Valu Levu Taumuri – 1914–1918",
     "claude": "Na Davui Levu Matairua I – 1914–1918",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -490,6 +518,7 @@
     "gemini": "Ai Valu Levu Karua – 1939–1945",
     "claude": "Na Davui Levu Matairua II – 1939–1945",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -507,6 +536,7 @@
     "gemini": "Ai Valu ni 30 na Yabaki mai Iurope 1618-1648",
     "claude": "Na Davui Yabaki Tolusagavulu e Yuropa 1618–1648",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -524,6 +554,7 @@
     "gemini": "110 na yabaki",
     "claude": "Yabaki 110",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -541,6 +572,7 @@
     "gemini": "sivia na 85 na yabaki",
     "claude": "levu cake i na yabaki 85",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -558,6 +590,7 @@
     "gemini": "Ai Vakadei ni Lakolako Vakailoa Taumuri i Paula, c. 47-48 C.E. kei Parnapa kei Joni Marika",
     "claude": "Na Yalayala ni Misioni I ni Paula, s. 47–48 C.E. kei Banabasi kei Joane Maki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -575,6 +608,7 @@
     "gemini": "Leqa ni Cilivi mai Anitioki, bose mai Jerusalemi c. 49 C.E.",
     "claude": "Na tabana ni veikocovi e Antioki, na vakacavacavataki e Jerusalemi s. 49 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -592,6 +626,7 @@
     "gemini": "Ai Lakolako Vakailoa Karua c. 49-52 C.E. kei Sailasa (Silivanusi)",
     "claude": "Na Yalayala ni Misioni II s. 49–52 C.E. kei Sailasi (Silivano)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -609,6 +644,7 @@
     "gemini": "Ai Lakolako Vakailoa Katolu c. 52-56 C.E.",
     "claude": "Na Yalayala ni Misioni III s. 52–56 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -626,6 +662,7 @@
     "gemini": "O Paula e vesu tiko mai Kaisarea c. 56-58 C.E.",
     "claude": "Ko Paula e vakatokai e Saisaria s. 56–58 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -643,6 +680,7 @@
     "gemini": "Ai matai ni nodra vesu o Paula mai Roma c. 59-61 C.E.",
     "claude": "Na vakatokai I ni Paula e Roma s. 59–61 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -660,6 +698,7 @@
     "gemini": "Ai karua ni nodra vesu o Paula mai Roma c. 65 C.E., volai o 2 Timoci, vakamatei o Paula",
     "claude": "Na vakatokai II ni Paula e Roma s. 65 C.E., e tovolea na 2 Timoci, e vakamatea ko Paula",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -677,6 +716,7 @@
     "gemini": "Lako tani mai Ijipita ena Nīsani 14, 1513 B.C.E.",
     "claude": "Na teitei mai Ijipita ena Naisani 14, 1513 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -694,6 +734,7 @@
     "gemini": "Vakateveli ni Isireli 997 BCE",
     "claude": "Na vetarogi ni Isileli 997 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -711,6 +752,7 @@
     "gemini": "Na vakarusai kei Samaria ena 740 B.C.E. mai vei Asiria",
     "claude": "Na vukica ni Sameria 740 B.C.E. mai Asiriya",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -728,6 +770,7 @@
     "gemini": "Na vakarusai kei Jerusalemi ena 607 B.C.E. mai vei Papiloni, e 390 na yabaki ni oti na veibuli vakamatanitu (Isikeli 4:5)",
     "claude": "Na vukica ni Jerusalemi 607 B.C.E. mai Babiloni, yabaki 390 ni noa mai na vetarogi ni matanitu (Ezekiele 4:5)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -745,6 +788,7 @@
     "gemini": "E tara vou na valenisoro mai Jerusalemi ena 515 B.C.E.",
     "claude": "Na vale ni lotu e Jerusalemi e cadra tale ena 515 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -762,6 +806,7 @@
     "gemini": "E tara vou na bai kei Jerusalemi ena 455 B.C.E.",
     "claude": "Na iqila ni Jerusalemi e cadra tale ena 455 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -779,6 +824,7 @@
     "gemini": "Na vakarusai kei Jerusalemi ena 70 C.E. mai vei Roma ni liutaki ira o Tacitu",
     "claude": "Na vukica ni Jerusalemi 70 C.E. mai Roma ena tutu ni ko Taito",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -796,6 +842,7 @@
     "gemini": "Na kena cava na gauna ni veimatanitu (Luke 21:24), e tekivu lewa mai lomalagi na Matanitu ni Kalou ena 1914 C.E.",
     "claude": "Na musu ni gauna ni lewenivanuatua (Luka 21:24), ko na Matanitu ni Kalou e qai turaganitaka e lomalagi 1914 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -813,6 +860,7 @@
     "gemini": "yaco me tui ni sa yabaki",
     "claude": "e rawa ni turaga ena yabaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -830,6 +878,7 @@
     "gemini": "E vakacavari na Vulgate nei Jeromi (vakavakadewa vakaLatina ni iVolatabu) rauta ni 405 C.E.",
     "claude": "Ko na Vulgata e vakayacori ko Jeromi (na wasea ni Baibolo ki na vosa Latina) s. 405 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -847,6 +896,7 @@
     "gemini": "E tabaki na iVolatabu i Gutenberg ena 1455",
     "claude": "Ko na Baibolo ni Gutenberg e lomilomia ena 1455",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -864,6 +914,7 @@
     "gemini": "E tabaki na iVolatabu Vakirisi Vakarisito mai vei Desiderius Erasmus ni Rotterdam ena 1516",
     "claude": "Ko na tikina Kareci ni Tovoloto Kareci e lomilomia ko Desiderius Erasmus mai Rotadami ena 1516",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -881,6 +932,7 @@
     "gemini": "Na iVolatabu vakadewa nei Luther ena Seviteba 1522",
     "claude": "Ko na wasea ni Baibolo ko Luteru ena Sepitema 1522",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -898,6 +950,7 @@
     "gemini": "Na iVolatabu vakadewa vakavalagi nei Tyndale ena 1536",
     "claude": "Ko na wasea ni Baibolo ki na vosa Igilisi ko Tindeli ena 1536",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -915,6 +968,7 @@
     "gemini": "Na iVolatabu ni Tui Jemi ena 1611",
     "claude": "Ko na Baibolo ni Tui Jemisi ena 1611",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -932,6 +986,7 @@
     "gemini": "E tekivu cakacaka o Jisu ena 29 C.E. (Luke 3:1, 21)",
     "claude": "Ko Jisu e qai doce na nona veiqaravi ena 29 C.E. (Luka 3:1, 21)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -949,6 +1004,7 @@
     "gemini": "Na lomanibogi ni macawa “me mudu na soro” Taniela 9:27",
     "claude": "Na levulevutaki ni vula \"na soli tamata e na sega ni caka\" Daniela 9:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -966,6 +1022,7 @@
     "gemini": "E papitaiso o Konelio ni cava na 70 na macawa (Taniela 9:24) ena 36 C.E.",
     "claude": "Ko Konilio e vakabito ena musu ni wiki 70 (Daniela 9:24) ena 36 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -983,6 +1040,7 @@
     "gemini": "Na cava ni gauna ni bera o Kolomuso ena Amelika ena 1492",
     "claude": "Na musu ni gauna e liu ni ko Kolombosi e yacova na Amerika 1492",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1000,6 +1058,7 @@
     "gemini": "Na Vakoro ni Tu Vakataki Koya ni 13 na koloni mai Amelika ena 1776",
     "claude": "Na veivakaituvaki ni koloni 13 e Amerika 1776",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1017,6 +1076,7 @@
     "gemini": "E kunei na Kodosi Sainaici (Codex Sinaiticus) mai na ikaneivakarau ni senitiuri o Tischendorf ena 1844",
     "claude": "Ko Tishendorifi e kunea na Kodeki Sinaitusu mai na seniturii 4 ena 1844",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1034,6 +1094,7 @@
     "gemini": "E volai nai vola dovu ni Wasawasa Mate",
     "claude": "Ko na Tovoloto ni Liku ni Mate e tovolea",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1051,6 +1112,7 @@
     "gemini": "E vakadewataki na Septuagint LXX",
     "claude": "Ko na Septuaginti LXX e wasea",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1068,6 +1130,7 @@
     "gemini": "E tabaki na imatai ni kato ni “Zion’s Watch Tower and Herald of Christ’s Presence” ena 1879",
     "claude": "Ko na isiu I ni \"Ko na Mataka ni Ziona kei na Karukaru ni Nodrau Veisobu mai Kraisi\" e lomilomia ena 1879",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1085,6 +1148,7 @@
     "gemini": "Era vakayagataka na iVakadinivolatabu e dua na yaca vou – Oi Jiova na Noqu iVakadinivolatabu (Aisea 43:10, 12) mai Kolomuso, Ohaio, ena 1931",
     "claude": "Ko na kaukauwa ni Kalou e dola na yaca vou — Ko Jova na Kaivakadei (Aisaia 43:10, 12) e Kolambasi, Ohio, 1931",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1102,6 +1166,7 @@
     "gemini": "E tekivu na Koronivuli ni Vakatisaioni ni iVolatabu mai Keleti ena Moniti, 1 Feperueri, 1943",
     "claude": "Ko na Sikolo ni Baibolo ni Watataoa ko Jiliyati e qai doce ena Moniti, Maji 1, 1943",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1119,6 +1184,7 @@
     "gemini": "Na “New World Translation of the Holy Scriptures” e sereki mai Manchester, Iniladi, ena 18 June, 1960, ka vakalesuya mai na yaca Jiova ena veivanua e levu ena iVolatabu",
     "claude": "Ko na \"Wasea Vou ni Tovoloto Tabu\" e rawa mai ena Manchesta, Igilisi ena Juni 18, 1960, e vakacuruma tale na yaca ko Jiova ena veikabula ni Baibolo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1136,6 +1202,7 @@
     "gemini": "Na “New World Translation of the Holy Scriptures” e vakavinakataki e sereki ena soqo vakayabaki 2013, ka vakarautaki me vakayagataki vakalivaliva ena initaneti",
     "claude": "Ko na \"Wasea Vou ni Tovoloto Tabu\" e soli tale ena veisobu levu 2013, e rawa vinaka me vakayagataki digidigi kei na initaneti",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1153,6 +1220,7 @@
     "gemini": "Na i tutu vakapolitiki e vakatokai me “Cold War” 1945-1991",
     "claude": "Ko na tukutuku ni politiki lewenivanuatua e kilai ko \"Na Davui Matua\" 1945–1991",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1170,6 +1238,7 @@
     "gemini": "E volai na Kodosi Sainaici (Codex Sinaiticus)",
     "claude": "Ko na Kodeki Sinaitusu e tovolea",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1187,6 +1256,7 @@
     "gemini": "E volai na Kodosi Vatikana (Codex Vaticanus)",
     "claude": "Ko na Kodeki Vatikani e tovolea",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1204,6 +1274,7 @@
     "gemini": "E volai na Kodosi ni Leningrad mai Kairo AD 1008",
     "claude": "Ko na Kodeki ko Leningiradi e tovolea e Kairo AD 1008",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1221,6 +1292,7 @@
     "gemini": "E volai “vakatakila” o Joni ni sa vakasavi tiko mai Patimo ena 96-98 C.E.",
     "claude": "Ko Joane e tovoleva na \"vatabuia\" e na gauna e vakasobutaki kina e Patimo 96–98 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1238,6 +1310,7 @@
     "gemini": "Na Buda – Sitata Katama rauta ni 563-rauta ni 483 B.C.E.",
     "claude": "Ko na Buta – ko Sidarita Gautama s. 563–s. 483 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1255,6 +1328,7 @@
     "gemini": "Na Buda e so tale na gauna rauta ni 480-400 B.C.E.",
     "claude": "Ko na Buta tale eke s. 480–400 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1272,6 +1346,7 @@
     "gemini": "O Momadi rauta ni 570-632",
     "claude": "Ko Mohamedi s. 570–632",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1289,6 +1364,7 @@
     "gemini": "O Konfusias rauta ni 551-rauta ni 479 B.C.E.",
     "claude": "Ko Konfuciusi s. 551–s. 479 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1306,6 +1382,7 @@
     "gemini": "Na Hijrah - Ilako mai Mekka ina Medina 16 Julai 622",
     "claude": "Ko na Hijira – Na Yalayala mai Meka ki Medina 16 Jiulai 622",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1323,6 +1400,7 @@
     "gemini": "1553 B.C.E. E dodonu me dro o Mosese mai Ijipita – Lako Yani 2:15, Cakacaka 7:23",
     "claude": "1553 B.C.E. ko Mosese e dro tiko mai Ijipita – Ekodo 2:15, Itarova 7:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1340,6 +1418,7 @@
     "gemini": "1513 B.C.E. E taura o Ijipita e 10 na mate",
     "claude": "1513 B.C.E. ko Ijipita e rawata na tutu 10",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1357,6 +1436,7 @@
     "gemini": "E volitaki o Josefa me bobula ni se yabaki 17 – Vakatekivu 37:2",
     "claude": "Ko Josefa e vakasautaki me qali ni cauravou ena yabaki 17 – Ken. 37:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1374,6 +1454,7 @@
     "gemini": "400 na yabaki ni vakacaca (Cakacaka 7:6) – Isimeeli 1913 B.C.E.",
     "claude": "Ko na tutu yabaki 400 (Itarova 7:6) – ko Ismeli 1913 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1391,6 +1472,7 @@
     "gemini": "O Alekisana Levu (Taniela 11:3)",
     "claude": "Ko Aleksanda na Levu (Daniela 11:3)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1408,6 +1490,7 @@
     "gemini": "O Koro Levu, Sepaisi II, Tario I 490 BCE, Kesise I 480 BCE (watina o Esiteri, Taniela 11:2)",
     "claude": "Ko Sairasi na Levu, Kamibisesi II, Dariusi I 490 B.C.E., Zekesisi I 480 B.C.E. (na watilagilagi ni Esita, Daniela 11:2)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1425,6 +1508,7 @@
     "gemini": "O Seleuku I Nikata (v5) Siria vei Antiochus III (v10) kei Seleuku IV (v18, 19) sobu vei Oketaviani (v20) kei Taiviasa (v21-24)",
     "claude": "Ko Selukasi I Nikatoa (v5) mai Siria ki ko Antioku III (v10) kei Selukasi IV (v18, 19) ki ko Oktaviasi (v20) kei Tiberiasi (v21–24)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1442,6 +1526,7 @@
     "gemini": "Na Tui Cevai",
     "claude": "Ko na Tui ni Torocake",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1459,6 +1544,7 @@
     "gemini": "O Tolemi I, II, III, IV (v11, 12), V (v15, 16) ina valu mai Asiumu 31 B.C.E.",
     "claude": "Ko Tolomi I, II, III, IV (v11, 12), V (v15, 16) ki na davui e Aktiumi 31 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1476,6 +1562,7 @@
     "gemini": "Na Tui Cevai",
     "claude": "Ko na Tui ni Toga",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1493,6 +1580,7 @@
     "gemini": "Na Matanitu Cokovata Vakabritani 1870, Na Matanitu Kaukaua Vakaperitania kei Amerika mai na 1914",
     "claude": "Ko na Ikavitu Biritania 1870, ko na Kaukauwa ni Vuravura Anglo-Amerika vei cake mai 1914",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1510,6 +1598,7 @@
     "gemini": "Na Tui Cevai",
     "claude": "Ko na Tui ni Toga",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1527,6 +1616,7 @@
     "gemini": "Jamani kei na Empera Wiliamu I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "claude": "Ko Jemani kei na Emepara ko Viliami I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1544,6 +1634,7 @@
     "gemini": "Ceva",
     "claude": "Torocake",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1561,6 +1652,7 @@
     "gemini": "O Soviti Vuravura 1945-1991 (Taniela 11:32-39, 40b, 41)",
     "claude": "Ko na Yudina Sovieti 1945–1991 (Daniela 11:32–39, 40b, 41)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1578,6 +1670,7 @@
     "gemini": "O Rusiya mai na 2017 (w20 Me)",
     "claude": "Ko Rasia vei cake mai 2017 (w20 Me)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1595,6 +1688,7 @@
     "gemini": "Na Tiko Vaka Koya i Karisito, Na Vakacavacava ni ivakarau ni veika (Mataio 24:3), na veigauna taotioti (2 Timoci 3:1)",
     "claude": "Ko na nodrau veisobu mai Kraisi, ko na musu ni veiliutaki ni veika (Matiuse 24:3), ko na gauna volau (2 Timoci 3:1)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1612,6 +1706,7 @@
     "gemini": "Veigauna taotioti",
     "claude": "Ko na gauna volau",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1629,6 +1724,7 @@
     "gemini": "E tara o Tui Suriavarman II na Enko Wati 1113-1150",
     "claude": "Ko na Tui Suryavarman II e caka na Angkor Wati 1113–1150",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1646,6 +1742,7 @@
     "gemini": "E tara na Notre-Dame de Paris 1163-1260",
     "claude": "Ko na vale ni lotu ko Noda-Dame de Parisi e caka ena 1163–1260",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1663,6 +1760,7 @@
     "gemini": "E tara na Valeono mai Papeli",
     "claude": "Ko na To ni Babeli e caka",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1680,6 +1778,7 @@
     "gemini": "400 na yabaki ni vakacaca",
     "claude": "Ko na tutu yabaki 400",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1697,6 +1796,7 @@
     "gemini": "Na wati Loti",
     "claude": "Ko na wati ni Lo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1714,6 +1814,7 @@
     "gemini": "Era o Loti",
     "claude": "Ko na gone yalewa ni Lo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1731,6 +1832,7 @@
     "gemini": "O Moape (na gone yalewa qase)",
     "claude": "Mova (gone malumalumu)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1748,6 +1850,7 @@
     "gemini": "Na vatu o Rosetta 196 B.C.E.",
     "claude": "Ko na kaukamea ko Roseta 196 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1765,6 +1868,7 @@
     "gemini": "O Herodotus c. 484 – c. 425 BC, e volata Na iThe Histories",
     "claude": "Herodotus c. 484 – c. 425 BC, ena tovolea na The Histories",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1782,6 +1886,7 @@
     "gemini": "O Aristotle 384 – 322 BC",
     "claude": "Aristotle 384 – 322 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1799,6 +1904,7 @@
     "gemini": "O Tolemi c 100 – c. 170 C.E.",
     "claude": "Ptolemy c. 100 – c. 170 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1816,6 +1922,7 @@
     "gemini": "O Pythagoras c. 570 – c. 495 BC",
     "claude": "Pythagoras c. 570 – c. 495 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1833,6 +1940,7 @@
     "gemini": "O Plato c. 427 – c. 348 BC",
     "claude": "Plato c. 427 – c. 348 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1850,6 +1958,7 @@
     "gemini": "O Socrates c. 470 – c. 399 BC",
     "claude": "Socrates c. 470 – c. 399 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1867,6 +1976,7 @@
     "gemini": "O Josephus c. 37 – c. 100 C.E.",
     "claude": "Josephus c. 37 – c. 100 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1884,6 +1994,7 @@
     "gemini": "O Cicero 106–43 BC",
     "claude": "Cicero 106–43 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1901,6 +2012,7 @@
     "gemini": "Na ivola ni Lasisi c. 590 B.C.E.",
     "claude": "Na ivola ni Lachish c. 590 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1918,6 +2030,7 @@
     "gemini": "Na iyaloyalo ni Lasisi c. 681 B.C.E.",
     "claude": "Na i taba ni Lachish c. 681 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1935,6 +2048,7 @@
     "gemini": "Na Vatu ni Mesha (na vatu ni Moape) c. 840 B.C.E.",
     "claude": "Ko na Mesha Stele (na kaukamea ni Moab) c. 840 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1952,6 +2066,7 @@
     "gemini": "O Kilikamesi kei Aka 𒇽𒆥𒄄𒀀𒀝𒂵",
     "claude": "Ko Gilgamesh kei Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1969,6 +2084,7 @@
     "gemini": "Na iVakamacala ni Kilikamesi (Sîn-lēqi-unninni)",
     "claude": "Ko na Epiki ni Gilgamesh (Sîn-lēqi-unninni)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1986,6 +2102,7 @@
     "gemini": "Na kalenda vakakuriqo 1582",
     "claude": "Ko na kalena ni Gregorian 1582",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2003,6 +2120,7 @@
     "gemini": "c. 1600-1046 BC",
     "claude": "c. 1600-1046 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2020,6 +2138,7 @@
     "gemini": "c. 1046-771 BC",
     "claude": "c. 1046-771 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2037,6 +2156,7 @@
     "gemini": "O Qin 221-207 BC",
     "claude": "Qin 221-207 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2054,6 +2174,7 @@
     "gemini": "207 BC – 9 CE",
     "claude": "207 BC – 9 CE",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2071,6 +2192,7 @@
     "gemini": "O Matanitu E Tolu 220-280 AD",
     "claude": "Ko na matanitu tolu 220-280 CE",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2088,6 +2210,7 @@
     "gemini": "O Matanitu E Tinikaiono 304-439 AD",
     "claude": "Ko na matanitu tini ka onoNo 304-439 CE",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2105,6 +2228,7 @@
     "gemini": "618-690, 705-907",
     "claude": "618-690, 705-907",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2122,6 +2246,7 @@
     "gemini": "690-705 Wu Zhou",
     "claude": "690-705 Wu Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2139,6 +2264,7 @@
     "gemini": "Tang",
     "claude": "Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2156,6 +2282,7 @@
     "gemini": "Na Veiliutaki Vakamatabule o Gonghe 841-828 BC",
     "claude": "Ko na veisau ni Gonghe 841-828 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2173,6 +2300,7 @@
     "gemini": "O Asoka (rauta ni 304-232 BC) e vakacaucautaka na Buddhism",
     "claude": "Ko Ashoka (c. 304-232 BC) ena vakataukanataka na Buddhism",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2190,6 +2318,7 @@
     "gemini": "E vakabalavataka o Hesekaia na qara wai mai Sailoa",
     "claude": "Ko Hezekiah ena volavola taukei na tuni ni Siloam",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2207,6 +2336,7 @@
     "gemini": "Na Anglo-American e vakatakilakilataki ena yava kaukamea ka veiwaki kei na lepo ena parofisai e tiko ena Taniela 2:33, 41-43",
     "claude": "Ko na matanitu ni Anglo-Amerika ena tovolei ena yava ni auri ka simasimani kei na uro ena vunautaki i Daniel 2:33, 41-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2224,6 +2354,7 @@
     "gemini": "E vola o Manetho na Aegyptiaca",
     "claude": "Ko Manetho ena tovolea ko na Aegyptiaca",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2241,6 +2372,7 @@
     "gemini": "Vakacacani o Papiloni Levu (Vakatakila 17:3, 15-18; 18:9, 10)",
     "claude": "Ko na oti ni Babiloni Levu (Apokalipsi 17:3, 15-18; 18:9, 10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2258,6 +2390,7 @@
     "gemini": "“Sa vakacegu kei na taqomaki!” (1 Cesalonaika 5:3, qo e dua na ka e rawa ni yaco, QfR 26/2, 25/11)",
     "claude": "\"Ko na marau kei na taqomaki!\" (1 Tesalonika 5:3, oqo e dua na veiwali, QfR 26/2, 25/11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2275,6 +2408,7 @@
     "gemini": "Na nodra kabai kemuni o Koki kei Mekoki (Isikeli 38:1, 2, 9-12, 18-23)",
     "claude": "Ko na veivala ni Gog mai Magog (Izikeli 38:1, 2, 9-12, 18-23)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2292,6 +2426,7 @@
     "gemini": "Era lewai na lewe i vuravura, ka tawasei na sipi kei na me (Maciu 25:31-33)",
     "claude": "Ko ira na tamata ni vuravura era kailomai, era veicavacavataki ena sipi kei na me (Matiu 25:31-33)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2309,6 +2444,7 @@
     "gemini": "Nodra vakasagara na nodra turaga ni matanitu (Maciu 24:31; 1 Korinica 15:50-53; 1 Cesalonaika 4:15-17)",
     "claude": "Ko na wasea ni ira na taukei ni Matanitu (Matiu 24:31; 1 Korinito 15:50-53; 1 Tesalonika 4:15-17)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2326,6 +2462,7 @@
     "gemini": "Na Valu mai Amaketoni (Vakatakila 16:14, 16; Aisea 13:9; 2 Pita 3:12)",
     "claude": "Ko na veivala ni Amagedoni (Apokalipsi 16:14, 16; Isaia 13:9; 2 Petero 3:12)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2343,6 +2480,7 @@
     "gemini": "E tekivu na nodrau veiliutaki ni Matanitu ni Kalou me 1000 na yabaki (Vakatakila 5:9, 10; 20:4, 6)",
     "claude": "Ko na Matanitu ni Kalou ena dokai na nona livaliva ka yabaki dua na udolu (Apokalipsi 5:9, 10; 20:4, 6)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2360,6 +2498,7 @@
     "gemini": "E bula e dua na ilawalawa levu mai Amaketoni (Vakatakila 7:9, 14; Same 37:9-11)",
     "claude": "Ko na lewe ni kawa tamata levu era maroroi mai na Amagedoni (Apokalipsi 7:9, 14; Saione 37:9-11)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2377,6 +2516,7 @@
     "gemini": "Na iwiliwili ni lewe i vuravura ena bilioni ena loma ni 2000 na yabaki sa oti",
     "claude": "Ko na tokatoka ni vuravura ena bilioni ena yabaki 2000 ni gauna oti",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2394,6 +2534,7 @@
     "gemini": "Na Matanitu o Khmer - Gauna ni Angkor",
     "claude": "Ko na Matanitu ni Keme – ko na gauna ni Angkor",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2411,6 +2552,7 @@
     "gemini": "Na Matanitu Tabu Vakaroma – e kilai me Matanitu Tabu Vakaroma ni Matatamata Jamani ni oti na 1512",
     "claude": "Ko na Matanitu Tabu ni Roma – e kila ko na Matanitu Tabu ni Roma ni veimatatamata ni Siamani ni murikeda 1512",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2428,6 +2570,7 @@
     "gemini": "Na Matanitu o Mongolia 1206 – 1294",
     "claude": "Ko na Matanitu ni Mongol 1206 – 1294",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2445,6 +2588,7 @@
     "gemini": "Na ivakarau ni bula vakavanua o Maya – Gauna Makawa",
     "claude": "Ko na isema ni Maya – ko na gauna ni Classic",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2462,6 +2606,7 @@
     "gemini": "Na ivakarau ni bula vakavanua o Maya – Gauna ni Oti na Gauna Makawa",
     "claude": "Ko na isema ni Maya – ko na gauna ni Postclassic",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2479,6 +2624,7 @@
     "gemini": "Na koro levu duadua e Amerika, tara na veipyramid rauta ni 200 AD",
     "claude": "Ko na koro levu duadua ena Amerika, ko na pirami era tavuyaki c. 200 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2496,6 +2642,7 @@
     "gemini": "O Dionysius Exiguus, dau bulia na Anno Domini",
     "claude": "Ko Dionysius Exiguus, ko na tamata ivakamuria na Anno Domini",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2513,6 +2660,7 @@
     "gemini": "Umayyad",
     "claude": "Umayyad",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2530,6 +2678,7 @@
     "gemini": "Na Matanitu Vakatui o Ur III 𒋀𒀕𒆠",
     "claude": "Ko na matanitu ni Ur III 𒋀𒀕𒆠",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2547,6 +2696,7 @@
     "gemini": "O Hamurapi 𒄩𒄠𒈬𒊏𒁉",
     "claude": "Ko Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2564,6 +2714,7 @@
     "gemini": "E vola o al-Khwarizmi na Al-Jabr (Algebra)",
     "claude": "Ko al-Khwarizmi ena tovolea na Al-Jabr (Algebra)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2581,6 +2732,7 @@
     "gemini": "E tauyavutaki na Yunivesiti o Al-Azhar mai Cairo",
     "claude": "Ko na Univesiti ni Al-Azhar ena dokai i Kairo",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2598,6 +2750,7 @@
     "gemini": "O Ibn Sina se o Avicenna",
     "claude": "Ko Ibn Sina se Avicenna",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2615,6 +2768,7 @@
     "gemini": "Na dede ni bula ni tamata e 75 na yabaki",
     "claude": "Ko na gauna ni moce e 75 na yabaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2632,6 +2786,7 @@
     "gemini": "430 na yabaki: Lako Yani 12:41, Kalatia 3:17",
     "claude": "Ko na yabaki 430: Ekisodosi 12:41, Galesia 3:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2649,6 +2804,7 @@
     "gemini": "Na iwiliwili ni tekivu ni kalenda o Maya Okotova 11, 3114 B.C.E.",
     "claude": "Ko na matai ni kalena ni Maya e kilai vakayacavi ko na Okosita 11, 3114 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2666,6 +2822,7 @@
     "gemini": "rauta ni 2070 – rauta ni 1600 BC; Gauna e cavuti taumada ena gauna ni Veiliutaki Vakamatabule o Western Zhou",
     "claude": "c. 2070 – c. 1600 BC; ko na gauna e vakaraitaki kina matavata ena gauna ni Zhou Rabe",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2683,6 +2840,7 @@
     "gemini": "Na matanitu vakatui o Xia e China",
     "claude": "Ko na matanitu ni Xia iAina",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2700,6 +2858,7 @@
     "gemini": "Seviteba 3, 32 B.C.E.",
     "claude": "Ko na siga 3 ni Sepiteba, 32 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2717,6 +2876,7 @@
     "gemini": "Rau sota tale o Josefa kei Jekope e Ijipita – 1728 B.C.E. (Vkte 45:11; 47:9)",
     "claude": "Ko Josefa kei Jope era veisau talega i Isipite – 1728 B.C.E. (Jen 45:11; 47:9)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2734,6 +2894,7 @@
     "gemini": "Na Tui Cevata mai na Taniela 11",
     "claude": "Ko na Tui ni Toga mai Daniel 11",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2751,6 +2912,7 @@
     "gemini": "Na Tui ni Vualiku mai vei Taniela 11",
     "claude": "Ko na Tui ni Tokalau mai Daniel 11",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2768,6 +2930,7 @@
     "gemini": "Na yava kaukamea mai vei Taniela 2",
     "claude": "Ko na yava ni auri mai Daniel 2",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2785,6 +2948,7 @@
     "gemini": "Codex Argenteus c. 505",
     "claude": "Ko na Codex Argenteus c. 505",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2802,6 +2966,7 @@
     "gemini": "Nguyễn",
     "claude": "Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2819,6 +2984,7 @@
     "gemini": "Na gauna o Edo e Japani",
     "claude": "Ko na gauna ni Edo i Jipani",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2836,6 +3002,7 @@
     "gemini": "Meiji",
     "claude": "Meiji",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2853,6 +3020,7 @@
     "gemini": "Na Valu Lelevu ni Amerika 1861-1865",
     "claude": "Ko na Veivala ni Amerika 1861-1865",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2870,6 +3038,7 @@
     "gemini": "Aleppo Codex c. 920",
     "claude": "Ko na Aleppo Codex c. 920",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2887,6 +3056,7 @@
     "gemini": "Na Matanitu o ira na Vani kei Alani 435 – 534",
     "claude": "Ko na Matanitu ni Vandal kei Alani 435 – 534",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2904,6 +3074,7 @@
     "gemini": "c. 481/509 – 843, Merovingian me yacova na 751, qai tomana o Carolingian",
     "claude": "c. 481/509 – 843, Merovingian ka yacova 751, sa muricaka ko Carolingian",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2921,6 +3092,7 @@
     "gemini": "Na Matanitu o ira na Fariki",
     "claude": "Ko na Matanitu ni Farako",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2938,6 +3110,7 @@
     "gemini": "Na Valu ni Veiyabaki 1337 – 1453",
     "claude": "Ko na Veivala ni Yabaki Dua na Drau 1337 – 1453",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2955,6 +3128,7 @@
     "gemini": "Na Mate Levu Bula 1346-1353",
     "claude": "Ko na mate levu 1346-1353",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2972,6 +3146,7 @@
     "gemini": "581-618 Na matavuvale vakatui o Sui",
     "claude": "Ko na matanitu ni Sui 581-618",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2989,6 +3164,7 @@
     "gemini": "Sui",
     "claude": "Sui",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3006,6 +3182,7 @@
     "gemini": "Na Vakacaca Levu (Marika 13:19; Taniela 12:1; Maciu 24:21, 22)",
     "claude": "Ko na Rawarawataki Levu (Maku 13:19; Daniela 12:1; Matiu 24:21, 22)",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3023,6 +3200,7 @@
     "gemini": "Na iyaloyalo ni gauna oqo e caka ena 2023, na yabaki katakata duadua ena bula ni kawa tamata kei na 125,000 na yabaki sa oti",
     "claude": "Ko na ivola ni gauna oqo e caka ena 2023, ko na yabaki maluivoce duadua ena ikau ni tamata kei na yabaki 125,000 ni gauna oti",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3040,6 +3218,7 @@
     "gemini": "Atama",
     "claude": "Adamu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3057,6 +3236,7 @@
     "gemini": "Seti",
     "claude": "Seti",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3074,6 +3254,7 @@
     "gemini": "Enosi",
     "claude": "Enosi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3091,6 +3272,7 @@
     "gemini": "Kenani",
     "claude": "Kenani (Keinani)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3108,6 +3290,7 @@
     "gemini": "Mahalaleli",
     "claude": "Mahalaleli (Mahalaliili)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3125,6 +3308,7 @@
     "gemini": "Jereti",
     "claude": "Jaredi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3142,6 +3326,7 @@
     "gemini": "Enoki",
     "claude": "Enoko",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3159,6 +3344,7 @@
     "gemini": "Metusela",
     "claude": "Metusela",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3176,6 +3362,7 @@
     "gemini": "Lemeki",
     "claude": "Lameki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3193,6 +3380,7 @@
     "gemini": "Noa",
     "claude": "Noa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3210,6 +3398,7 @@
     "gemini": "Semi",
     "claude": "Semu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3227,6 +3416,7 @@
     "gemini": "Aripakasati",
     "claude": "Arapasiadi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3244,6 +3434,7 @@
     "gemini": "Sela",
     "claude": "Sela",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3261,6 +3452,7 @@
     "gemini": "Epa",
     "claude": "Eberi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3278,6 +3470,7 @@
     "gemini": "Pelegi",
     "claude": "Peleki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3295,6 +3488,7 @@
     "gemini": "Riu",
     "claude": "Reu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3312,6 +3506,7 @@
     "gemini": "Seruki",
     "claude": "Serugi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3329,6 +3524,7 @@
     "gemini": "Nacori",
     "claude": "Nahori",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3346,6 +3542,7 @@
     "gemini": "Tera",
     "claude": "Tera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3363,6 +3560,7 @@
     "gemini": "Eparaama",
     "claude": "Aberahame",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3380,6 +3578,7 @@
     "gemini": "Aisake",
     "claude": "Aisake",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3397,6 +3596,7 @@
     "gemini": "Jekope",
     "claude": "Jakopo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3414,6 +3614,7 @@
     "gemini": "Josefa",
     "claude": "Josefa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3431,6 +3632,7 @@
     "gemini": "Mosese",
     "claude": "Mosi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3448,6 +3650,7 @@
     "gemini": "Otonieli",
     "claude": "Otonieli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3465,6 +3668,7 @@
     "gemini": "Ekiute",
     "claude": "Ehutu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3482,6 +3686,7 @@
     "gemini": "Samigari",
     "claude": "Samigara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3499,6 +3704,7 @@
     "gemini": "Paraki, Tepora, Jeli",
     "claude": "Baraki, Debora, Jaeli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3516,6 +3722,7 @@
     "gemini": "Kitioni",
     "claude": "Gidioni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3533,6 +3740,7 @@
     "gemini": "Tola",
     "claude": "Tola",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3550,6 +3758,7 @@
     "gemini": "Jaiiri",
     "claude": "Jairi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3567,6 +3776,7 @@
     "gemini": "Jifita",
     "claude": "Jefita",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3584,6 +3794,7 @@
     "gemini": "Ipisaneli",
     "claude": "Ibizani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3601,6 +3812,7 @@
     "gemini": "Eloni",
     "claude": "Eloni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3618,6 +3830,7 @@
     "gemini": "Aponi",
     "claude": "Abudonī",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3635,6 +3848,7 @@
     "gemini": "Samisoni",
     "claude": "Samisoni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3652,6 +3866,7 @@
     "gemini": "Samuela",
     "claude": "Samuela",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3669,6 +3884,7 @@
     "gemini": "Saula",
     "claude": "Sauli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3686,6 +3902,7 @@
     "gemini": "Tevita",
     "claude": "Davida",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3703,6 +3920,7 @@
     "gemini": "Solomoni",
     "claude": "Solomoni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3720,6 +3938,7 @@
     "gemini": "Malakai",
     "claude": "Malaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3737,6 +3956,7 @@
     "gemini": "Ruta",
     "claude": "Rute",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3754,6 +3974,7 @@
     "gemini": "Esira",
     "claude": "Ezara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3771,6 +3992,7 @@
     "gemini": "Niemaia",
     "claude": "Nehemia",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3788,6 +4010,7 @@
     "gemini": "Esiteri",
     "claude": "Esita",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3805,6 +4028,7 @@
     "gemini": "Jope",
     "claude": "Jobi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3822,6 +4046,7 @@
     "gemini": "Mosese",
     "claude": "Mosi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3839,6 +4064,7 @@
     "gemini": "Josua",
     "claude": "Josua",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3856,6 +4082,7 @@
     "gemini": "Kalebi",
     "claude": "Kalebi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3873,6 +4100,7 @@
     "gemini": "Akusto",
     "claude": "Okasite",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3890,6 +4118,7 @@
     "gemini": "Tiperio",
     "claude": "Tiberio",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3907,6 +4136,7 @@
     "gemini": "Kolosia",
     "claude": "Kolaudio",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3924,6 +4154,7 @@
     "gemini": "Persia",
     "claude": "Pesia",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3941,6 +4172,7 @@
     "gemini": "Jioiata",
     "claude": "Joyada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3958,6 +4190,7 @@
     "gemini": "Agai",
     "claude": "Hagayi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3975,6 +4208,7 @@
     "gemini": "Serupapeli (Luke 3:27)",
     "claude": "Zerubabele (Luka 3:27)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3992,6 +4226,7 @@
     "gemini": "Jekope/",
     "claude": "Jekopo/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4009,6 +4244,7 @@
     "gemini": "Isireli",
     "claude": "Isileli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4026,6 +4262,7 @@
     "gemini": "Sara",
     "claude": "Sara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4043,6 +4280,7 @@
     "gemini": "Akari",
     "claude": "Hagara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4060,6 +4298,7 @@
     "gemini": "Arani",
     "claude": "Harani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4077,6 +4316,7 @@
     "gemini": "Riuma",
     "claude": "Reuma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4094,6 +4334,7 @@
     "gemini": "Milika",
     "claude": "Milika",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4111,6 +4352,7 @@
     "gemini": "Roti",
     "claude": "Lote",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4128,6 +4370,7 @@
     "gemini": "Pen-ami (Amoni)",
     "claude": "Beni-ami (Amoni)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4145,6 +4388,7 @@
     "gemini": "Petuel",
     "claude": "Betiyeli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4162,6 +4406,7 @@
     "gemini": "Repeka",
     "claude": "Rebeka",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4179,6 +4424,7 @@
     "gemini": "Rapani",
     "claude": "Labani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4196,6 +4442,7 @@
     "gemini": "Lia",
     "claude": "Lea",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4213,6 +4460,7 @@
     "gemini": "Rejeli",
     "claude": "Rasele",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4230,6 +4478,7 @@
     "gemini": "Piripa",
     "claude": "Bila",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4247,6 +4496,7 @@
     "gemini": "Silipa",
     "claude": "Zilipa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4264,6 +4514,7 @@
     "gemini": "Rupeni",
     "claude": "Rubeni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4281,6 +4532,7 @@
     "gemini": "Simioni",
     "claude": "Simioni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4298,6 +4550,7 @@
     "gemini": "Livai",
     "claude": "Livai",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4315,6 +4568,7 @@
     "gemini": "Jutasa",
     "claude": "Juda",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4332,6 +4586,7 @@
     "gemini": "Isakara",
     "claude": "Isakara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4349,6 +4604,7 @@
     "gemini": "Sepuloni",
     "claude": "Zebuluni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4366,6 +4622,7 @@
     "gemini": "Tini",
     "claude": "Dina",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4383,6 +4640,7 @@
     "gemini": "Esau/",
     "claude": "Isau/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4400,6 +4658,7 @@
     "gemini": "Etomi",
     "claude": "Edomi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4417,6 +4676,7 @@
     "gemini": "Isimeli",
     "claude": "Isimeli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4434,6 +4694,7 @@
     "gemini": "(Manasa",
     "claude": "(Manase",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4451,6 +4712,7 @@
     "gemini": "kei Eparaimu)",
     "claude": "kei Efuremi)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4468,6 +4730,7 @@
     "gemini": "Penijamini",
     "claude": "Benjamini",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4485,6 +4748,7 @@
     "gemini": "Tani",
     "claude": "Dani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4502,6 +4766,7 @@
     "gemini": "Nafitali",
     "claude": "Nafatali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4519,6 +4784,7 @@
     "gemini": "Kati",
     "claude": "Gadi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4536,6 +4802,7 @@
     "gemini": "Asere",
     "claude": "Asere",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4553,6 +4820,7 @@
     "gemini": "Usi, Pusi, Jemueli,",
     "claude": "Uzi, Buzi, Kemuyeli,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4570,6 +4838,7 @@
     "gemini": "Keseti, Haso,",
     "claude": "Kesedi, Hazo,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4587,6 +4856,7 @@
     "gemini": "Piratasi, Jitilafi",
     "claude": "Pilidasi, Jidilafi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4604,6 +4874,7 @@
     "gemini": "Tipa",
     "claude": "Teba",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4621,6 +4892,7 @@
     "gemini": "Kahami",
     "claude": "Gahamu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4638,6 +4910,7 @@
     "gemini": "Tahasi",
     "claude": "Tahasi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4655,6 +4928,7 @@
     "gemini": "Maaka",
     "claude": "Maaka",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4672,6 +4946,7 @@
     "gemini": "Mahalati/",
     "claude": "Mahalati/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4689,6 +4964,7 @@
     "gemini": "Pasimati",
     "claude": "Basemati",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4706,6 +4982,7 @@
     "gemini": "Riueli",
     "claude": "Reyeli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4723,6 +5000,7 @@
     "gemini": "Nahati",
     "claude": "Nahati",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4740,6 +5018,7 @@
     "gemini": "Sera",
     "claude": "Zera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4757,6 +5036,7 @@
     "gemini": "Samasa",
     "claude": "Sama",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4774,6 +5054,7 @@
     "gemini": "Misai",
     "claude": "Miza",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4791,6 +5072,7 @@
     "gemini": "Ada",
     "claude": "Ada",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4808,6 +5090,7 @@
     "gemini": "Elifasi",
     "claude": "Elifazi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4825,6 +5108,7 @@
     "gemini": "Timani",
     "claude": "Temani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4842,6 +5126,7 @@
     "gemini": "Omai",
     "claude": "Omari",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4859,6 +5144,7 @@
     "gemini": "Sifo",
     "claude": "Zefo",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4876,6 +5162,7 @@
     "gemini": "Kenasa",
     "claude": "Kenazi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4893,6 +5180,7 @@
     "gemini": "Kora",
     "claude": "Kora",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4910,6 +5198,7 @@
     "gemini": "Kora, Katami",
     "claude": "Kora, Gatami",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4927,6 +5216,7 @@
     "gemini": "Amaleki",
     "claude": "Amaleki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4944,6 +5234,7 @@
     "gemini": "Olipama",
     "claude": "Oholibama",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4961,6 +5252,7 @@
     "gemini": "Jiusi",
     "claude": "Jusi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4978,6 +5270,7 @@
     "gemini": "Jalami",
     "claude": "Jalami",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4995,6 +5288,7 @@
     "gemini": "Nipaioci",
     "claude": "Nebayoti",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5012,6 +5306,7 @@
     "gemini": "Kitari",
     "claude": "Kedara",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5029,6 +5324,7 @@
     "gemini": "Misima",
     "claude": "Misima",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5046,6 +5342,7 @@
     "gemini": "Atipili, Mipsami",
     "claude": "Adibeeli, Mibisami",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5063,6 +5360,7 @@
     "gemini": "Tuma, Masa",
     "claude": "Duma, Masa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5080,6 +5378,7 @@
     "gemini": "Atati",
     "claude": "Hadadi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5097,6 +5396,7 @@
     "gemini": "Tima",
     "claude": "Tema",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5114,6 +5414,7 @@
     "gemini": "Jeturi",
     "claude": "Jetura",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5131,6 +5432,7 @@
     "gemini": "Nafisi",
     "claude": "Nafisi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5148,6 +5450,7 @@
     "gemini": "Kitima",
     "claude": "Kedemah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5165,6 +5468,7 @@
     "gemini": "Ketura",
     "claude": "Ketura",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5182,6 +5486,7 @@
     "gemini": "Simrani",
     "claude": "Simrani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5199,6 +5504,7 @@
     "gemini": "Jokisani",
     "claude": "Jokisani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5216,6 +5522,7 @@
     "gemini": "Mitani",
     "claude": "Medani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5233,6 +5540,7 @@
     "gemini": "Mitiani",
     "claude": "Midiani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5250,6 +5558,7 @@
     "gemini": "Isipaki",
     "claude": "Isibaki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5267,6 +5576,7 @@
     "gemini": "Sua",
     "claude": "Sua",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5284,6 +5594,7 @@
     "gemini": "Timina",
     "claude": "Timna",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5301,6 +5612,7 @@
     "gemini": "(Same 90:10)",
     "claude": "(Saime 90:10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5318,6 +5630,7 @@
     "gemini": "Emi",
     "claude": "Hamu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5335,6 +5648,7 @@
     "gemini": "Kaniani",
     "claude": "Kenani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5352,6 +5666,7 @@
     "gemini": "Saitoni",
     "claude": "Saidoni",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5369,6 +5684,7 @@
     "gemini": "Eti",
     "claude": "Heti",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5386,6 +5702,7 @@
     "gemini": "Jerupusi",
     "claude": "Jebusai",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5403,6 +5720,7 @@
     "gemini": "Amorai",
     "claude": "Amori",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5420,6 +5738,7 @@
     "gemini": "Kikasai",
     "claude": "Girgasi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5437,6 +5756,7 @@
     "gemini": "Aivai",
     "claude": "Hivi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5454,6 +5774,7 @@
     "gemini": "Akai",
     "claude": "Aki",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5471,6 +5792,7 @@
     "gemini": "Kai Sinite",
     "claude": "Sini",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5488,6 +5810,7 @@
     "gemini": "Kai Arvadi",
     "claude": "Avadi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5505,6 +5828,7 @@
     "gemini": "Kai Simari",
     "claude": "Semari",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5522,6 +5846,7 @@
     "gemini": "Kai Hamati",
     "claude": "Hamati",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5539,6 +5864,7 @@
     "gemini": "Kusa",
     "claude": "Kusi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5556,6 +5882,7 @@
     "gemini": "Nimiroti",
     "claude": "Nimirode",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5573,6 +5900,7 @@
     "gemini": "Misirimi",
     "claude": "Misiraimu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5590,6 +5918,7 @@
     "gemini": "Kasaluki",
     "claude": "Kasilu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5607,6 +5936,7 @@
     "gemini": "Japhethi",
     "claude": "Jepeta",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5624,6 +5954,7 @@
     "gemini": "Asuri",
     "claude": "Asuri",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5641,6 +5972,7 @@
     "gemini": "Luti",
     "claude": "Lude",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5658,6 +5990,7 @@
     "gemini": "Arama",
     "claude": "Aramu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5675,6 +6008,7 @@
     "gemini": "Ilami",
     "claude": "Elamu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5692,6 +6026,7 @@
     "gemini": "Jokatani",
     "claude": "Joketani",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5709,6 +6044,7 @@
     "gemini": "Alamodati",
     "claude": "Alimodadi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5726,6 +6062,7 @@
     "gemini": "Selefi",
     "claude": "Selepe",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5743,6 +6080,7 @@
     "gemini": "Hasaramaveci",
     "claude": "Hasaramavete",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5760,6 +6098,7 @@
     "gemini": "Jeraha",
     "claude": "Jera",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5777,6 +6116,7 @@
     "gemini": "Hadorami",
     "claude": "Hadoramu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5794,6 +6134,7 @@
     "gemini": "Usali",
     "claude": "Usali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5811,6 +6152,7 @@
     "gemini": "Tikila, Obali",
     "claude": "Dikila, Obali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5828,6 +6170,7 @@
     "gemini": "Abimaeli",
     "claude": "Abimeli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5845,6 +6188,7 @@
     "gemini": "Siba, Ofira",
     "claude": "Seba, Ofiri",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5862,6 +6206,7 @@
     "gemini": "Havila",
     "claude": "Havila",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5879,6 +6224,7 @@
     "gemini": "Jobabi",
     "claude": "Jobabi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5896,6 +6242,7 @@
     "gemini": "1) Kai Ijipita: Same 105:23",
     "claude": "1) Kai Ijipite: Saime 105:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5913,6 +6260,7 @@
     "gemini": "2) Kai Kaniani: Josua 13:3",
     "claude": "2) Kai Kenani: Josua 13:3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5930,6 +6278,7 @@
     "gemini": "3) Kai Arami: Osea 12:12",
     "claude": "3) Kai Aramu: Hosea 12:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5947,6 +6296,7 @@
     "gemini": "4) Kai Ilami: Esera 4:9",
     "claude": "4) Kai Elamu: Esira 4:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5964,6 +6314,7 @@
     "gemini": "5) Kai Asiria: Isikeli 27:23",
     "claude": "5) Kai Asuria: Esekeli 27:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5981,6 +6332,7 @@
     "gemini": "6) Kai Filisitia: 1 Veigauna 1:12",
     "claude": "6) Kai Filistia: 1 Ikolomi 1:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5998,6 +6350,7 @@
     "gemini": "7) Kai Iciopea [Kusa]: 2 Tui 19:9",
     "claude": "7) Kai Itiopiya [Kai Kusi]: 2 Noda Turaganilagi 19:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6015,6 +6368,7 @@
     "gemini": "8) Kai Itomi: Tiko Voli 20:14-17",
     "claude": "8) Kai Edomu: Nomboro 20:14-17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6032,6 +6386,7 @@
     "gemini": "9) Kai Moapa: Vakarua 23:3, 4",
     "claude": "9) Kai Moabi: Duitirenomii 23:3, 4",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6049,6 +6404,7 @@
     "gemini": "10) Kai Amoni: Josua 12:2",
     "claude": "10) Kai Amoni: Josua 12:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6066,6 +6422,7 @@
     "gemini": "11) Kai Mitiani: Tiko Voli 31:2, 3",
     "claude": "11) Kai Midiani: Nomboro 31:2, 3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6083,6 +6440,7 @@
     "gemini": "12) Kai Amaleki: 1 Samuela 15:2",
     "claude": "12) Kai Amaleke: 1 Samuela 15:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6100,6 +6458,7 @@
     "gemini": "13) Kai Timani: Jope 42:7",
     "claude": "13) Kai Temani: Jobi 42:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6117,6 +6476,7 @@
     "gemini": "14) Kai Saitoni: Sakaraia 9:2",
     "claude": "14) Kai Saidoni: Sekaraia 9:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6134,6 +6494,7 @@
     "gemini": "15) Kai Ititi: Vakatekivu 15:20",
     "claude": "15) Kai Hiti: Senesi 15:20",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6151,6 +6512,7 @@
     "gemini": "16) Ka Jevusi: Josua 15:63",
     "claude": "16) Kai Jebusi: Josua 15:63",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6168,6 +6530,7 @@
     "gemini": "E Jupiti?",
     "claude": "Juditia?",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6185,6 +6548,7 @@
     "gemini": "17) Ka Lidia: 1 Veigauna 1:17",
     "claude": "17) Kai Lidia: 1 Ikolomi 1:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6202,6 +6566,7 @@
     "gemini": "18) Ka Isimeeli: Vakatekivu 37:27",
     "claude": "18) Kai Isimeli: Senesi 37:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6219,6 +6584,7 @@
     "gemini": "19) Ka Amori: Dauveilewai 6:10",
     "claude": "19) Kai Amori: Jaji 6:10",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6236,6 +6602,7 @@
     "gemini": "20) Ka Ivi [Kipioni]: Josua 9:3, 7",
     "claude": "20) Kai Hivi [Gibioni]: Josua 9:3, 7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6253,6 +6620,7 @@
     "gemini": "Keni",
     "claude": "Keini",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6270,6 +6638,7 @@
     "gemini": "Epolo",
     "claude": "Ebele",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6287,6 +6656,7 @@
     "gemini": "Iraki",
     "claude": "Iradi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6304,6 +6674,7 @@
     "gemini": "Mekuiaeli",
     "claude": "Mehujeli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6321,6 +6692,7 @@
     "gemini": "Metusieli",
     "claude": "Metuseli",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6338,6 +6710,7 @@
     "gemini": "Japali",
     "claude": "Jabali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6355,6 +6728,7 @@
     "gemini": "Jiupali",
     "claude": "Jubali",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6372,6 +6746,7 @@
     "gemini": "Sila",
     "claude": "Sila",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6389,6 +6764,7 @@
     "gemini": "Tupalkeni",
     "claude": "Tubali-keini",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6406,6 +6782,7 @@
     "gemini": "Naama",
     "claude": "Naamah",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6423,6 +6800,7 @@
     "gemini": "Epoami",
     "claude": "Rioboamu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6440,6 +6818,7 @@
     "gemini": "Apia (Apijami)",
     "claude": "Abiia (Abiamu)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6457,6 +6836,7 @@
     "gemini": "Asa",
     "claude": "Asa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6474,6 +6854,7 @@
     "gemini": "Jeosafati",
     "claude": "Josafate",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6491,6 +6872,7 @@
     "gemini": "Joramani",
     "claude": "Joramu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6508,6 +6890,7 @@
     "gemini": "Aasaia",
     "claude": "Ahasaia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6525,6 +6908,7 @@
     "gemini": "Ranadi Atalaia",
     "claude": "Kuini ko Atalaia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6542,6 +6926,7 @@
     "gemini": "Jioasi",
     "claude": "Joasi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6559,6 +6944,7 @@
     "gemini": "Amasia",
     "claude": "Amasaia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6576,6 +6962,7 @@
     "gemini": "Usia (Asaria)",
     "claude": "Usia (Asaria)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6593,6 +6980,7 @@
     "gemini": "Jeropoami",
     "claude": "Jeroboamu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6610,6 +6998,7 @@
     "gemini": "Natapi",
     "claude": "Nadabi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6627,6 +7016,7 @@
     "gemini": "Basa",
     "claude": "Baasa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6644,6 +7034,7 @@
     "gemini": "Ela",
     "claude": "Ela",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6661,6 +7052,7 @@
     "gemini": "Simiri",
     "claude": "Simiri",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6678,6 +7070,7 @@
     "gemini": "Omiri kei Tipini vata",
     "claude": "Ko Omiri kei Tibini, rau taurivaka vata",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6695,6 +7088,7 @@
     "gemini": "Omiri (o koya duadua ga)",
     "claude": "Ko Omiri (e dua ga)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6712,6 +7106,7 @@
     "gemini": "Eapi",
     "claude": "Ahabi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6729,6 +7124,7 @@
     "gemini": "Joramani",
     "claude": "Joramu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6746,6 +7142,7 @@
     "gemini": "Jeu",
     "claude": "Jehu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6763,6 +7160,7 @@
     "gemini": "Jioasi",
     "claude": "Joahasi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6780,6 +7178,7 @@
     "gemini": "Jioasi kei Jioasi",
     "claude": "Ko Joahasi kei Joasi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6797,6 +7196,7 @@
     "gemini": "Jioasi (o koya duadua ga)",
     "claude": "Ko Joasi (e dua ga)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6814,6 +7214,7 @@
     "gemini": "Jeropoami II",
     "claude": "Jeroboamu II",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6831,6 +7232,7 @@
     "gemini": "Ilaijia",
     "claude": "Elia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6848,6 +7250,7 @@
     "gemini": "Elisa",
     "claude": "Elisha",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6865,6 +7268,7 @@
     "gemini": "Jona",
     "claude": "Jona",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6882,6 +7286,7 @@
     "gemini": "Emosi",
     "claude": "Amosi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6899,6 +7304,7 @@
     "gemini": "Joeli",
     "claude": "Joeli",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6916,6 +7322,7 @@
     "gemini": "Jotama",
     "claude": "Jotami",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6933,6 +7340,7 @@
     "gemini": "Ehasa",
     "claude": "Ahazi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6950,6 +7358,7 @@
     "gemini": "Hesikia",
     "claude": "Hezekia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6967,6 +7376,7 @@
     "gemini": "Manasa",
     "claude": "Manase",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6984,6 +7394,7 @@
     "gemini": "Emoni",
     "claude": "Amoni",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7001,6 +7412,7 @@
     "gemini": "Josaia",
     "claude": "Josia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7018,6 +7430,7 @@
     "gemini": "Jehoasa",
     "claude": "Jehoahazi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7035,6 +7448,7 @@
     "gemini": "Jehoiakimi",
     "claude": "Jehoiakimi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7052,6 +7466,7 @@
     "gemini": "Jehoiakini",
     "claude": "Jehoiakini",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7069,6 +7484,7 @@
     "gemini": "Setekaia",
     "claude": "Zedekia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7086,6 +7502,7 @@
     "gemini": "Sakaraia",
     "claude": "Zekaria",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7103,6 +7520,7 @@
     "gemini": "Salumi",
     "claude": "Salumi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7120,6 +7538,7 @@
     "gemini": "Menemi",
     "claude": "Menahemi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7137,6 +7556,7 @@
     "gemini": "Pekaia",
     "claude": "Pekahia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7154,6 +7574,7 @@
     "gemini": "Peka",
     "claude": "Peka",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7171,6 +7592,7 @@
     "gemini": "Osia",
     "claude": "Hosea",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7188,6 +7610,7 @@
     "gemini": "Osea",
     "claude": "Hosea",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7205,6 +7628,7 @@
     "gemini": "Aisea",
     "claude": "Isaia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7222,6 +7646,7 @@
     "gemini": "Maika",
     "claude": "Mika",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7239,6 +7664,7 @@
     "gemini": "Sefanaia",
     "claude": "Zefania",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7256,6 +7682,7 @@
     "gemini": "Neumi",
     "claude": "Nahumi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7273,6 +7700,7 @@
     "gemini": "Jeremaia",
     "claude": "Jeremia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7290,6 +7718,7 @@
     "gemini": "Apakuki",
     "claude": "Habakuki",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7307,6 +7736,7 @@
     "gemini": "Taniela",
     "claude": "Danieli",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7324,6 +7754,7 @@
     "gemini": "Isikeli",
     "claude": "Ezekiela",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7341,6 +7772,7 @@
     "gemini": "Opetaia",
     "claude": "Obadia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7358,6 +7790,7 @@
     "gemini": "Taniela 2:32, 36-38; 7:4",
     "claude": "Danieli 2:32, 36-38; 7:4",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7375,6 +7808,7 @@
     "gemini": "Taniela 2:32, 39; 7:5",
     "claude": "Danieli 2:32, 39; 7:5",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7392,6 +7826,7 @@
     "gemini": "Taniela 2:32, 39; 7:6",
     "claude": "Danieli 2:32, 39; 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7409,6 +7844,7 @@
     "gemini": "Taniela 2:33, 40; 7:7",
     "claude": "Danieli 2:33, 40; 7:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7426,6 +7862,7 @@
     "gemini": "Taniela 2:33, 41-43",
     "claude": "Danieli 2:33, 41-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7443,6 +7880,7 @@
     "gemini": "Babuloni",
     "claude": "Babiloni",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7460,6 +7898,7 @@
     "gemini": "Mato-Perisia",
     "claude": "Mido-Pesia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7477,6 +7916,7 @@
     "gemini": "Kirisi",
     "claude": "Girisi",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7494,6 +7934,7 @@
     "gemini": "Roma",
     "claude": "Roma",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7511,6 +7952,7 @@
     "gemini": "Anglo-Amerika",
     "claude": "Anglo-Amerika",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7528,6 +7970,7 @@
     "gemini": "O Tui Nepukanesa",
     "claude": "Turaga Nebukadneza",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7545,6 +7988,7 @@
     "gemini": "vakarusa i Jerusalemi",
     "claude": "e caka talai Jerusalemi",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7562,6 +8006,7 @@
     "gemini": "Vakabula o Papilona",
     "claude": "E taukena Babiloni",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7579,6 +8024,7 @@
     "gemini": "E vakarota o Koresi me ra",
     "claude": "E tukuna mai na vesu ni Sairasi",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7596,6 +8042,7 @@
     "gemini": "lesu na Jiu i Jerusalemi",
     "claude": "me lesu tale ki Jerusalemi na Jiu",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7613,6 +8060,7 @@
     "gemini": "O Alekiseca Levu",
     "claude": "Aleksanda Levu",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7630,6 +8078,7 @@
     "gemini": "vakabula o Perisia",
     "claude": "e taukena Pesia",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7647,6 +8096,7 @@
     "gemini": "Lewa na Isireli",
     "claude": "E taukena Isileli",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7664,6 +8114,7 @@
     "gemini": "Vakarusa i Jerusalemi",
     "claude": "E caka talai Jerusalemi",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7681,6 +8132,7 @@
     "gemini": "Ena gauna ni iValu Levu Kei Madai,",
     "claude": "I liu ni Davui Tagane Levu,",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7698,6 +8150,7 @@
     "gemini": "Kaukaua Vakavuravura ni Anglo-Amerika",
     "claude": "Ko Anglo-Amerika na Mana ni Vuravura",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7715,6 +8168,7 @@
     "gemini": "yaco mai",
     "claude": "e qai mai kaukauwa",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7732,6 +8186,7 @@
     "gemini": "607 B.C.E.",
     "claude": "607 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7749,6 +8204,7 @@
     "gemini": "539 B.C.E.",
     "claude": "539 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7766,6 +8222,7 @@
     "gemini": "537 B.C.E.",
     "claude": "537 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7783,6 +8240,7 @@
     "gemini": "331 B.C.E.",
     "claude": "331 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7800,6 +8258,7 @@
     "gemini": "63 B.C.E.",
     "claude": "63 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7817,6 +8276,7 @@
     "gemini": "70 C.E.",
     "claude": "70 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7834,6 +8294,7 @@
     "gemini": "1914-1918 C.E.",
     "claude": "1914-1918 C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7851,6 +8312,7 @@
     "gemini": "Vakatakila 12:9",
     "claude": "Palataiviti 12:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7868,6 +8330,7 @@
     "gemini": "Cakacaka 7:6",
     "claude": "Cakacaka 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7885,6 +8348,7 @@
     "gemini": "770-256 BC",
     "claude": "770-256 BC",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7902,6 +8366,7 @@
     "gemini": "1943 – 1513 B.C.E.",
     "claude": "1943 – 1513 B.C.E.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7919,6 +8384,7 @@
     "gemini": "25-220 CE",
     "claude": "25-220 CE",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7936,6 +8402,7 @@
     "gemini": "368-581 CE",
     "claude": "368-581 CE",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7953,6 +8420,7 @@
     "gemini": "420-589 CE",
     "claude": "420-589 CE",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7970,6 +8438,7 @@
     "gemini": "Julius",
     "claude": "Iuliasi",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -7987,6 +8456,7 @@
     "gemini": "Caligula",
     "claude": "Kaligula",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8004,6 +8474,7 @@
     "gemini": "Nero",
     "claude": "Nero",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8021,6 +8492,7 @@
     "gemini": "Galba, Otho kei Vitellius (Yabaki ni Va na Tui)",
     "claude": "Galiba, Oto kei Vitelisi (Na Yabaki ni Emepara Tini-Hā)",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8038,6 +8510,7 @@
     "gemini": "Vespasian",
     "claude": "Vesipasiani",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8055,6 +8528,7 @@
     "gemini": "Covid-19",
     "claude": "Covid-19",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8072,6 +8546,7 @@
     "gemini": "Bose Levu mai Nicaea",
     "claude": "Na Koro ni Naisea Matai",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8089,6 +8564,7 @@
     "gemini": "Na Pepa Papyrus mai Oxyrhynchus",
     "claude": "Oxyrhynchus Papyri",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8106,6 +8582,7 @@
     "gemini": "Papyrus P52",
     "claude": "Papirasi P52",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8123,6 +8600,7 @@
     "gemini": "Matavuvale vakaturaga o Qing",
     "claude": "Na matanitu o Qing",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8140,6 +8618,7 @@
     "gemini": "Matavuvale vakaturaga o Ming e China",
     "claude": "Na matanitu o Ming enaAina ni turaga",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8157,6 +8636,7 @@
     "gemini": "Yuan",
     "claude": "Yuan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8174,6 +8654,7 @@
     "gemini": "Song Ceva",
     "claude": "Song i Tonga",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8191,6 +8672,7 @@
     "gemini": "Na Matamata Waganu",
     "claude": "Song i Tokalau",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8208,6 +8690,7 @@
     "gemini": "Na Wedia Sia",
     "claude": "Western Xia",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8225,6 +8708,7 @@
     "gemini": "Niqolasa Kopaniku",
     "claude": "Nikolausi Kopernikusu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8242,6 +8726,7 @@
     "gemini": "Kalileo Kalilei",
     "claude": "Galileo Galilei",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8259,6 +8744,7 @@
     "gemini": "Aisake Niutoni",
     "claude": "Aisake Niutoni",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8276,6 +8762,7 @@
     "gemini": "Na matavuvale vakatui o Sangi",
     "claude": "Na matanitu o Shang",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8293,6 +8780,7 @@
     "gemini": "Na Su o Cake",
     "claude": "Western Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8310,6 +8798,7 @@
     "gemini": "Na Su o Ra",
     "claude": "Eastern Zhou",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8327,6 +8816,7 @@
     "gemini": "Na Ani o Cake",
     "claude": "Western Han",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8344,6 +8834,7 @@
     "gemini": "Na Ani o Ra",
     "claude": "Eastern Han",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8361,6 +8852,7 @@
     "gemini": "Jaina",
     "claude": "Aina",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8378,6 +8870,7 @@
     "gemini": "Jaina",
     "claude": "Aina",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8395,6 +8888,7 @@
     "gemini": "Na matavuvale vakatui o Cake",
     "claude": "Na matanitu i Tokalau",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8412,6 +8906,7 @@
     "gemini": "Na matavuvale vakatui o Ra",
     "claude": "Na matanitu i Tonga",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8429,6 +8924,7 @@
     "gemini": "Na matavuvale vakatui o Tangi",
     "claude": "Na matanitu o Tang",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8446,6 +8942,7 @@
     "gemini": "Na Matanitu o Bisantium",
     "claude": "Na Emepaia o Bisantium",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8463,6 +8960,7 @@
     "gemini": "Na Matanitu o Otomoni",
     "claude": "Na Emepaia o Otomani",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8480,6 +8978,7 @@
     "gemini": "Jenikisi Kani",
     "claude": "Jengiside Kani",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8497,6 +8996,7 @@
     "gemini": "Na matanitu vakaturaga o Inika",
     "claude": "Na Emepaia o Inka",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8514,6 +9014,7 @@
     "gemini": "Na Matanitu o Kupita",
     "claude": "Na Emepaia o Gupta",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8531,6 +9032,7 @@
     "gemini": "Teotihuacan",
     "claude": "Teotihuacan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8548,6 +9050,7 @@
     "gemini": "Na Kalifa o Abasidi",
     "claude": "Ko e Abbasid Caliphate",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8565,6 +9068,7 @@
     "gemini": "Na Sultan o Mamaluki",
     "claude": "Ko e Mamluk Sultanate",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8582,6 +9086,7 @@
     "gemini": "Al-Ghazali",
     "claude": "Al-Ghazali",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8599,6 +9104,7 @@
     "gemini": "Na Baipeli nei Wulfila",
     "claude": "Ko e Baibolo ni Wulfila",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8616,6 +9122,7 @@
     "gemini": "Na matavuvale vakatui o Tran",
     "claude": "Ko e Daulati ni Trần",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8633,6 +9140,7 @@
     "gemini": "Na matavuvale vakatui o Le",
     "claude": "Ko e Daulati ni Lê",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8650,6 +9158,7 @@
     "gemini": "O ira na turaga o Trinh kei na turaga o Nguyen",
     "claude": "Na Noda Matai ko Trịnh kei na Noda Matai ko Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8667,6 +9176,7 @@
     "gemini": "Na matanitu o Seljuk",
     "claude": "Ko e Empiraia ni Seljuk",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8684,6 +9194,7 @@
     "gemini": "O ira na Vandali",
     "claude": "Na Vandal",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8701,6 +9212,7 @@
     "gemini": "Na Matanitu o Lombard",
     "claude": "Ko e Matanitu ni Lombard",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   }
 ]

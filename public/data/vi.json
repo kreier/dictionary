@@ -3,7 +3,7 @@
     "key": "pdf_title",
     "text": "6.000 Năm Lịch Sử Nhân Loại — Dòng Thời Gian",
     "english": "6,000 Years of Human History — A Timeline",
-    "notes": "2026-11-24",
+    "notes": "2026-12-01",
     "tag": "text",
     "checked": "True",
     "checked_by": "Matthias",
@@ -14,6 +14,7 @@
     "gemini": "Dòng thời gian 6000 năm lịch sử loài người ",
     "claude": "6.000 Năm Lịch Sử Nhân Loại — Dòng Thời Gian",
     "deepl": "6.000 năm lịch sử loài người - Dòng thời gian",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -31,6 +32,7 @@
     "gemini": "Dòng thời gian lịch sử nhân loại từ 4000 TCN đến nay",
     "claude": "Dòng thời gian lịch sử nhân loại từ năm 4000 TCN đến nay",
     "deepl": "Dòng thời gian của lịch sử loài người từ năm 4000 trước Công nguyên đến nay",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -48,6 +50,7 @@
     "gemini": "Trước Công Nguyên",
     "claude": "T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -65,6 +68,7 @@
     "gemini": "Công Nguyên",
     "claude": "C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -82,6 +86,7 @@
     "gemini": "tháng",
     "claude": "tháng",
     "deepl": "tháng",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -99,6 +104,7 @@
     "gemini": "các tháng",
     "claude": "tháng",
     "deepl": "tháng",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -116,6 +122,7 @@
     "gemini": "ngày",
     "claude": "ngày",
     "deepl": "ngày",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -133,6 +140,7 @@
     "gemini": "các ngày",
     "claude": "ngày",
     "deepl": "ngày",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -150,6 +158,7 @@
     "gemini": "đến",
     "claude": "đến",
     "deepl": "đến",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -167,6 +176,7 @@
     "gemini": "Trận Đại Hồng Thủy",
     "claude": "Nước Lụt",
     "deepl": "Trận lụt lớn",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -184,6 +194,7 @@
     "gemini": "1593 đến 1473 TCN – 120 năm",
     "claude": "Năm 1593 đến 1473 TCN – 120 năm",
     "deepl": "1593 đến 1473 trước Công nguyên – 120 năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -201,6 +212,7 @@
     "gemini": "Nisan 1513 TCN đến Ziv 1034 TCN",
     "claude": "Tháng Ni-san năm 1513 TCN đến tháng Xíp năm 1034 TCN",
     "deepl": "Từ tháng Nisan năm 1513 trước Công nguyên đến tháng Ziv năm 1034 trước Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -218,6 +230,7 @@
     "gemini": "Chúa Giê-su chịu phép báp-têm vào mùa thu năm 29 CN",
     "claude": "Chúa Giê-su chịu phép báp-têm vào mùa thu năm 29 CN",
     "deepl": "Chúa Giê-su đã chịu phép rửa vào mùa thu năm 29 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -235,6 +248,7 @@
     "gemini": "năm",
     "claude": "năm",
     "deepl": "năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -252,6 +266,7 @@
     "gemini": "năm",
     "claude": "năm",
     "deepl": "năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -269,12 +284,13 @@
     "gemini": "tuổi",
     "claude": "năm",
     "deepl": "năm",
+    "shortened": "False",
     "category": "text"
   },
   {
     "key": "age_kings",
     "text": "tuổi",
-    "english": "",
+    "english": " ",
     "notes": "if the word \"year\" appears after the numeral, like \"at the age of 35 years\"",
     "tag": "text",
     "checked": "True",
@@ -286,6 +302,7 @@
     "gemini": "tuổi",
     "claude": " ",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -303,6 +320,7 @@
     "gemini": "Dân Y-sơ-ra-ên trong hoang mạc 1513 đến 1473 TCN – 40 năm",
     "claude": "Dân Y-sơ-ra-ên ở trong hoang mạc từ năm 1513 đến 1473 TCN – 40 năm",
     "deepl": "Dân Israel trong sa mạc từ năm 1513 đến 1473 trước Công nguyên – 40 năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -320,6 +338,7 @@
     "gemini": "1473 đến 1117 TCN – 356 năm",
     "claude": "Năm 1473 đến 1117 TCN – 356 năm",
     "deepl": "1473 đến 1117 trước Công nguyên – 356 năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -337,6 +356,7 @@
     "gemini": "Thời kỳ các quan xét",
     "claude": "Thời các quan xét",
     "deepl": "Thời đại của các vị quan tòa",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -354,6 +374,7 @@
     "gemini": "479 năm cho đến khi xây cất đền thờ – 1 Các Vua 6:1",
     "claude": "479 năm cho đến khi xây đền thờ – 1 Các Vua 6:1",
     "deepl": "Còn 479 năm nữa mới đến thời điểm xây dựng đền thờ – 1 Các Vua 6:1",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -371,6 +392,7 @@
     "gemini": "69 tuần cho đến Đấng Mê-si – Đa-ni-ên 9:25",
     "claude": "69 tuần lễ cho đến Đấng Mê-si – Đa-ni-ên 9:25",
     "deepl": "Còn 69 tuần nữa là đến Đấng Mê-si – Đa-ni-ên 9:25",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -388,6 +410,7 @@
     "gemini": "3,5 năm Chúa Giê-su thi hành chức vụ, bị xử tử ngày 14 Nisan năm 33 CN",
     "claude": "3,5 năm thi hành thánh chức của Chúa Giê-su, ngài bị xử tử vào ngày 14 Ni-san năm 33 CN",
     "deepl": "3,5 năm truyền giáo của Chúa Giê-su, bị hành quyết vào ngày 14 tháng Nisan năm 33 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -405,6 +428,7 @@
     "gemini": "Chúa Giê-su sinh năm 2 TCN",
     "claude": "Chúa Giê-su sinh năm 2 TCN",
     "deepl": "Chúa Giê-su sinh năm 2 trước Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -422,6 +446,7 @@
     "gemini": "607 đến 537 TCN – 70 năm (Giê-rê-mi 25:11)",
     "claude": "Năm 607 đến 537 TCN – 70 năm (Giê-rê-mi 25:11)",
     "deepl": "607 đến 537 trước Công nguyên – 70 năm (Giê-rê-mi 25:11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -439,6 +464,7 @@
     "gemini": "Thời kỳ lưu đày",
     "claude": "Thời kỳ lưu đày",
     "deepl": "Lưu đày",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -456,6 +482,7 @@
     "gemini": "7 kỳ – 2520 năm cho đến Nước Đấng Mê-si năm 1914 CN (Đa-ni-ên 4:23)",
     "claude": "7 kỳ – 2.520 năm cho đến Nước Đấng Mê-si vào năm 1914 CN (Đa-ni-ên 4:23)",
     "deepl": "7 lần – 2.520 năm cho đến khi Vương quốc Đấng Mê-si-a được thiết lập vào năm 1914 sau Công nguyên (Đa-ni-ên 4:23)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -473,6 +500,7 @@
     "gemini": "Thế chiến thứ nhất – 1914–1918",
     "claude": "Thế Chiến I – 1914-1918",
     "deepl": "Chiến tranh thế giới thứ nhất – 1914–1918",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -490,6 +518,7 @@
     "gemini": "Thế chiến thứ hai – 1939–1945",
     "claude": "Thế Chiến II – 1939-1945",
     "deepl": "Chiến tranh thế giới thứ hai – 1939–1945",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -507,6 +536,7 @@
     "gemini": "Chiến tranh Ba mươi năm ở châu Âu 1618-1648",
     "claude": "Chiến tranh Ba mươi năm ở châu Âu 1618-1648",
     "deepl": "Cuộc Chiến Tranh Ba Mươi Năm ở châu Âu 1618–1648",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -524,6 +554,7 @@
     "gemini": "110 tuổi",
     "claude": "110 năm",
     "deepl": "110 năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -541,6 +572,7 @@
     "gemini": "hơn 85 tuổi",
     "claude": "hơn 85 năm",
     "deepl": "hơn 85 năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -558,6 +590,7 @@
     "gemini": "Hành trình truyền giáo thứ nhất của Phao-lô, k. 47-48 CN với Ba-na-ba và Giăng Mác",
     "claude": "Chuyến hành trình truyền giáo thứ nhất của Phao-lô, khoảng năm 47-48 CN, cùng với Ba-na-ba và Giăng Mác",
     "deepl": "Chuyến truyền giáo đầu tiên của Phaolô, khoảng năm 47–48 sau Công nguyên, cùng với Barnabas và Gioan Mác",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -575,6 +608,7 @@
     "gemini": "Vấn đề cắt bì tại An-ti-ốt, hội nghị tại Giê-ru-sa-lem k. 49 CN",
     "claude": "Vấn đề cắt bì tại An-ti-ốt, hội nghị tại Giê-ru-sa-lem khoảng năm 49 CN",
     "deepl": "Vấn đề cắt bao quy đầu tại Antiôkhia, hội nghị tại Giê-ru-sa-lem vào khoảng năm 49 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -592,6 +626,7 @@
     "gemini": "Hành trình truyền giáo thứ hai k. 49-52 CN với Si-la (Sin-vanh)",
     "claude": "Chuyến hành trình truyền giáo thứ hai khoảng năm 49-52 CN, cùng với Si-la (Sinh-va-nu)",
     "deepl": "Chuyến truyền giáo lần thứ hai, khoảng năm 49–52 sau Công nguyên, cùng với Silas (Silvanus)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -609,6 +644,7 @@
     "gemini": "Hành trình truyền giáo thứ ba k. 52-56 CN",
     "claude": "Chuyến hành trình truyền giáo thứ ba khoảng năm 52-56 CN",
     "deepl": "Chuyến truyền giáo thứ ba, khoảng năm 52–56 sau Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -626,6 +662,7 @@
     "gemini": "Phao-lô bị giam giữ tại Sê-sa-rê k. 56-58 CN",
     "claude": "Phao-lô bị giam giữ tại Sê-sa-rê khoảng năm 56-58 CN",
     "deepl": "Phao-lô bị giam giữ tại Caesarea vào khoảng năm 56–58 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -643,6 +680,7 @@
     "gemini": "Lần bị tù đầu tiên của Phao-lô tại La Mã k. 59-61 CN",
     "claude": "Lần tù đầu tiên của Phao-lô tại Rô-ma khoảng năm 59-61 CN",
     "deepl": "Lần bị giam cầm đầu tiên của Phaolô tại Rôma, khoảng năm 59–61 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -660,6 +698,7 @@
     "gemini": "Lần bị tù thứ hai của Phao-lô tại La Mã k. 65 CN, viết 2 Ti-mô-thê, Phao-lô bị xử tử",
     "claude": "Lần tù thứ hai của Phao-lô tại Rô-ma khoảng năm 65 CN, sách 2 Ti-mô-thê được viết, Phao-lô bị xử tử",
     "deepl": "Lần bị giam cầm thứ hai của Phaolô tại Rôma vào khoảng năm 65 sau Công nguyên, thư 2 Ti-mô-thê được viết, Phaolô bị hành quyết",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -677,6 +716,7 @@
     "gemini": "Xuất hành khỏi Ai Cập vào ngày 14 Nisan, 1513 TCN",
     "claude": "Cuộc Xuất Ê-díp-tô vào ngày 14 Ni-san năm 1513 TCN",
     "deepl": "Cuộc di tản khỏi Ai Cập vào ngày 14 tháng Nisan năm 1513 trước Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -694,6 +734,7 @@
     "gemini": "Vương quốc Y-sơ-ra-ên bị chia cắt năm 997 TCN",
     "claude": "Y-sơ-ra-ên bị chia cắt năm 997 TCN",
     "deepl": "Sự phân chia đất nước Israel năm 997 TCN",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -711,6 +752,7 @@
     "gemini": "Sa-ma-ri bị A-si-ri tàn phá năm 740 TCN",
     "claude": "Sa-ma-ri bị A-si-ri hủy diệt năm 740 TCN",
     "deepl": "Sự tàn phá Samaria năm 740 trước Công nguyên bởi đế chế Assyria",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -728,6 +770,7 @@
     "gemini": "Giê-ru-sa-lem bị Ba-by-lôn tàn phá năm 607 TCN, 390 năm sau khi vương quốc bị chia cắt (Ê-xê-chi-ên 4:5)",
     "claude": "Giê-ru-sa-lem bị Ba-by-lôn hủy diệt năm 607 TCN, 390 năm sau khi vương quốc bị chia cắt (Ê-xê-chi-ên 4:5)",
     "deepl": "Sự tàn phá Giê-ru-sa-lem vào năm 607 TCN bởi Ba-by-lôn, 390 năm sau khi vương quốc bị chia cắt (Ê-xê-chi-ên 4:5)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -745,6 +788,7 @@
     "gemini": "Đền thờ tại Giê-ru-sa-lem được xây dựng lại năm 515 TCN",
     "claude": "Đền thờ tại Giê-ru-sa-lem được xây lại năm 515 TCN",
     "deepl": "Ngôi đền ở Jerusalem được xây dựng lại vào năm 515 trước Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -762,6 +806,7 @@
     "gemini": "Tường thành Giê-ru-sa-lem được xây dựng lại năm 455 TCN",
     "claude": "Tường thành Giê-ru-sa-lem được xây lại năm 455 TCN",
     "deepl": "Bức tường Jerusalem được xây dựng lại vào năm 455 trước Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -779,6 +824,7 @@
     "gemini": "Giê-ru-sa-lem bị La Mã dưới thời Titus tàn phá năm 70 CN",
     "claude": "Giê-ru-sa-lem bị quân La Mã dưới quyền Ti-tu hủy diệt năm 70 CN",
     "deepl": "Sự tàn phá Jerusalem năm 70 sau Công nguyên bởi đế chế La Mã dưới thời Titus",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -796,6 +842,7 @@
     "gemini": "Kết thúc thời kỳ dân ngoại (Lu-ca 21:24), Nước Đức Chúa Trời bắt đầu cai trị trên trời năm 1914 CN",
     "claude": "Kỳ dân ngoại kết thúc (Lu-ca 21:24), Nước Đức Chúa Trời bắt đầu cai trị trên trời năm 1914 CN",
     "deepl": "Khi thời đại các dân tộc kết thúc (Lu-ca 21:24), Nước Đức Chúa Trời bắt đầu cai trị trên trời vào năm 1914 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -813,6 +860,7 @@
     "gemini": "làm vua lúc",
     "claude": "lên ngôi vua ở tuổi",
     "deepl": "trở thành vua ở tuổi",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -830,6 +878,7 @@
     "gemini": "Bản dịch Vulgate hoàn thành bởi Jerome (bản dịch Kinh Thánh tiếng Latinh) k. 405 CN",
     "claude": "Bản Vulgate được Giê-rôm hoàn thành (bản dịch Kinh Thánh tiếng La-tinh) khoảng năm 405 CN",
     "deepl": "Bản Vulgate do Giê-rô-ni-mô hoàn thành (bản dịch Kinh Thánh sang tiếng Latinh) vào khoảng năm 405 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -847,6 +896,7 @@
     "gemini": "Kinh Thánh Gutenberg được in năm 1455",
     "claude": "Kinh Thánh Gutenberg được in năm 1455",
     "deepl": "Kinh Thánh Gutenberg được in năm 1455",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -864,6 +914,7 @@
     "gemini": "Văn bản tiếng Hy Lạp của Kinh Thánh phần tiếng Hy Lạp do Desiderius Erasmus thành Rotterdam xuất bản năm 1516",
     "claude": "Bản văn Hy Lạp của Kinh Thánh phần tiếng Hy Lạp được Desiderius Erasmus ở Rotterdam xuất bản năm 1516",
     "deepl": "Bản văn tiếng Hy Lạp của Kinh Thánh Hy Lạp Kitô giáo do Desiderius Erasmus, người Rotterdam, xuất bản năm 1516",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -881,6 +932,7 @@
     "gemini": "Bản dịch Kinh Thánh của Luther vào tháng 9 năm 1522",
     "claude": "Bản dịch Kinh Thánh của Luther vào tháng 9 năm 1522",
     "deepl": "Bản dịch Kinh Thánh của Luther vào tháng 9 năm 1522",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -898,6 +950,7 @@
     "gemini": "Bản dịch Kinh Thánh tiếng Anh của Tyndale năm 1536",
     "claude": "Bản dịch Kinh Thánh tiếng Anh của Tyndale năm 1536",
     "deepl": "Bản dịch Kinh Thánh tiếng Anh của Tyndale năm 1536",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -915,6 +968,7 @@
     "gemini": "Kinh Thánh King James 1611",
     "claude": "Kinh Thánh King James năm 1611",
     "deepl": "Kinh Thánh King James năm 1611",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -932,6 +986,7 @@
     "gemini": "Chúa Giê-su bắt đầu chức vụ năm 29 CN (Lu-ca 3:1, 21)",
     "claude": "Chúa Giê-su bắt đầu thánh chức năm 29 CN (Lu-ca 3:1, 21)",
     "deepl": "Chúa Giê-su bắt đầu sứ vụ của Ngài vào năm 29 sau Công nguyên (Lu-ca 3:1, 21)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -949,6 +1004,7 @@
     "gemini": "Giữa tuần lễ “chấm dứt của lễ dâng” Đa-ni-ên 9:27",
     "claude": "Giữa tuần lễ, “sự hi sinh sẽ chấm dứt”, Đa-ni-ên 9:27",
     "deepl": "“Sự hiến tế sẽ chấm dứt” vào giữa tuần — Đa-ni-ên 9:27",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -966,6 +1022,7 @@
     "gemini": "Cọt-nây chịu phép báp-têm vào cuối 70 tuần lễ (Đa-ni-ên 9:24) vào năm 36 CN",
     "claude": "Cọt-nây chịu phép báp-têm vào cuối 70 tuần lễ (Đa-ni-ên 9:24) năm 36 CN",
     "deepl": "Cornelius đã được rửa tội vào cuối 70 tuần (Đa-ni-ên 9:24), vào năm 36 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -983,6 +1040,7 @@
     "gemini": "Kết thúc thời kỳ tiền Colombo ở châu Mỹ năm 1492",
     "claude": "Kết thúc thời kỳ tiền Columbus tại châu Mỹ năm 1492",
     "deepl": "Năm 1492: Kết thúc thời kỳ tiền Columbus ở châu Mỹ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1000,6 +1058,7 @@
     "gemini": "Tuyên ngôn độc lập của 13 thuộc địa tại Mỹ năm 1776",
     "claude": "Tuyên ngôn độc lập của 13 thuộc địa Mỹ năm 1776",
     "deepl": "Tuyên ngôn Độc lập của 13 thuộc địa ở Mỹ năm 1776",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1017,6 +1076,7 @@
     "gemini": "Tischendorf phát hiện Bản thảo Sinaiticus từ thế kỷ thứ 4 vào năm 1844",
     "claude": "Tischendorf phát hiện bản Codex Sinaiticus từ thế kỷ thứ 4 vào năm 1844",
     "deepl": "Năm 1844, Tischendorf đã phát hiện ra bản Codex Sinaiticus có từ thế kỷ thứ 4",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1034,6 +1094,7 @@
     "gemini": "Các cuộn sách Biển Chết được viết",
     "claude": "Các cuộn Biển Chết được viết",
     "deepl": "Các Cuộn sách Biển Chết được viết",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1051,6 +1112,7 @@
     "gemini": "Bản dịch Bảy Mươi (Septuagint LXX) được dịch",
     "claude": "Bản Septuagint (LXX) được dịch",
     "deepl": "Bản dịch Septuagint (LXX)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1068,6 +1130,7 @@
     "gemini": "Số đầu tiên của “Tháp Canh Si-ôn và Sứ giả về sự hiện diện của Đấng Christ” được xuất bản năm 1879",
     "claude": "Số đầu tiên của tạp chí “Zion’s Watch Tower and Herald of Christ’s Presence” được xuất bản năm 1879",
     "deepl": "Số đầu tiên của tạp chí “Zion’s Watch Tower and Herald of Christ’s Presence” được xuất bản vào năm 1879",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1085,6 +1148,7 @@
     "gemini": "Các Học viên Kinh Thánh nhận tên mới – Nhân Chứng Giê-hô-va (Ê-sai 43:10, 12) tại Columbus, Ohio, 1931",
     "claude": "Học viên Kinh Thánh lấy tên mới – Nhân Chứng Giê-hô-va (Ê-sai 43:10, 12) tại Columbus, Ohio, năm 1931",
     "deepl": "Nhóm Học viên Kinh Thánh chính thức đổi tên thành “Những Người Chứng Giê-hô-va” (Ê-sai 43:10, 12) tại Columbus, Ohio, năm 1931",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1102,6 +1166,7 @@
     "gemini": "Trường Kinh Thánh Ga-la-át của Tháp Canh khai giảng vào thứ Hai, ngày 1 tháng 2 năm 1943",
     "claude": "Trường Kinh Thánh Ga-la-át của Hội Tháp Canh khai giảng vào thứ Hai, ngày 1 tháng 2 năm 1943",
     "deepl": "Trường Kinh Thánh Tháp Canh Gilead khai giảng vào thứ Hai, ngày 1 tháng 2 năm 1943",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1119,6 +1184,7 @@
     "gemini": "“Kinh Thánh — Bản dịch Thế Giới Mới” phát hành tại Manchester, Anh vào ngày 18 tháng 6 năm 1960, khôi phục danh Giê-hô-va ở nhiều phần trong Kinh Thánh",
     "claude": "“Kinh Thánh—Bản dịch Thế Giới Mới” được phát hành tại Manchester, Anh, vào ngày 18 tháng 6 năm 1960, khôi phục danh Giê-hô-va ở nhiều chỗ trong Kinh Thánh",
     "deepl": "Bản “Bản Dịch Kinh Thánh Thế Giới Mới” được ra mắt tại Manchester, Anh vào ngày 18 tháng 6 năm 1960, đã đưa tên Giê-hô-va trở lại trong nhiều đoạn của Kinh Thánh",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1136,6 +1202,7 @@
     "gemini": "Bản tu đính “Kinh Thánh — Bản dịch Thế Giới Mới” phát hành tại cuộc họp thường niên 2013, được tối ưu hóa để sử dụng kỹ thuật số và trực tuyến",
     "claude": "Bản hiệu đính “Kinh Thánh—Bản dịch Thế Giới Mới” được phát hành tại buổi họp thường niên năm 2013, được tối ưu hóa để dùng dưới dạng kỹ thuật số và trực tuyến",
     "deepl": "Bản “Bản Dịch Kinh Thánh Thế Giới Mới” đã được hiệu đính, ra mắt tại hội nghị thường niên năm 2013, được tối ưu hóa để sử dụng dưới dạng kỹ thuật số và trực tuyến",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1153,6 +1220,7 @@
     "gemini": "Tình hình địa chính trị mang tên “Chiến tranh Lạnh” 1945-1991",
     "claude": "Tình hình địa chính trị được gọi là “Chiến tranh Lạnh” 1945-1991",
     "deepl": "Tình hình địa chính trị được gọi là “Chiến tranh Lạnh” giai đoạn 1945–1991",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1170,6 +1238,7 @@
     "gemini": "Bản thảo Sinaiticus được viết",
     "claude": "Bản Codex Sinaiticus được viết",
     "deepl": "Bản Codex Sinaiticus được viết",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1187,6 +1256,7 @@
     "gemini": "Bản thảo Vaticanus được viết",
     "claude": "Bản Codex Vaticanus được viết",
     "deepl": "Bản Codex Vaticanus được viết",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1204,6 +1274,7 @@
     "gemini": "Bản thảo Leningrad được viết tại Cairo năm 1008 CN",
     "claude": "Bản Leningrad Codex được viết tại Cairo năm 1008 CN",
     "deepl": "Bản thảo Leningrad được viết tại Cairo vào năm 1008 sau Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1221,6 +1292,7 @@
     "gemini": "Giăng viết sách “Khải huyền” khi bị lưu đày trên đảo Bát-mô 96-98 CN",
     "claude": "Giăng viết sách “Khải huyền” trong khi bị lưu đày trên đảo Bát-mô năm 96-98 CN",
     "deepl": "John đã viết sách “Khải Huyền” trong thời gian bị lưu đày tại đảo Patmos vào khoảng năm 96–98 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1238,6 +1310,7 @@
     "gemini": "Đức Phật – Tất-đạt-đa Cồ-đàm k. 563 - k. 483 TCN",
     "claude": "Đức Phật – Tất-đạt-đa Cồ-đàm khoảng năm 563-483 TCN",
     "deepl": "Đức Phật – Siddhartha Gautama (khoảng 563 – khoảng 483 trước Công nguyên)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1255,6 +1328,7 @@
     "gemini": "Đức Phật (thuyết khác) k. 480-400 TCN",
     "claude": "Theo cách tính khác, Đức Phật sống khoảng năm 480-400 TCN",
     "deepl": "Đức Phật (khoảng năm 480–400 trước Công nguyên).",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1272,6 +1346,7 @@
     "gemini": "Mohammed k. 570-632",
     "claude": "Mô-ha-mét khoảng năm 570-632",
     "deepl": "Mohammed (khoảng 570–632)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1289,6 +1364,7 @@
     "gemini": "Khổng Tử k. 551 - k. 479 TCN",
     "claude": "Khổng Tử khoảng năm 551-479 TCN",
     "deepl": "Khổng Tử (khoảng 551–khoảng 479 trước Công nguyên)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1306,6 +1382,7 @@
     "gemini": "Hijrah - Cuộc di cư từ Mecca đến Medina ngày 16 tháng 7 năm 622",
     "claude": "Hijrah - Hành trình từ Mecca đến Medina ngày 16 tháng 7 năm 622",
     "deepl": "Hijrah - Hành trình từ Mecca đến Medina, ngày 16 tháng 7 năm 622",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1323,6 +1400,7 @@
     "gemini": "1553 TCN Môi-se phải trốn khỏi Ai Cập – Xuất Ai Cập 2:15, Công vụ 7:23",
     "claude": "Năm 1553 TCN, Môi-se phải trốn khỏi Ai Cập – Xuất Ê-díp-tô Ký 2:15, Công vụ 7:23",
     "deepl": "Năm 1553 trước Công nguyên. Mô-sê phải trốn khỏi Ai Cập – Xuất Ê-díp-tô Ký 2:15, Công Vụ Các Sứ Đồ 7:23",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1340,6 +1418,7 @@
     "gemini": "Năm 1513 TCN Ai Cập chịu 10 đòn phạt",
     "claude": "Năm 1513 TCN, Ai Cập hứng chịu 10 tai họa",
     "deepl": "Năm 1513 trước Công nguyên, Ai Cập hứng chịu 10 tai họa",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1357,6 +1436,7 @@
     "gemini": "Giô-sép bị bán làm nô lệ ở tuổi 17 – Sáng thế 37:2",
     "claude": "Giô-sép bị bán làm nô lệ lúc 17 tuổi – Sáng thế 37:2",
     "deepl": "Giô-sép bị bán làm nô lệ khi mới 17 tuổi – Sáng Thế Ký 37:2",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1374,6 +1454,7 @@
     "gemini": "400 năm bị áp bức (Công vụ 7:6) – Ích-ma-ên 1913 TCN",
     "claude": "400 năm bị ngược đãi (Công vụ 7:6) – Ích-ma-ên năm 1913 TCN",
     "deepl": "400 năm bị áp bức (Công vụ các Sứ đồ 7:6) – Ismael năm 1913 trước Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1391,6 +1472,7 @@
     "gemini": "A-léc-xăng Đại đế (Đa-ni-ên 11:3)",
     "claude": "Alexander Đại đế (Đa-ni-ên 11:3)",
     "deepl": "Alexander Đại đế (Đa-ni-ên 11:3)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1408,6 +1490,7 @@
     "gemini": "Cyrus Đại đế, Cambyses II, Darius I 490 TCN, Xerxes I 480 TCN (chồng của Ê-xơ-tê, Đa-ni-ên 11:2)",
     "claude": "Si-ru Đại đế, Cambyses II, Đa-ri-út I năm 490 TCN, Xét-xe I năm 480 TCN (chồng của Ê-xơ-tê, Đa-ni-ên 11:2)",
     "deepl": "Cyrus Đại đế, Cambyses II, Darius I (năm 490 TCN), Xerxes I (năm 480 TCN) (chồng của Ê-xơ-tê, Đa-ni-ên 11:2)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1425,6 +1508,7 @@
     "gemini": "Seleucus I Nicator (c.5) Syria đến Antiochus III (c.10) và Seleucus IV (c.18, 19) cho đến Octavian (c.20) và Tiberius (c.21-24)",
     "claude": "Seleucus I Nicator (câu 5) ở Syria đến An-ti-ô-cô III (câu 10) và Seleucus IV (câu 18, 19) cho đến Octavian (câu 20) và Ti-be-rơ (câu 21-24)",
     "deepl": "Từ Seleucus I Nicator (chương 5) ở Syria đến Antiochus III (chương 10) và Seleucus IV (chương 18, 19), cho đến Octavian (chương 20) và Tiberius (chương 21-24)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1442,6 +1526,7 @@
     "gemini": "Vua phương Bắc",
     "claude": "Vua phương bắc",
     "deepl": "Vua phương Bắc",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1459,6 +1544,7 @@
     "gemini": "Ptolemy I, II, III, IV (c.11, 12), V (c.15, 16) đến trận chiến Actium 31 TCN",
     "claude": "Ptolemy I, II, III, IV (câu 11, 12), V (câu 15, 16) cho đến trận Actium năm 31 TCN",
     "deepl": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) cho đến trận Actium năm 31 trước Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1476,6 +1562,7 @@
     "gemini": "Vua phương Nam",
     "claude": "Vua phương nam",
     "deepl": "Vua của miền Nam",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1493,6 +1580,7 @@
     "gemini": "Đế quốc Anh 1870, Cường quốc thế giới Anh-Mỹ từ năm 1914",
     "claude": "Đế quốc Anh năm 1870, cường quốc thế giới Anh-Mỹ từ năm 1914",
     "deepl": "Đế quốc Anh năm 1870, Quyền lực thế giới Anh-Mỹ kể từ năm 1914",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1510,6 +1598,7 @@
     "gemini": "Vua phương Nam",
     "claude": "Vua phương nam",
     "deepl": "Vua của miền Nam",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1527,6 +1616,7 @@
     "gemini": "Đức dưới thời Hoàng đế William I 1871 (c.28), 1914 (c.29), 1935 (c.30b), 1939 (c.31a)",
     "claude": "Đức với Hoàng đế William I năm 1871 (câu 28), 1914 (câu 29), 1935 (câu 30b), 1939 (câu 31a)",
     "deepl": "Đức dưới thời Hoàng đế Wilhelm I: năm 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1544,6 +1634,7 @@
     "gemini": "Phương Bắc",
     "claude": "Phương bắc",
     "deepl": "Bắc",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1561,6 +1652,7 @@
     "gemini": "Liên Xô 1945-1991 (Đa-ni-ên 11:32-39, 40b, 41)",
     "claude": "Liên Xô năm 1945-1991 (Đa-ni-ên 11:32-39, 40b, 41)",
     "deepl": "Liên Xô 1945–1991 (Đa-ni-ên 11:32–39, 40b, 41)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1578,6 +1670,7 @@
     "gemini": "Nga từ năm 2017 (w20 Tháng 5)",
     "claude": "Nga từ năm 2017 (Tháp Canh 5/2020)",
     "deepl": "Nga kể từ năm 2017 (tuần kết thúc vào ngày 20 tháng 5)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1595,6 +1688,7 @@
     "gemini": "Sự hiện diện của Đấng Christ, Sự kết liễu của thời đại này (Ma-thi-ơ 24:3), những ngày sau cùng (2 Ti-mô-thê 3:1)",
     "claude": "Sự hiện diện của Đấng Christ, sự kết liễu của hệ thống mọi sự (Ma-thi-ơ 24:3), những ngày sau cùng (2 Ti-mô-thê 3:1)",
     "deepl": "Sự hiện diện của Đấng Christ, Sự kết thúc của trật tự thế gian (Ma-thi-ơ 24:3), những ngày cuối cùng (2 Ti-mô-thê 3:1)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1612,6 +1706,7 @@
     "gemini": "Những ngày sau cùng",
     "claude": "Những ngày sau cùng",
     "deepl": "Những ngày cuối cùng",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1629,6 +1724,7 @@
     "gemini": "Vua Suryavarman II xây dựng Angkor Wat 1113-1150",
     "claude": "Vua Suryavarman II xây dựng Angkor Wat năm 1113-1150",
     "deepl": "Vua Suryavarman II xây dựng Angkor Wat từ năm 1113 đến năm 1150",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1646,6 +1742,7 @@
     "gemini": "Nhà thờ Đức Bà Paris được xây dựng 1163-1260",
     "claude": "Nhà thờ Đức Bà Paris được xây dựng năm 1163-1260",
     "deepl": "Nhà thờ Đức Bà Paris được xây dựng từ năm 1163 đến năm 1260",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1663,6 +1760,7 @@
     "gemini": "Tháp Ba-bên được xây dựng",
     "claude": "Tháp Ba-bên được xây dựng",
     "deepl": "Tháp Babel được xây dựng",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1680,6 +1778,7 @@
     "gemini": "400 năm bị áp bức",
     "claude": "400 năm bị ngược đãi",
     "deepl": "400 năm đau khổ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1697,6 +1796,7 @@
     "gemini": "Vợ của Lót",
     "claude": "Vợ của Lót",
     "deepl": "Vợ của Lót",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1714,6 +1814,7 @@
     "gemini": "Các con gái của Lót",
     "claude": "Các con gái của Lót",
     "deepl": "Các con gái của Lót",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1731,6 +1832,7 @@
     "gemini": "Mô-áp (con gái lớn)",
     "claude": "Mô-áp (con gái lớn)",
     "deepl": "Moab (con gái lớn)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1748,6 +1850,7 @@
     "gemini": "Phiến đá Rosetta năm 196 TCN",
     "claude": "Phiến đá Rosetta năm 196 TCN",
     "deepl": "Tảng đá Rosetta, năm 196 trước Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1765,6 +1868,7 @@
     "gemini": "Herodotus k. 484 – k. 425 TCN, viết tác phẩm Lịch sử (The Histories)",
     "claude": "Herodotus khoảng năm 484-425 TCN, viết tác phẩm The Histories (Lịch sử)",
     "deepl": "Herodotus (khoảng 484 – khoảng 425 trước Công nguyên) là tác giả của cuốn “Lịch sử”",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1782,6 +1886,7 @@
     "gemini": "Aristotle 384 – 322 TCN",
     "claude": "Aristotle năm 384-322 TCN",
     "deepl": "Aristotle 384 – 322 TCN",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1799,6 +1904,7 @@
     "gemini": "Ptolemy k. 100 – k. 170 CN",
     "claude": "Ptolemy khoảng năm 100-170 CN",
     "deepl": "Ptolemy, khoảng năm 100 – khoảng năm 170 sau Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1816,6 +1922,7 @@
     "gemini": "Pythagoras k. 570 – k. 495 TCN",
     "claude": "Pythagoras khoảng năm 570-495 TCN",
     "deepl": "Pythagoras (khoảng 570 – khoảng 495 trước Công nguyên)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1833,6 +1940,7 @@
     "gemini": "Plato k. 427 – k. 348 TCN",
     "claude": "Plato khoảng năm 427-348 TCN",
     "deepl": "Plato (khoảng 427 – khoảng 348 TCN)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1850,6 +1958,7 @@
     "gemini": "Socrates k. 470 – k. 399 TCN",
     "claude": "Socrates khoảng năm 470-399 TCN",
     "deepl": "Socrates, khoảng năm 470 – khoảng năm 399 trước Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1867,6 +1976,7 @@
     "gemini": "Josephus k. 37 – k. 100 CN",
     "claude": "Josephus khoảng năm 37-100 CN",
     "deepl": "Josephus (khoảng năm 37 – khoảng năm 100 sau Công nguyên)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1884,6 +1994,7 @@
     "gemini": "Cicero 106–43 TCN",
     "claude": "Cicero năm 106-43 TCN",
     "deepl": "Cicero (106–43 TCN)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1901,6 +2012,7 @@
     "gemini": "Các bức thư La-ki k. 590 TCN",
     "claude": "Các bức thư Lachish khoảng năm 590 TCN",
     "deepl": "Các bức thư từ Lachish, khoảng năm 590 trước Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1918,6 +2030,7 @@
     "gemini": "Các phù điêu La-ki k. 681 TCN",
     "claude": "Các phù điêu Lachish khoảng năm 681 TCN",
     "deepl": "Các bức phù điêu ở Lachish, khoảng năm 681 trước Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1935,6 +2048,7 @@
     "gemini": "Bia đá Mê-sa (Đá Mô-áp) k. 840 TCN",
     "claude": "Bia Mesha (đá Mô-áp) khoảng năm 840 TCN",
     "deepl": "Bia đá Mesha (Bia đá Moab) khoảng năm 840 trước Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1952,6 +2066,7 @@
     "gemini": "Gilgamesh và Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "claude": "Gilgamesh và Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "deepl": "Gilgamesh và Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1969,6 +2084,7 @@
     "gemini": "Sử thi Gilgamesh (Sîn-lēqi-unninni)",
     "claude": "Sử thi Gilgamesh (Sîn-lēqi-unninni)",
     "deepl": "Sử thi Gilgamesh (Sîn-lēqi-unninni)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -1986,6 +2102,7 @@
     "gemini": "Lịch Gregory 1582",
     "claude": "Lịch Gregory năm 1582",
     "deepl": "Lịch Grêgôriô năm 1582",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2003,6 +2120,7 @@
     "gemini": "k. 1600-1046 TCN",
     "claude": "khoảng năm 1600-1046 TCN",
     "deepl": "khoảng 1600–1046 TCN",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2020,6 +2138,7 @@
     "gemini": "k. 1046-771 TCN",
     "claude": "khoảng năm 1046-771 TCN",
     "deepl": "khoảng 1046–771 TCN",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2037,6 +2156,7 @@
     "gemini": "Nhà Tần 221-207 TCN",
     "claude": "Nhà Tần năm 221-207 TCN",
     "deepl": "Nhà Tần 221–207 TCN",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2054,6 +2174,7 @@
     "gemini": "207 TCN – 9 CN",
     "claude": "Năm 207 TCN – 9 CN",
     "deepl": "Năm 207 trước Công nguyên – năm 9 sau Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2071,6 +2192,7 @@
     "gemini": "Thời Tam Quốc 220-280 CN",
     "claude": "Tam Quốc năm 220-280 CN",
     "deepl": "Tam Quốc, 220–280 sau Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2088,6 +2210,7 @@
     "gemini": "Thời Thập Lục Quốc 304-439 CN",
     "claude": "Thập lục quốc năm 304-439 CN",
     "deepl": "Mười sáu vương quốc 304–439 sau Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2105,6 +2228,7 @@
     "gemini": "618-690, 705-907",
     "claude": "Năm 618-690, 705-907",
     "deepl": "618–690, 705–907",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2122,6 +2246,7 @@
     "gemini": "690-705 Võ Chu",
     "claude": "690-705 Võ Chu",
     "deepl": "690–705 Vũ Châu",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2139,6 +2264,7 @@
     "gemini": "Nhà Đường",
     "claude": "Nhà Đường",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2156,6 +2282,7 @@
     "gemini": "Thời kỳ Chu Triệu Cộng hòa 841-828 TCN",
     "claude": "Thời kỳ Cộng Hòa (Gonghe) năm 841-828 TCN",
     "deepl": "Quận Gonghe 841–828 TCN",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2173,6 +2300,7 @@
     "gemini": "A-dục vương (Ashoka k. 304-232 TCN) truyền bá Phật giáo",
     "claude": "A-dục Vương (khoảng năm 304-232 TCN) truyền bá Phật giáo",
     "deepl": "Ashoka (khoảng 304–232 TCN) đã thúc đẩy Phật giáo",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2190,6 +2318,7 @@
     "gemini": "Ê-xê-chia mở rộng đường hầm Si-lô-ê",
     "claude": "Ê-xê-chia mở rộng đường hầm Si-lô-ê",
     "deepl": "Hezekiah mở rộng đường hầm Siloam",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2207,6 +2336,7 @@
     "gemini": "Cường quốc Anh-Mỹ được tượng trưng bằng bàn chân bằng sắt pha đất sét trong lời tiên tri tại Đa-ni-ên 2:33, 41-43",
     "claude": "Anh-Mỹ được tượng trưng bởi hai bàn chân bằng sắt trộn đất sét trong lời tiên tri ở Đa-ni-ên 2:33, 41-43",
     "deepl": "Đế chế Anh-Mỹ được tượng trưng bằng đôi chân bằng sắt trộn lẫn với đất sét trong lời tiên tri ở Đa-ni-ên 2:33, 41-43",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2224,6 +2354,7 @@
     "gemini": "Manetho viết tác phẩm Aegyptiaca",
     "claude": "Manetho viết tác phẩm Aegyptiaca",
     "deepl": "Manetho viết cuốn *Aegyptiaca*",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2241,6 +2372,7 @@
     "gemini": "Sự hủy diệt Ba-by-lôn Lớn (Khải huyền 17:3, 15-18; 18:9, 10)",
     "claude": "Sự hủy diệt của Ba-by-lôn Lớn (Khải huyền 17:3, 15-18; 18:9, 10)",
     "deepl": "Sự hủy diệt của Ba-by-lôn vĩ đại (Khải Huyền 17:3, 15-18; 18:9, 10)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2258,6 +2390,7 @@
     "gemini": "“Hòa bình và an toàn!” (1 Tê-sa-lô-ni-ca 5:3, đây là một khả năng, QfR 26/2, 25/11)",
     "claude": "“Hòa bình và an ninh!” (1 Tê-sa-lô-ni-ca 5:3, đây là một khả năng, QfR 26/2, 25/11)",
     "deepl": "“Hòa bình và an ninh!” (1 Tê-sa-lô-ni-ca 5:3, đây là một khả năng, QfR 26/2, 25/11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2275,6 +2408,7 @@
     "gemini": "Cuộc tấn công của Gót ở đất Ma-gót (Ê-xê-chi-ên 38:1, 2, 9-12, 18-23)",
     "claude": "Cuộc tấn công của Gót thuộc xứ Ma-gót (Ê-xê-chi-ên 38:1, 2, 9-12, 18-23)",
     "deepl": "Cuộc tấn công của Gog xứ Magog (Ê-xê-chi-ên 38:1, 2, 9-12, 18-23)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2292,6 +2426,7 @@
     "gemini": "Cư dân trên đất chịu phán xét, phân chia chiên và dê (Ma-thi-ơ 25:31-33)",
     "claude": "Cư dân trên đất bị phán xét, chiên và dê bị phân chia (Ma-thi-ơ 25:31-33)",
     "deepl": "Những người sống trên Trái Đất sẽ bị phán xét, để phân biệt chiên và dê (Ma-thi-ơ 25:31-33)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2309,6 +2444,7 @@
     "gemini": "Sự quy tụ các đấng cai trị Nước Trời (Ma-thi-ơ 24:31; 1 Cô-rinh-tô 15:50-53; 1 Tê-sa-lô-ni-ca 4:15-17)",
     "claude": "Sự tập hợp các vua cai trị trong Nước Trời (Ma-thi-ơ 24:31; 1 Cô-rinh-tô 15:50-53; 1 Tê-sa-lô-ni-ca 4:15-17)",
     "deepl": "Cuộc tụ họp của các vị vua các vương quốc (Ma-thi-ơ 24:31; 1 Cô-rinh-tô 15:50-53; 1 Tê-sa-lô-ni-ca 4:15-17)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2326,6 +2462,7 @@
     "gemini": "Trận chiến A-ma-ghê-đôn (Khải huyền 16:14, 16; Ê-sai 13:9; 2 Phi-e-rơ 3:12)",
     "claude": "Trận chiến Ha-ma-ghê-đôn (Khải huyền 16:14, 16; Ê-sai 13:9; 2 Phi-e-rơ 3:12)",
     "deepl": "Trận chiến Armageddon (Khải Huyền 16:14, 16; Ê-sai 13:9; 2 Phi-e-rơ 3:12)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2343,6 +2480,7 @@
     "gemini": "Nước Đức Chúa Trời bắt đầu sự cai trị 1000 năm (Khải huyền 5:9, 10; 20:4, 6)",
     "claude": "Nước Đức Chúa Trời bắt đầu triều đại 1.000 năm (Khải huyền 5:9, 10; 20:4, 6)",
     "deepl": "Nước Trời bắt đầu triều đại kéo dài 1.000 năm (Khải Huyền 5:9, 10; 20:4, 6)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2360,6 +2498,7 @@
     "gemini": "Một đám đông lớn sống sót qua A-ma-ghê-đôn (Khải huyền 7:9, 14; Thi thiên 37:9-11)",
     "claude": "Đám đông lớn sống sót qua trận Ha-ma-ghê-đôn (Khải huyền 7:9, 14; Thi thiên 37:9-11)",
     "deepl": "Một đám đông khổng lồ sống sót sau trận chiến Armageddon (Khải Huyền 7:9, 14; Thi Thiên 37:9-11)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2377,6 +2516,7 @@
     "gemini": "Dân số thế giới tính theo tỷ người trong 2000 năm qua",
     "claude": "Dân số thế giới tính bằng tỷ người trong 2.000 năm qua",
     "deepl": "Dân số thế giới tính bằng tỷ người trong 2.000 năm qua",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2394,6 +2534,7 @@
     "gemini": "Đế quốc Khmer - Thời kỳ Angkor",
     "claude": "Đế quốc Khmer - Thời kỳ Angkor",
     "deepl": "Đế chế Khmer - Thời kỳ Angkor",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2411,6 +2552,7 @@
     "gemini": "Đế chế La Mã Thần thánh – được gọi là Đế chế La Mã Thần thánh của Dân tộc Đức sau năm 1512",
     "claude": "Đế chế La Mã Thần thánh – được gọi là Đế chế La Mã Thần thánh của Dân tộc Đức sau năm 1512",
     "deepl": "Đế chế La Mã Thần thánh – được gọi là Đế chế La Mã Thần thánh của Dân tộc Đức sau năm 1512",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2428,6 +2570,7 @@
     "gemini": "Đế quốc Mông Cổ 1206 – 1294",
     "claude": "Đế quốc Mông Cổ năm 1206-1294",
     "deepl": "Đế chế Mông Cổ 1206 – 1294",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2445,6 +2588,7 @@
     "gemini": "Văn minh Maya – Thời kỳ Cổ điển",
     "claude": "Nền văn minh Maya – Thời kỳ Cổ điển",
     "deepl": "Nền văn minh Maya – Thời kỳ Cổ điển",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2462,6 +2606,7 @@
     "gemini": "Văn minh Maya – Thời kỳ Hậu Cổ điển",
     "claude": "Nền văn minh Maya – Thời kỳ Hậu Cổ điển",
     "deepl": "Nền văn minh Maya – Thời kỳ Hậu Cổ điển",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2479,6 +2624,7 @@
     "gemini": "Thành phố lớn nhất châu Mỹ, các kim tự tháp được xây dựng k. 200 CN",
     "claude": "Thành phố lớn nhất châu Mỹ, các kim tự tháp được xây khoảng năm 200 CN",
     "deepl": "Thành phố lớn nhất ở châu Mỹ, với những kim tự tháp được xây dựng vào khoảng năm 200 sau Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2496,6 +2642,7 @@
     "gemini": "Dionysius Exiguus, người phát minh ra cách tính Công Nguyên (Anno Domini)",
     "claude": "Dionysius Exiguus, người phát minh ra hệ thống Anno Domini (Công Nguyên)",
     "deepl": "Dionysius Exiguus, người sáng lập hệ thống Anno Domini",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2513,6 +2660,7 @@
     "gemini": "Nhà Umayyad",
     "claude": "Nhà Umayyad",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2530,6 +2678,7 @@
     "gemini": "Triều đại Ur III 𒋀𒀕𒆠",
     "claude": "Vương triều Ur III 𒋀𒀕𒆠",
     "deepl": "Triều đại Ur III 𒋀𒀕𒆠",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2547,6 +2696,7 @@
     "gemini": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "claude": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2564,6 +2714,7 @@
     "gemini": "al-Khwarizmi viết cuốn Al-Jabr (Đại số)",
     "claude": "al-Khwarizmi viết tác phẩm Al-Jabr (Đại số học)",
     "deepl": "al-Khwarizmi đã viết cuốn Al-Jabr (Đại số)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2581,6 +2732,7 @@
     "gemini": "Đại học Al-Azhar được thành lập tại Cairo",
     "claude": "Đại học Al-Azhar được thành lập tại Cairo",
     "deepl": "Đại học Al-Azhar được thành lập tại Cairo",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2598,6 +2750,7 @@
     "gemini": "Ibn Sina hoặc Avicenna",
     "claude": "Ibn Sina (Avicenna)",
     "deepl": "Ibn Sina hay Avicenna",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2615,6 +2768,7 @@
     "gemini": "Tuổi thọ trung bình 75 năm",
     "claude": "Tuổi thọ trung bình 75 năm",
     "deepl": "Tuổi thọ trung bình là 75 năm",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2632,6 +2786,7 @@
     "gemini": "430 năm: Xuất Ai Cập 12:41, Ga-la-ti 3:17",
     "claude": "430 năm: Xuất Ê-díp-tô Ký 12:41, Ga-la-ti 3:17",
     "deepl": "430 năm: Xuất Hành 12:41, Ga-la-ti 3:17",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2649,6 +2804,7 @@
     "gemini": "Khởi điểm được tính toán của lịch Maya ngày 11 tháng 8 năm 3114 TCN",
     "claude": "Ngày bắt đầu tính toán của lịch Maya, ngày 11 tháng 8 năm 3114 TCN",
     "deepl": "Ngày bắt đầu của lịch Maya được tính là ngày 11 tháng 8 năm 3114 trước Công nguyên.",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2666,6 +2822,7 @@
     "gemini": "k. 2070 – k. 1600 TCN; Thời kỳ lần đầu được nhắc đến trong thời Tây Chu",
     "claude": "khoảng năm 2070-1600 TCN; Thời kỳ này lần đầu được đề cập trong thời Tây Chu",
     "deepl": "khoảng năm 2070 – khoảng năm 1600 trước Công nguyên; Thời đại này lần đầu tiên được đề cập đến vào thời Tây Chu",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2683,6 +2840,7 @@
     "gemini": "Nhà Hạ ở Trung Quốc",
     "claude": "Nhà Hạ ở Trung Quốc",
     "deepl": "Triều đại Hạ ở Trung Quốc",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2700,6 +2858,7 @@
     "gemini": "Ngày 3 tháng 9 năm 32 TCN",
     "claude": "Ngày 3 tháng 9 năm 32 TCN",
     "deepl": "Ngày 3 tháng 9 năm 32 trước Công nguyên",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2717,6 +2876,7 @@
     "gemini": "Giô-sép và Gia-cốp đoàn tụ tại Ai Cập – 1728 TCN (Sáng thế 45:11; 47:9)",
     "claude": "Giô-sép và Gia-cốp đoàn tụ tại Ai Cập – năm 1728 TCN (Sáng thế 45:11; 47:9)",
     "deepl": "Giô-sép và Gia-cốp đoàn tụ tại Ai Cập – năm 1728 trước Công nguyên (Sáng thế ký 45:11; 47:9)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2734,6 +2894,7 @@
     "gemini": "Vua phương Nam trong Đa-ni-ên 11",
     "claude": "Vua phương nam trong Đa-ni-ên 11",
     "deepl": "Vua phương Nam trong sách Đa-ni-ên chương 11",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2751,6 +2912,7 @@
     "gemini": "Vua phương Bắc trong Đa-ni-ên 11",
     "claude": "Vua phương bắc trong Đa-ni-ên 11",
     "deepl": "Vua phương Bắc trong sách Đa-ni-ên chương 11",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2768,6 +2930,7 @@
     "gemini": "Đôi chân bằng sắt trong Đa-ni-ên 2",
     "claude": "Hai chân bằng sắt trong Đa-ni-ên 2",
     "deepl": "Những chiếc chân bằng sắt trong sách Đa-ni-ên chương 2",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2785,6 +2948,7 @@
     "gemini": "Bản thảo Argenteus k. 505",
     "claude": "Codex Argenteus khoảng năm 505",
     "deepl": "Codex Argenteus, khoảng năm 505",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2802,6 +2966,7 @@
     "gemini": "Nhà Nguyễn",
     "claude": "Nhà Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2819,6 +2984,7 @@
     "gemini": "Thời kỳ Edo ở Nhật Bản",
     "claude": "Thời kỳ Edo ở Nhật Bản",
     "deepl": "Thời kỳ Edo ở Nhật Bản",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2836,6 +3002,7 @@
     "gemini": "Thời kỳ Minh Trị",
     "claude": "Thời kỳ Minh Trị",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2853,6 +3020,7 @@
     "gemini": "Nội chiến Hoa Kỳ 1861-1865",
     "claude": "Nội chiến Mỹ năm 1861-1865",
     "deepl": "Cuộc Nội chiến Hoa Kỳ 1861–1865",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2870,6 +3038,7 @@
     "gemini": "Bản thảo Aleppo k. 920",
     "claude": "Bản Aleppo Codex khoảng năm 920",
     "deepl": "Bản thảo Aleppo, khoảng năm 920",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2887,6 +3056,7 @@
     "gemini": "Vương quốc Vandal và Alan 435 – 534",
     "claude": "Vương quốc Vandal và Alan năm 435-534",
     "deepl": "Vương quốc của người Vandal và người Alan 435 – 534",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2904,6 +3074,7 @@
     "gemini": "k. 481/509 – 843, triều Merovingian đến năm 751, sau đó là Carolingian",
     "claude": "khoảng năm 481/509-843, triều Merovingian đến năm 751, sau đó là triều Carolingian",
     "deepl": "khoảng 481/509 – 843, thuộc triều đại Merovingian cho đến năm 751, sau đó là triều đại Carolingian",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2921,6 +3092,7 @@
     "gemini": "Vương quốc Frank",
     "claude": "Vương quốc Frank",
     "deepl": "Vương quốc Frank",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2938,6 +3110,7 @@
     "gemini": "Chiến tranh Trăm Năm 1337 – 1453",
     "claude": "Chiến tranh Trăm Năm năm 1337-1453",
     "deepl": "Cuộc Chiến Trăm Năm 1337 – 1453",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2955,6 +3128,7 @@
     "gemini": "Cái Chết Đen 1346-1353",
     "claude": "Cái chết đen năm 1346-1353",
     "deepl": "Dịch hạch đen 1346–1353",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2972,6 +3146,7 @@
     "gemini": "581-618 Nhà Tùy",
     "claude": "Năm 581-618, nhà Tùy",
     "deepl": "581–618: Triều đại nhà Tùy",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -2989,6 +3164,7 @@
     "gemini": "Nhà Tùy",
     "claude": "Nhà Tùy",
     "deepl": " ",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3006,6 +3182,7 @@
     "gemini": "Hoạn nạn lớn (Mác 13:19; Đa-ni-ên 12:1; Ma-thi-ơ 24:21, 22)",
     "claude": "Hoạn nạn lớn (Mác 13:19; Đa-ni-ên 12:1; Ma-thi-ơ 24:21, 22)",
     "deepl": "Đại Nạn (Mác 13:19; Đa-ni-ên 12:1; Ma-thi-ơ 24:21, 22)",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3023,6 +3200,7 @@
     "gemini": "Dòng thời gian này được tạo ra vào năm 2023, năm nóng nhất trong lịch sử nhân loại và trong 125.000 năm qua",
     "claude": "Dòng thời gian này được tạo vào năm 2023, năm nóng nhất trong lịch sử nhân loại và trong 125.000 năm qua",
     "deepl": "Dòng thời gian này được tạo ra vào năm 2023, năm nóng nhất trong lịch sử loài người và trong 125.000 năm qua",
+    "shortened": "False",
     "category": "text"
   },
   {
@@ -3040,6 +3218,7 @@
     "gemini": "A-đam",
     "claude": "A-đam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3057,6 +3236,7 @@
     "gemini": "Sết",
     "claude": "Sết",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3074,6 +3254,7 @@
     "gemini": "Ê-nốt",
     "claude": "Ê-nót",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3091,6 +3272,7 @@
     "gemini": "Kê-nan",
     "claude": "Kê-nan (Cai-nan)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3108,6 +3290,7 @@
     "gemini": "Ma-ha-la-lê",
     "claude": "Ma-ha-la-lê (Ma-ha-la-lê-ên)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3125,6 +3308,7 @@
     "gemini": "Giê-rết",
     "claude": "Gia-rết",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3142,6 +3326,7 @@
     "gemini": "Hê-nóc",
     "claude": "Ê-nóc",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3159,6 +3344,7 @@
     "gemini": "Mê-tu-sê-la",
     "claude": "Mê-thu-sê-la",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3176,6 +3362,7 @@
     "gemini": "Lê-mếch",
     "claude": "La-méc",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3193,6 +3380,7 @@
     "gemini": "Nô-ê",
     "claude": "Nô-ê",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3210,6 +3398,7 @@
     "gemini": "Sem",
     "claude": "Sem",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3227,6 +3416,7 @@
     "gemini": "Ác-phách-sát",
     "claude": "Ạt-pác-sát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3244,6 +3434,7 @@
     "gemini": "Sê-la",
     "claude": "Sê-la",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3261,6 +3452,7 @@
     "gemini": "Ê-be",
     "claude": "Ê-be",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3278,6 +3470,7 @@
     "gemini": "Bê-lếch",
     "claude": "Pê-léc",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3295,6 +3488,7 @@
     "gemini": "Rê-u",
     "claude": "Rê-u",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3312,6 +3506,7 @@
     "gemini": "Sê-rúc",
     "claude": "Sê-rúc",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3329,6 +3524,7 @@
     "gemini": "Na-ho",
     "claude": "Na-hô",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3346,6 +3542,7 @@
     "gemini": "Tha-rê",
     "claude": "Tha-rê",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3363,6 +3560,7 @@
     "gemini": "Áp-ra-ham",
     "claude": "Áp-ra-ham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3380,6 +3578,7 @@
     "gemini": "Y-sác",
     "claude": "Y-sác",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3397,6 +3596,7 @@
     "gemini": "Gia-cốp",
     "claude": "Gia-cốp",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3414,6 +3614,7 @@
     "gemini": "Giô-sép",
     "claude": "Giô-xép",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3431,6 +3632,7 @@
     "gemini": "Môi-se",
     "claude": "Môi-se",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3448,6 +3650,7 @@
     "gemini": "Ot-ni-ên",
     "claude": "Ốt-ni-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3465,6 +3668,7 @@
     "gemini": "Ê-hút",
     "claude": "Ê-hút",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3482,6 +3686,7 @@
     "gemini": "Sam-ga",
     "claude": "Sam-ga",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3499,6 +3704,7 @@
     "gemini": "Ba-rác, Đê-bô-ra, Gia-ên",
     "claude": "Ba-rác, Đê-bô-ra, Gia-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3516,6 +3722,7 @@
     "gemini": "Ghi-ê-đôn",
     "claude": "Ghê-đê-ôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3533,6 +3740,7 @@
     "gemini": "Thô-la",
     "claude": "Tô-la",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3550,6 +3758,7 @@
     "gemini": "Gia-ia",
     "claude": "Gia-ia",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3567,6 +3776,7 @@
     "gemini": "Gép-thê",
     "claude": "Giép-thê",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3584,6 +3794,7 @@
     "gemini": "Íp-san",
     "claude": "Íp-xan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3601,6 +3812,7 @@
     "gemini": "Ê-lôn",
     "claude": "Ê-lôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3618,6 +3830,7 @@
     "gemini": "Áp-đôn",
     "claude": "Áp-đôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3635,6 +3848,7 @@
     "gemini": "Sam-sôn",
     "claude": "Sam-sôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3652,6 +3866,7 @@
     "gemini": "Sa-mu-ên",
     "claude": "Sa-mu-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3669,6 +3884,7 @@
     "gemini": "Sau-lơ",
     "claude": "Sau-lơ",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3686,6 +3902,7 @@
     "gemini": "Đa-vít",
     "claude": "Đa-vít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3703,6 +3920,7 @@
     "gemini": "Sa-lô-môn",
     "claude": "Sa-lô-môn",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3720,6 +3938,7 @@
     "gemini": "Ma-la-chi",
     "claude": "Ma-la-chi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3737,6 +3956,7 @@
     "gemini": "Ru-tơ",
     "claude": "Ru-tơ",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3754,6 +3974,7 @@
     "gemini": "E-xơ-ra",
     "claude": "Ê-xơ-ra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3771,6 +3992,7 @@
     "gemini": "Nê-hê-mi",
     "claude": "Nê-hê-mi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3788,6 +4010,7 @@
     "gemini": "Ê-xơ-tê",
     "claude": "Ê-xơ-tê",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3805,6 +4028,7 @@
     "gemini": "Gióp",
     "claude": "Gióp",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3822,6 +4046,7 @@
     "gemini": "Môi-se",
     "claude": "Môi-se",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3839,6 +4064,7 @@
     "gemini": "Giô-suê",
     "claude": "Giô-suê",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3856,6 +4082,7 @@
     "gemini": "Ca-lép",
     "claude": "Ca-lép",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3873,6 +4100,7 @@
     "gemini": "Au-gút-tơ",
     "claude": "Au-gút-tô",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3890,6 +4118,7 @@
     "gemini": "Ti-bê-ri-ơ",
     "claude": "Ti-bê-ri-ốt",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3907,6 +4136,7 @@
     "gemini": "Cơ-lô-đi-ơ",
     "claude": "Clau-đi-ốt",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3924,6 +4154,7 @@
     "gemini": "Phe-rơ-sơ",
     "claude": "Ba Tư",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3941,6 +4172,7 @@
     "gemini": "Giê-hô-gia-đa",
     "claude": "Giê-hô-gia-đa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3958,6 +4190,7 @@
     "gemini": "A-gê",
     "claude": "Ha-ghê",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3975,6 +4208,7 @@
     "gemini": "Xô-rô-ba-bên (Lu-ca 3:27)",
     "claude": "Xê-ru-ba-bên (Lu-ca 3:27)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -3992,6 +4226,7 @@
     "gemini": "Gia-cốp",
     "claude": "Gia-cốp/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4009,6 +4244,7 @@
     "gemini": "Y-sơ-ra-ên",
     "claude": "Y-sơ-ra-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4026,6 +4262,7 @@
     "gemini": "Sa-ra",
     "claude": "Sa-ra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4043,6 +4280,7 @@
     "gemini": "A-ga",
     "claude": "Ha-ga",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4060,6 +4298,7 @@
     "gemini": "Ha-ran",
     "claude": "Ha-ran",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4077,6 +4316,7 @@
     "gemini": "Rê-u-ma",
     "claude": "Rêu-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4094,6 +4334,7 @@
     "gemini": "Min-ca",
     "claude": "Min-ca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4111,6 +4352,7 @@
     "gemini": "Lốt",
     "claude": "Lót",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4128,6 +4370,7 @@
     "gemini": "Bên-am-mi (Am-môn)",
     "claude": "Bên-am-mi (Am-môn)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4145,6 +4388,7 @@
     "gemini": "Bê-thu-ên",
     "claude": "Bê-thu-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4162,6 +4406,7 @@
     "gemini": "Rê-bê-ca",
     "claude": "Rê-bê-ca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4179,6 +4424,7 @@
     "gemini": "La-ban",
     "claude": "La-ban",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4196,6 +4442,7 @@
     "gemini": "Lê-a",
     "claude": "Lê-a",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4213,6 +4460,7 @@
     "gemini": "Ra-chên",
     "claude": "Ra-chên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4230,6 +4478,7 @@
     "gemini": "Bil-ha",
     "claude": "Bin-ha",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4247,6 +4496,7 @@
     "gemini": "Xin-ba",
     "claude": "Xinh-pa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4264,6 +4514,7 @@
     "gemini": "Ru-bên",
     "claude": "Ru-bên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4281,6 +4532,7 @@
     "gemini": "Si-mê-ôn",
     "claude": "Si-mê-ôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4298,6 +4550,7 @@
     "gemini": "Lê-vi",
     "claude": "Lê-vi",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4315,6 +4568,7 @@
     "gemini": "Giu-đa",
     "claude": "Giu-đa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4332,6 +4586,7 @@
     "gemini": "Y-sa-ca",
     "claude": "Y-sa-ca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4349,6 +4604,7 @@
     "gemini": "Sa-bu-lôn",
     "claude": "Xê-bu-lun",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4366,6 +4622,7 @@
     "gemini": "Đi-na",
     "claude": "Đi-na",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4383,6 +4640,7 @@
     "gemini": "Ê-sau",
     "claude": "Ê-sau/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4400,6 +4658,7 @@
     "gemini": "Ê-đôm",
     "claude": "Ê-đôm",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4417,6 +4676,7 @@
     "gemini": "Ích-ma-ên",
     "claude": "Ích-ma-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4434,6 +4694,7 @@
     "gemini": "Ma-na-se",
     "claude": "(Ma-na-se",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4451,6 +4712,7 @@
     "gemini": "và Ép-ra-im",
     "claude": "và Ép-ra-im)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4468,6 +4730,7 @@
     "gemini": "Bên-gia-min",
     "claude": "Bên-gia-min",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4485,6 +4748,7 @@
     "gemini": "Đan",
     "claude": "Đan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4502,6 +4766,7 @@
     "gemini": "Nép-ta-li",
     "claude": "Náp-ta-li",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4519,6 +4784,7 @@
     "gemini": "Gát",
     "claude": "Gát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4536,6 +4802,7 @@
     "gemini": "A-se",
     "claude": "A-se",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4553,6 +4820,7 @@
     "gemini": "Út, Bu, Kem-u-ên",
     "claude": "Út, Búc, Kê-mu-ên,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4570,6 +4838,7 @@
     "gemini": "Kê-sết, Ha-sô",
     "claude": "Chê-xết, Ha-xô,",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4587,6 +4856,7 @@
     "gemini": "Pin-đát, Ít-láp",
     "claude": "Phin-đát, Gít-láp",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4604,6 +4874,7 @@
     "gemini": "Tê-ba",
     "claude": "Tê-ba",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4621,6 +4892,7 @@
     "gemini": "Ga-ham",
     "claude": "Ga-ham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4638,6 +4910,7 @@
     "gemini": "Ta-hát",
     "claude": "Ta-hát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4655,6 +4928,7 @@
     "gemini": "Ma-a-ca",
     "claude": "Ma-a-ca",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4672,6 +4946,7 @@
     "gemini": "Ma-ha-lát",
     "claude": "Ma-ha-lát/",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4689,6 +4964,7 @@
     "gemini": "Ba-sê-mát",
     "claude": "Bát-mát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4706,6 +4982,7 @@
     "gemini": "Rê-u-ên",
     "claude": "Rê-u-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4723,6 +5000,7 @@
     "gemini": "Na-hát",
     "claude": "Na-hát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4740,6 +5018,7 @@
     "gemini": "Xê-rách",
     "claude": "Xê-ra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4757,6 +5036,7 @@
     "gemini": "Sam-ma",
     "claude": "Sam-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4774,6 +5054,7 @@
     "gemini": "Mít-sa",
     "claude": "Mích-xa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4791,6 +5072,7 @@
     "gemini": "A-đa",
     "claude": "A-đa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4808,6 +5090,7 @@
     "gemini": "Ê-li-pha",
     "claude": "Ê-li-pha",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4825,6 +5108,7 @@
     "gemini": "Tê-man",
     "claude": "Tê-man",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4842,6 +5126,7 @@
     "gemini": "Ô-ma",
     "claude": "Ô-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4859,6 +5144,7 @@
     "gemini": "Xê-phô",
     "claude": "Xê-phô",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4876,6 +5162,7 @@
     "gemini": "Kê-na",
     "claude": "Kê-nát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4893,6 +5180,7 @@
     "gemini": "Cô-rê",
     "claude": "Cô-ra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4910,6 +5198,7 @@
     "gemini": "Cô-rê, Ga-tam",
     "claude": "Cô-ra, Ga-tam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4927,6 +5216,7 @@
     "gemini": "A-ma-lếch",
     "claude": "A-ma-léc",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4944,6 +5234,7 @@
     "gemini": "Ô-hô-li-ba-ma",
     "claude": "Ô-li-ba-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4961,6 +5252,7 @@
     "gemini": "Giê-út",
     "claude": "Giê-út",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4978,6 +5270,7 @@
     "gemini": "Gia-lam",
     "claude": "Gia-lam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -4995,6 +5288,7 @@
     "gemini": "Nê-ba-giốt",
     "claude": "Nê-ba-giốt",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5012,6 +5306,7 @@
     "gemini": "Kê-đa",
     "claude": "Kê-đa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5029,6 +5324,7 @@
     "gemini": "Mít-ma",
     "claude": "Mít-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5046,6 +5342,7 @@
     "gemini": "Áp-bê-ên, Míp-sam",
     "claude": "Át-bê-ên, Míp-sam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5063,6 +5360,7 @@
     "gemini": "Đu-ma, Mát-sa",
     "claude": "Đu-ma, Mat-sa",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5080,6 +5378,7 @@
     "gemini": "Ha-đát",
     "claude": "Ha-đát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5097,6 +5396,7 @@
     "gemini": "Tê-ma",
     "claude": "Tê-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5114,6 +5414,7 @@
     "gemini": "Ghê-tu",
     "claude": "Giê-tu",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5131,6 +5432,7 @@
     "gemini": "Na-phít",
     "claude": "Na-phít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5148,6 +5450,7 @@
     "gemini": "Kê-đe-ma",
     "claude": "Kê-đê-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5165,6 +5468,7 @@
     "gemini": "Kê-tu-ra",
     "claude": "Kê-tu-ra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5182,6 +5486,7 @@
     "gemini": "Xim-ran",
     "claude": "Xim-ran",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5199,6 +5504,7 @@
     "gemini": "Giốc-san",
     "claude": "Giốc-san",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5216,6 +5522,7 @@
     "gemini": "Mê-đan",
     "claude": "Mê-đan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5233,6 +5540,7 @@
     "gemini": "Mi-đan",
     "claude": "Mi-đi-an",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5250,6 +5558,7 @@
     "gemini": "Ít-bác",
     "claude": "Ích-bác",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5267,6 +5576,7 @@
     "gemini": "Su-a",
     "claude": "Sua",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5284,6 +5594,7 @@
     "gemini": "Tim-na",
     "claude": "Tim-na",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5301,6 +5612,7 @@
     "gemini": "(Thi thiên 90:10)",
     "claude": "(Thi-thiên 90:10)",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5318,6 +5630,7 @@
     "gemini": "Ham",
     "claude": "Ham",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5335,6 +5648,7 @@
     "gemini": "Ca-na-an",
     "claude": "Ca-na-an",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5352,6 +5666,7 @@
     "gemini": "Si-đôn",
     "claude": "Si-đôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5369,6 +5684,7 @@
     "gemini": "Hết",
     "claude": "Hết",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5386,6 +5702,7 @@
     "gemini": "Người Giê-bu-sít",
     "claude": "Người Giê-bu-sít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5403,6 +5720,7 @@
     "gemini": "Người A-mô-rít",
     "claude": "Người A-mô-rít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5420,6 +5738,7 @@
     "gemini": "Người Ghiếc-ga-sít",
     "claude": "Người Ghia-ga-sít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5437,6 +5756,7 @@
     "gemini": "Người Hi-vít",
     "claude": "Người Hi-vít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5454,6 +5774,7 @@
     "gemini": "Người A-rơ-kít",
     "claude": "Người Ác-kít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5471,6 +5792,7 @@
     "gemini": "Người Si-nít",
     "claude": "Người Si-nít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5488,6 +5810,7 @@
     "gemini": "Người A-vát-tít",
     "claude": "Người Ạc-va-đít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5505,6 +5828,7 @@
     "gemini": "Người Xê-ma-rít",
     "claude": "Người Xê-ma-rít",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5522,6 +5846,7 @@
     "gemini": "Người Ha-mát-tít",
     "claude": "Người Ha-mát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5539,6 +5864,7 @@
     "gemini": "Cút",
     "claude": "Cút",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5556,6 +5882,7 @@
     "gemini": "Nim-rốt",
     "claude": "Nim-rốt",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5573,6 +5900,7 @@
     "gemini": "Mít-ra-im",
     "claude": "Mích-ra-im",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5590,6 +5918,7 @@
     "gemini": "Cát-lu-him",
     "claude": "Cát-lu-him",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5607,6 +5936,7 @@
     "gemini": "Gia-phết",
     "claude": "Gia-phết",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5624,6 +5954,7 @@
     "gemini": "Át-sua",
     "claude": "At-su",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5641,6 +5972,7 @@
     "gemini": "Lút",
     "claude": "Lút",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5658,6 +5990,7 @@
     "gemini": "A-ram",
     "claude": "A-ram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5675,6 +6008,7 @@
     "gemini": "Ê-lam",
     "claude": "Ê-lam",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5692,6 +6026,7 @@
     "gemini": "Giốc-tan",
     "claude": "Giốc-tan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5709,6 +6044,7 @@
     "gemini": "An-mô-đát",
     "claude": "An-mô-đát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5726,6 +6062,7 @@
     "gemini": "Sê-lếp",
     "claude": "Sê-lép",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5743,6 +6080,7 @@
     "gemini": "Hát-xa-ma-vết",
     "claude": "Ha-xa-ma-vết",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5760,6 +6098,7 @@
     "gemini": "Giê-ra",
     "claude": "Giê-ra",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5777,6 +6116,7 @@
     "gemini": "Ha-đô-ram",
     "claude": "Ha-đô-ram",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5794,6 +6134,7 @@
     "gemini": "U-xan",
     "claude": "U-xan",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5811,6 +6152,7 @@
     "gemini": "Đích-la, Ô-ban",
     "claude": "Đích-la, Ô-ban",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5828,6 +6170,7 @@
     "gemini": "A-bi-ma-ên",
     "claude": "A-bi-ma-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5845,6 +6188,7 @@
     "gemini": "Sê-ba, Ô-phia",
     "claude": "Sê-ba, Ô-phia",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5862,6 +6206,7 @@
     "gemini": "Ha-vi-la",
     "claude": "Ha-vi-la",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5879,6 +6224,7 @@
     "gemini": "Giô-báp",
     "claude": "Giô-báp",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5896,6 +6242,7 @@
     "gemini": "1) Người Ai Cập: Thi Thiên 105:23",
     "claude": "1) Người Ai Cập: Thi-thiên 105:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5913,6 +6260,7 @@
     "gemini": "2) Người Ca-na-an: Giô-suê 13:3",
     "claude": "2) Người Ca-na-an: Giô-suê 13:3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5930,6 +6278,7 @@
     "gemini": "3) Người A-ram: Ô-sê 12:12",
     "claude": "3) Người A-ram: Hô-sê 12:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5947,6 +6296,7 @@
     "gemini": "4) Người Ê-lam: E-xơ-ra 4:9",
     "claude": "4) Người Ê-lam: Ê-xơ-ra 4:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5964,6 +6314,7 @@
     "gemini": "5) Người A-si-ri: Ê-xê-chi-ên 27:23",
     "claude": "5) Người A-si-ri: Ê-xê-chi-ên 27:23",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5981,6 +6332,7 @@
     "gemini": "6) Người Phi-li-tin: 1 Sử ký 1:12",
     "claude": "6) Người Phi-li-tin: 1 Sử-ký 1:12",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -5998,6 +6350,7 @@
     "gemini": "7) Người Ê-thi-ô-pi [Cút]: 2 Các Vua 19:9",
     "claude": "7) Người Ê-thi-ô-pi [Cút]: 2 Các Vua 19:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6015,6 +6368,7 @@
     "gemini": "8) Người Ê-đôm: Dân Số Ký 20:14-17",
     "claude": "8) Người Ê-đôm: Dân-số Ký 20:14-17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6032,6 +6386,7 @@
     "gemini": "9) Người Mô-áp: Phục Truyền Luật Lệ Ký 23:3, 4",
     "claude": "9) Người Mô-áp: Phục-truyền 23:3, 4",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6049,6 +6404,7 @@
     "gemini": "10) Người Am-môn: Giô-suê 12:2",
     "claude": "10) Người Am-môn: Giô-suê 12:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6066,6 +6422,7 @@
     "gemini": "11) Người Ma-đi-an: Dân Số Ký 31:2, 3",
     "claude": "11) Người Mi-đi-an: Dân-số Ký 31:2, 3",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6083,6 +6440,7 @@
     "gemini": "12) Người A-ma-léc: 1 Sa-mu-ên 15:2",
     "claude": "12) Người A-ma-léc: 1 Sa-mu-ên 15:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6100,6 +6458,7 @@
     "gemini": "13) Người Tê-man: Gióp 42:7",
     "claude": "13) Người Tê-man: Gióp 42:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6117,6 +6476,7 @@
     "gemini": "14) Người Si-đôn: Xa-cha-ri 9:2",
     "claude": "14) Người Si-đôn: Xa-cha-ri 9:2",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6134,6 +6494,7 @@
     "gemini": "15) Người Hê-tít: Sáng Thế Ký 15:20",
     "claude": "15) Người Hít-tít: Sáng-thế Ký 15:20",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6151,6 +6512,7 @@
     "gemini": "16) Người Giê-bu: Giô-suê 15:63",
     "claude": "16) Người Giê-bu-sít: Giô-suê 15:63",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6168,6 +6530,7 @@
     "gemini": "Giu-đi-tơ?",
     "claude": "Giu-đit?",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6185,6 +6548,7 @@
     "gemini": "17) Người Ly-đi: 1 Sử ký 1:17",
     "claude": "17) Người Li-đi: 1 Sử-ký 1:17",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6202,6 +6566,7 @@
     "gemini": "18) Người Ích-ma-ên: Sáng Thế Ký 37:27",
     "claude": "18) Người Ích-ma-ên: Sáng-thế Ký 37:27",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6219,6 +6584,7 @@
     "gemini": "19) Người A-mô-rít: Các Quan Xét 6:10",
     "claude": "19) Người A-mô-rít: Các Quan Xét 6:10",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6236,6 +6602,7 @@
     "gemini": "20) Người Hi-vít [Ghi-bê-ôn]: Giô-suê 9:3, 7",
     "claude": "20) Người Hi-vít [Ga-ba-ôn]: Giô-suê 9:3, 7",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6253,6 +6620,7 @@
     "gemini": "Ca-in",
     "claude": "Ca-in",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6270,6 +6638,7 @@
     "gemini": "A-bên",
     "claude": "A-bên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6287,6 +6656,7 @@
     "gemini": "I-rát",
     "claude": "I-rát",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6304,6 +6674,7 @@
     "gemini": "Mê-hu-gia-ên",
     "claude": "Mê-hu-gia-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6321,6 +6692,7 @@
     "gemini": "Mê-thu-sa-ên",
     "claude": "Mê-thu-sa-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6338,6 +6710,7 @@
     "gemini": "Gia-ban",
     "claude": "Gia-banh",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6355,6 +6728,7 @@
     "gemini": "Giu-ban",
     "claude": "Giu-banh",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6372,6 +6746,7 @@
     "gemini": "Xi-la",
     "claude": "Xinh-la",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6389,6 +6764,7 @@
     "gemini": "Tu-ban-ca-in",
     "claude": "Tu-banh-ca-in",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6406,6 +6782,7 @@
     "gemini": "Naamah",
     "claude": "Na-a-ma",
     "deepl": " ",
+    "shortened": "False",
     "category": "bible"
   },
   {
@@ -6423,6 +6800,7 @@
     "gemini": "Rê-hô-bô-am",
     "claude": "Rê-hô-bô-am",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6440,6 +6818,7 @@
     "gemini": "A-bi-gia (A-bi-jam)",
     "claude": "A-bi-gia (A-bi-giam)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6457,6 +6836,7 @@
     "gemini": "A-sa",
     "claude": "A-sa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6474,6 +6854,7 @@
     "gemini": "Giô-sa-phát",
     "claude": "Giê-hô-sa-phát",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6491,6 +6872,7 @@
     "gemini": "Giô-ram",
     "claude": "Giê-hô-ram",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6508,6 +6890,7 @@
     "gemini": "A-cha-xia",
     "claude": "A-cha-xia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6525,6 +6908,7 @@
     "gemini": "Hoàng hậu A-tha-li",
     "claude": "Nữ Vương A-than-lia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6542,6 +6926,7 @@
     "gemini": "Giô-ách",
     "claude": "Giê-hô-át",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6559,6 +6944,7 @@
     "gemini": "A-ma-xia",
     "claude": "A-ma-xia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6576,6 +6962,7 @@
     "gemini": "U-xia (A-xa-ria)",
     "claude": "U-xia (A-xa-ria)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6593,6 +6980,7 @@
     "gemini": "Giê-rô-bô-am",
     "claude": "Giê-rô-bô-am",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6610,6 +6998,7 @@
     "gemini": "Na-đáp",
     "claude": "Na-đáp",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6627,6 +7016,7 @@
     "gemini": "Ba-ê-sa",
     "claude": "Ba-a-sa",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6644,6 +7034,7 @@
     "gemini": "Ê-la",
     "claude": "Ê-la",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6661,6 +7052,7 @@
     "gemini": "Sim-ri",
     "claude": "Xim-ri",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6678,6 +7070,7 @@
     "gemini": "Om-ri và Típ-ni đồng trị",
     "claude": "Ôm-ri và Típ-ni cùng trị vì",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6695,6 +7088,7 @@
     "gemini": "Om-ri (một mình)",
     "claude": "Ôm-ri (một mình)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6712,6 +7106,7 @@
     "gemini": "A-háp",
     "claude": "A-háp",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6729,6 +7124,7 @@
     "gemini": "Giô-ram",
     "claude": "Giê-hô-ram",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6746,6 +7142,7 @@
     "gemini": "Giê-hu",
     "claude": "Giê-hu",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6763,6 +7160,7 @@
     "gemini": "Giô-a-cha",
     "claude": "Giê-hô-a-cha",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6780,6 +7178,7 @@
     "gemini": "Giô-a-cha và Giô-ách",
     "claude": "Giê-hô-a-cha và Giê-hô-át",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6797,6 +7196,7 @@
     "gemini": "Giô-ách (một mình)",
     "claude": "Giê-hô-át (một mình)",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6814,6 +7214,7 @@
     "gemini": "Giê-rô-bô-am II",
     "claude": "Giê-rô-bô-am II",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6831,6 +7232,7 @@
     "gemini": "Ê-li",
     "claude": "Ê-li-gia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6848,6 +7250,7 @@
     "gemini": "Ê-li-sê",
     "claude": "Ê-li-sê",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6865,6 +7268,7 @@
     "gemini": "Giô-na",
     "claude": "Giô-na",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6882,6 +7286,7 @@
     "gemini": "A-mốt",
     "claude": "A-mốt",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6899,6 +7304,7 @@
     "gemini": "Giô-ên",
     "claude": "Giô-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6916,6 +7322,7 @@
     "gemini": "Giô-tham",
     "claude": "Giô-tham",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6933,6 +7340,7 @@
     "gemini": "A-cha",
     "claude": "A-cha",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6950,6 +7358,7 @@
     "gemini": "Ê-xê-chia",
     "claude": "Ê-xê-chia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6967,6 +7376,7 @@
     "gemini": "Ma-na-se",
     "claude": "Ma-na-se",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -6984,6 +7394,7 @@
     "gemini": "A-môn",
     "claude": "A-môn",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7001,6 +7412,7 @@
     "gemini": "Giô-si-a",
     "claude": "Giô-si-a",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7018,6 +7430,7 @@
     "gemini": "Giô-a-cha",
     "claude": "Giê-hô-a-cha",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7035,6 +7448,7 @@
     "gemini": "Giê-hô-gia-kim",
     "claude": "Giê-hô-gia-kim",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7052,6 +7466,7 @@
     "gemini": "Giê-hô-gia-kin",
     "claude": "Giê-hô-gia-chin",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7069,6 +7484,7 @@
     "gemini": "Sê-đê-kia",
     "claude": "Xê-đê-kia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7086,6 +7502,7 @@
     "gemini": "Xa-cha-ri",
     "claude": "Xa-cha-ri",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7103,6 +7520,7 @@
     "gemini": "Sa-lum",
     "claude": "San-lum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7120,6 +7538,7 @@
     "gemini": "Mê-na-hem",
     "claude": "Mê-na-hem",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7137,6 +7556,7 @@
     "gemini": "Pê-ka-hi-a",
     "claude": "Pê-ca-hia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7154,6 +7574,7 @@
     "gemini": "Pê-ka",
     "claude": "Pê-ca",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7171,6 +7592,7 @@
     "gemini": "Hô-sê",
     "claude": "Hô-sê-a",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7188,6 +7610,7 @@
     "gemini": "Ô-sê",
     "claude": "Hô-sê",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7205,6 +7628,7 @@
     "gemini": "Ê-sai",
     "claude": "Ê-sai",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7222,6 +7646,7 @@
     "gemini": "Mi-chê",
     "claude": "Mi-chê",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7239,6 +7664,7 @@
     "gemini": "Sô-phô-ni",
     "claude": "Xô-phô-ni",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7256,6 +7682,7 @@
     "gemini": "Na-hum",
     "claude": "Na-hum",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7273,6 +7700,7 @@
     "gemini": "Giê-rê-mi",
     "claude": "Giê-rê-mi",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7290,6 +7718,7 @@
     "gemini": "Ha-ba-cúc",
     "claude": "Ha-ba-cúc",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7307,6 +7736,7 @@
     "gemini": "Đa-ni-ên",
     "claude": "Đa-ni-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7324,6 +7754,7 @@
     "gemini": "Ê-xê-chi-ên",
     "claude": "Ê-xê-chi-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7341,6 +7772,7 @@
     "gemini": "Áp-đia",
     "claude": "Áp-đia",
     "deepl": " ",
+    "shortened": "False",
     "category": "A6"
   },
   {
@@ -7358,6 +7790,7 @@
     "gemini": "Đa-ni-ên 2:32, 36-38; 7:4",
     "claude": "Đa-ni-ên 2:32, 36-38; 7:4",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7375,6 +7808,7 @@
     "gemini": "Đa-ni-ên 2:32, 39; 7:5",
     "claude": "Đa-ni-ên 2:32, 39; 7:5",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7392,6 +7826,7 @@
     "gemini": "Đa-ni-ên 2:32, 39; 7:6",
     "claude": "Đa-ni-ên 2:32, 39; 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7409,6 +7844,7 @@
     "gemini": "Đa-ni-ên 2:33, 40; 7:7",
     "claude": "Đa-ni-ên 2:33, 40; 7:7",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7426,6 +7862,7 @@
     "gemini": "Đa-ni-ên 2:33, 41-43",
     "claude": "Đa-ni-ên 2:33, 41-43",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7443,6 +7880,7 @@
     "gemini": "Ba-by-lôn",
     "claude": "Ba-by-lôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7460,6 +7898,7 @@
     "gemini": "Mê-đi-Phe-rơ",
     "claude": "Mê-đô-Ba Tư",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7477,6 +7916,7 @@
     "gemini": "Hy Lạp",
     "claude": "Hy Lạp",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7494,6 +7934,7 @@
     "gemini": "La Mã",
     "claude": "La Mã",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7511,6 +7952,7 @@
     "gemini": "Anh-Mỹ",
     "claude": "Anh-Mỹ",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7528,6 +7970,7 @@
     "gemini": "Vua Nê-bu-cát-nết-sa",
     "claude": "Vua Nê-bu-cát-nết-xa",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7545,6 +7988,7 @@
     "gemini": "hủy diệt Giê-ru-sa-lem",
     "claude": "phá hủy Giê-ru-sa-lem",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7562,6 +8006,7 @@
     "gemini": "chinh phục Ba-by-lôn",
     "claude": "Chinh phục Ba-by-lôn",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7579,6 +8024,7 @@
     "gemini": "Si-ru ra sắc lệnh cho phép",
     "claude": "Si-ru ban chiếu chỉ cho phép trở về",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7596,6 +8042,7 @@
     "gemini": "người Do Thái trở về Giê-ru-sa-lem",
     "claude": "của người Do Thái về Giê-ru-sa-lem",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7613,6 +8060,7 @@
     "gemini": "A-léc-xan-đơ Đại đế",
     "claude": "A-lê-xan-đơ Đại Đế",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7630,6 +8078,7 @@
     "gemini": "chinh phục Phe-rơ",
     "claude": "chinh phục Ba Tư",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7647,6 +8096,7 @@
     "gemini": "cai trị Y-sơ-ra-ên",
     "claude": "Thống trị Y-sơ-ra-ên",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7664,6 +8114,7 @@
     "gemini": "hủy diệt Giê-ru-sa-lem",
     "claude": "Phá hủy Giê-ru-sa-lem",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7681,6 +8132,7 @@
     "gemini": "Trong Thế chiến thứ nhất,",
     "claude": "Trong Thế Chiến I,",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7698,6 +8150,7 @@
     "gemini": "Đế quốc Anh-Mỹ",
     "claude": "Thế Lực Thế Giới Anh-Mỹ",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7715,6 +8168,7 @@
     "gemini": "hình thành",
     "claude": "xuất hiện",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7732,6 +8186,7 @@
     "gemini": "607 TCN",
     "claude": "607 T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7749,6 +8204,7 @@
     "gemini": "539 TCN",
     "claude": "539 T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7766,6 +8222,7 @@
     "gemini": "537 TCN",
     "claude": "537 T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7783,6 +8240,7 @@
     "gemini": "331 TCN",
     "claude": "331 T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7800,6 +8258,7 @@
     "gemini": "63 TCN",
     "claude": "63 T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7817,6 +8276,7 @@
     "gemini": "70 CN",
     "claude": "70 C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7834,6 +8294,7 @@
     "gemini": "1914-1918 CN",
     "claude": "1914-1918 C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "B9"
   },
   {
@@ -7851,6 +8312,7 @@
     "gemini": "Khải Huyền 12:9",
     "claude": "Khải-huyền 12:9",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7868,6 +8330,7 @@
     "gemini": "Công vụ các sứ đồ 7:6",
     "claude": "Công-vụ 7:6",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7885,6 +8348,7 @@
     "gemini": "770-256 TCN",
     "claude": "770-256 T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7902,6 +8366,7 @@
     "gemini": "1943 – 1513 TCN",
     "claude": "1943 – 1513 T.C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7919,6 +8384,7 @@
     "gemini": "25-220 CN",
     "claude": "25-220 C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7936,6 +8402,7 @@
     "gemini": "368-581 CN",
     "claude": "368-581 C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7953,6 +8420,7 @@
     "gemini": "420-589 CN",
     "claude": "420-589 C.N.",
     "deepl": " ",
+    "shortened": "False",
     "category": "other"
   },
   {
@@ -7970,6 +8438,7 @@
     "gemini": "Julius",
     "claude": "Julius",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -7987,6 +8456,7 @@
     "gemini": "Caligula",
     "claude": "Caligula",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8004,6 +8474,7 @@
     "gemini": "Nero",
     "claude": "Nero",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8021,6 +8492,7 @@
     "gemini": "Galba, Otho và Vitellius (Năm của bốn hoàng đế)",
     "claude": "Galba, Otho và Vitellius (Năm Bốn Hoàng Đế)",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8038,6 +8510,7 @@
     "gemini": "Vespasian",
     "claude": "Vespasian",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8055,6 +8528,7 @@
     "gemini": "Covid-19",
     "claude": "Covid-19",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8072,6 +8546,7 @@
     "gemini": "Công đồng Nicaea lần thứ nhất",
     "claude": "Công Đồng Nicaea Lần Thứ Nhất",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8089,6 +8564,7 @@
     "gemini": "Các cuộn giấy cói Oxyrhynchus",
     "claude": "Giấy Cói Oxyrhynchus",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8106,6 +8582,7 @@
     "gemini": "Giấy cói P52",
     "claude": "Giấy Cói P52",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8123,6 +8600,7 @@
     "gemini": "Triều đại nhà Thanh",
     "claude": "Nhà Thanh",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8140,6 +8618,7 @@
     "gemini": "Triều đại nhà Minh tại Trung Hoa đế quốc",
     "claude": "Nhà Minh ở Trung Hoa",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8157,6 +8636,7 @@
     "gemini": "Nhà Nguyên",
     "claude": "Nhà Nguyên",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8174,6 +8654,7 @@
     "gemini": "Nam Tống",
     "claude": "Nam Tống",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8191,6 +8672,7 @@
     "gemini": "Bắc Tống",
     "claude": "Bắc Tống",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8208,6 +8690,7 @@
     "gemini": "Tây Hạ",
     "claude": "Tây Hạ",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8225,6 +8708,7 @@
     "gemini": "Nicolaus Copernicus",
     "claude": "Nicolaus Copernicus",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8242,6 +8726,7 @@
     "gemini": "Galileo Galilei",
     "claude": "Galileo Galilei",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8259,6 +8744,7 @@
     "gemini": "Isaac Newton",
     "claude": "Isaac Newton",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8276,6 +8762,7 @@
     "gemini": "Triều đại nhà Thương",
     "claude": "Nhà Thương",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8293,6 +8780,7 @@
     "gemini": "Tây Chu",
     "claude": "Tây Chu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8310,6 +8798,7 @@
     "gemini": "Đông Chu",
     "claude": "Đông Chu",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8327,6 +8816,7 @@
     "gemini": "Tây Hán",
     "claude": "Tây Hán",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8344,6 +8834,7 @@
     "gemini": "Đông Hán",
     "claude": "Đông Hán",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8361,6 +8852,7 @@
     "gemini": "Trung Quốc",
     "claude": "Trung Quốc",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8378,6 +8870,7 @@
     "gemini": "Trung Quốc",
     "claude": "Trung Quốc",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8395,6 +8888,7 @@
     "gemini": "Các triều đại phía Bắc",
     "claude": "Các triều đại miền Bắc",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8412,6 +8906,7 @@
     "gemini": "Các triều đại phía Nam",
     "claude": "Các triều đại miền Nam",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8429,6 +8924,7 @@
     "gemini": "Triều đại nhà Đường",
     "claude": "Nhà Đường",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8446,6 +8942,7 @@
     "gemini": "Đế quốc Byzantine",
     "claude": "Đế quốc Byzantine",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8463,6 +8960,7 @@
     "gemini": "Đế quốc Ottoman",
     "claude": "Đế quốc Ottoman",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8480,6 +8978,7 @@
     "gemini": "Thành Cát Tư Hãn",
     "claude": "Thành Cát Tư Hãn",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8497,6 +8996,7 @@
     "gemini": "Đế quốc Inca",
     "claude": "Đế quốc Inca",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8514,6 +9014,7 @@
     "gemini": "Đế quốc Gupta",
     "claude": "Đế quốc Gupta",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8531,6 +9032,7 @@
     "gemini": "Teotihuacan",
     "claude": "Teotihuacan",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8548,6 +9050,7 @@
     "gemini": "Triều đại Abbas",
     "claude": "Vương triều Abbasid",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8565,6 +9068,7 @@
     "gemini": "Vương quốc Hồi giáo Mamluk",
     "claude": "Vương triều Mamluk",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8582,6 +9086,7 @@
     "gemini": "Al-Ghazali",
     "claude": "Al-Ghazali",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8599,6 +9104,7 @@
     "gemini": "Kinh Thánh Wulfila",
     "claude": "Kinh Thánh Wulfila",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8616,6 +9122,7 @@
     "gemini": "Nhà Trần",
     "claude": "Nhà Trần",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8633,6 +9140,7 @@
     "gemini": "Nhà Lê",
     "claude": "Nhà Lê",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8650,6 +9158,7 @@
     "gemini": "Chúa Trịnh và chúa Nguyễn",
     "claude": "Chúa Trịnh và Chúa Nguyễn",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8667,6 +9176,7 @@
     "gemini": "Đế quốc Seljuk",
     "claude": "Đế quốc Seljuk",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8684,6 +9194,7 @@
     "gemini": "Người Vandal",
     "claude": "Người Vandal",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   },
   {
@@ -8701,6 +9212,7 @@
     "gemini": "Vương quốc Lombard",
     "claude": "Vương quốc Lombard",
     "deepl": " ",
+    "shortened": "False",
     "category": "wiki"
   }
 ]
