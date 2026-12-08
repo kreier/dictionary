@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 na yabaki ni itukutuku ni kawatamata e raitayaloyalotaki",
+    "text": "6,000 na Yabaki ni iTukutuku ni Kawatamata — Na iTuvatuva ni Gauna",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "iTuvatuva ni kawatamata",
+    "text": "iTuvatuva ni itukutuku ni kawatamata mai na 4000 B.G.V. ki na gauna oqo",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "B.K.E.",
+    "text": "B.G.V.",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "C.E.",
+    "text": "G.V.",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -91,7 +91,7 @@
   },
   {
     "key": "months",
-    "text": "Veivula",
+    "text": "veivula",
     "english": "months",
     "notes": "",
     "tag": "text",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "1593 ki na 1473 B.K.K. – 120 na yabaki",
+    "text": "1593 ki na 1473 B.G.V. – 120 na yabaki",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "Nisan 1513 B.S.K. ki na Ziv 1034 B.S.K.",
+    "text": "Nisan 1513 B.G.V. ki na Ziv 1034 B.G.V.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "A papitaisotaka o Jisu na vulaibatabata 29 S.K.",
+    "text": "A papitaiso o Jisu ena vulaibatabata ni 29 G.V.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Isireli ena lekutu 1513 ki na 1473 S.K.K. – 40 na yabaki",
+    "text": "Isireli ena lekutu 1513 ki na 1473 B.G.V. – 40 na yabaki",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473 ki na 1117 B.K.K. – 356 na yabaki",
+    "text": "1473 ki na 1117 B.G.V. – 356 na yabaki",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "69 na macawa vua na Mesaia - Taniela 9:25",
+    "text": "69 na macawa vua na Mesaia – Taniela 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "3.5 na yabaki ni veiqaravi nei Jisu, a vakamatei Nisani ena ika 14, 33 S.K.",
+    "text": "3.5 na yabaki ni veiqaravi nei Jisu, a vakamatei ena ika 14 ni Naisani, 33 G.V.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "Sucu o Jisu ena 2 B.S.K.",
+    "text": "Sucu o Jisu ena 2 B.G.V.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 ki na 537 B.S.K. – 70 na yabaki (Jeremaia 25:11)",
+    "text": "607 ki na 537 B.G.V. – 70 na yabaki (Jeremaia 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 vaka - 2520 na yabaki ki na Matanitu vaka-Mesaia 1914 S.K. (Taniela 4:23)",
+    "text": "7 na gauna – 2520 na yabaki ki na Matanitu vaka-Mesaia 1914 G.V. (Taniela 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "iKarua ni iValu Levu – 1914–1918 S.K.",
+    "text": "iMatai ni iValu Levu – 1914–1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "iKarua ni iValu Levu – 1939–1945 S.K.",
+    "text": "iKarua ni iValu Levu – 1939–1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "iMatai ni iLakolako ni Kaulotu nei Paula, c. 47-48 S.K. kei Panapasa kei Joni Marika",
+    "text": "iMatai ni iLakolako ni Kaulotu nei Paula, r. 47-48 G.V. kei Panapasa kei Joni Marika",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Na cili e Anitioki, koniferedi e Jerusalemi c. 49 S.K.",
+    "text": "Na cili e Anitioki, koniferedi e Jerusalemi r. 49 G.V.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "iKarua ni iLakolako ni Kaulotu c. 49-52 S.K kei Silas (Silvanus)",
+    "text": "iKarua ni iLakolako ni Kaulotu r. 49-52 G.V. kei Silas (Silvanus)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "iKatolu ni iLakolako ni Kaulotu c. 52-56 S.K.",
+    "text": "iKatolu ni iLakolako ni Kaulotu r. 52-56 G.V.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Paula ena vesu e Sisaria c. 56-58 S.K.",
+    "text": "Paula ena vesu e Sisaria r. 56-58 G.V.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "Na imatai ni nona vesu o Paula e Roma c. 59-61 S.K.",
+    "text": "Na imatai ni nona vesu o Paula e Roma r. 59-61 G.V.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "iKarua ni vesu nei Paula mai Roma c. 65 CE, 2 Timoci vola, a vakamatei o Paula",
+    "text": "iKarua ni vesu nei Paula mai Roma r. 65 G.V., 2 Timoci vola, a vakamatei o Paula",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Na Lako Tani mai Ijipita ena ika 14 ni Niisani, 1513 B.S.K.",
+    "text": "Na Lako Tani mai Ijipita ena ika 14 ni Niisani, 1513 B.G.V.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Tabana ni Isireli 997 B.S.K.",
+    "text": "Wasei o Isireli 997 B.G.V.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Vakarusai mai Samaria 740 B.S.K. mai vei Asiria",
+    "text": "Vakarusai o Samaria ena 740 B.G.V. mai vei Asiria",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Vakarusai kei Jerusalemi 607 B.S.K. mai vei Papiloni, ni oti e 390 na yabaki mai na wasei ni matanitu (Isikeli 4:5)",
+    "text": "Vakarusai o Jerusalemi ena 607 B.G.V. mai vei Papiloni, ni oti e 390 na yabaki mai na wasei ni matanitu (Isikeli 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "Tara tale na Valetabu e Jerusalemi ena 515 B.S.K.",
+    "text": "Tara tale na Valetabu e Jerusalemi ena 515 B.G.V.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "Tara tale na bai kei Jerusalemi na 455 B.S.K.",
+    "text": "Tara tale na bai kei Jerusalemi na 455 B.G.V.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Vakarusai o Jerusalemi 70 S.K. mai Roma ena ruku ni veiliutaki nei Taito",
+    "text": "Vakarusai o Jerusalemi 70 G.V. mai Roma ena ruku ni veiliutaki nei Taito",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Ni sa cava na gauna ni veimatanitu, sa tekivu me veiliutaki na matanitu ni Kalou mai lomalagi 1914 S.K. ",
+    "text": "Ni sa cava na gauna ni veimatanitu (Luka 21:24), sa tekivu me veiliutaki na Matanitu ni Kalou mai lomalagi ena 1914 G.V.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "A vakacavara o Jerome (vakadewataka vakalatina ni ivolatabu) c. 405 S.K.",
+    "text": "A vakacavara o Jerome na Vulgate (vakadewa vaka-Latina ni iVolatabu) r. 405 G.V.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "iVolatabu Vakirisi Vakirisi Vakarisito tabaka o Desiderius Erasmus mai Rotterdam 1516",
+    "text": "Tikina Vakirisi ni iVolatabu Vakirisi Vakarisito a tabaka o Desiderius Erasmus mai Rotterdam ena 1516",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -919,7 +919,7 @@
   },
   {
     "key": "luther",
-    "text": "Vakadewa ni iVolatabu ni Luther ena Sepiteba 1522",
+    "text": "Vakadewa ni iVolatabu nei Luther ena Sepiteba 1522",
     "english": "Luther Bible translation in September 1522",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King James Bible 1611",
+    "text": "iVolatabu ni Tui Jemesa 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Tekivuna o Jisu na nona veiqaravi 29 CE (Luke 3:1, 21)",
+    "text": "Tekivuna o Jisu na nona veiqaravi 29 G.V. (Luka 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "ena lomadonu ni macawa \"na solibula me mudu\" Taniela 9:27",
+    "text": "Lomadonu ni macawa “me mudu na isoro” Taniela 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "A papitaiso o Konilio ni sa cava e 70 na macawa (Taniela 9:24) ena 36 S.K.",
+    "text": "A papitaiso o Konilio ni sa cava e 70 na macawa (Taniela 9:24) ena 36 G.V.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1027,7 +1027,7 @@
   },
   {
     "key": "columbus",
-    "text": "mua ni gauna ni bera na Columbian ena Amerika 1492",
+    "text": "Mua ni gauna ni bera o Kolomuso e Amerika 1492",
     "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
@@ -1045,7 +1045,7 @@
   },
   {
     "key": "declaration_independence",
-    "text": "vakaraitaki ni bula vakataki koya e 13 na vanua vakaitikotiko e Amerika 1776",
+    "text": "Vakaraitaki ni bula vakataki koya ni 13 na koloni e Amerika 1776",
     "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "Na imatai ni ilavelave ni \"Zion's Watch Tower and Herald of Christ's Presence\" e tabaki ena 1879",
+    "text": "Na imatai ni ilavelave ni “Zion’s Watch Tower and Herald of Christ’s Presence” e tabaki ena 1879",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "Era a taura na Gonevuli ni iVolatabu e dua na yaca vou – iVakadinadina i Jiova. Mai Columbus, Ohio, 1931",
+    "text": "Era a taura na Gonevuli ni iVolatabu e dua na yaca vou – iVakadinadina i Jiova (Aisea 43:10, 12) mai Columbus, Ohio, 1931",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "A tekivu ena Moniti, 1 Feperueri, 1943, a tekivu na Koronivuli ni iVolatabu e Kiliati ena Moniti, 1 Feperueri, 1943",
+    "text": "Tekivu na Koronivuli ni iVolatabu ni Watchtower e Kiliati ena Moniti, 1 Feperueri, 1943",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "\"New World Translation of the Holy Scriptures\" ka soli mai Manchester, Igiladi ena ika 18 ni June, 1960",
+    "text": "Sereki na “Vakadewa ni Vuravura Vou ni iVolatabu Tabu” mai Manchester, Igiladi ena ika 18 ni June, 1960, ka vakalesuya tale na yaca i Jiova ena levu na iwase ni iVolatabu",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Vakavoui ni \"New World Translation of the Holy Scriptures\" ka soli ena soqoni vakayabaki ni 2013",
+    "text": "Sereki na “Vakadewa ni Vuravura Vou ni iVolatabu Tabu” vakavoui ena soqoni vakayabaki ni 2013, e vakarautaki me vakayagataki ena gacagaca vakalivaliva kei na initaneti",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "Na ituvaki ni bula vakapolitiki e vakatokai me \"iValu Batabata\" 1945-1991",
+    "text": "Na ituvaki ni bula vakapolitiki e vakatokai me “iValu Batabata” 1945-1991",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "Vola o Codex Sinaiticus",
+    "text": "Volai na Codex Sinaiticus",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "Vola o Codex Vaticanus",
+    "text": "Volai na Codex Vaticanus",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex volai e Cairo AD 1008",
+    "text": "Volai na Leningrad Codex mai Kairo 1008 G.V.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "Vola o Joni na \"ivakatakila\" ni tiko vakavesu ena Patmos 96-98 S.K.",
+    "text": "Vola o Joni na “Vakatakila” ni tiko vakavesu ena Patimo 96-98 G.V.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "Na Buddha - Siddhartha Gautama c.563-c.483 B.K.E",
+    "text": "Na Buddha – Siddhartha Gautama r. 563–r. 483 B.G.V.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Buddha me kena isosomi c. 480-400 B.K.",
+    "text": "Buddha, ena dua tale na itukutuku, r. 480-400 B.G.V.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Mohammed c. 570-632 S.K.",
+    "text": "Mohammed r. 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucius c.551-c.479 B.K.E.",
+    "text": "Confucius r. 551–r. 479 B.G.V.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - iLakolako Mecca ki Medina 16 Julai 622",
+    "text": "Hijrah – iLakolako mai Mecca ki Medina, 16 Julai 622",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 B.S.K. Sa dodonu me dro tani mai Ijipita o Mosese – Lako Yani 2:15, Cakacaka 7:23",
+    "text": "1553 B.G.V. Sa dodonu me dro tani mai Ijipita o Mosese – Lako Yani 2:15, Cakacaka 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 B.S.K.E Sotava e Ijipita e 10 na mate veitauvi",
+    "text": "1513 B.G.V. Sotava e Ijipita e 10 na mate veitauvi",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "Volitaki koya o Josefa me bobula ni sa yabaki 17 – Nai Vakatekivu 37:2",
+    "text": "Volitaki koya o Josefa me bobula ni sa yabaki 17 – Vakatekivu 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 na yabaki ni kena vakayacori (Cakacaka 7:6) – Isimeli 1913 B.S.K.",
+    "text": "400 na yabaki ni veivakararawataki (Cakacaka 7:6) – Isimeli 1913 B.G.V.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "Alexander na Cecere (Taniela 11:3)",
+    "text": "Alekisada na Ka Levu (Taniela 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Sairusi na Ka Levu, Cambyses II, Taraiase I 490 BCE, Xerxes I 480 BCE (wati Esiteri, Taniela 11:2)",
+    "text": "Sairusi na Ka Levu, Cambyses II, Taraiase I 490 B.G.V., Xerxes I 480 B.G.V. (wati Esiteri, Taniela 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (v5) Siria ki Antiochus III (v10) kei Seleucus IV (v18, 19) sobu vei Octavian (v20) kei Tiberius (v21-24)",
+    "text": "Seleucus I Nicator (tk. 5) Siria ki Antiochus III (tk. 10) kei Seleucus IV (tk. 18, 19) sobu vei Octavian (tk. 20) kei Tiberius (tk. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) ki na Actium ni ivalu 31 B.K.E.",
+    "text": "Ptolemy I, II, III, IV (tk. 11, 12), V (tk. 15, 16) ki na ivalu e Actium 31 B.G.V.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "British empire 1870, na kaukauwa ni vuravura ni Anglo-American me tekivu mai na 1914",
+    "text": "Matanitu o Peritania 1870, Matanitu Qaqa kei Vuravura o Peritania kei Merika me tekivu mai na 1914",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Jamani kei Empara William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "Jamani kei Empara William I 1871 (tk. 28), 1914 (tk. 29), 1935 (tk. 30b), 1939 (tk. 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "Soviet Union 1945-1991 (Taniela 11:32-39, 40b, 41)",
+    "text": "Matanitu o Sovieti 1945-1991 (Taniela 11:32-39, 40b, 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Na itikotiko i Karisito, iOtioti ni ivakarau ni veika (Maciu 24:3), na iotioti ni veisiga (2Ti 3:1)",
+    "text": "Na nona tiko o Karisito, na ivakataotioti ni ivakarau ni veika (Maciu 24:3), na iotioti ni veisiga (2 Timoci 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1693,7 +1693,7 @@
   },
   {
     "key": "time_of_end2",
-    "text": "iotioti ni veisiga",
+    "text": "iOtioti ni veisiga",
     "english": "Last days",
     "notes": "",
     "tag": "text",
@@ -1711,7 +1711,7 @@
   },
   {
     "key": "suryavarman2",
-    "text": "King Suryavarman II tara na Angkor Wat 1113-1150",
+    "text": "Tara o Tui Suryavarman II na Angkor Wat 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1747,7 +1747,7 @@
   },
   {
     "key": "babel",
-    "text": "tara na vale cecere mai Pepeli",
+    "text": "Tara na Vale Cecere mai Pepeli",
     "english": "Tower of Babel built",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 na yabaki ni kena vakayacori",
+    "text": "400 na yabaki ni veivakararawataki",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Vatu ni Rosetta 196 B.K.E.",
+    "text": "Vatu ni Rosetta 196 B.G.V.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodotus c. 484 – c. 425 B.K. e vola na The Histories",
+    "text": "Herodotus r. 484 – r. 425 B.G.V., e vola na The Histories",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristotle 384 – 322 B.K.",
+    "text": "Aristotle 384 – 322 B.G.V.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptolemy c 100 – c. 170 S.K.",
+    "text": "Ptolemy r. 100 – r. 170 G.V.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras c. 570 – c. 495 B.K.",
+    "text": "Pythagoras r. 570 – r. 495 B.G.V.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Plato c. 427 – c. 348 B.K.",
+    "text": "Plato r. 427 – r. 348 B.G.V.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Socrates c. 470 – c. 399 B.K.",
+    "text": "Socrates r. 470 – r. 399 B.G.V.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 – c. 100 S.K.",
+    "text": "Josephus r. 37 – r. 100 G.V.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Cicero 106–43 B.K.",
+    "text": "Cicero 106–43 B.G.V.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "iVola vaka-Lachish c. 590 B.K.E.",
+    "text": "iVola ni Lakisi r. 590 B.G.V.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Lachish veivuke c. 681 B.K.E.",
+    "text": "iVakatakarakara ceuti ni Lakisi r. 681 B.G.V.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Mesha Stele (vatu Moabite) c. 840 B.S.K.",
+    "text": "Vatu ni Mesa (vatu ni Moapi) r. 840 B.G.V.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2053,7 +2053,7 @@
   },
   {
     "key": "gilgamesh",
-    "text": "Gilgamesh kei Aga 𒇽𒆥𒄄𒀝𒂵",
+    "text": "Gilgamesh kei Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "english": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "notes": "",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "Na iVakatakilakila ni Gilgamesh (Sîn-lēqi-unninni)",
+    "text": "iVolatukutuku makawa ni Gilgamesh (Sîn-lēqi-unninni)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2089,7 +2089,7 @@
   },
   {
     "key": "gregorian",
-    "text": "Kaleda ni Gregorian 1582",
+    "text": "Kaleda vaka-Gregorian 1582",
     "english": "Gregorian calendar 1582",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "c. 1600-1046 B.K.",
+    "text": "r. 1600-1046 B.G.V.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "c. 1046-771 B.K.",
+    "text": "r. 1046-771 B.G.V.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Tin 221-207 B.K.",
+    "text": "Qin 221-207 B.G.V.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 B.K. – 9 S.K.",
+    "text": "207 B.G.V. – 9 G.V.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "Tolu na matanitu 220-280 S.K.",
+    "text": "Tolu na matanitu 220-280 G.V.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Tinikaono na matanitu 304-439 CE",
+    "text": "Tinikaono na matanitu 304-439 G.V.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe Regency 841-828 B.K.",
+    "text": "Veiliutaki vaka-Regency o Gonghe 841-828 B.G.V.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Ashoka (c. 304-232 B.K.) e tokona na lotu Buda",
+    "text": "Ashoka (r. 304-232 B.G.V.) e tokona na lotu Buda",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "Dodoka yani o Esekaia na qara e Sailoama",
+    "text": "Vakarabailevutaka o Esekaia na qara e Sailoama",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Na vosa vaka-Amerika e vakatakarakarataki ena yava ni kaukamea ka veicurumaki kei na tete ena parofisai ena Taniela 2:33, 41-43",
+    "text": "Na Matanitu Qaqa kei Vuravura o Peritania kei Merika e vakatakarakarataki ena yava kaukamea e veiwaki kei na qele ena parofisai ena Taniela 2:33, 41-43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "Vola o Manetho na A hadaca",
+    "text": "Vola o Manetho na Aegyptiaca",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": " ",
+    "text": "Vakarusai o Papiloni na Ka Levu (Vakatakila 17:3, 15-18; 18:9, 10)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": " ",
+    "text": "“Sautu kei na taqomaki!” (1 Cesalonaika 5:3, oqo e dua na ka e rawa ni yaco, QfR 26/2, 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": " ",
+    "text": "Nona ravuravu o Koki mai Mekoki (Isikeli 38:1, 2, 9-12, 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": " ",
+    "text": "Era lewai na lewe i vuravura, tawasei na sipi kei na me (Maciu 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": " ",
+    "text": "Nodra vakasoqoni na iliuliu ni Matanitu (Maciu 24:31; 1 Korinica 15:50-53; 1 Cesalonaika 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": " ",
+    "text": "iValu ni Amaketoni (Vakatakila 16:14, 16; Aisea 13:9; 2 Pita 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": " ",
+    "text": "Tekivu na veiliutaki ni Matanitu ni Kalou me 1000 na yabaki (Vakatakila 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": " ",
+    "text": "Bula ena Amaketoni e dua na isoqosoqo levu (Vakatakila 7:9, 14; Same 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": " ",
+    "text": "iWiliwili ni lewe i vuravura ena bilioni ena iotioti ni 2000 na yabaki",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2521,7 +2521,7 @@
   },
   {
     "key": "khmer_empire_c",
-    "text": " ",
+    "text": "Matanitu o Khmer – Gauna ni Angkor",
     "english": "Khmer Empire - Angkor period",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": " ",
+    "text": "Matanitu Tabu Vakaroma – kilai me Matanitu Tabu Vakaroma ni Matanitu o Jamani ni oti na 1512",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": " ",
+    "text": "Matanitu o Mongolia 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": " ",
+    "text": "iTovo vakavanua ni Maya – Gauna Makawa",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": " ",
+    "text": "iTovo vakavanua ni Maya – Gauna ni oti na Gauna Makawa",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": " ",
+    "text": "Koro levu duadua e Amerika, tara na piramidi r. 200 G.V.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": " ",
+    "text": "Dionysius Exiguus, dau tauyavutaka na Anno Domini",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": " ",
+    "text": "Umayyad",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": " ",
+    "text": "Matanitu Vakatui o Ur III 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": " ",
+    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": " ",
+    "text": "Vola o al-Khwarizmi na Al-Jabr (Algebra)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": " ",
+    "text": "Tauyavutaki na Univesiti ni Al-Azhar mai Kairo",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": " ",
+    "text": "Ibn Sina se Avicenna",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": " ",
+    "text": "Dede ni bula 75 na yabaki",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": " ",
+    "text": "430 na yabaki: Lako Yani 12:41, Kalatia 3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": " ",
+    "text": "iTekitekivu ni kaleda ni Maya ena 11 Okosita, 3114 B.G.V.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": " ",
+    "text": "r. 2070 – r. 1600 B.G.V.; gauna e cavuti taumada ena gauna ni Zhou ena Ra",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": " ",
+    "text": "Matanitu o Xia e Jaina",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": " ",
+    "text": "3 Sepiteba, 32 B.G.V.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": " ",
+    "text": "Rau sota tale o Josefa kei Jekope e Ijipita – 1728 B.G.V. (Vakatekivu 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": " ",
+    "text": "Tui ni Ceva mai na Taniela 11",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": " ",
+    "text": "Tui ni Vualiku mai na Taniela 11",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": " ",
+    "text": "Yava kaukamea mai na Taniela 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": " ",
+    "text": "Codex Argenteus r. 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2953,7 +2953,7 @@
   },
   {
     "key": "nguyen_dynasty_c",
-    "text": " ",
+    "text": "Nguyễn",
     "english": "Nguyễn",
     "notes": "2025-09-20",
     "tag": "text",
@@ -2971,7 +2971,7 @@
   },
   {
     "key": "edo_c",
-    "text": " ",
+    "text": "Gauna ni Edo e Japani",
     "english": "Edo period in Japan",
     "notes": "Edo period (Tokugawa shogunate)",
     "tag": "text",
@@ -2989,7 +2989,7 @@
   },
   {
     "key": "meiji_c",
-    "text": " ",
+    "text": "Meiji",
     "english": "Meiji",
     "notes": "2025-09-20",
     "tag": "text",
@@ -3007,7 +3007,7 @@
   },
   {
     "key": "american_civil_war",
-    "text": " ",
+    "text": "iValu Vakavanua e Amerika 1861-1865",
     "english": "American Civil War 1861-1865",
     "notes": "April 12, 1861 to May 26, 1865",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": " ",
+    "text": "Codex ni Aleppo r. 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": " ",
+    "text": "Matanitu ni Vandal kei Alani 435 – 534",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": " ",
+    "text": "r. 481/509 – 843, Merovingian me yacova na 751, oti o Carolingian",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3079,7 +3079,7 @@
   },
   {
     "key": "francia_c",
-    "text": " ",
+    "text": "Matanitu ni Franks",
     "english": "Kingdom of the Franks",
     "notes": "",
     "tag": "text",
@@ -3097,7 +3097,7 @@
   },
   {
     "key": "100_years_war",
-    "text": " ",
+    "text": "iValu ni Duanadrau na Yabaki 1337 – 1453",
     "english": "Hundred Years’ War 1337 – 1453",
     "notes": "1337–1453",
     "tag": "text",
@@ -3115,7 +3115,7 @@
   },
   {
     "key": "black_death",
-    "text": " ",
+    "text": "Mate Loaloa 1346-1353",
     "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
@@ -3133,7 +3133,7 @@
   },
   {
     "key": "sui_dynasty",
-    "text": " ",
+    "text": "581-618 Matanitu o Sui",
     "english": "581-618 Sui dynasty",
     "notes": "2025-11-09",
     "tag": "text",
@@ -3151,7 +3151,7 @@
   },
   {
     "key": "sui_dynasty_c",
-    "text": " ",
+    "text": "Sui",
     "english": "Sui",
     "notes": "2025-11-09",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": " ",
+    "text": "Na Veivakararawataki Levu (Marika 13:19; Taniela 12:1; Maciu 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "Na gauna oqo a tauyavutaki ena 2023, na yabaki katakata duadua ena itukutuku ni kawatamata kei na 125,000 na yabaki sa oti",
+    "text": "Na ituvatuva ni gauna oqo a caka ena 2023, na yabaki katakata duadua ena itukutuku ni kawatamata kei na iotioti ni 125,000 na yabaki",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3241,7 +3241,7 @@
   },
   {
     "key": "Enosh",
-    "text": "Inosh",
+    "text": "Inosi",
     "english": "Enosh",
     "notes": "Luke 3:38",
     "tag": "bible",
@@ -3259,7 +3259,7 @@
   },
   {
     "key": "Kenan",
-    "text": "Kenan",
+    "text": "Keinana",
     "english": "Kenan (Cainan)",
     "notes": "Genesis 5:12; Luke 3:37",
     "tag": "bible",
@@ -3277,7 +3277,7 @@
   },
   {
     "key": "Mahalalel",
-    "text": "Mahalalel",
+    "text": "Melelieli",
     "english": "Mahalalel (Mahalaleel)",
     "notes": "Genesis 5:15; Luke 3:37",
     "tag": "bible",
@@ -3349,7 +3349,7 @@
   },
   {
     "key": "Lamech",
-    "text": "Lokiloki",
+    "text": "Lemeki",
     "english": "Lamech",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3421,7 +3421,7 @@
   },
   {
     "key": "Shelah",
-    "text": "Shelah",
+    "text": "Sela",
     "english": "Shelah",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3439,7 +3439,7 @@
   },
   {
     "key": "Eber",
-    "text": "Eber",
+    "text": "Iperi",
     "english": "Eber",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3457,7 +3457,7 @@
   },
   {
     "key": "Peleg",
-    "text": "Peleg",
+    "text": "Peleki",
     "english": "Peleg",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3475,7 +3475,7 @@
   },
   {
     "key": "Reu",
-    "text": "Reu",
+    "text": "Riu",
     "english": "Reu",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3493,7 +3493,7 @@
   },
   {
     "key": "Serug",
-    "text": "Serug",
+    "text": "Seruke",
     "english": "Serug",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3529,7 +3529,7 @@
   },
   {
     "key": "Terah",
-    "text": "Terah",
+    "text": "Tira",
     "english": "Terah",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3655,7 +3655,7 @@
   },
   {
     "key": "Ehud",
-    "text": "Ehud",
+    "text": "Eute",
     "english": "Ehud",
     "notes": "Judges 3:15-18",
     "tag": "bible",
@@ -3673,7 +3673,7 @@
   },
   {
     "key": "Shamgar",
-    "text": "Shamgar",
+    "text": "Samikari",
     "english": "Shamgar",
     "notes": "Judges 3:31",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Barak",
+    "text": "Peraki, Tepora, Jaili",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3781,7 +3781,7 @@
   },
   {
     "key": "Ibzan",
-    "text": "Ibzan",
+    "text": "Ipisani",
     "english": "Ibzan",
     "notes": "Judges 12:8",
     "tag": "bible",
@@ -3799,7 +3799,7 @@
   },
   {
     "key": "Elon",
-    "text": "Balavu",
+    "text": "Eloni",
     "english": "Elon",
     "notes": "Judges 12:11",
     "tag": "bible",
@@ -3817,7 +3817,7 @@
   },
   {
     "key": "Abdon",
-    "text": "Abdon",
+    "text": "Apitoni",
     "english": "Abdon",
     "notes": "Judges 12:13",
     "tag": "bible",
@@ -4159,7 +4159,7 @@
   },
   {
     "key": "jehoiada",
-    "text": "Jehoiada",
+    "text": "Jioiata",
     "english": "Jehoiada",
     "notes": "2 Kings 11:4",
     "tag": "bible",
@@ -4195,7 +4195,7 @@
   },
   {
     "key": "Zerubbabel",
-    "text": "Serupapeli (Luke 3:27)",
+    "text": "Serupapeli (Luka 3:27)",
     "english": "Zerubbabel (Luke 3:27)",
     "notes": "Luke 3:27",
     "tag": "bible",
@@ -4303,7 +4303,7 @@
   },
   {
     "key": "Reumah",
-    "text": "Reumah",
+    "text": "Reuma",
     "english": "Reumah",
     "notes": "Genesis 22:24; Concubine – 4 sons",
     "tag": "bible",
@@ -4321,7 +4321,7 @@
   },
   {
     "key": "Milcah",
-    "text": "Milcah",
+    "text": "Milika",
     "english": "Milcah",
     "notes": "Genesis 22:20; 8 sons (Bethuel and 7 more)",
     "tag": "bible",
@@ -4735,7 +4735,7 @@
   },
   {
     "key": "Dan",
-    "text": "Dan",
+    "text": "Teani",
     "english": "Dan",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4753,7 +4753,7 @@
   },
   {
     "key": "Naphtali",
-    "text": "Naphtali",
+    "text": "Nafitalai",
     "english": "Naphtali",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4771,7 +4771,7 @@
   },
   {
     "key": "Gad",
-    "text": "Gad",
+    "text": "Kata",
     "english": "Gad",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "Asher",
+    "text": "Aseri",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "Oz, Buz, Kemueli,",
+    "text": "Usa, Pusa, Kemueli,",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "Chesed, Hazo,",
+    "text": "Kiseti, Eso,",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Pailato, Jidlaph",
+    "text": "Pilitasa, Jetilafi",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "Tebah",
+    "text": "Tipa",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "Gaham",
+    "text": "Keama",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "Tahash",
+    "text": "Tasa",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "Maacah",
+    "text": "Maaka",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "Mahalath/",
+    "text": "Malaci/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "Yavu · fika",
+    "text": "Pasemaca",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "Reuel",
+    "text": "Riueli",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -5005,7 +5005,7 @@
   },
   {
     "key": "Zerah",
-    "text": "Sera",
+    "text": "Sira",
     "english": "Zerah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5023,7 +5023,7 @@
   },
   {
     "key": "Shammah",
-    "text": "Schammah",
+    "text": "Sama",
     "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "Mizzah",
+    "text": "Misa",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "Adah",
+    "text": "Eta",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5095,7 +5095,7 @@
   },
   {
     "key": "Teman",
-    "text": "Teman",
+    "text": "Temani",
     "english": "Teman",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5113,7 +5113,7 @@
   },
   {
     "key": "Omar",
-    "text": "Omar",
+    "text": "Omari",
     "english": "Omar",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5131,7 +5131,7 @@
   },
   {
     "key": "Zepho",
-    "text": "Sefio",
+    "text": "Sifo",
     "english": "Zepho",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "Kenaz",
+    "text": "Kenasi",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": " ",
+    "text": "Kora, Katami",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5203,7 +5203,7 @@
   },
   {
     "key": "Amalek",
-    "text": "Amelekaiti",
+    "text": "Amaleki",
     "english": "Amalek",
     "notes": "Genesis 36:12",
     "tag": "bible",
@@ -5221,7 +5221,7 @@
   },
   {
     "key": "Oholibamah",
-    "text": "Oholibamah",
+    "text": "Aolipama",
     "english": "Oholibamah",
     "notes": "Genesis 36:14, 18",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "Jeush",
+    "text": "Jiusi",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "Jalam",
+    "text": "Jalami",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5293,7 +5293,7 @@
   },
   {
     "key": "Kedar",
-    "text": "Kedar",
+    "text": "Kitari",
     "english": "Kedar",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5311,7 +5311,7 @@
   },
   {
     "key": "Mishma",
-    "text": "Mishma",
+    "text": "Misima",
     "english": "Mishma",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": " ",
+    "text": "Atipieli, Mipisami",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": " ",
+    "text": "Tuma, Masa",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "Hadad",
+    "text": "Etati",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5383,7 +5383,7 @@
   },
   {
     "key": "Tema",
-    "text": "Tema",
+    "text": "Tima",
     "english": "Tema",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "Jetur",
+    "text": "Jeturi",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5419,7 +5419,7 @@
   },
   {
     "key": "Naphish",
-    "text": "Naphish",
+    "text": "Nefisi",
     "english": "Naphish",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "Kedemah",
+    "text": "Ketema",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": " ",
+    "text": "Ketura",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5473,7 +5473,7 @@
   },
   {
     "key": "Zimran",
-    "text": " ",
+    "text": "Simirani",
     "english": "Zimran",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": " ",
+    "text": "Jokisani",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5509,7 +5509,7 @@
   },
   {
     "key": "Medan",
-    "text": " ",
+    "text": "Mitani",
     "english": "Medan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5527,7 +5527,7 @@
   },
   {
     "key": "Midian",
-    "text": " ",
+    "text": "Mitiani",
     "english": "Midian",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": " ",
+    "text": "Isipaki",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": " ",
+    "text": "Sua",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5581,7 +5581,7 @@
   },
   {
     "key": "Timna",
-    "text": " ",
+    "text": "Timina",
     "english": "Timna",
     "notes": "Genesis 36:12; 1 Chronicles 1:36",
     "tag": "bible",
@@ -5599,7 +5599,7 @@
   },
   {
     "key": "life-expectancy2",
-    "text": " ",
+    "text": "(Same 90:10)",
     "english": "(Psalm 90:10)",
     "notes": "Psalm 90:10",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": " ",
+    "text": "Ame",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5635,7 +5635,7 @@
   },
   {
     "key": "Canaan",
-    "text": " ",
+    "text": "Kenani",
     "english": "Canaan",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5653,7 +5653,7 @@
   },
   {
     "key": "Sidon",
-    "text": " ",
+    "text": "Saitoni",
     "english": "Sidon",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5671,7 +5671,7 @@
   },
   {
     "key": "Heth",
-    "text": " ",
+    "text": "Eci",
     "english": "Heth",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5689,7 +5689,7 @@
   },
   {
     "key": "Jebusite",
-    "text": " ",
+    "text": "Kai Jepusai",
     "english": "Jebusite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": " ",
+    "text": "Kai Amori",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": " ",
+    "text": "Kai Kirikasi",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": " ",
+    "text": "Kai Ivai",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": " ",
+    "text": "Kai Akai",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": " ",
+    "text": "Kai Sini",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": " ",
+    "text": "Kai Aravati",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": " ",
+    "text": "Kai Simari",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": " ",
+    "text": "Kai Emati",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5851,7 +5851,7 @@
   },
   {
     "key": "Cush",
-    "text": " ",
+    "text": "Kusa",
     "english": "Cush",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5869,7 +5869,7 @@
   },
   {
     "key": "Nimrod",
-    "text": " ",
+    "text": "Nimiroti",
     "english": "Nimrod",
     "notes": "Genesis 10:8",
     "tag": "bible",
@@ -5887,7 +5887,7 @@
   },
   {
     "key": "Mizraim",
-    "text": " ",
+    "text": "Misireimi",
     "english": "Mizraim",
     "notes": "Genesis 10:13",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": " ",
+    "text": "Kasilui",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5923,7 +5923,7 @@
   },
   {
     "key": "Japheth",
-    "text": " ",
+    "text": "Jefeca",
     "english": "Japheth",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5941,7 +5941,7 @@
   },
   {
     "key": "Asshur",
-    "text": " ",
+    "text": "Asura",
     "english": "Asshur",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5959,7 +5959,7 @@
   },
   {
     "key": "Lud",
-    "text": " ",
+    "text": "Luti",
     "english": "Lud",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5977,7 +5977,7 @@
   },
   {
     "key": "Aram",
-    "text": " ",
+    "text": "Erami",
     "english": "Aram",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5995,7 +5995,7 @@
   },
   {
     "key": "Elam",
-    "text": " ",
+    "text": "Ilama",
     "english": "Elam",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6013,7 +6013,7 @@
   },
   {
     "key": "Joktan",
-    "text": " ",
+    "text": "Jokitani",
     "english": "Joktan",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6031,7 +6031,7 @@
   },
   {
     "key": "Almodad",
-    "text": " ",
+    "text": "Alimotati",
     "english": "Almodad",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6049,7 +6049,7 @@
   },
   {
     "key": "Sheleph",
-    "text": " ",
+    "text": "Selefi",
     "english": "Sheleph",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": " ",
+    "text": "Esamaveci",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6085,7 +6085,7 @@
   },
   {
     "key": "Jerah",
-    "text": " ",
+    "text": "Jera",
     "english": "Jerah",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6103,7 +6103,7 @@
   },
   {
     "key": "Hadoram",
-    "text": " ",
+    "text": "Atorami",
     "english": "Hadoram",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6121,7 +6121,7 @@
   },
   {
     "key": "Uzal",
-    "text": " ",
+    "text": "Usali",
     "english": "Uzal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": " ",
+    "text": "Tikila, Opali",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6157,7 +6157,7 @@
   },
   {
     "key": "Abimael",
-    "text": " ",
+    "text": "Apimaeli",
     "english": "Abimael",
     "notes": "Genesis 10:28",
     "tag": "bible",
@@ -6175,7 +6175,7 @@
   },
   {
     "key": "Sheba_Ophir",
-    "text": " ",
+    "text": "Sepa, Ofiri",
     "english": "Sheba, Ophir",
     "notes": "Genesis 10:28, 29",
     "tag": "bible",
@@ -6193,7 +6193,7 @@
   },
   {
     "key": "Havilah",
-    "text": " ",
+    "text": "Avila",
     "english": "Havilah",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6211,7 +6211,7 @@
   },
   {
     "key": "Jobab",
-    "text": " ",
+    "text": "Jopapi",
     "english": "Jobab",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": " ",
+    "text": "1) Kai Ijipita: Same 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": " ",
+    "text": "2) Kai Kenani: Josua 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": " ",
+    "text": "3) Kai Arame: Osea 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": " ",
+    "text": "4) Kai Ilama: Esera 4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": " ",
+    "text": "5) Kai Asiria: Isikeli 27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": " ",
+    "text": "6) Kai Filisitia: 1 Veigauna 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": " ",
+    "text": "7) Kai Iciopea [Kai Kusa]: 2 Tui 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": " ",
+    "text": "8) Kai Itomi: Tiko Voli 20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": " ",
+    "text": "9) Kai Moapi: Vakarua 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": " ",
+    "text": "10) Kai Amoni: Josua 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": " ",
+    "text": "11) Kai Mitiani: Tiko Voli 31:2, 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": " ",
+    "text": "12) Kai Amaleki: 1 Samuela 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": " ",
+    "text": "13) Kai Temani: Jope 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": " ",
+    "text": "14) Kai Saitoni: Sakaraia 9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6481,7 +6481,7 @@
   },
   {
     "key": "Heth_fn",
-    "text": " ",
+    "text": "15) Kai Eci: Vakatekivu 15:20",
     "english": "15) Hittites: Genesis 15:20",
     "notes": "Genesis 15:20",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": " ",
+    "text": "16) Kai Jepusai: Josua 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": " ",
+    "text": "Jutici?",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": " ",
+    "text": "17) Kai Liti: 1 Veigauna 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": " ",
+    "text": "18) Kai Isimeli: Vakatekivu 37:27",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": " ",
+    "text": "19) Kai Amori: Dauveilewai 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": " ",
+    "text": "20) Kai Ivai [Kipioni]: Josua 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6607,7 +6607,7 @@
   },
   {
     "key": "Cain",
-    "text": " ",
+    "text": "Keni",
     "english": "Cain",
     "notes": "Genesis 4:1; son Enoch same name as other",
     "tag": "bible",
@@ -6625,7 +6625,7 @@
   },
   {
     "key": "Abel",
-    "text": " ",
+    "text": "Epeli",
     "english": "Abel",
     "notes": "Genesis 4:2",
     "tag": "bible",
@@ -6643,7 +6643,7 @@
   },
   {
     "key": "Irad",
-    "text": " ",
+    "text": "Irati",
     "english": "Irad",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": " ",
+    "text": "Meujaeli",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6679,7 +6679,7 @@
   },
   {
     "key": "Methushael",
-    "text": " ",
+    "text": "Metusaeli",
     "english": "Methushael",
     "notes": "Genesis 4:18; son Lamech same as other",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": " ",
+    "text": "Jepali",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": " ",
+    "text": "Jupali",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": " ",
+    "text": "Sila",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": " ",
+    "text": "Tupali-keni",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -6769,7 +6769,7 @@
   },
   {
     "key": "Naamah",
-    "text": " ",
+    "text": "Neama",
     "english": "Naamah",
     "notes": "Genesis 4:22; his sister",
     "tag": "bible",
@@ -6859,7 +6859,7 @@
   },
   {
     "key": "Jehoram2",
-    "text": "Jehorama",
+    "text": "Jorama",
     "english": "Jehoram",
     "notes": "",
     "tag": "A6-A",
@@ -6913,7 +6913,7 @@
   },
   {
     "key": "Jehoash",
-    "text": "Jehoash",
+    "text": "Jioasi",
     "english": "Jehoash",
     "notes": "",
     "tag": "A6-A",
@@ -7003,7 +7003,7 @@
   },
   {
     "key": "Baasha",
-    "text": "Baasha",
+    "text": "Pasa",
     "english": "Baasha",
     "notes": "",
     "tag": "A6-A",
@@ -7021,7 +7021,7 @@
   },
   {
     "key": "Elah",
-    "text": "Elah",
+    "text": "Ela",
     "english": "Elah",
     "notes": "",
     "tag": "A6-A",
@@ -7039,7 +7039,7 @@
   },
   {
     "key": "Zimri",
-    "text": "Zimri",
+    "text": "Simirai",
     "english": "Zimri",
     "notes": "Only 7 days in ca. 751 BCE",
     "tag": "A6-A",
@@ -7057,7 +7057,7 @@
   },
   {
     "key": "OmriTibni",
-    "text": "Rau sa Tibni vata o Omri kei Tibni",
+    "text": "Rau veiliutaki vata o Omri kei Tipini",
     "english": "Omri and Tibni together",
     "notes": "4 years Omri and Tibni",
     "tag": "A6-A",
@@ -7075,7 +7075,7 @@
   },
   {
     "key": "Omri",
-    "text": "Omri (duadua)",
+    "text": "Omiri (duadua)",
     "english": "Omri (alone)",
     "notes": "from 947 Omri alone",
     "tag": "A6-A",
@@ -7111,7 +7111,7 @@
   },
   {
     "key": "Jehoram",
-    "text": "Jehorama",
+    "text": "Jorama",
     "english": "Jehoram",
     "notes": "",
     "tag": "A6-A",
@@ -7147,7 +7147,7 @@
   },
   {
     "key": "Jehoahaz2",
-    "text": "Jeoahaz",
+    "text": "Jioasa",
     "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
@@ -7165,7 +7165,7 @@
   },
   {
     "key": "JehoahazJehoash",
-    "text": "Jeoahaz kei Jehoasi",
+    "text": "Jioasa kei Jioasi",
     "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
@@ -7183,7 +7183,7 @@
   },
   {
     "key": "Jehoash2",
-    "text": "Jehoash (duadua)",
+    "text": "Jioasi (duadua)",
     "english": "Jehoash (alone)",
     "notes": "Jehoash (alone)",
     "tag": "A6-A",
@@ -7309,7 +7309,7 @@
   },
   {
     "key": "Jotham",
-    "text": "Jotham",
+    "text": "Jocame",
     "english": "Jotham",
     "notes": "A6-B",
     "tag": "A6-B",
@@ -7417,7 +7417,7 @@
   },
   {
     "key": "Jehoahaz",
-    "text": "Jehoahaz",
+    "text": "Jioasa",
     "english": "Jehoahaz",
     "notes": "Only 3 months",
     "tag": "A6-B",
@@ -7507,7 +7507,7 @@
   },
   {
     "key": "Shallum",
-    "text": "Schallum",
+    "text": "Salumi",
     "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
@@ -7525,7 +7525,7 @@
   },
   {
     "key": "Menahem",
-    "text": "Menahem",
+    "text": "Minemi",
     "english": "Menahem",
     "notes": "",
     "tag": "A6-B",
@@ -7543,7 +7543,7 @@
   },
   {
     "key": "Pekahiah",
-    "text": "Pekahia",
+    "text": "Pikaya",
     "english": "Pekahiah",
     "notes": "",
     "tag": "A6-B",
@@ -7561,7 +7561,7 @@
   },
   {
     "key": "Pekah",
-    "text": "Pekah",
+    "text": "Pika",
     "english": "Pekah",
     "notes": "",
     "tag": "A6-B",
@@ -7579,7 +7579,7 @@
   },
   {
     "key": "Hoshea",
-    "text": "Hoshea",
+    "text": "Osea",
     "english": "Hoshea",
     "notes": "9 years from c. 748",
     "tag": "A6-B",
@@ -7705,7 +7705,7 @@
   },
   {
     "key": "Habakkuk",
-    "text": "Apakuk",
+    "text": "Apakuki",
     "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
@@ -7939,7 +7939,7 @@
   },
   {
     "key": "Angloamerica_c",
-    "text": "Anglo-Amerika",
+    "text": "Peritania kei Merika",
     "english": "Anglo-America",
     "notes": "",
     "tag": "B9",
@@ -7975,7 +7975,7 @@
   },
   {
     "key": "daniel2_2",
-    "text": "vakarusa o Jerusalemi",
+    "text": "vakarusai Jerusalemi",
     "english": "destroys Jerusalem",
     "notes": "appendix B9",
     "tag": "B9",
@@ -8011,7 +8011,7 @@
   },
   {
     "key": "daniel2_4",
-    "text": "Sa lesu mai o Sairusi",
+    "text": "Vakarota o Sairusi na lesu",
     "english": "Cyrus decrees return",
     "notes": "537 BCE",
     "tag": "B9",
@@ -8083,7 +8083,7 @@
   },
   {
     "key": "daniel2_8",
-    "text": "Lawa vei Isireli",
+    "text": "Veiliutaki vei Isireli",
     "english": "Rules over Israel",
     "notes": "63 BCE",
     "tag": "B9",
@@ -8119,7 +8119,7 @@
   },
   {
     "key": "daniel2_10",
-    "text": "Ena iKarua ni iValu Levu,",
+    "text": "Ena iMatai ni iValu Levu,",
     "english": "During World War I,",
     "notes": "1914-1918 CE",
     "tag": "B9",
@@ -8137,7 +8137,7 @@
   },
   {
     "key": "daniel2_11",
-    "text": "Kaukauwa ni Vuravura na Anglo-Amerika",
+    "text": "Matanitu Qaqa kei Vuravura o Peritania kei Merika",
     "english": "Anglo-American World Power",
     "notes": "",
     "tag": "B9",
@@ -8155,7 +8155,7 @@
   },
   {
     "key": "daniel2_12",
-    "text": "lako mai ki na",
+    "text": "yaco me matanitu",
     "english": "comes into being",
     "notes": "End 4.2",
     "tag": "B9",
@@ -8173,7 +8173,7 @@
   },
   {
     "key": "607BCE",
-    "text": " ",
+    "text": "607 B.G.V.",
     "english": "607 B.C.E.",
     "notes": "accommodate for language",
     "tag": "B9",
@@ -8191,7 +8191,7 @@
   },
   {
     "key": "539BCE",
-    "text": " ",
+    "text": "539 B.G.V.",
     "english": "539 B.C.E.",
     "notes": "systems in style:",
     "tag": "B9",
@@ -8209,7 +8209,7 @@
   },
   {
     "key": "537BCE",
-    "text": " ",
+    "text": "537 B.G.V.",
     "english": "537 B.C.E.",
     "notes": ">>year 537 before time<<",
     "tag": "B9",
@@ -8227,7 +8227,7 @@
   },
   {
     "key": "331BCE",
-    "text": " ",
+    "text": "331 B.G.V.",
     "english": "331 B.C.E.",
     "notes": "so they need a word",
     "tag": "B9",
@@ -8245,7 +8245,7 @@
   },
   {
     "key": "63BCE",
-    "text": " ",
+    "text": "63 B.G.V.",
     "english": "63 B.C.E.",
     "notes": "prior to the year",
     "tag": "B9",
@@ -8263,7 +8263,7 @@
   },
   {
     "key": "70CE",
-    "text": " ",
+    "text": "70 G.V.",
     "english": "70 C.E.",
     "notes": "and something",
     "tag": "B9",
@@ -8281,7 +8281,7 @@
   },
   {
     "key": "1914CE",
-    "text": " ",
+    "text": "1914-1918 G.V.",
     "english": "1914-1918 C.E.",
     "notes": "after the year",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "Ai Vakatakila 12:9",
+    "text": "Vakatakila 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 B.K.",
+    "text": "770-256 B.G.V.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": " ",
+    "text": "1943 – 1513 B.G.V.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 NI S.K.",
+    "text": "25-220 G.V.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 CE",
+    "text": "368-581 G.V.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 CE",
+    "text": "420-589 G.V.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Kalapa, Ocio kei Vitellius (Nodratou Yabaki na Empara e Va)",
+    "text": "Kalapa, Ocio kei Vitellius (Yabaki ni Va na Empara)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "iMatai ni Matabose e Nicaea",
+    "text": "iMatai ni Matabose e Naisia",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus Papyri",
+    "text": "Papyrus mai Oxyrhynchus",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Sere ena Ceva",
+    "text": "Song ena Ceva",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Sere ena Vualiku",
+    "text": "Song ena Vualiku",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "Ra kei Xia",
+    "text": "Xia ena Ra",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8749,7 +8749,7 @@
   },
   {
     "key": "shang-dynasty_c",
-    "text": "Matanitu Shang",
+    "text": "Matanitu o Shang",
     "english": "Shang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Shang_dynasty",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "Ra kei Zhou",
+    "text": "Zhou ena Ra",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "Tokalau kei Zhou",
+    "text": "Zhou ena Tokalau",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "Ra kei Han",
+    "text": "Han ena Ra",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "Tokalau kei Han",
+    "text": "Han ena Tokalau",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8929,7 +8929,7 @@
   },
   {
     "key": "byzantine_empire_c",
-    "text": " ",
+    "text": "Matanitu o Bisantium",
     "english": "Byzantine Empire",
     "notes": "https://en.wikipedia.org/wiki/Byzantine_Empire",
     "tag": "wiki",
@@ -8947,7 +8947,7 @@
   },
   {
     "key": "ottoman_empire_c",
-    "text": " ",
+    "text": "Matanitu o Otomani",
     "english": "Ottoman Empire",
     "notes": "https://en.wikipedia.org/wiki/Ottoman_Empire",
     "tag": "wiki",
@@ -8965,7 +8965,7 @@
   },
   {
     "key": "Genghis",
-    "text": " ",
+    "text": "Genghis Khan",
     "english": "Genghis Khan",
     "notes": "https://en.wikipedia.org/wiki/Genghis_Khan",
     "tag": "wiki",
@@ -8983,7 +8983,7 @@
   },
   {
     "key": "inca_empire_c",
-    "text": " ",
+    "text": "Matanitu o Inka",
     "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": " ",
+    "text": "Matanitu o Gupta",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9019,7 +9019,7 @@
   },
   {
     "key": "Teotihuacan_c",
-    "text": " ",
+    "text": "Teotihuacan",
     "english": "Teotihuacan",
     "notes": "https://en.wikipedia.org/wiki/Teotihuacan",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": " ",
+    "text": "Matanitu Vakakalifa o Abasidi",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9055,7 +9055,7 @@
   },
   {
     "key": "Mamluk_c",
-    "text": " ",
+    "text": "Matanitu o Mamaluki",
     "english": "Mamluk Sultanate",
     "notes": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
     "tag": "wiki",
@@ -9073,7 +9073,7 @@
   },
   {
     "key": "Al-Ghazali",
-    "text": " ",
+    "text": "Al-Ghazali",
     "english": "Al-Ghazali",
     "notes": "https://en.wikipedia.org/wiki/Al-Ghazali",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": " ",
+    "text": "iVolatabu nei Wulfila",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": " ",
+    "text": "Matanitu o Trần",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": " ",
+    "text": "Matanitu o Lê",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": " ",
+    "text": "Turaga ni Trịnh kei na Turaga ni Nguyễn",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": " ",
+    "text": "Matanitu o Seljuk",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
@@ -9181,7 +9181,7 @@
   },
   {
     "key": "vandals_c",
-    "text": " ",
+    "text": "Kai Vandal",
     "english": "Vandals",
     "notes": "https://en.wikipedia.org/wiki/Vandals",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": " ",
+    "text": "Matanitu o Lombard",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

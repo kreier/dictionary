@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "人類の年表",
+    "text": "西暦前4000年から現在までの人類史の年表",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "CE",
+    "text": "西暦",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "西暦前1513年ニサン~西暦前1034年ジウ",
+    "text": "西暦前1513年ニサン～西暦前1034年ジウ",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "神殿建設まで479年ー列王第一6:1",
+    "text": "神殿建設まで479年 – 列王第一 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "メシアまで69週ーダニ9:25",
+    "text": "メシアまで69週 – ダニエル 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "3年半のイエスの奉仕、西暦33年ニサン14日に処刑される。",
+    "text": "イエスの3年半の奉仕、西暦33年ニサン14日に処刑される",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "西暦前607年から537年 –70年間 （エレミヤ25:11）",
+    "text": "西暦前607年から537年 – 70年間（エレミヤ 25:11）",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7つの時 – 西暦 1914 年のメシアの王国まで 2520 年 (ダニエル 4:23)",
+    "text": "7つの時 – 西暦1914年のメシアの王国まで2520年（ダニエル 4:23）",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "第一次世界大戦 – 西暦 1914 ～ 1918 年",
+    "text": "第一次世界大戦 – 西暦1914～1918年",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "第二次世界大戦 – 西暦 1939 ～ 1945 年",
+    "text": "第二次世界大戦 – 西暦1939～1945年",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -523,7 +523,7 @@
   },
   {
     "key": "30_year_war",
-    "text": "ヨーロッパにおける三十年戦争 1618 ～ 1648 年",
+    "text": "ヨーロッパにおける三十年戦争 1618～1648年",
     "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "パウロの最初の宣教旅行、c. 西暦47年から48年、バルナバとヨハネ(マルコ)",
+    "text": "パウロの最初の宣教旅行、西暦47～48年頃、バルナバとヨハネ（マルコ）",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "アンティオキアにおける割礼の問題、エルサレムでの会議 c． 西暦49年",
+    "text": "アンティオキアにおける割礼の問題、エルサレムでの会議 西暦49年頃",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "第2回宣教旅行 c． 西暦49～52年、シラス（シルヴァヌス）と",
+    "text": "第2回宣教旅行 西暦49～52年頃、シラス（シルワノ）と",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "第3回宣教旅行 c． 西暦52年から56年",
+    "text": "第3回宣教旅行 西暦52～56年頃",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "カエサリア で拘留中のパウロ c． 西暦56年から58年",
+    "text": "カエサリアで拘留中のパウロ 西暦56～58年頃",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "パウロのローマでの最初の投獄 c． 西暦59年から61年",
+    "text": "パウロのローマでの最初の投獄 西暦59～61年頃",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "パウロのローマでの二度目の投獄 c． 西暦65年、テモテ第二書が書かれ、パウロが処刑される",
+    "text": "パウロのローマでの二度目の投獄 西暦65年頃、テモテ第二が書かれ、パウロが処刑される",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "サマリアの滅亡 西暦前740年 アッシリアによって",
+    "text": "西暦前740年 アッシリアによるサマリアの滅亡",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "西暦前607年 エルサレムの崩壊 バビロン流刑、イスラエルが2つに分かれてから390年後(エゼ4:5)",
+    "text": "西暦前607年 エルサレムの崩壊 バビロン流刑、イスラエルが2つに分かれてから390年後（エゼキエル 4:5）",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "エルサレムの神殿は西暦前515年に再",
+    "text": "エルサレムの神殿は西暦前515年に再建される",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "西暦 1914 年、諸国民の時代が終わり、神の王国が天で支配を開始する",
+    "text": "諸国民の時代が終わり（ルカ 21:24）、西暦1914年に神の王国が天で支配を開始する",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "ヒエロニムスによって完成されたウルガタ聖書（聖書のラテン語訳） c． 西暦405年",
+    "text": "ヒエロニムスによって完成されたウルガタ聖書（聖書のラテン語訳） 西暦405年頃",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "グーテンベルク聖書、1455 年に印刷",
+    "text": "グーテンベルク聖書、1455年に印刷",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "1516年にロッテルダムのデジデリウス・エラスムスによって出版されたクリスチャン・ギリシャ語聖書のギリシャ語本文",
+    "text": "1516年にロッテルダムのデジデリウス・エラスムスにより出版されたクリスチャン・ギリシャ語聖書のギリシャ語本文",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "週の半ば「犠牲を終わらせる」ダニ9:27",
+    "text": "週の半ば「犠牲を終わらせる」ダニエル 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "西暦36年 コルネリオは70週の終わりにバプテスマを受ける(ダニ9:24)",
+    "text": "西暦36年 コルネリオは70週の終わりにバプテスマを受ける（ダニエル 9:24）",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "ティッシェンドルフは 1844 年に 4 世紀のシナイ写本を発見",
+    "text": "ティッシェンドルフは1844年に4世紀のシナイ写本を発見",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "『シオンのものみの塔とキリストの臨在の使者』の初版は 1879 年に発行される",
+    "text": "『シオンのものみの塔とキリストの臨在の使者』の初版は1879年に発行される",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "1931年 聖書研究者たちはエホバの証人という新しい名前を採用 オハイオ州コロンバスにて",
+    "text": "1931年 聖書研究者たちは「エホバの証人」（イザヤ 43:10, 12）という新しい名称を採用、オハイオ州コロンバスにて",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "『新世界訳聖書』は1960年6月18日にイギリスのマンチェスターで出版された",
+    "text": "『新世界訳聖書』は1960年6月18日にイギリスのマンチェスターで発表され、聖書の多くの箇所にエホバという名を復元",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "改訂版『新世界訳聖書』が2013年の年次総会で発表",
+    "text": "改訂版『新世界訳聖書』が2013年の年次総会で発表、デジタルおよびオンラインでの利用に最適化",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "「冷戦」と名付けられた地政学的状況 1945 ～ 1991 年",
+    "text": "「冷戦」と名付けられた地政学的状況 1945～1991年",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "西暦 1008 年にカイロで書かれたレニングラード写本",
+    "text": "西暦1008年にカイロで書かれたレニングラード写本",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "ヨハネは西暦96年から98年にパトモス島に流刑中に「啓示」を書きます。",
+    "text": "ヨハネが西暦96～98年にパトモス島へ流刑中に「啓示」を記す",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "仏陀 – ゴータマ シッダールタ 西暦前 563 年頃～483 年頃",
+    "text": "仏陀 – ゴータマ・シッダールタ 西暦前563年頃～483年頃",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "仏陀の代わりに c. 西暦前480年から400年",
+    "text": "仏陀（別説：西暦前480～400年頃）",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "モハメッド C. 西暦570年から632年",
+    "text": "ムハンマド 西暦570～632年頃",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "ヒジュラ - メッカからメディナへの旅 622 年",
+    "text": "ヒジュラ – メッカからメディナへの移住 622年7月16日",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 年間の苦痛 (使徒 7:6) – イシュマエル 西暦前 1913 年",
+    "text": "400年間の苦しめ（使徒 7:6）– イシュマエル 西暦前1913年",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "キュロス大王、カンビュセス 2 世、ダレイオス 1 世、紀元前 490 年、クセルクセス 1 世、紀元前 480 年 (エステルの夫、ダニエル 11:2)",
+    "text": "キュロス大王、カンビュセス2世、ダレイオス1世 西暦前490年、クセルクセス1世 西暦前480年（エステルの夫、ダニエル 11:2）",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "セレウコス 1 世ニカトル (v5) シリアからアンティオコス 3 世 (v10) およびセレウコス 4 世 (v18、19) からオクタウィアヌス (v20) およびティベリウス (v21-24)",
+    "text": "セレウコス1世ニカトル（5節）シリア、アンティオコス3世（10節）、セレウコス4世（18, 19節）を経てオクタウィアヌス（20節）、ティベリウス（21-24節）へ",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "プトレマイオス I、II、III、IV (v11、12)、V (v15、16) から西暦前 31 年のアクティウムの戦いまで",
+    "text": "プトレマイオス1, 2, 3, 4世（11, 12節）、5世（15, 16節）から西暦前31年のアクティウムの戦いまで",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "皇帝ウィリアム 1 世とドイツ 1871 (v28)、1914 (v29)、1935 (v30b)、1939 (v31a)",
+    "text": "皇帝ウィルヘルム1世とドイツ 1871年（28節）、1914年（29節）、1935年（30b節）、1939年（31a節）",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "ソビエト連邦1945-1991 (ダニエル 11:32-39、40 b、41)",
+    "text": "ソビエト連邦 1945-1991（ダニエル 11:32-39, 40b, 41）",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "2017 年以降のロシア (w20 5 月)",
+    "text": "2017年以降のロシア（w20 5月）",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "キリストの臨在、事物の体制の終結（マタイ 24:3）、終わりの日（テモ第二 3:1）",
+    "text": "キリストの臨在、事物の体制の終結（マタイ 24:3）、終わりの日（テモテ第二 3:1）",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400年の被害",
+    "text": "400年間の苦しめ",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "ヘロドトス c. 484 – c.紀元前425年、『歴史』を執筆",
+    "text": "ヘロドトス 西暦前484年頃～425年頃、『歴史』を執筆",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "アリストテレス 紀元前 384 年 – 紀元前 322 年",
+    "text": "アリストテレス 西暦前384～322年",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "プトレマイオス c 100 – c。西暦170年",
+    "text": "プトレマイオス 西暦100年頃～170年頃",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "ピタゴラス c. 570 – c.紀元前495年",
+    "text": "ピタゴラス 西暦前570年頃～495年頃",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "プラトン c. 427 – c.紀元前348年",
+    "text": "プラトン 西暦前427年頃～348年頃",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "ソクラテス c. 470 – c.紀元前399年",
+    "text": "ソクラテス 西暦前470年頃～399年頃",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "ヨセフス c. 37 – c.西暦100年",
+    "text": "ヨセフス 西暦37年頃～100年頃",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "キケロ 紀元前 106 ～ 43 年",
+    "text": "キケロ 西暦前106～43年",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "ラキシュ文字 c．西暦前590年",
+    "text": "ラキシュ書簡 西暦前590年頃",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "ラキシュのレリーフ c．西暦前681年",
+    "text": "ラキシュのレリーフ 西暦前681年頃",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "メシャ石碑（モアブ石） c．西暦前840年",
+    "text": "メシャ石碑（モアブ石） 西暦前840年頃",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2053,7 +2053,7 @@
   },
   {
     "key": "gilgamesh",
-    "text": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "text": "ギルガメッシュとアガ 𒇽𒆥𒄄𒀀𒀝𒂵",
     "english": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "notes": "",
     "tag": "text",
@@ -2089,7 +2089,7 @@
   },
   {
     "key": "gregorian",
-    "text": "グレゴリオ暦 1582 年",
+    "text": "グレゴリオ暦 1582年",
     "english": "Gregorian calendar 1582",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "紀元前 1600 ～ 1046 年",
+    "text": "西暦前1600～1046年頃",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "紀元前 1046 ～ 771 年",
+    "text": "西暦前1046～771年頃",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "秦 紀元前 221 ～ 207",
+    "text": "秦 西暦前221～207年",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "紀元前 207 年 – 西暦 9 年",
+    "text": "西暦前207年 – 西暦9年",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "三国志 西暦 220 ～ 280 年",
+    "text": "三国時代 西暦220～280年",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "16 の王国 西暦 304 ～ 439 年",
+    "text": "五胡十六国 西暦304～439年",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 呉周",
+    "text": "690-705 武周",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "公河摂政 紀元前 841 ～ 828 年",
+    "text": "共和摂政 西暦前841～828年",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "アショーカ王 (紀元前 304 ～ 232 年頃) は仏教を広めた",
+    "text": "アショーカ王（西暦前304～232年頃）は仏教を広めた",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "ダニエル書 2:33、41-43 の預言では、英米人は粘土と混ぜられた鉄の足によって象徴されています。",
+    "text": "ダニエル 2:33, 41-43の預言では、英米世界強国が粘土の混ざった鉄の足によって象徴されている",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "マネトーはアギプティカを書いています",
+    "text": "マネトーが『アイギュプティカ』（エジプト史）を著す",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "大いなるバビロンの滅び（黙示録 17:3、15-18; 18:9、10）",
+    "text": "大いなるバビロンの滅び（啓示 17:3, 15-18; 18:9, 10）",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "「平和と安全を！」 (テサロニケ第一 5:3、これは 1 つの可能性です、QfR 26/2、25/11)",
+    "text": "「平和と安全だ！」（テサロニケ第一 5:3、1つの可能性、読者からの質問 26/2, 25/11）",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "マゴグのゴグの攻撃(エゼキエル38:1、2、9-12、18-23)",
+    "text": "マゴグのゴグによる攻撃（エゼキエル 38:1, 2, 9-12, 18-23）",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "地上の住民は裁かれ、羊と山羊が引き離されます(マタイ25:31-33)",
+    "text": "地上の住民が裁かれ、羊と山羊が分けられる（マタイ 25:31-33）",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "御国の支配者たちの集い(マタイ24:31、1コリント15:50-53、1テサロニケ4:15-17)",
+    "text": "王国の支配者たちの集められる時（マタイ 24:31; コリント第一 15:50-53; テサロニケ第一 4:15-17）",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "ハルマゲドンの戦い(黙示録16:14,16;イザヤ13:9;(2ペテロ3:12)",
+    "text": "ハルマゲドンの戦い（啓示 16:14, 16; イザヤ 13:9; ペテロ第二 3:12）",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "神の王国が千年にわたる統治を開始する(黙示録 5:9,10; 20:4,6)",
+    "text": "神の王国が千年にわたる統治を開始する（啓示 5:9, 10; 20:4, 6）",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "大群衆がハルマゲドンを生き延びる（黙示録 7:9、14; 詩篇 37:9-11）",
+    "text": "大群衆がハルマゲドンを生き延びる（啓示 7:9, 14; 詩編 37:9-11）",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "過去2000年間の世界人口(10億人)",
+    "text": "過去2000年間の世界人口（10億人）",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2521,7 +2521,7 @@
   },
   {
     "key": "khmer_empire_c",
-    "text": "クメール帝国 - アンコール時代",
+    "text": "クメール帝国 – アンコール時代",
     "english": "Khmer Empire - Angkor period",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "神聖ローマ帝国 - 1512 年以降 ドイツ国民の神聖ローマ帝国",
+    "text": "神聖ローマ帝国 – 1512年以降「ドイツ国民の神聖ローマ帝国」",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "モンゴル帝国 西暦 1206 ～ 1294 年",
+    "text": "モンゴル帝国 西暦1206～1294年",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "マヤ文明 - 古典期以降",
+    "text": "マヤ文明 – 後古典期",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "アメリカ大陸最大の都市、ピラミッドが建設されている c。西暦200年",
+    "text": "アメリカ大陸最大の都市、ピラミッドが建設される 西暦200年頃",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "ディオニシウス・エクシグウス、アンノ・ドミニの発明者",
+    "text": "ディオニシウス・エクシグウス（アンノ・ドミニ［西暦］の考案者）",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III Dynasty 𒋀𒀕𒆠",
+    "text": "ウル第3王朝 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
+    "text": "ハンムラビ 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430年：出エジプト記12:41、ガラテヤ人3:17",
+    "text": "430年：出エジプト記 12:41、ガラテア 3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "マヤカレンダーの最初の最初の8月11日、紀元前3114年8月11日",
+    "text": "算出されたマヤ暦の始まり 西暦前3114年8月11日",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "c。 2070 - c。紀元前1600年; ERAは、西部中国時代に最初にほのめかしました",
+    "text": "西暦前2070年頃～1600年頃；西周時代に初めて言及された時代",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "紀元前32年9月3日",
+    "text": "西暦前32年9月3日",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "ジョセフとジェイコブはエジプトで再会しました - 紀元前1728年（Gen 45:11; 47：9）",
+    "text": "ヨセフとヤコブがエジプトで再会 – 西暦前1728年（創世記 45:11; 47:9）",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "アルゲンテウス写本 c． 505",
+    "text": "アルゲンテウス写本 505年頃",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2953,7 +2953,7 @@
   },
   {
     "key": "nguyen_dynasty_c",
-    "text": "グエン",
+    "text": "阮朝",
     "english": "Nguyễn",
     "notes": "2025-09-20",
     "tag": "text",
@@ -3007,7 +3007,7 @@
   },
   {
     "key": "american_civil_war",
-    "text": "アメリカ南北戦争 1861 ～ 1865 年",
+    "text": "アメリカ南北戦争 1861～1865年",
     "english": "American Civil War 1861-1865",
     "notes": "April 12, 1861 to May 26, 1865",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "アレッポ写本 c． 920",
+    "text": "アレッポ写本 920年頃",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "c. 481/509 – 843、751 年までメロヴィング朝、その後カロリング朝",
+    "text": "481/509年頃 – 843年、751年までメロヴィング朝、その後カロリング朝",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3151,7 +3151,7 @@
   },
   {
     "key": "sui_dynasty_c",
-    "text": "スイ",
+    "text": "隋",
     "english": "Sui",
     "notes": "2025-11-09",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "大患難時代（マルコ 13:19; ダニエル 12:1; マタ 24:21,22）",
+    "text": "大患難（マルコ 13:19; ダニエル 12:1; マタイ 24:21, 22）",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "このタイムラインは、人類史上、過去 125,000 年間で最も暑い年である 2023 年に作成されました。",
+    "text": "この年表は、人類史上および過去12万5000年間で最も暑い年であった2023年に作成された",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3601,7 +3601,7 @@
   },
   {
     "key": "Joseph",
-    "text": "ジョセフ",
+    "text": "ヨセフ",
     "english": "Joseph",
     "notes": "Genesis 37:2",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "バラク",
+    "text": "バラク、デボラ、ヤエル",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -4357,7 +4357,7 @@
   },
   {
     "key": "Ammon",
-    "text": "ベン･アミ (アンモン)",
+    "text": "ベン・アミ（アンモン）",
     "english": "Ben-ammi (Ammon)",
     "notes": "Genesis 19:38",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "チケセド、ハゾ",
+    "text": "ケセド、ハゾ、",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "ピルダシュ，イドラフ",
+    "text": "ピルダシュ、イドラフ",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "ミブサム・アドビール",
+    "text": "アドベエル、ミブサム",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": "ドゥマ、マッサ",
+    "text": "ドマ、マサ",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "ケトゥラ",
+    "text": "ケトラ",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "ジョクシャン",
+    "text": "ヨクシャン",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "シュア",
+    "text": "シュアハ",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5599,7 +5599,7 @@
   },
   {
     "key": "life-expectancy2",
-    "text": "（詩篇 90:10）",
+    "text": "（詩編 90:10）",
     "english": "(Psalm 90:10)",
     "notes": "Psalm 90:10",
     "tag": "bible",
@@ -5671,7 +5671,7 @@
   },
   {
     "key": "Heth",
-    "text": "ヒース",
+    "text": "ヘテ",
     "english": "Heth",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": "アモリテ",
+    "text": "アモリ人",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "ギルガシテ",
+    "text": "ギルガシ人",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "ヒビテ",
+    "text": "ヒビ人",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "アルカイト",
+    "text": "アルキ人",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "シナイト",
+    "text": "シニ人",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "アルバディーテ",
+    "text": "アルバド人",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "ゼマライト",
+    "text": "ゼマリ人",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "ハマ人",
+    "text": "ハマト人",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "キャスルー",
+    "text": "カスルヒ",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -6013,7 +6013,7 @@
   },
   {
     "key": "Joktan",
-    "text": "ジョクタン",
+    "text": "ヨクタン",
     "english": "Joktan",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "ハザルマレス",
+    "text": "ハツァルマベト",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6085,7 +6085,7 @@
   },
   {
     "key": "Jerah",
-    "text": "ジェラ",
+    "text": "エラハ",
     "english": "Jerah",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "ディクラ、オーバル",
+    "text": "ディクラ、オバル",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6175,7 +6175,7 @@
   },
   {
     "key": "Sheba_Ophir",
-    "text": "オフィル・シバ",
+    "text": "シェバ、オフィル",
     "english": "Sheba, Ophir",
     "notes": "Genesis 10:28, 29",
     "tag": "bible",
@@ -6211,7 +6211,7 @@
   },
   {
     "key": "Jobab",
-    "text": "ジョバブ",
+    "text": "ヨバブ",
     "english": "Jobab",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) エジプト人への手紙: 詩篇 105:23",
+    "text": "1) エジプト人: 詩編 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2) カナン人: ヨシュア記 13:3",
+    "text": "2) カナン人: ヨシュア 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) アラム人への手紙: ホセア書 12:12",
+    "text": "3) アラム人: ホセア 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "5) アッシリア人への手紙: エゼキエル書 27:23",
+    "text": "5) アッシリア人: エゼキエル 27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) ペリシテ人: 歴代誌上 1:12",
+    "text": "6) ペリシテ人: 歴代第一 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) エチオピア人[クシ人]: 列王下 19:9",
+    "text": "7) エチオピア人[クシ人]: 列王第二 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) モアブ人: 申命記 23:3,4",
+    "text": "9) モアブ人: 申命記 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) アンモナイト: ヨシュア記 12:2",
+    "text": "10) アンモン人: ヨシュア 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": "11) ミディアン人: 民数記 31:2,3",
+    "text": "11) ミディアン人: 民数記 31:2, 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) アマレク人: サムエル上 15:2",
+    "text": "12) アマレク人: サムエル第一 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) テマン人: ヨブ記 42:7",
+    "text": "13) テマン人: ヨブ 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "14) シドン人: ゼカリヤ書 9:2",
+    "text": "14) シドン人: ゼカリヤ 9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6481,7 +6481,7 @@
   },
   {
     "key": "Heth_fn",
-    "text": "15) ヒッタイト人: 創世記 15:20",
+    "text": "15) ヘト人: 創世記 15:20",
     "english": "15) Hittites: Genesis 15:20",
     "notes": "Genesis 15:20",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) エブス人: ヨシュア記 15:63",
+    "text": "16) エブス人: ヨシュア 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "ジュディス？",
+    "text": "ユディト？",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) リディア人: 歴代誌上 1:17",
+    "text": "17) リディア人: 歴代第一 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) ヒビ人[ギベオン]: ヨシュア記 9:3,7",
+    "text": "20) ヒビ人[ギベオン]: ヨシュア 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "メフジャエル",
+    "text": "メフヤエル",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "ジャバル",
+    "text": "ヤバル",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "ジュバル",
+    "text": "ユバル",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": "トバルカイン",
+    "text": "トバル・カイン",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -7885,7 +7885,7 @@
   },
   {
     "key": "Medopersia_c",
-    "text": "メディア･ペルシャ",
+    "text": "メディア・ペルシャ",
     "english": "Medo-Persia",
     "notes": "",
     "tag": "B9",
@@ -8119,7 +8119,7 @@
   },
   {
     "key": "daniel2_10",
-    "text": "第1次世界大戦中に英米世",
+    "text": "第一次世界大戦中に",
     "english": "During World War I,",
     "notes": "1914-1918 CE",
     "tag": "B9",
@@ -8137,7 +8137,7 @@
   },
   {
     "key": "daniel2_11",
-    "text": "界強国が存在するようになる",
+    "text": "英米世界強国が",
     "english": "Anglo-American World Power",
     "notes": "",
     "tag": "B9",
@@ -8155,7 +8155,7 @@
   },
   {
     "key": "daniel2_12",
-    "text": "生まれる",
+    "text": "誕生する",
     "english": "comes into being",
     "notes": "End 4.2",
     "tag": "B9",
@@ -8227,7 +8227,7 @@
   },
   {
     "key": "331BCE",
-    "text": "西暦前331年",
+    "text": "前331年",
     "english": "331 B.C.E.",
     "notes": "so they need a word",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "啓示12∶9",
+    "text": "啓示 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "紀元前 770 ～ 256 年",
+    "text": "西暦前770～256年",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 紀元前1513年",
+    "text": "西暦前1943～1513年",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "西暦368-581",
+    "text": "西暦368-581年",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "帝国中国の明王朝",
+    "text": "明朝",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "西漢",
+    "text": "前漢",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "東漢",
+    "text": "後漢",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": "チャン王朝",
+    "text": "陳朝",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "楽王朝",
+    "text": "黎朝",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9181,7 +9181,7 @@
   },
   {
     "key": "vandals_c",
-    "text": "破壊者",
+    "text": "ヴァンダル族",
     "english": "Vandals",
     "notes": "https://en.wikipedia.org/wiki/Vandals",
     "tag": "wiki",

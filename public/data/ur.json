@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 سال انسانی تاریخ کا تصور",
+    "text": "6,000 سال کی انسانی تاریخ — ایک ٹائم لائن",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "انسانیت کی ٹائم لائن",
+    "text": "4000 قبل مسیح سے حال تک انسانی تاریخ کی ٹائم لائن",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "بی سی ای",
+    "text": "قبل مسیح",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "سی۔ای۔",
+    "text": "عیسوی",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -145,7 +145,7 @@
   },
   {
     "key": "to",
-    "text": "کو",
+    "text": "تا",
     "english": "to",
     "notes": "",
     "tag": "text",
@@ -163,7 +163,7 @@
   },
   {
     "key": "Deluge",
-    "text": "سیلاب",
+    "text": "طوفانِ نوح",
     "english": "Deluge",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "نیسان 1513 قبل مسیح زیو سے 1034 قبل مسیح",
+    "text": "نیسان 1513 قبل مسیح سے زیو 1034 قبل مسیح تک",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "یسوع نے خزاں 29 عیسوی میں بپتسمہ دیا۔",
+    "text": "یسوع نے خزاں 29 عیسوی میں بپتسمہ لیا",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "ججوں کا وقت",
+    "text": "قضاۃ کا دور",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "ہیکل کی تعمیر تک 479 سال – 1 کنگز 6:1",
+    "text": "ہیکل کی تعمیر تک 479 سال – 1-سلاطین 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "مسیحا کے لیے 69 ہفتے – ڈینیل 9:25",
+    "text": "مسیحا تک 69 ہفتے – دانی‌ایل 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "یسوع کی خدمت کے 3.5 سال، 14 نیسان، 33 عیسوی کو پھانسی دی گئی۔",
+    "text": "یسوع کی خدمت کے 3.5 سال، 14 نیسان 33 عیسوی کو انہیں سزائے موت دی گئی",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 بار - مسیحی بادشاہت سے 2520 سال 1914 عیسوی (دانیال 4:23)",
+    "text": "7 اوقات – مسیحائی بادشاہت تک 2520 سال، 1914 عیسوی (دانی‌ایل 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "جنگ عظیم اول - 1914-1918 عیسوی",
+    "text": "جنگ عظیم اول – 1914-1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "دوسری جنگ عظیم - 1939-1945 عیسوی",
+    "text": "دوسری جنگ عظیم – 1939-1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "پال کا پہلا مشنری سفر، سی۔ برناباس اور جان مارک کے ساتھ 47-48 عیسوی",
+    "text": "پولس کا پہلا مشنری سفر، برناباس اور یوحنا مرقس کے ساتھ تقریباً 47-48 عیسوی",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "انطاکیہ میں ختنہ کا مسئلہ، یروشلم میں کانفرنس c. 49 عیسوی",
+    "text": "انطاکیہ میں ختنہ کا مسئلہ، یروشلم میں کانفرنس تقریباً 49 عیسوی",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "دوسرا مشنری سفر ج. 49-52 عیسوی میں سیلاس (سلوانس) کے ساتھ",
+    "text": "دوسرا مشنری سفر تقریباً 49-52 عیسوی میں سیلاس (سلوانس) کے ساتھ",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "تیسرا مشنری سفر 52-56 عیسوی",
+    "text": "تیسرا مشنری سفر تقریباً 52-56 عیسوی",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "پولس قیصریہ میں زیر حراست c. 56-58 عیسوی",
+    "text": "پولس قیصریہ میں زیر حراست تقریباً 56-58 عیسوی",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "روم میں پولس کی پہلی قید 59-61 عیسوی میں ہوئی۔",
+    "text": "روم میں پولس کی پہلی قید تقریباً 59-61 عیسوی میں ہوئی",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "روم میں پولس کی دوسری قید c. 65 عیسوی، 2 تیمتھیس نے لکھا، پال کو پھانسی دی گئی۔",
+    "text": "روم میں پولس کی دوسری قید تقریباً 65 عیسوی، 2 تیمتھیس لکھی گئی، پولس کو پھانسی دی گئی",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "سامریہ کی تباہی 740 قبل مسیح اسوری کی طرف سے",
+    "text": "740 قبل مسیح میں اسوریہ کے ہاتھوں سامریہ کی تباہی",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "یروشلم کی تباہی 607 قبل مسیح بابل کی طرف سے، سلطنت کی تقسیم کے 390 سال بعد (حزقی ایل 4:5)",
+    "text": "607 قبل مسیح میں بابل کے ہاتھوں یروشلم کی تباہی، سلطنت کی تقسیم کے 390 سال بعد (حزقی‌ایل 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "یروشلم کی دیوار 455 قبل مسیح میں دوبارہ تعمیر کی گئی۔",
+    "text": "یروشلم کی دیوار 455 قبل مسیح میں دوبارہ تعمیر کی گئی",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "یروشلم کی تباہی 70 عیسوی میں روم کے ذریعے ٹائٹس کے تحت",
+    "text": "70 عیسوی میں ٹائٹس کے ماتحت روم کے ہاتھوں یروشلم کی تباہی",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "ولگیٹ جیروم نے مکمل کیا (بائبل کا لاطینی ترجمہ) سی۔ 405 عیسوی",
+    "text": "ولگیٹ جیروم نے مکمل کیا (بائبل کا لاطینی ترجمہ) تقریباً 405 عیسوی",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "عیسائی یونانی صحیفے کا یونانی متن 1516 کے روٹرڈیم کے ڈیسیڈیریئس ایراسمس کے ذریعہ شائع ہوا",
+    "text": "مسیحی یونانی صحائف کا یونانی متن 1516 میں روٹرڈیم کے ڈیسیڈیریئس ایراسمس نے شائع کیا",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "ٹنڈیل 1536 کا انگریزی بائبل ترجمہ",
+    "text": "1536 میں ٹنڈیل کا انگریزی بائبل ترجمہ",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "یسوع 29 عیسوی میں اپنی خدمت شروع کرتا ہے (لوقا 3:1، 21)",
+    "text": "یسوع 29 عیسوی میں اپنی خدمت شروع کرتے ہیں (لوقا 3:1، 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "ہفتے کے وسط میں \"بند ہونے کے لیے قربانی\" ڈینیئل 9:27",
+    "text": "ہفتے کے وسط میں ”قربانی کا موقوف ہونا“ دانی‌ایل 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "کارنیلیس نے 36 عیسوی میں 70 ہفتوں کے آخر میں (دانیال 9:24) بپتسمہ لیا۔",
+    "text": "کورنیلیئس نے 36 عیسوی میں 70 ہفتوں کے آخر میں (دانی‌ایل 9:24) بپتسمہ لیا",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1027,7 +1027,7 @@
   },
   {
     "key": "columbus",
-    "text": "امریکہ 1492 میں کولمبیا سے پہلے کے دور کا اختتام",
+    "text": "امریکہ میں قبل از کولمبس دور کا اختتام 1492",
     "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "ٹیشینڈورف نے 1844 میں چوتھی صدی سے کوڈیکس سینائیٹکس دریافت کیا۔",
+    "text": "ٹیشینڈورف نے 1844 میں چوتھی صدی کا کوڈیکس سینائیٹکس دریافت کیا",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "سیپٹوجینٹ LXX ترجمہ",
+    "text": "سیپٹواجنٹ (LXX) کا ترجمہ",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "زیونز واچ ٹاور اینڈ ہیرالڈ آف کرائسٹ پریزنس کا پہلا شمارہ 1879 میں شائع ہوا",
+    "text": "”زیونز واچ ٹاور اینڈ ہیرالڈ آف کرائسٹس پریزنس“ کا پہلا شمارہ 1879 میں شائع ہوا",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "واچ ٹاور بائبل سکول آف گیلاد پیر، فروری 1، 1943 کو شروع ہوا۔",
+    "text": "واچ ٹاور بائبل اسکول آف گلعاد پیر، 1 فروری 1943 کو شروع ہوا",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "18 جون، 1960 کو مانچسٹر، انگلستان میں جاری ہونے والی \"نیو ورلڈ ٹرانسلیشن آف دی ہولی سکرپچرز\" بائبل کے بہت سے حصوں میں یہوواہ نام کو دوبارہ متعارف کراتی ہے۔",
+    "text": "18 جون 1960 کو مانچسٹر، انگلستان میں جاری ہونے والی ”نیو ورلڈ ٹرانسلیشن آف دی ہولی اسکرپچرز“ بائبل کے کئی حصوں میں یہوواہ کا نام دوبارہ متعارف کراتی ہے",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "نظر ثانی شدہ \"نیو ورلڈ ٹرانسلیشن آف دی ہولی سکرپچرز\" سالانہ میٹنگ 2013 میں جاری کی گئی، جو ڈیجیٹل اور آن لائن استعمال کرنے کے لیے موزوں ہے۔",
+    "text": "نظرثانی شدہ ”نیو ورلڈ ٹرانسلیشن آف دی ہولی اسکرپچرز“ 2013 کے سالانہ اجلاس میں جاری کی گئی، جو ڈیجیٹل اور آن لائن استعمال کے لیے موزوں ہے",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "کوڈیکس سینائیٹکس لکھا گیا ہے",
+    "text": "کوڈیکس سینائیٹکس لکھا گیا",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "کوڈیکس ویٹیکنس لکھا",
+    "text": "کوڈیکس ویٹیکنس لکھا گیا",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "لینن گراڈ کوڈیکس قاہرہ AD 1008 میں لکھا گیا۔",
+    "text": "لینن گراڈ کوڈیکس قاہرہ میں 1008 عیسوی میں لکھا گیا",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "جان پیٹرموس 96-98 عیسوی میں جلاوطنی کے دوران \"مکاشفہ\" لکھتا ہے۔",
+    "text": "یوحنا پتموس پر جلاوطنی کے دوران 96-98 عیسوی میں ”مکاشفہ“ لکھتے ہیں",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "مہاتما بدھ – سدھارتھ گوتم 563-483 قبل مسیح",
+    "text": "مہاتما بدھ – سدھارتھ گوتم تقریباً 563 – تقریباً 483 قبل مسیح",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "بدھ متبادل طور پر c. 480-400 قبل مسیح",
+    "text": "بدھ متبادل طور پر تقریباً 480-400 قبل مسیح",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "محمد ج. 570-632 عیسوی",
+    "text": "محمد تقریباً 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "کنفیوشس 551-479 قبل مسیح",
+    "text": "کنفیوشس تقریباً 551 – تقریباً 479 قبل مسیح",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 قبل مسیح مصر کو 10 طاعون موصول ہوئیں",
+    "text": "1513 قبل مسیح مصر پر 10 آفات نازل ہوئیں",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "جوزف کو 17 سال کی عمر میں غلام کے طور پر فروخت کیا گیا - Gen 37:2",
+    "text": "یوسف کو 17 سال کی عمر میں غلام کے طور پر بیچا گیا – پیدائش 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 سال کی سزا (اعمال 7:6) - اسماعیل 1913 قبل مسیح",
+    "text": "400 سالہ مصیبت (اعمال 7:6) – اسماعیل 1913 قبل مسیح",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "سکندر اعظم (دانیال 11:3)",
+    "text": "سکندر اعظم (دانی‌ایل 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "سائرس دی گریٹ، کیمبیسز II، ڈیریوس اول 490 قبل مسیح، زرکسیز اول 480 بی سی ای (ایسٹر کا شوہر، ڈینیئل 11:2)",
+    "text": "سائرس اعظم، کمبوجیہ دوم، دارا اول 490 قبل مسیح، زرکسیز اول 480 قبل مسیح (آستر کا شوہر، دانی‌ایل 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (v5) شام سے Antiochus III (v10) اور Seleucus IV (v18, 19) نیچے Octavian (v20) اور Tiberius (v21-24)",
+    "text": "سیلیوکس اول نیکٹر (آیت 5) شام سے انطیوکس سوم (آیت 10) اور سیلیوکس چہارم (آیت 18، 19) سے آکٹیوین (آیت 20) اور ٹائبیریس (آیت 21-24) تک",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "بطلیمی I, II, III, IV (v11, 12), V (v15, 16) سے جنگ Actium 31 B.C.E.",
+    "text": "بطلیموس اول، دوم، سوم، چہارم (آیت 11، 12)، پنجم (آیت 15، 16) جنگِ ایکٹیئم 31 قبل مسیح تک",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "شہنشاہ ولیم اول کے ساتھ جرمنی 1871 (وی 28)، 1914 (وی 29)، 1935 (وی 30 بی)، 1939 (وی 31 اے)",
+    "text": "شہنشاہ ولیم اول کے ساتھ جرمنی 1871 (آیت 28)، 1914 (آیت 29)، 1935 (آیت 30ب)، 1939 (آیت 31الف)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "سوویت یونین 1945-1991 (ڈینیل 11:32-39، 40b، 41)",
+    "text": "سوویت یونین 1945-1991 (دانی‌ایل 11:32-39، 40ب، 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "روس سے 2017 (w20 مئی)",
+    "text": "روس 2017 سے (w20 مئی)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "مسیح کی موجودگی، نظامِ الٰہی کا اختتام (متی 24:3)، آخری ایام (2 تیمتھیس 3:1)",
+    "text": "مسیح کی موجودگی، نظامِ عالَم کا اختتام (متی 24:3)، آخری ایام (2 تیمتھیس 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1729,7 +1729,7 @@
   },
   {
     "key": "notre-dame",
-    "text": "نوٹری ڈیم ڈی پیرس نے 1163-1260 میں تعمیر کیا۔",
+    "text": "نوٹرے ڈیم ڈی پیرس 1163-1260 میں تعمیر ہوئی",
     "english": "Notre-Dame de Paris built 1163-1260",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 سال کی سزا",
+    "text": "400 سالہ مصیبت",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "ہیروڈوٹس سی۔ 484 - ج. 425 قبل مسیح، تاریخ لکھتا ہے۔",
+    "text": "ہیروڈوٹس تقریباً 484–425 قبل مسیح، تاریخ لکھتے ہیں",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "بطلیمی سی 100 – 170 عیسوی",
+    "text": "بطلیموس تقریباً 100 – تقریباً 170 عیسوی",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras c. 570 - سی۔ 495 قبل مسیح",
+    "text": "فیثاغورث تقریباً 570 – تقریباً 495 قبل مسیح",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "افلاطون ج. 427 - سی۔ 348 قبل مسیح",
+    "text": "افلاطون تقریباً 427 – تقریباً 348 قبل مسیح",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "سقراط ج. 470 - سی۔ 399 قبل مسیح",
+    "text": "سقراط تقریباً 470 – تقریباً 399 قبل مسیح",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "جوزفس سی. 37 - ج. 100 عیسوی",
+    "text": "جوزفس تقریباً 37 – تقریباً 100 عیسوی",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "لکش حروف ج. 590 قبل مسیح",
+    "text": "لاکیش کے خطوط تقریباً 590 قبل مسیح",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "لچش ریلیفز c. 681 قبل مسیح",
+    "text": "لاکیش کے ابھرے ہوئے نقوش تقریباً 681 قبل مسیح",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "میشا سٹیل (موآبی پتھر) ج. 840 قبل مسیح",
+    "text": "میشا اسٹیلا (موآبی پتھر) تقریباً 840 قبل مسیح",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2053,7 +2053,7 @@
   },
   {
     "key": "gilgamesh",
-    "text": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "text": "گلگامیش اور آگا 𒇽𒆥𒄄𒀀𒀝𒂵",
     "english": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "notes": "",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "گلگامیش کا مہاکاوی (Sîn-lēqi-unninni)",
+    "text": "گلگامیش کی رزمیہ داستان (سِن-لیقی-اُنِنّی)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "c 1600-1046 قبل مسیح",
+    "text": "تقریباً 1600-1046 قبل مسیح",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "c 1046-771 قبل مسیح",
+    "text": "تقریباً 1046-771 قبل مسیح",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "کن 221-207 قبل مسیح",
+    "text": "چن 221-207 قبل مسیح",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 وو زو",
+    "text": "690-705 وو ژو",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "گونگے ریجنسی 841-828 قبل مسیح",
+    "text": "گونگھے ریجنسی 841-828 قبل مسیح",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "اشوک (c. 304-232 BC) بدھ مت کو فروغ دیتا ہے۔",
+    "text": "اشوک (تقریباً 304-232 قبل مسیح) بدھ مت کو فروغ دیتے ہیں",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "ڈینیئل 2:33، 41-43 میں پیشینگوئی میں اینگلو امریکن کو مٹی کے ساتھ ملے ہوئے لوہے کے پاؤں سے نشان زد کیا گیا ہے۔",
+    "text": "دانی‌ایل 2:33، 41-43 کی پیشینگوئی میں اینگلو امریکی عالمی طاقت کی علامت لوہے اور مٹی سے ملے ہوئے پاؤں ہیں",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "\"امن اور سلامتی!\" (1 تھسلنیکیوں 5:3، یہ ​​ایک امکان ہے، QfR 26/2، 25/11)",
+    "text": "”امن اور سلامتی!“ (1 تھسلنیکیوں 5:3، یہ ایک امکان ہے، QfR 26/2، 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "یاجوج ماجوج کا حملہ (حزقی ایل 38:1، 2، 9-12، 18-23)",
+    "text": "ماجوج کے جوج کا حملہ (حزقی‌ایل 38:1، 2، 9-12، 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "بادشاہی حکمرانوں کا اجتماع (متی 24:31؛ 1 کرنتھیوں 15:50-53؛ 1 تھیسالونیکیوں 4:15-17)",
+    "text": "بادشاہت کے حکمرانوں کا اجتماع (متی 24:31؛ 1-کرنتھیوں 15:50-53؛ 1-تھسلنیکیوں 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "آرماجیڈون کی جنگ (مکاشفہ 16:14، 16؛ یسعیاہ 13:9؛ 2 پیٹر 3:12)",
+    "text": "ہرمجدون کی جنگ (مکاشفہ 16:14، 16؛ یسعیاہ 13:9؛ 2-پطرس 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "ایک بڑی بھیڑ آرماجیڈون سے بچ گئی (مکاشفہ 7:9، 14؛ زبور 37:9-11)",
+    "text": "ایک بڑی بھیڑ ہرمجدون سے بچ نکلے گی (مکاشفہ 7:9، 14؛ زبور 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "مقدس رومن سلطنت - 1512 کے بعد جرمن قوم کی مقدس رومن سلطنت",
+    "text": "مقدس رومی سلطنت – 1512 کے بعد جرمن قوم کی مقدس رومی سلطنت کے نام سے معروف",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "منگول سلطنت 1206 - 1294 عیسوی",
+    "text": "منگول سلطنت 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "امریکہ کا سب سے بڑا شہر، اہرام کی تعمیر c. 200 عیسوی",
+    "text": "امریکہ کا سب سے بڑا شہر، اہرام کی تعمیر تقریباً 200 عیسوی",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Dionysius Exiguus، Anno Domini کا موجد",
+    "text": "ڈائیونیسیئس ایکزیگوؤس، اینو ڈومینی (عیسوی سن) کا موجد",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III dynasty 𒋀𒀕𒆠",
+    "text": "اُر سوم خاندان 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
+    "text": "حمورابی 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430 سال: خروج 12:41 ، گلتیوں 3: 17",
+    "text": "430 سال: خروج 12:41، گلتیوں 3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "مایا کیلنڈر کا حساب کتاب 11 اگست ، 3114 B.C.E.",
+    "text": "مایا کیلنڈر کا حسابی آغاز 11 اگست 3114 قبل مسیح",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "c 2070 - سی. 1600 قبل مسیح ؛ ایرا نے مغربی چاؤ دور کے دوران پہلی بار اشارہ کیا",
+    "text": "تقریباً 2070 – تقریباً 1600 قبل مسیح؛ اس دور کا پہلی بار تذکرہ مغربی ژو دور میں ملتا ہے",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "چین میں ژیا خاندان",
+    "text": "چین میں شیا خاندان",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "3 ستمبر ، 32 B.C.E.",
+    "text": "3 ستمبر، 32 قبل مسیح",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "جوزف اور جیکب نے مصر میں دوبارہ اتحاد کیا - 1728 B.C.E. (جنرل 45:11 ؛ 47: 9)",
+    "text": "یوسف اور یعقوب مصر میں دوبارہ ملے – 1728 قبل مسیح (پیدائش 45:11؛ 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": "ڈینیئل 11 سے جنوب کا بادشاہ",
+    "text": "دانی‌ایل 11 سے جنوب کا بادشاہ",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "ڈینیئل 11 سے شمال کا بادشاہ",
+    "text": "دانی‌ایل 11 سے شمال کا بادشاہ",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "ڈینیئل 2 سے لوہے کی ٹانگیں",
+    "text": "دانی‌ایل 2 سے لوہے کی ٹانگیں",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "کوڈیکس ارجنٹیس سی۔ 505",
+    "text": "کوڈیکس ارجنٹیس تقریباً 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2953,7 +2953,7 @@
   },
   {
     "key": "nguyen_dynasty_c",
-    "text": "nguyễn",
+    "text": "نگوین",
     "english": "Nguyễn",
     "notes": "2025-09-20",
     "tag": "text",
@@ -2971,7 +2971,7 @@
   },
   {
     "key": "edo_c",
-    "text": "جاپان میں ایڈو پیریڈ",
+    "text": "جاپان میں ایڈو دور",
     "english": "Edo period in Japan",
     "notes": "Edo period (Tokugawa shogunate)",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "حلب کوڈیکس سی۔ 920",
+    "text": "حلب کوڈیکس تقریباً 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "وینڈلز اور الانز کی بادشاہی 435 - 534",
+    "text": "وینڈلز اور ایلنز کی بادشاہی 435 – 534",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "c 481/509 - 843 ، میروونگین 751 تک ، پھر کیرولنگین",
+    "text": "تقریباً 481/509 – 843، میروونگین 751 تک، پھر کیرولنگین",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3079,7 +3079,7 @@
   },
   {
     "key": "francia_c",
-    "text": "فرانک کی بادشاہی",
+    "text": "فرینکس کی بادشاہی",
     "english": "Kingdom of the Franks",
     "notes": "",
     "tag": "text",
@@ -3097,7 +3097,7 @@
   },
   {
     "key": "100_years_war",
-    "text": "سو سال ’جنگ 1337 - 1453",
+    "text": "سو سالہ جنگ 1337 – 1453",
     "english": "Hundred Years’ War 1337 – 1453",
     "notes": "1337–1453",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "بڑی مصیبت (مرقس 13:19؛ ڈینیل 12:1؛ میٹ 24:21، 22)",
+    "text": "بڑی مصیبت (مرقس 13:19؛ دانی‌ایل 12:1؛ متی 24:21، 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "یہ ٹائم لائن 2023 میں بنائی گئی تھی، جو انسانی تاریخ کا گرم ترین سال اور گزشتہ 125,000 سال تھا۔",
+    "text": "یہ ٹائم لائن 2023 میں بنائی گئی، جو انسانی تاریخ اور گزشتہ 125,000 سالوں کا گرم ترین سال تھا",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3223,7 +3223,7 @@
   },
   {
     "key": "Seth",
-    "text": "سیٹھ",
+    "text": "سیت",
     "english": "Seth",
     "notes": "Luke 3:38",
     "tag": "bible",
@@ -3259,7 +3259,7 @@
   },
   {
     "key": "Kenan",
-    "text": "کینان",
+    "text": "قینان",
     "english": "Kenan (Cainan)",
     "notes": "Genesis 5:12; Luke 3:37",
     "tag": "bible",
@@ -3277,7 +3277,7 @@
   },
   {
     "key": "Mahalalel",
-    "text": "مہلالیل",
+    "text": "مہلل‌ایل",
     "english": "Mahalalel (Mahalaleel)",
     "notes": "Genesis 5:15; Luke 3:37",
     "tag": "bible",
@@ -3295,7 +3295,7 @@
   },
   {
     "key": "Jared",
-    "text": "جیرڈ",
+    "text": "یارد",
     "english": "Jared",
     "notes": "Luke 3:37",
     "tag": "bible",
@@ -3331,7 +3331,7 @@
   },
   {
     "key": "Methuselah",
-    "text": "میتھوسیلہ",
+    "text": "متوسلح",
     "english": "Methuselah",
     "notes": "Luke 3:37",
     "tag": "bible",
@@ -3349,7 +3349,7 @@
   },
   {
     "key": "Lamech",
-    "text": "لامچ",
+    "text": "لمک",
     "english": "Lamech",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3385,7 +3385,7 @@
   },
   {
     "key": "Shem",
-    "text": "شیم",
+    "text": "سم",
     "english": "Shem",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3403,7 +3403,7 @@
   },
   {
     "key": "Arpachshad",
-    "text": "ارپچشاد",
+    "text": "ارفکشاد",
     "english": "Arpachshad",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3421,7 +3421,7 @@
   },
   {
     "key": "Shelah",
-    "text": "شیلہ",
+    "text": "سالح",
     "english": "Shelah",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3439,7 +3439,7 @@
   },
   {
     "key": "Eber",
-    "text": "ایبر",
+    "text": "عبر",
     "english": "Eber",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3457,7 +3457,7 @@
   },
   {
     "key": "Peleg",
-    "text": "پیلگ",
+    "text": "فلج",
     "english": "Peleg",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3475,7 +3475,7 @@
   },
   {
     "key": "Reu",
-    "text": "ریو",
+    "text": "رعو",
     "english": "Reu",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3493,7 +3493,7 @@
   },
   {
     "key": "Serug",
-    "text": "سرگ",
+    "text": "سروج",
     "english": "Serug",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3529,7 +3529,7 @@
   },
   {
     "key": "Terah",
-    "text": "تیراہ",
+    "text": "تارح",
     "english": "Terah",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3583,7 +3583,7 @@
   },
   {
     "key": "Jacob",
-    "text": "جیکب",
+    "text": "یعقوب",
     "english": "Jacob",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3601,7 +3601,7 @@
   },
   {
     "key": "Joseph",
-    "text": "جوزف",
+    "text": "یوسف",
     "english": "Joseph",
     "notes": "Genesis 37:2",
     "tag": "bible",
@@ -3637,7 +3637,7 @@
   },
   {
     "key": "Othniel",
-    "text": "اوتھنیل",
+    "text": "غتنی‌ایل",
     "english": "Othniel",
     "notes": "Judges 3:9-11",
     "tag": "bible",
@@ -3655,7 +3655,7 @@
   },
   {
     "key": "Ehud",
-    "text": "اُحد",
+    "text": "ایہود",
     "english": "Ehud",
     "notes": "Judges 3:15-18",
     "tag": "bible",
@@ -3673,7 +3673,7 @@
   },
   {
     "key": "Shamgar",
-    "text": "شمگار",
+    "text": "شمجر",
     "english": "Shamgar",
     "notes": "Judges 3:31",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "برق",
+    "text": "برق، دبورہ، یاعیل",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3709,7 +3709,7 @@
   },
   {
     "key": "Gideon",
-    "text": "جدون",
+    "text": "جدعون",
     "english": "Gideon",
     "notes": "Judges 7:1",
     "tag": "bible",
@@ -3727,7 +3727,7 @@
   },
   {
     "key": "Tola",
-    "text": "تولہ",
+    "text": "تولع",
     "english": "Tola",
     "notes": "Judges 10:1",
     "tag": "bible",
@@ -3745,7 +3745,7 @@
   },
   {
     "key": "Jair",
-    "text": "جیر",
+    "text": "یائیر",
     "english": "Jair",
     "notes": "Judges 10:3",
     "tag": "bible",
@@ -3763,7 +3763,7 @@
   },
   {
     "key": "Jephthah",
-    "text": "افتاح",
+    "text": "یفتاح",
     "english": "Jephthah",
     "notes": "Judges 11:1",
     "tag": "bible",
@@ -3781,7 +3781,7 @@
   },
   {
     "key": "Ibzan",
-    "text": "ابزان",
+    "text": "ابصان",
     "english": "Ibzan",
     "notes": "Judges 12:8",
     "tag": "bible",
@@ -3835,7 +3835,7 @@
   },
   {
     "key": "Samson",
-    "text": "سیمسن",
+    "text": "شمشون",
     "english": "Samson",
     "notes": "Judges 13:24",
     "tag": "bible",
@@ -3889,7 +3889,7 @@
   },
   {
     "key": "David",
-    "text": "ڈیوڈ",
+    "text": "داؤد",
     "english": "David",
     "notes": "1 Samuel 16:13",
     "tag": "bible",
@@ -3943,7 +3943,7 @@
   },
   {
     "key": "Ruth",
-    "text": "روتھ",
+    "text": "روت",
     "english": "Ruth",
     "notes": "Ruth 1:4; bible book ",
     "tag": "bible",
@@ -3961,7 +3961,7 @@
   },
   {
     "key": "Ezra",
-    "text": "عذرا",
+    "text": "عزرا",
     "english": "Ezra",
     "notes": "Ezra 7:1; bible book ",
     "tag": "bible",
@@ -3997,7 +3997,7 @@
   },
   {
     "key": "Esther",
-    "text": "ایسٹر",
+    "text": "آستر",
     "english": "Esther",
     "notes": "Esther 2:7; bible book ",
     "tag": "bible",
@@ -4015,7 +4015,7 @@
   },
   {
     "key": "Job",
-    "text": "جاب",
+    "text": "ایوب",
     "english": "Job",
     "notes": "Job 1:1; bible book ",
     "tag": "bible",
@@ -4051,7 +4051,7 @@
   },
   {
     "key": "joshua2",
-    "text": "جوشوا",
+    "text": "یشوع",
     "english": "Joshua",
     "notes": "Exodus 17:14",
     "tag": "bible",
@@ -4105,7 +4105,7 @@
   },
   {
     "key": "Tiberius",
-    "text": "ٹائبیریئس",
+    "text": "تیبریس",
     "english": "Tiberius",
     "notes": "Luke 3:1",
     "tag": "bible",
@@ -4123,7 +4123,7 @@
   },
   {
     "key": "Claudius",
-    "text": "کلاڈیوس",
+    "text": "کلودیوس",
     "english": "Claudius",
     "notes": "Acts 11:28",
     "tag": "bible",
@@ -4159,7 +4159,7 @@
   },
   {
     "key": "jehoiada",
-    "text": "یہوئیدا",
+    "text": "یہویدع",
     "english": "Jehoiada",
     "notes": "2 Kings 11:4",
     "tag": "bible",
@@ -4177,7 +4177,7 @@
   },
   {
     "key": "Haggai",
-    "text": "ہاگئی",
+    "text": "حجّی",
     "english": "Haggai",
     "notes": "Haggai 1:1; bible book",
     "tag": "bible",
@@ -4213,7 +4213,7 @@
   },
   {
     "key": "Jacob2",
-    "text": "جیکب/",
+    "text": "یعقوب/",
     "english": "Jacob/",
     "notes": "Luke 3:34; Jacob/Israel 1858-1711 – 147 years ",
     "tag": "bible",
@@ -4231,7 +4231,7 @@
   },
   {
     "key": "Israel",
-    "text": "اسرا ییل",
+    "text": "اسرائیل",
     "english": "Israel",
     "notes": "Genesis 35:10",
     "tag": "bible",
@@ -4285,7 +4285,7 @@
   },
   {
     "key": "Haran",
-    "text": "حران",
+    "text": "ہاران",
     "english": "Haran",
     "notes": "Genesis 11:26",
     "tag": "bible",
@@ -4321,7 +4321,7 @@
   },
   {
     "key": "Milcah",
-    "text": "ملکہ",
+    "text": "ملکاہ",
     "english": "Milcah",
     "notes": "Genesis 22:20; 8 sons (Bethuel and 7 more)",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "لاٹ",
+    "text": "لوط",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4357,7 +4357,7 @@
   },
   {
     "key": "Ammon",
-    "text": "بن امّی (امون)",
+    "text": "بن عمی (عمون)",
     "english": "Ben-ammi (Ammon)",
     "notes": "Genesis 19:38",
     "tag": "bible",
@@ -4375,7 +4375,7 @@
   },
   {
     "key": "Bethuel",
-    "text": "بیتوئیل",
+    "text": "بتوئیل",
     "english": "Bethuel",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4393,7 +4393,7 @@
   },
   {
     "key": "Rebekah",
-    "text": "ریبقہ",
+    "text": "ربقہ",
     "english": "Rebekah",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4429,7 +4429,7 @@
   },
   {
     "key": "Leah",
-    "text": "لیہ",
+    "text": "لیاہ",
     "english": "Leah",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4465,7 +4465,7 @@
   },
   {
     "key": "Bilhah",
-    "text": "بلحہ",
+    "text": "بلہاہ",
     "english": "Bilhah",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4501,7 +4501,7 @@
   },
   {
     "key": "Reuben",
-    "text": "روبین",
+    "text": "روبن",
     "english": "Reuben",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4537,7 +4537,7 @@
   },
   {
     "key": "Levi",
-    "text": "لیوی",
+    "text": "لاوی",
     "english": "Levi",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4573,7 +4573,7 @@
   },
   {
     "key": "Issachar",
-    "text": "اساچار",
+    "text": "یساکار",
     "english": "Issachar",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4735,7 +4735,7 @@
   },
   {
     "key": "Dan",
-    "text": "ڈین",
+    "text": "دان",
     "english": "Dan",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4771,7 +4771,7 @@
   },
   {
     "key": "Gad",
-    "text": "گاڈ",
+    "text": "جد",
     "english": "Gad",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "عاشر",
+    "text": "آشر",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "Uz، Buz، Kemuel،",
+    "text": "عُوض، بوز، قموئیل،",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "چیسڈ، ہازو،",
+    "text": "کسد، حزو،",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "پلداش، جدلاف",
+    "text": "فلداش، یدلف",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "طیبہ",
+    "text": "طباح",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "گہم",
+    "text": "جحم",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "طہاش",
+    "text": "تحش",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "ماکہ",
+    "text": "معکہ",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "مہالتھ/",
+    "text": "محلت/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "بیسمتھ",
+    "text": "بسمت",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "ریوئل",
+    "text": "رعوئیل",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -4987,7 +4987,7 @@
   },
   {
     "key": "Nahath",
-    "text": "نہات",
+    "text": "نحت",
     "english": "Nahath",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5005,7 +5005,7 @@
   },
   {
     "key": "Zerah",
-    "text": "زیرہ",
+    "text": "زرح",
     "english": "Zerah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5023,7 +5023,7 @@
   },
   {
     "key": "Shammah",
-    "text": "شمامہ",
+    "text": "شمہ",
     "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "مزاہ",
+    "text": "مزہ",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "اداہ",
+    "text": "عدہ",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5077,7 +5077,7 @@
   },
   {
     "key": "Eliphaz",
-    "text": "الیفاز",
+    "text": "الیفز",
     "english": "Eliphaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5131,7 +5131,7 @@
   },
   {
     "key": "Zepho",
-    "text": "زیفو",
+    "text": "صفو",
     "english": "Zepho",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "کنیز",
+    "text": "قنز",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5167,7 +5167,7 @@
   },
   {
     "key": "Korah",
-    "text": "کورہ",
+    "text": "قورح",
     "english": "Korah",
     "notes": "Genesis 36:16",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": "کورہ ، گاتم",
+    "text": "قورح، جتام",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5221,7 +5221,7 @@
   },
   {
     "key": "Oholibamah",
-    "text": "اوہولیبامہ",
+    "text": "اہلی بامہ",
     "english": "Oholibamah",
     "notes": "Genesis 36:14, 18",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "جیوش",
+    "text": "یعوش",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "جالم",
+    "text": "یعلام",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5275,7 +5275,7 @@
   },
   {
     "key": "Nebaioth",
-    "text": "نیبوتھ",
+    "text": "نبایوت",
     "english": "Nebaioth",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5293,7 +5293,7 @@
   },
   {
     "key": "Kedar",
-    "text": "کیدار",
+    "text": "قیدار",
     "english": "Kedar",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5311,7 +5311,7 @@
   },
   {
     "key": "Mishma",
-    "text": "مشمہ",
+    "text": "مشماع",
     "english": "Mishma",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "اڈبل ، Mibsam",
+    "text": "ادبایل، مبسام",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": "دوماہ ، ماسا",
+    "text": "دومہ، مسا",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "جیٹور",
+    "text": "یطور",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5419,7 +5419,7 @@
   },
   {
     "key": "Naphish",
-    "text": "نافش",
+    "text": "نفیش",
     "english": "Naphish",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "کیڈیمہ",
+    "text": "قدمہ",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "کیتورہ",
+    "text": "قطورہ",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5473,7 +5473,7 @@
   },
   {
     "key": "Zimran",
-    "text": "زیمران",
+    "text": "زمران",
     "english": "Zimran",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "جوکشن",
+    "text": "یقشان",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5509,7 +5509,7 @@
   },
   {
     "key": "Medan",
-    "text": "میڈان",
+    "text": "مدان",
     "english": "Medan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5527,7 +5527,7 @@
   },
   {
     "key": "Midian",
-    "text": "مڈیان",
+    "text": "مدیان",
     "english": "Midian",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": "ایشبک",
+    "text": "یشباق",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5581,7 +5581,7 @@
   },
   {
     "key": "Timna",
-    "text": "ٹمنا",
+    "text": "تمنع",
     "english": "Timna",
     "notes": "Genesis 36:12; 1 Chronicles 1:36",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "ہام",
+    "text": "حام",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5653,7 +5653,7 @@
   },
   {
     "key": "Sidon",
-    "text": "سیڈن",
+    "text": "صیدون",
     "english": "Sidon",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5671,7 +5671,7 @@
   },
   {
     "key": "Heth",
-    "text": "Heth",
+    "text": "حت",
     "english": "Heth",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5689,7 +5689,7 @@
   },
   {
     "key": "Jebusite",
-    "text": "جیبسائٹ",
+    "text": "یبوسی",
     "english": "Jebusite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": "امورائٹ",
+    "text": "اموری",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "گرگشائٹ",
+    "text": "جرجاشی",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "Hivite",
+    "text": "حوی",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "آرکائٹ",
+    "text": "عرقی",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "سینائٹ",
+    "text": "سینی",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "اروڈائٹ",
+    "text": "اروادی",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "زیمرائٹ",
+    "text": "صماری",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "حماتھائٹ",
+    "text": "حماتی",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5851,7 +5851,7 @@
   },
   {
     "key": "Cush",
-    "text": "کش",
+    "text": "کوش",
     "english": "Cush",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5869,7 +5869,7 @@
   },
   {
     "key": "Nimrod",
-    "text": "نمروڈ",
+    "text": "نمرود",
     "english": "Nimrod",
     "notes": "Genesis 10:8",
     "tag": "bible",
@@ -5887,7 +5887,7 @@
   },
   {
     "key": "Mizraim",
-    "text": "میزریم",
+    "text": "مصرائیم",
     "english": "Mizraim",
     "notes": "Genesis 10:13",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "کاسلوہ",
+    "text": "کسلوح",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5923,7 +5923,7 @@
   },
   {
     "key": "Japheth",
-    "text": "جیفیتھ",
+    "text": "یافت",
     "english": "Japheth",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5941,7 +5941,7 @@
   },
   {
     "key": "Asshur",
-    "text": "Asshur",
+    "text": "اشور",
     "english": "Asshur",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5959,7 +5959,7 @@
   },
   {
     "key": "Lud",
-    "text": "LUD",
+    "text": "لود",
     "english": "Lud",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5977,7 +5977,7 @@
   },
   {
     "key": "Aram",
-    "text": "ارم",
+    "text": "ارام",
     "english": "Aram",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5995,7 +5995,7 @@
   },
   {
     "key": "Elam",
-    "text": "ایلم",
+    "text": "عیلام",
     "english": "Elam",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6013,7 +6013,7 @@
   },
   {
     "key": "Joktan",
-    "text": "جوکٹن",
+    "text": "یقطان",
     "english": "Joktan",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6049,7 +6049,7 @@
   },
   {
     "key": "Sheleph",
-    "text": "شیلف",
+    "text": "شالف",
     "english": "Sheleph",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "ہزرماریتھ",
+    "text": "حضرموت",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6085,7 +6085,7 @@
   },
   {
     "key": "Jerah",
-    "text": "جیرہ",
+    "text": "یرح",
     "english": "Jerah",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6103,7 +6103,7 @@
   },
   {
     "key": "Hadoram",
-    "text": "ہڈورام",
+    "text": "ہدورام",
     "english": "Hadoram",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "ڈیکلہ ، اوبل",
+    "text": "دقلہ، عوبال",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6157,7 +6157,7 @@
   },
   {
     "key": "Abimael",
-    "text": "ابیمیل",
+    "text": "ابیمائیل",
     "english": "Abimael",
     "notes": "Genesis 10:28",
     "tag": "bible",
@@ -6175,7 +6175,7 @@
   },
   {
     "key": "Sheba_Ophir",
-    "text": "شیبہ ، اوفر",
+    "text": "شبا، اوفیر",
     "english": "Sheba, Ophir",
     "notes": "Genesis 10:28, 29",
     "tag": "bible",
@@ -6193,7 +6193,7 @@
   },
   {
     "key": "Havilah",
-    "text": "حولہ",
+    "text": "حویلہ",
     "english": "Havilah",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6211,7 +6211,7 @@
   },
   {
     "key": "Jobab",
-    "text": "جاباب",
+    "text": "یوباب",
     "english": "Jobab",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) مصری: زبور 105: 23",
+    "text": "1) مصری: زبور 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2) کنعانیوں: جوشوا 13: 3",
+    "text": "2) کنعانی: یشوع 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) ارمینز: ہوسیہ 12:12",
+    "text": "3) ارامی: ہوسیع 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "4) ایلامائٹس: عذرا 4: 9",
+    "text": "4) عیلامی: عزرا 4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "5) اسوریوں: حزقی ایل 27:23",
+    "text": "5) اشوری: حزقی‌ایل 27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) فلسٹائنز: 1 تاریخ 1: 12",
+    "text": "6) فلستی: 1-تواریخ 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) ایتھوپیا [کشائٹ]: 2 کنگز 19: 9",
+    "text": "7) حبشی [کوشی]: 2-سلاطین 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8) ایڈومائٹس: نمبر 20: 14-17",
+    "text": "8) ادومی: گنتی 20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) موآبائٹس: استثنا 23: 3 ، 4",
+    "text": "9) موآبی: استثنا 23:3، 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) امونائٹس: جوشوا 12: 2",
+    "text": "10) عمونی: یشوع 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": "11) مڈیانیٹس: نمبر 31: 2 ، 3",
+    "text": "11) مدیانی: گنتی 31:2، 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) امالائکائٹس: 1 سموئیل 15: 2",
+    "text": "12) عمالیقی: 1-سموئیل 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) تیمانیٹس: نوکری 42: 7",
+    "text": "13) تیمانی: ایوب 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "14) سڈونیوں: زکریا 9: 2",
+    "text": "14) صیدونی: زکریاہ 9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6481,7 +6481,7 @@
   },
   {
     "key": "Heth_fn",
-    "text": "15) ہیٹائٹس: پیدائش 15:20",
+    "text": "15) حتی: پیدائش 15:20",
     "english": "15) Hittites: Genesis 15:20",
     "notes": "Genesis 15:20",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) جیبسائٹس: جوشوا 15:63",
+    "text": "16) یبوسی: یشوع 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "جوڈتھ؟",
+    "text": "یہودیت؟",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) لیڈینز: 1 تاریخ 1:17",
+    "text": "17) لودی: 1-تواریخ 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": "18) اسماعیلائٹس: پیدائش 37:27",
+    "text": "18) اسمعیلی: پیدائش 37:27",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) امورائٹس: ججز 6: 10",
+    "text": "19) اموری: قضاۃ 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) HIVITES [Gibeon]: جوشوا 9: 3 ، 7",
+    "text": "20) حوی [جبعون]: یشوع 9:3، 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6607,7 +6607,7 @@
   },
   {
     "key": "Cain",
-    "text": "کین",
+    "text": "قائن",
     "english": "Cain",
     "notes": "Genesis 4:1; son Enoch same name as other",
     "tag": "bible",
@@ -6643,7 +6643,7 @@
   },
   {
     "key": "Irad",
-    "text": "آئرڈ",
+    "text": "عیراد",
     "english": "Irad",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "میہوجیل",
+    "text": "محویائیل",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6679,7 +6679,7 @@
   },
   {
     "key": "Methushael",
-    "text": "میتھوشیل",
+    "text": "متوشائیل",
     "english": "Methushael",
     "notes": "Genesis 4:18; son Lamech same as other",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "جبل",
+    "text": "یابل",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "جوبل",
+    "text": "یوبال",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "زللہ",
+    "text": "زلہ",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": "ٹیوبل کین",
+    "text": "توبل قائن",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -6769,7 +6769,7 @@
   },
   {
     "key": "Naamah",
-    "text": "نامہ",
+    "text": "نعمہ",
     "english": "Naamah",
     "notes": "Genesis 4:22; his sister",
     "tag": "bible",
@@ -6805,7 +6805,7 @@
   },
   {
     "key": "Abijah",
-    "text": "ابیہہ (ابیجام)",
+    "text": "ابیاہ (ابیم)",
     "english": "Abijah (Abijam)",
     "notes": "3 years, also Abijam",
     "tag": "A6-A",
@@ -6823,7 +6823,7 @@
   },
   {
     "key": "Asa",
-    "text": "کی طرح",
+    "text": "آسا",
     "english": "Asa",
     "notes": "A6-A",
     "tag": "A6-A",
@@ -6895,7 +6895,7 @@
   },
   {
     "key": "Athaliah",
-    "text": "ملکہ اتھلیاہ",
+    "text": "ملکہ عتلیاہ",
     "english": "Queen Athaliah",
     "notes": "Queen Athaliah",
     "tag": "A6-A",
@@ -6931,7 +6931,7 @@
   },
   {
     "key": "Amaziah",
-    "text": "امازیہ",
+    "text": "امصیاہ",
     "english": "Amaziah",
     "notes": "",
     "tag": "A6-A",
@@ -6949,7 +6949,7 @@
   },
   {
     "key": "Uzziah",
-    "text": "عزیہ (عزیریہ)",
+    "text": "عزیاہ (عزریاہ)",
     "english": "Uzziah (Azariah)",
     "notes": "also Azariah",
     "tag": "A6-A",
@@ -6967,7 +6967,7 @@
   },
   {
     "key": "Jeroboam",
-    "text": "یروبعام",
+    "text": "یربعام",
     "english": "Jeroboam",
     "notes": "first king of northern 10-tribe kingdom",
     "tag": "A6-A",
@@ -6985,7 +6985,7 @@
   },
   {
     "key": "Nadab",
-    "text": "نداب",
+    "text": "ناداب",
     "english": "Nadab",
     "notes": "less than 2",
     "tag": "A6-A",
@@ -7003,7 +7003,7 @@
   },
   {
     "key": "Baasha",
-    "text": "باشا",
+    "text": "بعشا",
     "english": "Baasha",
     "notes": "",
     "tag": "A6-A",
@@ -7021,7 +7021,7 @@
   },
   {
     "key": "Elah",
-    "text": "الٰہ",
+    "text": "ایلہ",
     "english": "Elah",
     "notes": "",
     "tag": "A6-A",
@@ -7093,7 +7093,7 @@
   },
   {
     "key": "Ahab",
-    "text": "احاب",
+    "text": "اخی‌اب",
     "english": "Ahab",
     "notes": "",
     "tag": "A6-A",
@@ -7147,7 +7147,7 @@
   },
   {
     "key": "Jehoahaz2",
-    "text": "جیوآہاز",
+    "text": "یہوآحاز",
     "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
@@ -7165,7 +7165,7 @@
   },
   {
     "key": "JehoahazJehoash",
-    "text": "جیوآحز اور یوآس",
+    "text": "یہوآحاز اور یہوآش",
     "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
@@ -7201,7 +7201,7 @@
   },
   {
     "key": "Jeroboam2",
-    "text": "یروبعام II",
+    "text": "یربعام دوم",
     "english": "Jeroboam II",
     "notes": "",
     "tag": "A6-A",
@@ -7237,7 +7237,7 @@
   },
   {
     "key": "Elisha",
-    "text": "الیشا",
+    "text": "الیشع",
     "english": "Elisha",
     "notes": "",
     "tag": "A6-A",
@@ -7255,7 +7255,7 @@
   },
   {
     "key": "Jonah",
-    "text": "یونس",
+    "text": "یُوناہ",
     "english": "Jonah",
     "notes": "",
     "tag": "A6-A",
@@ -7273,7 +7273,7 @@
   },
   {
     "key": "Amos",
-    "text": "آموس",
+    "text": "عاموس",
     "english": "Amos",
     "notes": "",
     "tag": "A6-A",
@@ -7291,7 +7291,7 @@
   },
   {
     "key": "Joel",
-    "text": "جوئل",
+    "text": "یُوایل",
     "english": "Joel",
     "notes": "",
     "tag": "A6-A",
@@ -7309,7 +7309,7 @@
   },
   {
     "key": "Jotham",
-    "text": "جوتھم",
+    "text": "یوتام",
     "english": "Jotham",
     "notes": "A6-B",
     "tag": "A6-B",
@@ -7327,7 +7327,7 @@
   },
   {
     "key": "Ahaz",
-    "text": "آہز",
+    "text": "آحز",
     "english": "Ahaz",
     "notes": "",
     "tag": "A6-B",
@@ -7363,7 +7363,7 @@
   },
   {
     "key": "Manasseh",
-    "text": "منشی",
+    "text": "منسی",
     "english": "Manasseh",
     "notes": "",
     "tag": "A6-B",
@@ -7381,7 +7381,7 @@
   },
   {
     "key": "Amon",
-    "text": "امون",
+    "text": "آمون",
     "english": "Amon",
     "notes": "",
     "tag": "A6-B",
@@ -7417,7 +7417,7 @@
   },
   {
     "key": "Jehoahaz",
-    "text": "یہوہاز",
+    "text": "یہوآحاز",
     "english": "Jehoahaz",
     "notes": "Only 3 months",
     "tag": "A6-B",
@@ -7435,7 +7435,7 @@
   },
   {
     "key": "Jehoiakim",
-    "text": "یہویاکیم",
+    "text": "یہویاقیم",
     "english": "Jehoiakim",
     "notes": "",
     "tag": "A6-B",
@@ -7453,7 +7453,7 @@
   },
   {
     "key": "Jehoiachin",
-    "text": "یہویاچین",
+    "text": "یہویاکین",
     "english": "Jehoiachin",
     "notes": "Only 3 months 10 days",
     "tag": "A6-B",
@@ -7471,7 +7471,7 @@
   },
   {
     "key": "Zedekiah",
-    "text": "صدقیہ",
+    "text": "صدقیاہ",
     "english": "Zedekiah",
     "notes": "",
     "tag": "A6-B",
@@ -7489,7 +7489,7 @@
   },
   {
     "key": "Zechariah",
-    "text": "زکریا",
+    "text": "زکریاہ",
     "english": "Zechariah",
     "notes": "reign only recorded 6 months, probably only established 792 BCE",
     "tag": "A6-B",
@@ -7507,7 +7507,7 @@
   },
   {
     "key": "Shallum",
-    "text": "شالم",
+    "text": "شلوم",
     "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
@@ -7525,7 +7525,7 @@
   },
   {
     "key": "Menahem",
-    "text": "مینہیم",
+    "text": "منحم",
     "english": "Menahem",
     "notes": "",
     "tag": "A6-B",
@@ -7543,7 +7543,7 @@
   },
   {
     "key": "Pekahiah",
-    "text": "پیکاہیا",
+    "text": "فقحیاہ",
     "english": "Pekahiah",
     "notes": "",
     "tag": "A6-B",
@@ -7561,7 +7561,7 @@
   },
   {
     "key": "Pekah",
-    "text": "پیکاہ",
+    "text": "فقح",
     "english": "Pekah",
     "notes": "",
     "tag": "A6-B",
@@ -7579,7 +7579,7 @@
   },
   {
     "key": "Hoshea",
-    "text": "ہوشیا۔",
+    "text": "ہوشع",
     "english": "Hoshea",
     "notes": "9 years from c. 748",
     "tag": "A6-B",
@@ -7597,7 +7597,7 @@
   },
   {
     "key": "Hosea",
-    "text": "ہوسیا۔",
+    "text": "ہوسیع",
     "english": "Hosea",
     "notes": "",
     "tag": "A6-B",
@@ -7669,7 +7669,7 @@
   },
   {
     "key": "Nahum",
-    "text": "نہم",
+    "text": "ناحوم",
     "english": "Nahum",
     "notes": "",
     "tag": "A6-B",
@@ -7705,7 +7705,7 @@
   },
   {
     "key": "Habakkuk",
-    "text": "حبقوک",
+    "text": "حبقّوق",
     "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
@@ -7723,7 +7723,7 @@
   },
   {
     "key": "Daniel",
-    "text": "دانیال",
+    "text": "دانی‌ایل",
     "english": "Daniel",
     "notes": "",
     "tag": "A6-B",
@@ -7741,7 +7741,7 @@
   },
   {
     "key": "Ezekiel",
-    "text": "حزقیل",
+    "text": "حزقی‌ایل",
     "english": "Ezekiel",
     "notes": "",
     "tag": "A6-B",
@@ -7759,7 +7759,7 @@
   },
   {
     "key": "Obadiah",
-    "text": "عبادیہ",
+    "text": "عبدیاہ",
     "english": "Obadiah",
     "notes": "",
     "tag": "A6-B",
@@ -7777,7 +7777,7 @@
   },
   {
     "key": "Babylon",
-    "text": "دانی ایل 2:32، 36-38؛ 7:4",
+    "text": "دانی‌ایل 2:32، 36-38؛ 7:4",
     "english": "Daniel 2:32, 36-38; 7:4",
     "notes": "",
     "tag": "B9",
@@ -7795,7 +7795,7 @@
   },
   {
     "key": "Medopersia",
-    "text": "دانی ایل 2:32، 39؛ 7:5",
+    "text": "دانی‌ایل 2:32، 39؛ 7:5",
     "english": "Daniel 2:32, 39; 7:5",
     "notes": "",
     "tag": "B9",
@@ -7813,7 +7813,7 @@
   },
   {
     "key": "Greece",
-    "text": "دانی ایل 2:32، 39؛ 7:6",
+    "text": "دانی‌ایل 2:32، 39؛ 7:6",
     "english": "Daniel 2:32, 39; 7:6",
     "notes": "",
     "tag": "B9",
@@ -7831,7 +7831,7 @@
   },
   {
     "key": "Rome",
-    "text": "دانی ایل 2:33، 40؛ 7:7",
+    "text": "دانی‌ایل 2:33، 40؛ 7:7",
     "english": "Daniel 2:33, 40; 7:7",
     "notes": "",
     "tag": "B9",
@@ -7849,7 +7849,7 @@
   },
   {
     "key": "Angloamerica",
-    "text": "دانی ایل 2:33، 41-43",
+    "text": "دانی‌ایل 2:33، 41-43",
     "english": "Daniel 2:33, 41-43",
     "notes": "",
     "tag": "B9",
@@ -7885,7 +7885,7 @@
   },
   {
     "key": "Medopersia_c",
-    "text": "میڈو فارس",
+    "text": "مادی و فارس",
     "english": "Medo-Persia",
     "notes": "",
     "tag": "B9",
@@ -7975,7 +7975,7 @@
   },
   {
     "key": "daniel2_2",
-    "text": "یروشلم کو تباہ کرتا ہے۔",
+    "text": "یروشلم کو تباہ کرتا ہے",
     "english": "destroys Jerusalem",
     "notes": "appendix B9",
     "tag": "B9",
@@ -7993,7 +7993,7 @@
   },
   {
     "key": "daniel2_3",
-    "text": "بابل کو فتح کرتا ہے۔",
+    "text": "بابل کو فتح کرتا ہے",
     "english": "Conquers Babylon",
     "notes": "539 BCE",
     "tag": "B9",
@@ -8011,7 +8011,7 @@
   },
   {
     "key": "daniel2_4",
-    "text": "سائرس کے فرمان واپس آتے ہیں۔",
+    "text": "سائرس واپسی کا حکم دیتا ہے",
     "english": "Cyrus decrees return",
     "notes": "537 BCE",
     "tag": "B9",
@@ -8029,7 +8029,7 @@
   },
   {
     "key": "daniel2_5",
-    "text": "یروشلم میں یہودیوں کا",
+    "text": "یہودیوں کی یروشلم واپسی کا",
     "english": "of Jews to Jerusalem",
     "notes": "",
     "tag": "B9",
@@ -8065,7 +8065,7 @@
   },
   {
     "key": "daniel2_7",
-    "text": "فارس کو فتح کرتا ہے۔",
+    "text": "فارس کو فتح کرتا ہے",
     "english": "conquers Persia",
     "notes": "",
     "tag": "B9",
@@ -8083,7 +8083,7 @@
   },
   {
     "key": "daniel2_8",
-    "text": "اسرائیل پر حکمرانی",
+    "text": "اسرائیل پر حکومت کرتا ہے",
     "english": "Rules over Israel",
     "notes": "63 BCE",
     "tag": "B9",
@@ -8101,7 +8101,7 @@
   },
   {
     "key": "daniel2_9",
-    "text": "یروشلم کو تباہ کرتا ہے۔",
+    "text": "یروشلم کو تباہ کرتا ہے",
     "english": "Destroys Jerusalem",
     "notes": "70 CE",
     "tag": "B9",
@@ -8137,7 +8137,7 @@
   },
   {
     "key": "daniel2_11",
-    "text": "اینگلو امریکن ورلڈ پاور",
+    "text": "اینگلو امریکی عالمی طاقت",
     "english": "Anglo-American World Power",
     "notes": "",
     "tag": "B9",
@@ -8155,7 +8155,7 @@
   },
   {
     "key": "daniel2_12",
-    "text": "وجود میں آتا ہے",
+    "text": "وجود میں آتی ہے",
     "english": "comes into being",
     "notes": "End 4.2",
     "tag": "B9",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 B.C.E.",
+    "text": "1943 – 1513 قبل مسیح",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "نیکیہ کی پہلی کونسل",
+    "text": "نیقیہ کی پہلی کونسل",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus Papyri",
+    "text": "آکسی رنکس پیپائری",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8569,7 +8569,7 @@
   },
   {
     "key": "p52",
-    "text": "پیپائرس پی 52",
+    "text": "پیپائرس P52",
     "english": "Papyrus P52",
     "notes": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
     "tag": "wiki",
@@ -8587,7 +8587,7 @@
   },
   {
     "key": "qing-dynasty_c",
-    "text": "قنگ خاندان",
+    "text": "چنگ خاندان",
     "english": "Qing dynasty",
     "notes": "https://en.wikipedia.org/wiki/Qing_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "جنوبی گانا",
+    "text": "جنوبی سونگ",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "شمالی گانا",
+    "text": "شمالی سونگ",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "مغربی زیا",
+    "text": "مغربی شیا",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "مغربی چاؤ",
+    "text": "مغربی ژو",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "مشرقی چاؤ",
+    "text": "مشرقی ژو",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -9019,7 +9019,7 @@
   },
   {
     "key": "Teotihuacan_c",
-    "text": "Teotihuacan",
+    "text": "تیوتیواکان",
     "english": "Teotihuacan",
     "notes": "https://en.wikipedia.org/wiki/Teotihuacan",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "ولفلا بائبل",
+    "text": "وولفیلا بائبل",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": "ٹرن خاندان",
+    "text": "تران خاندان",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "Lê خاندان",
+    "text": "لے خاندان",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "trịnh لارڈز اور nguyễn لارڈز",
+    "text": "ترنہ لارڈز اور نگوین لارڈز",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "سلجوک سلطنت",
+    "text": "سلجوق سلطنت",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
@@ -9181,7 +9181,7 @@
   },
   {
     "key": "vandals_c",
-    "text": "وانڈلز",
+    "text": "وینڈلز",
     "english": "Vandals",
     "notes": "https://en.wikipedia.org/wiki/Vandals",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "لومبارڈ کنگڈم",
+    "text": "لومبارڈ بادشاہت",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

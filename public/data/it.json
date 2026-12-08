@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 anni di storia umana visualizzata",
+    "text": "6.000 anni di storia umana — Una cronologia",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Cronologia dell'umanità",
+    "text": "Cronologia della storia umana dal 4000 a.E.V. ad oggi",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -145,7 +145,7 @@
   },
   {
     "key": "to",
-    "text": "A",
+    "text": "a",
     "english": "to",
     "notes": "",
     "tag": "text",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "Dal 1593 al 1473 a.E.V. - 120 anni",
+    "text": "Dal 1593 al 1473 a.E.V. – 120 anni",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "NISAN 1513 a.E.V. a ZIV 1034 a.E.V.",
+    "text": "Da nisan 1513 a.E.V. a ziv 1034 a.E.V.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Gesù battezzato l'autunno 29 E.V.",
+    "text": "Gesù battezzato nell'autunno del 29 E.V.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Israele nel deserto dal 1513 al 1473 a.E.V. - 40 anni",
+    "text": "Israele nel deserto dal 1513 al 1473 a.E.V. – 40 anni",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473-1117 a.E.V. - 356 anni",
+    "text": "Dal 1473 al 1117 a.E.V. – 356 anni",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 anni fino alla costruzione del tempio - 1 Re 6: 1",
+    "text": "479 anni fino alla costruzione del tempio – 1 Re 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "69 settimane al Messia - Daniel 9:25",
+    "text": "69 settimane fino al Messia – Daniele 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "3,5 anni di servizio di Gesù, eseguito Nisan 14, 33 E.V.",
+    "text": "3,5 anni di ministero di Gesù, giustiziato il 14 nisan 33 E.V.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 a 537 a.E.V. - 70 anni (Geremia 25:11)",
+    "text": "Dal 607 al 537 a.E.V. – 70 anni (Geremia 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 volte - 2520 anni al Regno messianico 1914 E.V. (Daniel 4:23)",
+    "text": "7 tempi – 2520 anni fino al Regno messianico nel 1914 E.V. (Daniele 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "Prima guerra mondiale - 1914–1918 E.E.",
+    "text": "Prima guerra mondiale – 1914–1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "Seconda Guerra Mondiale - 1939–1945 E.E.",
+    "text": "Seconda guerra mondiale – 1939–1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -523,7 +523,7 @@
   },
   {
     "key": "30_year_war",
-    "text": "Trent'anni di guerra in Europa 1618-1648",
+    "text": "Guerra dei trent'anni in Europa 1618-1648",
     "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
@@ -559,7 +559,7 @@
   },
   {
     "key": "caleb",
-    "text": "Più di 85 anni",
+    "text": "più di 85 anni",
     "english": "more than 85 years",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Primo viaggio missionario di Paolo, c. 47-48 E.V. con Barnabas e John Mark",
+    "text": "Primo viaggio missionario di Paolo, ca. 47-48 E.V. con Barnaba e Giovanni Marco",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Problema sulla circoncisione ad Antioch, conferenza a Gerusalemme c. 49 E.V.",
+    "text": "Questione della circoncisione ad Antiochia, concilio di Gerusalemme ca. 49 E.V.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "Secondo viaggio missionario c. 49-52 E.E con Silas (Silvanus)",
+    "text": "Secondo viaggio missionario ca. 49-52 E.V. con Sila (Silvano)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Terzo viaggio missionario c. 52-56 C.E.",
+    "text": "Terzo viaggio missionario ca. 52-56 E.V.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Paolo in custodia a Cesarea c. 56-58 E.V.",
+    "text": "Paolo in custodia a Cesarea ca. 56-58 E.V.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "La prima prigionia di Paul a Roma c. 59-61 C.E.",
+    "text": "Prima prigionia di Paolo a Roma ca. 59-61 E.V.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "La seconda prigionia di Paul a Roma c. 65 E.E., 2 Timothy scritto, Paul ha eseguito",
+    "text": "Seconda prigionia di Paolo a Roma ca. 65 E.V., stesura di 2 Timoteo, Paolo giustiziato",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Esodo dall'Egitto il 14 °, 1513 a.E.V.",
+    "text": "Esodo dall'Egitto il 14 nisan 1513 a.E.V.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Divisione di Israele 997 a.C.",
+    "text": "Divisione di Israele 997 a.E.V.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Distruzione di Samaria 740 a.E.V. di Assiria",
+    "text": "Distruzione di Samaria nel 740 a.E.V. da parte dell'Assiria",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Distruzione di Gerusalemme 607 a.E.V. Di Babylon, 390 anni dopo la divisione del regno (Ezechiele 4: 5)",
+    "text": "Distruzione di Gerusalemme nel 607 a.E.V. da parte di Babilonia, 390 anni dopo la divisione del regno (Ezechiele 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "Tempio a Gerusalemme ricostruita 515 a.E.V.",
+    "text": "Tempio di Gerusalemme ricostruito nel 515 a.E.V.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "Gerusalemme muro ricostruito 455 a.E.V.",
+    "text": "Mura di Gerusalemme ricostruite nel 455 a.E.V.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Distruzione di Gerusalemme 70 E.V. di Roma sotto Titus",
+    "text": "Distruzione di Gerusalemme nel 70 E.V. da parte di Roma sotto Tito",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Fine del tempo delle nazioni (Luca 21:24), il regno di Dio inizia a governare in cielo 1914 E.V.",
+    "text": "Fine dei tempi delle nazioni (Luca 21:24), il Regno di Dio inizia a governare in cielo nel 1914 E.V.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Vulgata completata da Jerome (traduzione latina della Bibbia) c. 405 E.V.",
+    "text": "Vulgata completata da Girolamo (traduzione latina della Bibbia) ca. 405 E.V.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "Gutenberg Bible stampata 1455",
+    "text": "Bibbia di Gutenberg stampata nel 1455",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Testo greco di Scritture greche cristiane pubblicate da Desiderius Erasmus di Rotterdam 1516",
+    "text": "Testo greco delle Scritture Greche Cristiane pubblicato da Erasmo da Rotterdam nel 1516",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "Traduzione della Bibbia inglese di Tyndale 1536",
+    "text": "Traduzione della Bibbia in inglese di Tyndale 1536",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King James Bible 1611",
+    "text": "Bibbia di re Giacomo 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Gesù inizia il suo servizio 29 CE (Luca 3: 1, 21)",
+    "text": "Gesù inizia il suo servizio nel 29 E.V. (Luca 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Sacrificio per cessare a metà settimana \"Daniel 9:27",
+    "text": "A metà della settimana: «farà cessare sacrificio» (Daniele 9:27)",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Cornelius battezzato alla fine di 70 settimane (Daniele 9:24) nel 36 E.V.",
+    "text": "Cornelio battezzato alla fine delle 70 settimane (Daniele 9:24) nel 36 E.V.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1045,7 +1045,7 @@
   },
   {
     "key": "declaration_independence",
-    "text": "Dichiarazione di indipendenza di 13 colonie in America 1776",
+    "text": "Dichiarazione d'indipendenza delle 13 colonie in America 1776",
     "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf scopre il Codice Sinaiticus dal IV secolo del 1844",
+    "text": "Tischendorf scopre il Codice Sinaitico del IV secolo nel 1844",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1081,7 +1081,7 @@
   },
   {
     "key": "dead_sea_scrolls",
-    "text": "Scrotoli del Mar Morto scritto",
+    "text": "Rotoli del Mar Morto scritti",
     "english": "Dead Sea Scrolls written",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "Septuagint LXX tradotto",
+    "text": "Settanta (LXX) tradotta",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "Il primo numero di \"Zion’s Watch Tower and Herald of Christ's Presence\" è pubblicato nel 1879",
+    "text": "Il primo numero di “Torre di Guardia di Sion e Araldo della presenza di Cristo” pubblicato nel 1879",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "Gli studenti biblici adottano un nuovo nome: i testimoni di Geova (Isaia 43:10, 12) a Columbus, Ohio, 1931",
+    "text": "Gli Studenti Biblici adottano un nuovo nome: i Testimoni di Geova (Isaia 43:10, 12) a Columbus, Ohio, 1931",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "La scuola biblica di orologeria di Gilead inizia lunedì 1 febbraio 1943",
+    "text": "La Scuola Biblica di Galaad (Watchtower) inizia lunedì 1° febbraio 1943",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "New World Translation of the Holy Scritture rilasciato a Manchester, in Inghilterra, il 18 giugno 1960, reintroduce il nome Geova in molte parti della Bibbia",
+    "text": "“Traduzione del Nuovo Mondo delle Sacre Scritture” pubblicata a Manchester, in Inghilterra, il 18 giugno 1960; reintroduce il nome Geova in molte parti della Bibbia",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Reviso \"New World Translation of the Holy Scritture\" rilasciato durante la riunione annuale 2013, ottimizzata per essere utilizzata digitalmente e online",
+    "text": "Edizione riveduta della “Traduzione del Nuovo Mondo delle Sacre Scritture” presentata all'adunanza annuale del 2013, ottimizzata per l'uso digitale e online",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "Codex sinaiticus scritto",
+    "text": "Codice Sinaitico scritto",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "Codice Vaticanus scritto",
+    "text": "Codice Vaticano scritto",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Codice Leningrad scritto nel Cairo d.C.",
+    "text": "Codice di Leningrado scritto al Cairo nel 1008 E.V.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "John scrive \"Apocalisse\" mentre si esibì su Patmos 96-98 E.V.",
+    "text": "Giovanni scrive “Rivelazione” mentre era esiliato a Patmos, 96-98 E.V.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "The Buddha-Siddhartha Gautama C.563-C.483 a.C.",
+    "text": "Il Buddha – Siddhartha Gautama ca. 563 – ca. 483 a.E.V.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Buddha in alternativa c. 480-400 a.E.V.",
+    "text": "Buddha in alternativa ca. 480-400 a.E.V.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Mohammed c. 570-632 E.V.",
+    "text": "Maometto ca. 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucio C.551-C.479 a.E.V.",
+    "text": "Confucio ca. 551 – ca. 479 a.E.V.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Journey Mecca a Medina 16 luglio 622",
+    "text": "Egira – Viaggio dalla Mecca a Medina, 16 luglio 622",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 a.E.V. Mosè deve sfuggire all'Egitto - Esodo 2:15, Atti 7:23",
+    "text": "1553 a.E.V. Mosè deve fuggire dall'Egitto – Esodo 2:15, Atti 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 a.C. Egitto riceve 10 piaghe",
+    "text": "1513 a.E.V. L'Egitto riceve 10 piaghe",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "Joseph è stato venduto come schiavo all'età di 17 anni - Gen 37: 2",
+    "text": "Giuseppe venduto come schiavo all'età di 17 anni – Gen 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "Inflizione di 400 anni (Atti 7: 6) - Ishmael 1913 a.C.",
+    "text": "Afflizione di 400 anni (Atti 7:6) – Ismaele 1913 a.E.V.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "Alexander the Great (Daniel 11: 3)",
+    "text": "Alessandro Magno (Daniele 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Cyrus the Great, Cambyses II, Darius I 490 a.C., Xerxes I 480 a.C. (marito di Esther, Daniele 11: 2)",
+    "text": "Ciro il Grande, Cambise II, Dario I 490 a.E.V., Serse I 480 a.E.V. (marito di Ester, Daniele 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicatore (V5) Siria ad Antioco III (V10) e Seleucus IV (V18, 19) fino a Octavian (V20) e Tiberio (V21-24)",
+    "text": "Seleuco I Nicatore (v. 5) Siria ad Antioco III (v. 10) e Seleuco IV (v. 18, 19) fino a Ottaviano (v. 20) e Tiberio (v. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Tolomeo I, II, III, IV (V11, 12), V (V15, 16) al Battle Actium 31 a.E.V.",
+    "text": "Tolomeo I, II, III, IV (v. 11, 12), V (v. 15, 16) fino alla battaglia di Azio nel 31 a.E.V.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "Impero britannico 1870, potere mondiale anglo-americano dal 1914",
+    "text": "Impero britannico 1870, Potenza mondiale anglo-americana dal 1914",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Germania con imperatore William I 1871 (V28), 1914 (V29), 1935 (V30b), 1939 (V31A)",
+    "text": "Germania con l'imperatore Guglielmo I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "Unione Sovietica 1945-1991 (Daniel 11: 32-39, 40b, 41)",
+    "text": "Unione Sovietica 1945-1991 (Daniele 11:32-39, 40b, 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "Russia dal 2017 (W20 maggio)",
+    "text": "Russia dal 2017 (w20 maggio)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Presenza di Cristo, conclusione del sistema delle cose (Matteo 24: 3), negli ultimi giorni (2 Timoteo 3: 1)",
+    "text": "Presenza di Cristo, conclusione del sistema di cose (Matteo 24:3), gli ultimi giorni (2 Timoteo 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1711,7 +1711,7 @@
   },
   {
     "key": "suryavarman2",
-    "text": "King Suryavarman II Costruisce Angkor Wat 1113-1150",
+    "text": "Il re Suryavarman II costruisce Angkor Wat 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1729,7 +1729,7 @@
   },
   {
     "key": "notre-dame",
-    "text": "Notre-Dame de Paris ha costruito 1163-1260",
+    "text": "Notre-Dame de Paris costruita nel 1163-1260",
     "english": "Notre-Dame de Paris built 1163-1260",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "Inflizione di 400 anni",
+    "text": "Afflizione di 400 anni",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1801,7 +1801,7 @@
   },
   {
     "key": "Lots_daughters",
-    "text": "Figlie di lot",
+    "text": "Figlie di Lot",
     "english": "Daughters of Lot",
     "notes": "",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Rosetta Stone 196 a.E.V.",
+    "text": "Stele di Rosetta 196 a.E.V.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Erodoto c. 484 - c. 425 a.C., scrive le storie",
+    "text": "Erodoto ca. 484–425 a.E.V., scrive Le Storie",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristotele 384 - 322 a.C.",
+    "text": "Aristotele 384 – 322 a.E.V.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Tolomeo C 100 - c. 170 E.V.",
+    "text": "Tolomeo ca. 100 – ca. 170 E.V.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pitagora c. 570 - c. 495 a.C.",
+    "text": "Pitagora ca. 570 – ca. 495 a.E.V.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Platone c. 427 - c. 348 a.C.",
+    "text": "Platone ca. 427 – ca. 348 a.E.V.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Socrate c. 470 - c. 399 BC",
+    "text": "Socrate ca. 470 – ca. 399 a.E.V.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 - c. 100 E.V.",
+    "text": "Giuseppe Flavio ca. 37 – ca. 100 E.V.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Cicerone 106–43 a.C.",
+    "text": "Cicerone 106–43 a.E.V.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Lettere di lachish c. 590 a.E.V.",
+    "text": "Lettere di Lachis ca. 590 a.E.V.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Rilievi lachish c. 681 a.E.V.",
+    "text": "Rilievi di Lachis ca. 681 a.E.V.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Mesha Stele (MOABITE STONE) c. 840 a.E.V.",
+    "text": "Stele di Mesa (pietra moabita) ca. 840 a.E.V.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "Epico di Gilgamesh (Sîn-lēqi-unninni)",
+    "text": "Epopea di Gilgamesh (Sîn-lēqi-unninni)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "C. 1600-1046 a.C.",
+    "text": "ca. 1600-1046 a.E.V.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "C. 1046-771 a.C.",
+    "text": "ca. 1046-771 a.E.V.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Qin 221-207 a.C.",
+    "text": "Qin 221-207 a.E.V.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 a.C. - 9 CE",
+    "text": "207 a.E.V. – 9 E.V.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "Tre regni 220-280 d.C.",
+    "text": "Tre regni 220-280 E.V.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Sedici regni 304-439 CE",
+    "text": "Sedici regni 304-439 E.V.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2251,7 +2251,7 @@
   },
   {
     "key": "tang-dynasty1_c",
-    "text": "Codolo",
+    "text": "Tang",
     "english": "Tang",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe Regency 841-828 BC",
+    "text": "Reggenza di Gonghe 841-828 a.E.V.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Ashoka (c. 304-232 a.C.) promuove il buddismo",
+    "text": "Ashoka (ca. 304-232 a.E.V.) promuove il buddismo",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "Hezekiah estende il tunnel siloam",
+    "text": "Ezechia amplia il tunnel di Siloe",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "L'anglo-americano è simboleggiato dai piedi del ferro mescolati con argilla nella profezia in Daniele 2:33, 41-43",
+    "text": "La Potenza mondiale anglo-americana è simboleggiata dai piedi di ferro mescolati con argilla nella profezia di Daniele 2:33, 41-43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "Manetho scrive Aegyptiaca",
+    "text": "Manetone scrive Aegyptiaca",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "Distruzione di Babylon the Great (Apocalisse 17: 3, 15-18; 18: 9, 10)",
+    "text": "Distruzione di Babilonia la Grande (Rivelazione 17:3, 15-18; 18:9, 10)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "Attacco di Gog of Magog (Ezechiele 38: 1, 2, 9-12, 18-23)",
+    "text": "Attacco di Gog di Magog (Ezechiele 38:1, 2, 9-12, 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "Gli abitanti della Terra sono giudicati, separando pecore e capre (Matteo 25: 31-33)",
+    "text": "Gli abitanti della Terra sono giudicati, separando le pecore dai capri (Matteo 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "Gathering of Kingdom Rulers (Matteo 24:31; 1 Corinzi 15: 50-53; 1 Tessalonicesi 4: 15-17)",
+    "text": "Radunamento dei governanti del Regno (Matteo 24:31; 1 Corinzi 15:50-53; 1 Tessalonicesi 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "Battaglia di Armageddon (Apocalisse 16:14, 16; Isaia 13: 9; 2 Pietro 3:12)",
+    "text": "Battaglia di Armaghedon (Rivelazione 16:14, 16; Isaia 13:9; 2 Pietro 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "Il regno di Dio inizia il suo regno di 1000 anni (Apocalisse 5: 9, 10; 20: 4, 6)",
+    "text": "Il Regno di Dio inizia il suo regno di 1000 anni (Rivelazione 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "Una grande folla sopravvive ad Armageddon (Apocalisse 7: 9, 14; Salmo 37: 9-11)",
+    "text": "Una grande folla sopravvive ad Armaghedon (Rivelazione 7:9, 14; Salmo 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2521,7 +2521,7 @@
   },
   {
     "key": "khmer_empire_c",
-    "text": "Khmer Empire - periodo di Angkor",
+    "text": "Impero khmer – periodo di Angkor",
     "english": "Khmer Empire - Angkor period",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "Mongol Empire 1206 - 1294 E.V.",
+    "text": "Impero mongolo 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": "Maya Civilization - periodo classico",
+    "text": "Civiltà maya – periodo classico",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "Maya Civilization - periodo postclassico",
+    "text": "Civiltà maya – periodo postclassico",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "La più grande città delle Americhe, le piramidi costruiscono c. 200 E.V.",
+    "text": "La più grande città delle Americhe, piramidi costruite ca. 200 E.V.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Dionysius exiguus, inventore di Anno Domini",
+    "text": "Dionigi il Piccolo, inventore dell'Anno Domini",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "Omayyad",
+    "text": "Omayyadi",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III Dinastia 𒋀𒀕𒆠",
+    "text": "Dinastia di Ur III 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "Al-Khwarizmi scrive al-jabr (algebra)",
+    "text": "Al-Khwarizmi scrive Al-Jabr (Algebra)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "C. 2070 - c. 1600 a.C.; Era alluso per la prima volta durante il periodo di Zhou occidentale",
+    "text": "ca. 2070 – ca. 1600 a.E.V.; epoca menzionata per la prima volta nel periodo dei Zhou occidentali",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "3 settembre, 32 a.E.V.",
+    "text": "3 settembre 32 a.E.V.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Joseph e Jacob si riunirono in Egitto - 1728 a.E.V. (Gen 45:11; 47: 9)",
+    "text": "Giuseppe e Giacobbe si riuniscono in Egitto – 1728 a.E.V. (Gen 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": "Re del sud di Daniele 11",
+    "text": "Re del Sud di Daniele 11",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "Re del Nord da Daniele 11",
+    "text": "Re del Nord di Daniele 11",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "Gambe di ferro da Daniel 2",
+    "text": "Gambe di ferro di Daniele 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus c. 505",
+    "text": "Codice Argenteo ca. 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Codice di Aleppo c. 920",
+    "text": "Codice di Aleppo ca. 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "C. 481/509 – 843, merovingio fino al 751, poi carolingio",
+    "text": "ca. 481/509 – 843, merovingio fino al 751, poi carolingio",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "The Great Tribolation (Marco 13:19; Daniele 12: 1; Matt 24:21, 22)",
+    "text": "La grande tribolazione (Marco 13:19; Daniele 12:1; Matt 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "Questa sequenza temporale è creata nel 2023, l'anno più caldo della storia umana e negli ultimi 125.000 anni",
+    "text": "Questa linea del tempo è stata creata nel 2023, l'anno più caldo della storia umana e degli ultimi 125.000 anni",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Barac",
+    "text": "Barac, Debora, Iael",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -4249,7 +4249,7 @@
   },
   {
     "key": "Sarah",
-    "text": "Sarah",
+    "text": "Sara",
     "english": "Sarah",
     "notes": "Isaiah 51:2; 2008-1881 BCE – 127 years",
     "tag": "bible",
@@ -4267,7 +4267,7 @@
   },
   {
     "key": "Hagar",
-    "text": "Hagar",
+    "text": "Agar",
     "english": "Hagar",
     "notes": "Genesis 21:14",
     "tag": "bible",
@@ -4285,7 +4285,7 @@
   },
   {
     "key": "Haran",
-    "text": "Haran",
+    "text": "Hàran",
     "english": "Haran",
     "notes": "Genesis 11:26",
     "tag": "bible",
@@ -4303,7 +4303,7 @@
   },
   {
     "key": "Reumah",
-    "text": "Reumah",
+    "text": "Reuma",
     "english": "Reumah",
     "notes": "Genesis 22:24; Concubine – 4 sons",
     "tag": "bible",
@@ -4321,7 +4321,7 @@
   },
   {
     "key": "Milcah",
-    "text": "Milcah",
+    "text": "Milca",
     "english": "Milcah",
     "notes": "Genesis 22:20; 8 sons (Bethuel and 7 more)",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "Quantità",
+    "text": "Lot",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4357,7 +4357,7 @@
   },
   {
     "key": "Ammon",
-    "text": "Ben-Amir (Ammon)",
+    "text": "Ben-Ammi (Ammon)",
     "english": "Ben-ammi (Ammon)",
     "notes": "Genesis 19:38",
     "tag": "bible",
@@ -4375,7 +4375,7 @@
   },
   {
     "key": "Bethuel",
-    "text": "Bethuel",
+    "text": "Betuel",
     "english": "Bethuel",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4393,7 +4393,7 @@
   },
   {
     "key": "Rebekah",
-    "text": "Rebekah",
+    "text": "Rebecca",
     "english": "Rebekah",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4429,7 +4429,7 @@
   },
   {
     "key": "Leah",
-    "text": "Leah",
+    "text": "Lea",
     "english": "Leah",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4447,7 +4447,7 @@
   },
   {
     "key": "Rachel",
-    "text": "Rachel",
+    "text": "Rachele",
     "english": "Rachel",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4465,7 +4465,7 @@
   },
   {
     "key": "Bilhah",
-    "text": "Bilhah",
+    "text": "Bila",
     "english": "Bilhah",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4483,7 +4483,7 @@
   },
   {
     "key": "Zilpah",
-    "text": "Zilpah",
+    "text": "Zilpa",
     "english": "Zilpah",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4501,7 +4501,7 @@
   },
   {
     "key": "Reuben",
-    "text": "Reuben",
+    "text": "Ruben",
     "english": "Reuben",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4519,7 +4519,7 @@
   },
   {
     "key": "Simeon",
-    "text": "Simeon",
+    "text": "Simeone",
     "english": "Simeon",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4573,7 +4573,7 @@
   },
   {
     "key": "Issachar",
-    "text": "Issachar",
+    "text": "Issacar",
     "english": "Issachar",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4591,7 +4591,7 @@
   },
   {
     "key": "Zebulun",
-    "text": "Zebulun",
+    "text": "Zabulon",
     "english": "Zebulun",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4609,7 +4609,7 @@
   },
   {
     "key": "Dinah",
-    "text": "Dinah",
+    "text": "Dina",
     "english": "Dinah",
     "notes": "Genesis 34:1",
     "tag": "bible",
@@ -4699,7 +4699,7 @@
   },
   {
     "key": "Ephraim",
-    "text": "ed Ephraim)",
+    "text": "ed Efraim)",
     "english": "and Ephraim)",
     "notes": "Genesis 41:52",
     "tag": "bible",
@@ -4717,7 +4717,7 @@
   },
   {
     "key": "Benjamin",
-    "text": "Benjamin",
+    "text": "Beniamino",
     "english": "Benjamin",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4771,7 +4771,7 @@
   },
   {
     "key": "Gad",
-    "text": "GAD",
+    "text": "Gad",
     "english": "Gad",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "Asher",
+    "text": "Aser",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "Uz, Buz, Kemuel,",
+    "text": "Uz, Buz, Chemuel,",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "Chesed, Hazo,",
+    "text": "Chesed, Azo,",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Pildash, Jidlaph",
+    "text": "Pildas, Gidlaf",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "Tebah",
+    "text": "Teba",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "Gaham",
+    "text": "Gaam",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "Tahash",
+    "text": "Taas",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "Maacah",
+    "text": "Maaca",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "Mahalath/",
+    "text": "Maalat/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "Basemath",
+    "text": "Basemat",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4987,7 +4987,7 @@
   },
   {
     "key": "Nahath",
-    "text": "Nahath",
+    "text": "Naat",
     "english": "Nahath",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5005,7 +5005,7 @@
   },
   {
     "key": "Zerah",
-    "text": "Zerah",
+    "text": "Zera",
     "english": "Zerah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5023,7 +5023,7 @@
   },
   {
     "key": "Shammah",
-    "text": "Schammah",
+    "text": "Samma",
     "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "Mizzah",
+    "text": "Mizza",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "Adah",
+    "text": "Ada",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5077,7 +5077,7 @@
   },
   {
     "key": "Eliphaz",
-    "text": "Eliphaz",
+    "text": "Elifaz",
     "english": "Eliphaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5131,7 +5131,7 @@
   },
   {
     "key": "Zepho",
-    "text": "Zepho",
+    "text": "Zefo",
     "english": "Zepho",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "Kenaz",
+    "text": "Chenaz",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5167,7 +5167,7 @@
   },
   {
     "key": "Korah",
-    "text": "Korah",
+    "text": "Cora",
     "english": "Korah",
     "notes": "Genesis 36:16",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": "Korah, Gatam",
+    "text": "Cora, Gatam",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5203,7 +5203,7 @@
   },
   {
     "key": "Amalek",
-    "text": "Amalek",
+    "text": "Amalec",
     "english": "Amalek",
     "notes": "Genesis 36:12",
     "tag": "bible",
@@ -5221,7 +5221,7 @@
   },
   {
     "key": "Oholibamah",
-    "text": "Oholibamah",
+    "text": "Oolibama",
     "english": "Oholibamah",
     "notes": "Genesis 36:14, 18",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "Jeush",
+    "text": "Ieus",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "Jalam",
+    "text": "Ialam",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5275,7 +5275,7 @@
   },
   {
     "key": "Nebaioth",
-    "text": "Nebaioth",
+    "text": "Nebaiot",
     "english": "Nebaioth",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5293,7 +5293,7 @@
   },
   {
     "key": "Kedar",
-    "text": "Kedar",
+    "text": "Chedar",
     "english": "Kedar",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5311,7 +5311,7 @@
   },
   {
     "key": "Mishma",
-    "text": "Mishma",
+    "text": "Misma",
     "english": "Mishma",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "Adbeel, mibsam",
+    "text": "Adbeel, Mibsam",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": "Dumah, Massa",
+    "text": "Duma, Massa",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "Hadad",
+    "text": "Adad",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "Jetur",
+    "text": "Ietur",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5419,7 +5419,7 @@
   },
   {
     "key": "Naphish",
-    "text": "Nafo",
+    "text": "Nafis",
     "english": "Naphish",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "Kedemah",
+    "text": "Chedema",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "Keturah",
+    "text": "Chetura",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "Jokshan",
+    "text": "Iocsan",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": "Ishbak",
+    "text": "Isbac",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "Shuah",
+    "text": "Sua",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) Egiziani: Salmi 105: 23",
+    "text": "1) Egiziani: Salmo 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2) Canaaniti: Joshua 13: 3",
+    "text": "2) Cananei: Giosuè 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "4) Elamiti: Ezra 4: 9",
+    "text": "4) Elamiti: Esdra 4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Etiopiano [Cushite]: 2 Re 19: 9",
+    "text": "7) Etiopi [Cusiti]: 2 Re 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8) Edomiti: Numeri 20: 14-17",
+    "text": "8) Edomiti: Numeri 20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) Moabiti: Deuteronomio 23: 3, 4",
+    "text": "9) Moabiti: Deuteronomio 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) Amoniti: Joshua 12: 2",
+    "text": "10) Ammoniti: Giosuè 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": "11) Madianiti: Numeri 31: 2, 3",
+    "text": "11) Madianiti: Numeri 31:2, 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) Amalekites: 1 Samuele 15: 2",
+    "text": "12) Amalechiti: 1 Samuele 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) Temaniti: Giobbe 42: 7",
+    "text": "13) Temaniti: Giobbe 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "14) Sidonians: Zaccaria 9: 2",
+    "text": "14) Sidoni: Zaccaria 9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) Jebusites: Joshua 15:63",
+    "text": "16) Gebusei: Giosuè 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "Judith?",
+    "text": "Giuditta?",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) Lydians: 1 Cronache 1:17",
+    "text": "17) Lidi: 1 Cronache 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) Amoriti: Giudici 6:10",
+    "text": "19) Amorrei: Giudici 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) Hivites [Gibeon]: Joshua 9: 3, 7",
+    "text": "20) Ivvei [Gabaon]: Giosuè 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "Mehujael",
+    "text": "Mehuiael",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6679,7 +6679,7 @@
   },
   {
     "key": "Methushael",
-    "text": "Metushael",
+    "text": "Metusael",
     "english": "Methushael",
     "notes": "Genesis 4:18; son Lamech same as other",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "Jabal",
+    "text": "Iabal",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "Giubal",
+    "text": "Iubal",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "Zillah",
+    "text": "Zilla",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": "Tubal-Caino",
+    "text": "Tubal-Cain",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -6769,7 +6769,7 @@
   },
   {
     "key": "Naamah",
-    "text": "Naamah",
+    "text": "Naama",
     "english": "Naamah",
     "notes": "Genesis 4:22; his sister",
     "tag": "bible",
@@ -8281,7 +8281,7 @@
   },
   {
     "key": "1914CE",
-    "text": "1914-1918",
+    "text": "1914-1918 E.V.",
     "english": "1914-1918 C.E.",
     "notes": "after the year",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "Apocalisse 12: 9",
+    "text": "Rivelazione 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8317,7 +8317,7 @@
   },
   {
     "key": "affliction2",
-    "text": "Atti 7: 6",
+    "text": "Atti 7:6",
     "english": "Acts 7:6",
     "notes": "",
     "tag": "scripture",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 a.C.",
+    "text": "770-256 a.E.V.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 a.E.V.",
+    "text": "1943 – 1513 a.E.V.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 CE",
+    "text": "25-220 E.V.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 CE",
+    "text": "368-581 E.V.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 CE",
+    "text": "420-589 E.V.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8443,7 +8443,7 @@
   },
   {
     "key": "Caligula",
-    "text": "Caligula",
+    "text": "Caligola",
     "english": "Caligula",
     "notes": "https://en.wikipedia.org/wiki/Caligula",
     "tag": "wiki",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Galba, Otho e Vitellius (anno dei quattro imperatori)",
+    "text": "Galba, Otone e Vitellio (Anno dei quattro imperatori)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "Primo consiglio di NICEAA",
+    "text": "Primo Concilio di Nicea",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus papiri",
+    "text": "Papiri di Ossirinco",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "Ming Dynasty nella Cina imperiale",
+    "text": "Dinastia Ming nella Cina imperiale",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Canzone del sud",
+    "text": "Song meridionali",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Canzone settentrionale",
+    "text": "Song settentrionali",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8695,7 +8695,7 @@
   },
   {
     "key": "Copernicus",
-    "text": "Nicolaus Copernicus",
+    "text": "Niccolò Copernico",
     "english": "Nicolaus Copernicus",
     "notes": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
     "tag": "wiki",
@@ -8911,7 +8911,7 @@
   },
   {
     "key": "tang-dynasty2_c",
-    "text": "Tang Dynasty",
+    "text": "Dinastia Tang",
     "english": "Tang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tang_dynasty",
     "tag": "wiki",
@@ -8965,7 +8965,7 @@
   },
   {
     "key": "Genghis",
-    "text": "Genghis Khan",
+    "text": "Gengis Khan",
     "english": "Genghis Khan",
     "notes": "https://en.wikipedia.org/wiki/Genghis_Khan",
     "tag": "wiki",
@@ -8983,7 +8983,7 @@
   },
   {
     "key": "inca_empire_c",
-    "text": "Impero Inca",
+    "text": "Impero inca",
     "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "Gupta Empire",
+    "text": "Impero Gupta",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9055,7 +9055,7 @@
   },
   {
     "key": "Mamluk_c",
-    "text": "Mamluk Sultanato",
+    "text": "Sultanato mamelucco",
     "english": "Mamluk Sultanate",
     "notes": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "Wulfila Bible",
+    "text": "Bibbia di Wulfila",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Sovrani Trịnh, Sovrani Nguyễn",
+    "text": "Signori Trịnh e signori Nguyễn",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "Regno Longobardo",
+    "text": "Regno longobardo",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 ka tuig ang kasaysayan sa tawo mahanduraw",
+    "text": "6,000 ka Tuig sa Kasaysayan sa Tawo — Usa ka Timeline",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Timeline sa Katawhan",
+    "text": "Timeline sa kasaysayan sa tawo gikan sa 4000 W.K.P. hangtod karon",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "B.C.E.",
+    "text": "W.K.P.",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "C.E.",
+    "text": "K.P.",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "1593 hangtod 1473 B.C.E. - 120 ka tuig",
+    "text": "1593 hangtod 1473 W.K.P. – 120 ka tuig",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "Nisan 1513 B.C.E. sa Ziv 1034 B.C.E.",
+    "text": "Nisan 1513 W.K.P. hangtod Ziv 1034 W.K.P.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Si Jesus Gibautismohan sa Tingdagdag 29 c.e.",
+    "text": "Si Jesus gibawtismohan sa tingdagdag 29 K.P.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Israel sa kamingawan 1513 hangtod 1473 B.C.E. - 40 ka tuig",
+    "text": "Israel sa kamingawan 1513 hangtod 1473 W.K.P. – 40 ka tuig",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473 hangtod 1117 B.C.E. - 356 ka tuig",
+    "text": "1473 hangtod 1117 W.K.P. – 356 ka tuig",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "Oras sa Mga Maghuhukom",
+    "text": "Panahon sa mga maghuhukom",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 ka tuig hangtod sa pagtukod sa templo - 1 Hari 6: 1",
+    "text": "479 ka tuig hangtod sa pagtukod sa templo – 1 Hari 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "69 ka semana sa Mesiyas - Daniel 9:25",
+    "text": "69 ka semana hangtod sa Mesiyas – Daniel 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "3.5 ka tuig sa pag-alagad ni Jesus, gipahamtang ang Nisan 14th, 33 c.e.",
+    "text": "3.5 ka tuig nga pag-alagad ni Jesus, gipatay sa Nisan 14, 33 K.P.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "Natawo si Jesus 2 B.C.E.",
+    "text": "Natawo si Jesus 2 W.K.P.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 hangtod 537 B.C.E. - 70 ka tuig (Jeremias 25:11)",
+    "text": "607 hangtod 537 W.K.P. – 70 ka tuig (Jeremias 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -451,7 +451,7 @@
   },
   {
     "key": "exile2",
-    "text": "Paghingilin",
+    "text": "Pagkadestiyero",
     "english": "Exile",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 nga mga higayon - 2520 ka tuig sa Mesiyanikong Gingharian 1914 C.E. (Daniel 4:23)",
+    "text": "7 ka panahon – 2520 ka tuig hangtod sa Mesiyanikong Gingharian 1914 K.P. (Daniel 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "Gubat sa Kalibutan I - 1914-1918 C.E.",
+    "text": "Gubat sa Kalibotan I – 1914–1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "World War II - 1939-1945 C.E.",
+    "text": "Ikaduhang Gubat sa Kalibotan – 1939–1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -523,7 +523,7 @@
   },
   {
     "key": "30_year_war",
-    "text": "Katloan ka Tuig nga Gubat sa Europe 1618-1648",
+    "text": "Katloan ka Tuig nga Gubat sa Uropa 1618-1648",
     "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
@@ -559,7 +559,7 @@
   },
   {
     "key": "caleb",
-    "text": "Labaw sa 85 ka tuig",
+    "text": "kapin sa 85 ka tuig",
     "english": "more than 85 years",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Una nga misyonaryo nga panaw ni Pablo, c. 47-48 C.E. kauban si Bernabe ug Juan Marcos",
+    "text": "Una nga misyonaryo nga panaw ni Pablo, mga 47-48 K.P. kauban si Bernabe ug Juan Marcos",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Ang isyu sa pagtuli sa Antioquia, Komperensya sa Jerusalem c. 49 C.E.",
+    "text": "Ang isyu sa pagtuli sa Antioquia, Komperensya sa Jerusalem mga 49 K.P.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "Ikaduha nga Pagbiyahe sa Misyonaryo c. 49-52 C.E kauban si Silas (Silvanus)",
+    "text": "Ikaduha nga Pagbiyahe sa Misyonaryo mga 49-52 K.P. kauban si Silas (Silvanus)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Ikatulo nga panaw sa misyonaryo c. 52-56 c.e.",
+    "text": "Ikatulo nga panaw sa misyonaryo mga 52-56 K.P.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Si Pablo sa kustodiya sa Cesarea C. 56-58 c.e.",
+    "text": "Si Pablo sa kustodiya sa Cesarea mga 56-58 K.P.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "Ang Una nga Bilanggo ni Pablo sa Roma C. 59-61 C.E.",
+    "text": "Unang pagkabilanggo ni Pablo sa Roma, mga 59-61 K.P.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "Ikaduha nga pagkabilanggo ni Pablo sa Roma C. 65 KP, gisulat ni Timoteo, gipatay si Pablo",
+    "text": "Ikaduhang pagkabilanggo ni Pablo sa Roma, mga 65 K.P., gisulat ang 2 Timoteo, gipatay si Pablo",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Exodo gikan sa Egypt sa Nisan 14th, 1513 B.C.E.",
+    "text": "Exodo gikan sa Ehipto niadtong Nisan 14, 1513 W.K.P.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Dibisyon sa Israel 997 WKP",
+    "text": "Dibisyon sa Israel 997 W.K.P.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Pagkalaglag sa Samaria 740 B.C.E. sa Asiria",
+    "text": "Pagkalaglag sa Samaria niadtong 740 W.K.P. pinaagi sa Asiria",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Pagkalaglag sa Jerusalem 607 B.C.E. sa Babilonya, 390 ka tuig pagkahuman sa pagkabahinbahin sa gingharian (Ezequiel 4: 5)",
+    "text": "Pagkalaglag sa Jerusalem 607 W.K.P. pinaagi sa Babilonya, 390 ka tuig pagkahuman sa pagkabahinbahin sa gingharian (Ezequiel 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "Templo sa Jerusalem gitukod pag-usab ang 515 B.C.E.",
+    "text": "Templo sa Jerusalem gitukod pag-usab niadtong 515 W.K.P.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "Ang bungbong sa Jerusalem nagtukod pag-usab sa 455 B.C.E.",
+    "text": "Ang paril sa Jerusalem gitukod pag-usab niadtong 455 W.K.P.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Pagkalaglag sa Jerusalem 70 C.E. Ni Roma Ubos sa Tito",
+    "text": "Pagkalaglag sa Jerusalem niadtong 70 K.P. pinaagi sa Roma ubos ni Tito",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Katapusan sa Panahon sa mga Nasud (Lucas 21:24), ang Gingharian sa Diyos nagsugod sa pagmando sa langit 1914 c.e.",
+    "text": "Kataposan sa panahon sa mga nasod (Lucas 21:24), ang Gingharian sa Diyos nagsugod sa pagmando sa langit niadtong 1914 K.P.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Nahuman ang Vulgate ni Jerome (Latin nga paghubad sa Bibliya) c. 405 c.e.",
+    "text": "Nahuman ang Vulgate ni Jerome (Latin nga paghubad sa Bibliya) mga 405 K.P.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "Gutenberg Bibliya nga gipatik 1455",
+    "text": "Bibliya ni Gutenberg nga gipatik niadtong 1455",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Griego nga teksto sa Christian Greek nga Kasulatan nga gipatik ni Desiderius Erasmus sa Rotterdam 1516",
+    "text": "Gregong teksto sa Kristohanong Gregong Kasulatan nga gipatik ni Desiderius Erasmus sa Rotterdam, 1516",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -919,7 +919,7 @@
   },
   {
     "key": "luther",
-    "text": "Hubad sa Luther Bible kaniadtong Septyembre 1522",
+    "text": "Hubad sa Bibliya ni Luther niadtong Septiyembre 1522",
     "english": "Luther Bible translation in September 1522",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "Hubad sa Bibliya sa Ingles Ni Tyndale 1536",
+    "text": "Hubad sa Bibliya sa Iningles ni Tyndale, 1536",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King Santiago Biblia 1611",
+    "text": "Bibliya ni King James 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Gisugdan ni Jesus ang iyang pag-alagad 29 KP (Lucas 3: 1, 21)",
+    "text": "Gisugdan ni Jesus ang iyang pag-alagad 29 K.P. (Lucas 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Tunga sa Semana \"Sakripisyo aron mohunong sa\" Daniel 9:27",
+    "text": "Tungatunga sa semana “pahunongon ang paghalad” Daniel 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Si Cornelius nabawtismohan sa katapusan sa 70 ka semana (Daniel 9:24) sa 36 C.E.",
+    "text": "Si Cornelius gibawtismohan sa kataposan sa 70 ka semana (Daniel 9:24) sa 36 K.P.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1027,7 +1027,7 @@
   },
   {
     "key": "columbus",
-    "text": "Katapusan sa Pre-Columbian Panahon sa Amerika 1492",
+    "text": "Kataposan sa pre-Columbian nga panahon sa Amerika, 1492",
     "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
@@ -1045,7 +1045,7 @@
   },
   {
     "key": "declaration_independence",
-    "text": "Pahayag sa Kalayaan sa 13 Koloniya sa Amerika 1776",
+    "text": "Deklarasyon sa Kagawasan sa 13 ka Kolonya sa Amerika 1776",
     "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
@@ -1081,7 +1081,7 @@
   },
   {
     "key": "dead_sea_scrolls",
-    "text": "Gisulat ang mga linukot nga mga scroll sa Patay nga Dagat",
+    "text": "Gisulat ang Mga Linukot nga Basahon sa Patayng Dagat",
     "english": "Dead Sea Scrolls written",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "Septuagint LXX Translated",
+    "text": "Gihubad ang Septuagint LXX",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "Ang una nga isyu sa \"Zion's Watch Tower ug Herald sa presensya ni Kristo\" gipatik sa 1879",
+    "text": "Ang unang isyu sa “Zion’s Watch Tower and Herald of Christ’s Presence” gipatik niadtong 1879",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "Bag-ong Kalibotang Hubad sa Balaang Kasulatan nga gipagawas sa Manchester, England kaniadtong Hunyo 18, 1960, nag-usab sa ngalan nga Jehova sa daghang mga bahin sa Bibliya",
+    "text": "Ang “Bag-ong Kalibotang Hubad sa Balaang Kasulatan” nga giluwatan sa Manchester, England niadtong Hunyo 18, 1960, nagpasig-uli sa ngalang Jehova sa daghang bahin sa Bibliya",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Gibag-o nga \"Bag-ong Kalibotang Hubad sa Balaang Kasulatan\" nga gipagawas sa tinuig nga miting sa 2013, na-optimize nga magamit nga digital ug online",
+    "text": "Girebisar nga “Bag-ong Kalibotang Hubad sa Balaang Kasulatan” nga gipagawas sa tinuig nga miting sa 2013, na-optimize nga magamit nga digital ug online",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "Geopolitical nga kahimtang nga gimarkahan nga \"Cold War\" 1945-1991",
+    "text": "Geopolitikal nga kahimtang nga gitawag ug “Cold War” 1945-1991",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Gisulat sa Leningrad Codex sa Cairo Ad 1008",
+    "text": "Gisulat ang Leningrad Codex sa Cairo niadtong 1008 K.P.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "Gisulat ni Juan ang \"Pinadayag\" samtang gidestiyero sa Patmos 96-98 c.e.",
+    "text": "Gisulat ni Juan ang “Pinadayag” samtang gidestiyero sa Patmos 96-98 K.P.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "Ang Buddha - Siddhatha Gautama C.563-C.483 B.C.E",
+    "text": "Ang Buddha – Siddhartha Gautama, mga 563–mga 483 W.K.P.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Buddha Alternatibo c. 480-400 B.C.E.",
+    "text": "Buddha, sa laing banabana mga 480-400 W.K.P.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Mohammed c. 570-632 C.E.",
+    "text": "Mohammed mga 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucius C.551-C.479 B.C.E.",
+    "text": "Confucius mga 551–mga 479 W.K.P.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Pagbiyahe Mecca sa Medina 16 Hulyo 622",
+    "text": "Hijrah – Panaw gikan sa Mecca paingon sa Medina, Hulyo 16, 622",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 B.C.E. Si Moises makaikyas sa Ehipto - Exodo 2:15, Buh. 7:23",
+    "text": "1553 W.K.P. Kinahanglang moikyas si Moises gikan sa Ehipto – Exodo 2:15, Buhat 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 B.C.E Egypt nakadawat 10 nga mga hampak",
+    "text": "1513 W.K.P. Ang Ehipto nakadawat ug 10 ka hampak",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "Gibaligya si Joseph ingon ulipon sa edad nga 17 - Gen 37: 2",
+    "text": "Gibaligya si Jose ingong ulipon sa edad nga 17 – Gen 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 ka tuig nga pagpamulong (Mga Buhat 7: 6) - Ishmael 1913 B.C.E",
+    "text": "400 ka tuig nga pagpaantos (Buhat 7:6) – Ismael 1913 W.K.P.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "Alexander the Great (Daniel 11: 3)",
+    "text": "Alejandrong Bantogan (Daniel 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Si Ciro nga Bantogan, Cambyses II, Darius I 490 WKP, Xerxes I 480 WKP (bana sa Ester, Daniel 11: 2)",
+    "text": "Si Ciro nga Bantogan, Cambyses II, Dario I 490 W.K.P., Xerxes I 480 W.K.P. (bana ni Ester, Daniel 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (V5) Syria sa Antioquia III (V10) ug Seleucus IV (V18, 19) hangtod sa Octavian (V20) ug Tiberius (V21-24)",
+    "text": "Seleucus I Nicator (b. 5) sa Sirya hangtod kang Antiochus III (b. 10) ug Seleucus IV (b. 18, 19) hangtod kang Octavian (b. 20) ug Tiberius (b. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (V11, 12), V (V15, 16) hangtod sa panggubatan nga aktor 31 B.C.E.",
+    "text": "Ptolemy I, II, III, IV (b. 11, 12), V (b. 15, 16) hangtod sa Gubat sa Actium, 31 W.K.P.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "Ang Imperyo sa Britanya 1870, Anglo-Amerikano nga Gahum sa Kalibutan sukad sa 1914",
+    "text": "Ang Imperyo sa Britanya 1870, Anglo-Amerikanong Gahom sa Kalibotan sukad sa 1914",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Si Germany kauban si Emperor William I 1871 (V28), 1914 (V29), 1935 (V30B), 1939 (V31A)",
+    "text": "Ang Alemanya uban ni Emperador William I 1871 (b. 28), 1914 (b. 29), 1935 (b. 30b), 1939 (b. 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "Sobyet Union 1945-1991 (Daniel 11: 32-39, 40b, 41)",
+    "text": "Unyon Sobyet 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "Russia sukad 2017 (W20 Mayo)",
+    "text": "Russia sukad 2017 (w20 Mayo)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Presensya ni Kristo, pagtapos sa sistema sa mga butang (Mateo 24: 3), ang katapusang mga adlaw (2 Timoteo 3: 1)",
+    "text": "Presensya ni Kristo, pagtapos sa sistema sa mga butang (Mateo 24:3), ang kataposang mga adlaw (2 Timoteo 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1693,7 +1693,7 @@
   },
   {
     "key": "time_of_end2",
-    "text": "Katapusan nga mga Adlaw",
+    "text": "Kataposang mga adlaw",
     "english": "Last days",
     "notes": "",
     "tag": "text",
@@ -1711,7 +1711,7 @@
   },
   {
     "key": "suryavarman2",
-    "text": "Gitukod ni King Suralivarman II ang Angkor Wat 1113-1150",
+    "text": "Gitukod ni Haring Suryavarman II ang Angkor Wat, 1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1729,7 +1729,7 @@
   },
   {
     "key": "notre-dame",
-    "text": "Ang Notre-Dame de Paris nagtukod 1163-1260",
+    "text": "Gitukod ang Notre-Dame de Paris, 1163-1260",
     "english": "Notre-Dame de Paris built 1163-1260",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 ka tuig nga pag-inflicktion",
+    "text": "400 ka tuig nga pagpaantos",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Rosetta Stone 196 B.C.E.",
+    "text": "Rosetta Stone 196 W.K.P.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodotus C. 484 - c. 425 BC, nagsulat sa mga kasaysayan",
+    "text": "Herodotus mga 484 – mga 425 W.K.P., nagsulat sa mga kasaysayan",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristotle 384 - 322 BC",
+    "text": "Aristotle 384 – 322 W.K.P.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptolemy C 100 - c. 170 c.e.",
+    "text": "Ptolemy mga 100 – mga 170 K.P.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras c. 570 - c. 495 BC",
+    "text": "Pythagoras mga 570 – mga 495 W.K.P.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Plato c. 427 - c. 348 BC",
+    "text": "Plato mga 427 – mga 348 W.K.P.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Socrates c. 470 - c. 399 BC",
+    "text": "Socrates mga 470 – mga 399 W.K.P.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 - c. 100 c.e.",
+    "text": "Josephus mga 37 – mga 100 K.P.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "CICERO 106-43 BC",
+    "text": "Cicero 106–43 W.K.P.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Lachish Vine c. 590 B.C.E.",
+    "text": "Mga Sulat sa Lakis, mga 590 W.K.P.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Lachish nga kahupayan c. 681 B.C.E.",
+    "text": "Mga kinulit sa Lakis, mga 681 W.K.P.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Mesha Stle (Moabite Stone) c. 840 B.C.E.",
+    "text": "Mesha Stele (Bato sa Moab), mga 840 W.K.P.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "Epiko sa Gilgamesh (Sîn-Lēqi-Unninni)",
+    "text": "Epiko sa Gilgamesh (Sîn-lēqi-unninni)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "c. 1600-1046 BC",
+    "text": "mga 1600-1046 W.K.P.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "c. 1046-771 BC",
+    "text": "mga 1046-771 W.K.P.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Qin 221-207 BC",
+    "text": "Qin 221-207 W.K.P.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 BC - 9 KP",
+    "text": "207 W.K.P. – 9 K.P.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "Tulo nga mga Kingdoms 220-280 KP",
+    "text": "Tulo ka Gingharian 220-280 K.P.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Napulo ug unom nga mga Kingdom 304-439 KP",
+    "text": "Napulog-unom ka Gingharian 304-439 K.P.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 WU Zhou",
+    "text": "690-705 Wu Zhou",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2251,7 +2251,7 @@
   },
   {
     "key": "tang-dynasty1_c",
-    "text": "Tango",
+    "text": "Tang",
     "english": "Tang",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe Regency 841-828 BC",
+    "text": "Rehensiya sa Gonghe 841-828 W.K.P.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Ashoka (c. 304-232 BC) Nagpasiugda sa Buddhismo",
+    "text": "Ashoka (mga 304-232 W.K.P.) nagpasiugda sa Buddhismo",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "Si Ezechias naghatag Siloam Tunnel",
+    "text": "Gipalapdan ni Ezequias ang tunel sa Siloam",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Ang Anglo-Amerikano gisimbolo sa mga tiil nga puthaw nga gisagol sa yutang-kulonon sa tagna sa Daniel 2:33, 41-43",
+    "text": "Ang Anglo-Amerikanong Gahom sa Kalibotan gisimbolo sa mga tiil nga puthaw nga gisagol sa yutang-kulonon sa tagna sa Daniel 2:33, 41-43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "Gisulat ni Manetho ang aegyptiacaaca",
+    "text": "Gisulat ni Manetho ang Aegyptiaca",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "Pagkalaglag sa Dakong Babilonya (Pinadayag 17: 3, 15-18; 18: 9, 10)",
+    "text": "Pagkalaglag sa Dakong Babilonya (Pinadayag 17:3, 15-18; 18:9, 10)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "Pag-atake sa Gog sa Magog (Ezequiel 38: 1, 2, 9-12, 18-23)",
+    "text": "Pag-atake ni Gog sa Magog (Ezequiel 38:1, 2, 9-12, 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "Ang mga lumulupyo sa yuta gihukman, nagbulag sa mga karnero ug kanding (Mateo 25: 31-33)",
+    "text": "Ang mga lumulupyo sa yuta gihukman, nagbulag sa mga karnero ug kanding (Mateo 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "Pagpundok sa mga magmamando sa Gingharian (Mateo 24:31; 1 Mga Taga-Corinto 15: 50-53; 1 Tesalonica 4: 15-17)",
+    "text": "Pagpundok sa mga magmamando sa Gingharian (Mateo 24:31; 1 Corinto 15:50-53; 1 Tesalonica 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "Gubat sa Armageddon (Pinadayag 16:14, 16; Isaias 13: 9; 2 Pedro 3:12)",
+    "text": "Gubat sa Armageddon (Pinadayag 16:14, 16; Isaias 13:9; 2 Pedro 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "Ang Gingharian sa Diyos nagsugod sa 1000 ka tuig nga paghari niini (Pinadayag 5: 9, 10; 20: 4, 6)",
+    "text": "Ang Gingharian sa Diyos nagsugod sa 1000 ka tuig nga paghari niini (Pinadayag 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "Ang usa ka dakung panon nga nagpabiling armagedon (Pinadayag 7: 9, 14; Salmo 37: 9-11)",
+    "text": "Usa ka dakong panon ang maluwas sa Armagedon (Pinadayag 7:9, 14; Salmo 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "Ang populasyon sa kalibutan sa bilyon-bilyon sa katapusan nga 2000 ka tuig",
+    "text": "Populasyon sa kalibotan sa bilyon sa miaging 2000 ka tuig",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2521,7 +2521,7 @@
   },
   {
     "key": "khmer_empire_c",
-    "text": "Khmer Imperyo - Ang Baryo",
+    "text": "Imperyong Khmer – Panahon sa Angkor",
     "english": "Khmer Empire - Angkor period",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "Balaan nga Imperyo sa Roma - nailhan nga Holy Roman Empire sa Aleman nga Nasod pagkahuman sa 1512",
+    "text": "Balaang Imperyo sa Roma – nailhang Balaang Imperyo sa Roma sa Nasod nga Aleman human sa 1512",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "Mongol Imperyo 1206 - 1294 c.e.",
+    "text": "Imperyong Mongol 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": "Maya Sibilisasyon - Klasikong Panahon",
+    "text": "Sibilisasyong Maya – Klasikong panahon",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "Maya sibilisasyon - Postclassic nga panahon",
+    "text": "Sibilisasyong Maya – Postklasikong panahon",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "Labing dako nga lungsod sa Amerika, ang mga piramide nagtukod c. 200 c.e.",
+    "text": "Kinadak-ang siyudad sa Amerika, gitukod ang mga piramide mga 200 K.P.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Si Dionysius Exiguus, Inventor sa Anno Domini",
+    "text": "Dionysius Exiguus, imbentor sa Anno Domini",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "UmayYAD",
+    "text": "Umayyad",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "Ang Al-Khwarizmi nagsulat al-jabr (algebra)",
+    "text": "Si al-Khwarizmi nagsulat sa Al-Jabr (Algebra)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": "Ang Al-Azhar University natukod sa Cairo",
+    "text": "Ang Unibersidad sa Al-Azhar natukod sa Cairo",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": "IBN Sina o Avicenna",
+    "text": "Ibn Sina o Avicenna",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": "Ang gipaabut sa kinabuhi 75 ka tuig",
+    "text": "Gilaomang gitas-on sa kinabuhi 75 ka tuig",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "Kinalkula nga Sinugdanan sa Maya Calendar Agosto 11, 3114 B.C.E.",
+    "text": "Gikalkulong sinugdanan sa kalendaryo sa Maya, Agosto 11, 3114 W.K.P.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "c. 2070 - c. 1600 BC; Ang una nga natapos sa panahon sa panahon sa Western Zhou",
+    "text": "mga 2070 – mga 1600 W.K.P.; yugto nga unang gihisgotan panahon sa Kasadpang Zhou",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "Xia Dinastiya sa China",
+    "text": "Dinastiya sa Xia sa China",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "Septyembre 3rd, 32 B.C.E.",
+    "text": "Septiyembre 3, 32 W.K.P.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Si Jose ug Jacob nagkuyog sa Egypt - 1728 B.C.E. (Gen 45:11; 47: 9)",
+    "text": "Si Jose ug Jacob nagkita pag-usab sa Ehipto – 1728 W.K.P. (Gen 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "Puthaw nga mga tiil gikan sa Daniel 2",
+    "text": "Puthaw nga mga bitiis gikan sa Daniel 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus c. 505",
+    "text": "Codex Argenteus mga 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2971,7 +2971,7 @@
   },
   {
     "key": "edo_c",
-    "text": "EDO PERO SA JAPAN",
+    "text": "Panahon sa Edo sa Japan",
     "english": "Edo period in Japan",
     "notes": "Edo period (Tokugawa shogunate)",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Aleppo Codex c. 920",
+    "text": "Aleppo Codex mga 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "Gingharian sa mga Vandal ug Alans 435 - 534",
+    "text": "Gingharian sa mga Vandal ug Alan 435 – 534",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "c. 481/509 – 843, Merovingian hangtod 751, dayon Carolingian",
+    "text": "mga 481/509 – 843, Merovingio hangtod 751, dayon Carolingio",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3079,7 +3079,7 @@
   },
   {
     "key": "francia_c",
-    "text": "Gingharian sa mga Frank",
+    "text": "Gingharian sa mga Franco",
     "english": "Kingdom of the Franks",
     "notes": "",
     "tag": "text",
@@ -3097,7 +3097,7 @@
   },
   {
     "key": "100_years_war",
-    "text": "Usa ka Gatos ka Tuig nga Gubat 1337 - 1453",
+    "text": "Gubat sa Usa ka Gatos ka Tuig 1337 – 1453",
     "english": "Hundred Years’ War 1337 – 1453",
     "notes": "1337–1453",
     "tag": "text",
@@ -3115,7 +3115,7 @@
   },
   {
     "key": "black_death",
-    "text": "Itom nga kamatayon 1346-1353",
+    "text": "Itom nga Kamatayon 1346-1353",
     "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
@@ -3133,7 +3133,7 @@
   },
   {
     "key": "sui_dynasty",
-    "text": "581-618 Sui dinastiya",
+    "text": "581-618 Dinastiya sa Sui",
     "english": "581-618 Sui dynasty",
     "notes": "2025-11-09",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "Ang Dakong Kasakitan (Marcos 13:19; Daniel 12: 1; Mat 24:21, 22)",
+    "text": "Ang Dakong Kasakitan (Marcos 13:19; Daniel 12:1; Mateo 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "Kini nga timeline gihimo sa 2023, ang labing kainit nga tuig sa kasaysayan sa tawo ug ang katapusan nga 125,000 ka tuig",
+    "text": "Kini nga timeline gihimo niadtong 2023, ang kinainitang tuig sa kasaysayan sa tawo ug sa miaging 125,000 ka tuig",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Barak",
+    "text": "Barak, Debora, Jael",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -4141,7 +4141,7 @@
   },
   {
     "key": "persia2",
-    "text": "PERSION",
+    "text": "Persia",
     "english": "Persia",
     "notes": "Esther 1:3",
     "tag": "bible",
@@ -4213,7 +4213,7 @@
   },
   {
     "key": "Jacob2",
-    "text": "Jacob /",
+    "text": "Jacob/",
     "english": "Jacob/",
     "notes": "Luke 3:34; Jacob/Israel 1858-1711 – 147 years ",
     "tag": "bible",
@@ -4231,7 +4231,7 @@
   },
   {
     "key": "Israel",
-    "text": "Sinultihan",
+    "text": "Israel",
     "english": "Israel",
     "notes": "Genesis 35:10",
     "tag": "bible",
@@ -4267,7 +4267,7 @@
   },
   {
     "key": "Hagar",
-    "text": "Hag",
+    "text": "Hagar",
     "english": "Hagar",
     "notes": "Genesis 21:14",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "Daghan",
+    "text": "Lot",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4393,7 +4393,7 @@
   },
   {
     "key": "Rebekah",
-    "text": "Rabekah",
+    "text": "Rebeca",
     "english": "Rebekah",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4429,7 +4429,7 @@
   },
   {
     "key": "Leah",
-    "text": "Lahing",
+    "text": "Lea",
     "english": "Leah",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4609,7 +4609,7 @@
   },
   {
     "key": "Dinah",
-    "text": "Dino",
+    "text": "Dina",
     "english": "Dinah",
     "notes": "Genesis 34:1",
     "tag": "bible",
@@ -4627,7 +4627,7 @@
   },
   {
     "key": "Esau",
-    "text": "Eau /",
+    "text": "Esau/",
     "english": "Esau/",
     "notes": "Genesis 36:1",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "Asura",
+    "text": "Aser",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Si Phildash, Jidlaph",
+    "text": "Pildas, Jidlap",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "Ghaham",
+    "text": "Gaham",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "Tibhing",
+    "text": "Tahas",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "Mahatath /",
+    "text": "Mahalat/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "Basehath",
+    "text": "Basemat",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "Reeluel",
+    "text": "Reuel",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -4987,7 +4987,7 @@
   },
   {
     "key": "Nahath",
-    "text": "Pagkahath",
+    "text": "Nahat",
     "english": "Nahath",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5005,7 +5005,7 @@
   },
   {
     "key": "Zerah",
-    "text": "Arah",
+    "text": "Zera",
     "english": "Zerah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5023,7 +5023,7 @@
   },
   {
     "key": "Shammah",
-    "text": "Scommah",
+    "text": "Sama",
     "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5095,7 +5095,7 @@
   },
   {
     "key": "Teman",
-    "text": "Talawan",
+    "text": "Teman",
     "english": "Teman",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5113,7 +5113,7 @@
   },
   {
     "key": "Omar",
-    "text": "Iyo",
+    "text": "Omar",
     "english": "Omar",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5203,7 +5203,7 @@
   },
   {
     "key": "Amalek",
-    "text": "Sia",
+    "text": "Amalek",
     "english": "Amalek",
     "notes": "Genesis 36:12",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "Sia",
+    "text": "Jeus",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5383,7 +5383,7 @@
   },
   {
     "key": "Tema",
-    "text": "Tma",
+    "text": "Tema",
     "english": "Tema",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5527,7 +5527,7 @@
   },
   {
     "key": "Midian",
-    "text": "Mananahom",
+    "text": "Midian",
     "english": "Midian",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) Mga Egiptohanon: Mga Salmo 105: 23",
+    "text": "1) Mga Egiptohanon: Salmo 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2) Mga Canaanhon: Josue 13: 3",
+    "text": "2) Mga Canaanhon: Josue 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "4) Mga Elamite: Esdras 4: 9",
+    "text": "4) Mga Elamihanon: Esdras 4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Etiopia [Cushite], 2 Hari 19:9",
+    "text": "7) Mga Etiopianhon [Cusanhon]: 2 Hari 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8) Mga Edomita: Numeros 20:14-17",
+    "text": "8) Mga Edomhanon: Numeros 20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) Mga Ammonite: Josue 12: 2",
+    "text": "10) Mga Ammonhanon: Josue 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) Amalekanhon: 1 Samuel 15:2",
+    "text": "12) Mga Amalekanhon: 1 Samuel 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) Mga Temanite: Job 42:7",
+    "text": "13) Mga Temanhanon: Job 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) Mga Jebusnon: Josue 15:63",
+    "text": "16) Mga Jebusihanon: Josue 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) Mga Lydiano: 1 Cronicas 1:17",
+    "text": "17) Mga taga-Lud: 1 Cronicas 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": "18) Ismaelita: Genesis 37:27",
+    "text": "18) Mga Ismaelinhon: Genesis 37:27",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) Amorihanon: Mga Maghuhukom 6:10",
+    "text": "19) Mga Amorihanon: Maghuhukom 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "Si Zilla",
+    "text": "Zila",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -7057,7 +7057,7 @@
   },
   {
     "key": "OmriTibni",
-    "text": "Omri ug Tibni",
+    "text": "Omri ug Tibni (nagdungan)",
     "english": "Omri and Tibni together",
     "notes": "4 years Omri and Tibni",
     "tag": "A6-A",
@@ -8083,7 +8083,7 @@
   },
   {
     "key": "daniel2_8",
-    "text": "Israel gisakop",
+    "text": "Nagmando sa Israel",
     "english": "Rules over Israel",
     "notes": "63 BCE",
     "tag": "B9",
@@ -8173,7 +8173,7 @@
   },
   {
     "key": "607BCE",
-    "text": "607 B.C.E.",
+    "text": "607 W.K.P.",
     "english": "607 B.C.E.",
     "notes": "accommodate for language",
     "tag": "B9",
@@ -8191,7 +8191,7 @@
   },
   {
     "key": "539BCE",
-    "text": "539 B.C.E.",
+    "text": "539 W.K.P.",
     "english": "539 B.C.E.",
     "notes": "systems in style:",
     "tag": "B9",
@@ -8209,7 +8209,7 @@
   },
   {
     "key": "537BCE",
-    "text": "537 B.C.E.",
+    "text": "537 W.K.P.",
     "english": "537 B.C.E.",
     "notes": ">>year 537 before time<<",
     "tag": "B9",
@@ -8227,7 +8227,7 @@
   },
   {
     "key": "331BCE",
-    "text": "331 B.C.E.",
+    "text": "331 W.K.P.",
     "english": "331 B.C.E.",
     "notes": "so they need a word",
     "tag": "B9",
@@ -8245,7 +8245,7 @@
   },
   {
     "key": "63BCE",
-    "text": "63 B.C.E.",
+    "text": "63 W.K.P.",
     "english": "63 B.C.E.",
     "notes": "prior to the year",
     "tag": "B9",
@@ -8263,7 +8263,7 @@
   },
   {
     "key": "70CE",
-    "text": "70 c.e.",
+    "text": "70 K.P.",
     "english": "70 C.E.",
     "notes": "and something",
     "tag": "B9",
@@ -8281,7 +8281,7 @@
   },
   {
     "key": "1914CE",
-    "text": "1914-1918 C.E.",
+    "text": "1914-1918 K.P.",
     "english": "1914-1918 C.E.",
     "notes": "after the year",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "Pinadayag 12: 9",
+    "text": "Pinadayag 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8317,7 +8317,7 @@
   },
   {
     "key": "affliction2",
-    "text": "Mga Buhat 7: 6",
+    "text": "Buhat 7:6",
     "english": "Acts 7:6",
     "notes": "",
     "tag": "scripture",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 BC",
+    "text": "770-256 W.K.P.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 B.C.E.",
+    "text": "1943 – 1513 W.K.P.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 KP",
+    "text": "25-220 K.P.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 KP",
+    "text": "368-581 K.P.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 KP",
+    "text": "420-589 K.P.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8443,7 +8443,7 @@
   },
   {
     "key": "Caligula",
-    "text": "Kalma",
+    "text": "Caligula",
     "english": "Caligula",
     "notes": "https://en.wikipedia.org/wiki/Caligula",
     "tag": "wiki",
@@ -8461,7 +8461,7 @@
   },
   {
     "key": "Nero",
-    "text": "Néron",
+    "text": "Nero",
     "english": "Nero",
     "notes": "https://en.wikipedia.org/wiki/Nero",
     "tag": "wiki",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Galba, Otho ug Vitellius (tuig sa upat nga emperador)",
+    "text": "Galba, Otho ug Vitellius (Tuig sa Upat ka Emperador)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8515,7 +8515,7 @@
   },
   {
     "key": "covid19",
-    "text": "Covid 19",
+    "text": "Covid-19",
     "english": "Covid-19",
     "notes": "https://en.wikipedia.org/wiki/COVID-19",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus Papyri",
+    "text": "Mga Papiro sa Oxyrhynchus",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8587,7 +8587,7 @@
   },
   {
     "key": "qing-dynasty_c",
-    "text": "Qing Dinastiya",
+    "text": "Dinastiya sa Qing",
     "english": "Qing dynasty",
     "notes": "https://en.wikipedia.org/wiki/Qing_dynasty",
     "tag": "wiki",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "Ming Dinastiya sa Imperial China",
+    "text": "Dinastiya sa Ming sa Imperyal nga China",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Song-Song",
+    "text": "Habagatang Song",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Northern Song",
+    "text": "Amihanang Song",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "Western Xia",
+    "text": "Kasadpang Xia",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8749,7 +8749,7 @@
   },
   {
     "key": "shang-dynasty_c",
-    "text": "Shang Dinastiya",
+    "text": "Dinastiya sa Shang",
     "english": "Shang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Shang_dynasty",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "Western Zhou",
+    "text": "Kasadpang Zhou",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "Western Han",
+    "text": "Kasadpang Han",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "Eastern Han",
+    "text": "Sidlakang Han",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8875,7 +8875,7 @@
   },
   {
     "key": "northern-dynasties_c",
-    "text": "Mga Dinuko sa Northern",
+    "text": "Amihanang mga Dinastiya",
     "english": "Northern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Northern_dynasties",
     "tag": "wiki",
@@ -8893,7 +8893,7 @@
   },
   {
     "key": "southern-dynasties_c",
-    "text": "Dinastante sa Southern",
+    "text": "Habagatang mga Dinastiya",
     "english": "Southern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Southern_dynasties",
     "tag": "wiki",
@@ -8911,7 +8911,7 @@
   },
   {
     "key": "tang-dynasty2_c",
-    "text": "Tang Dinastiya",
+    "text": "Dinastiya sa Tang",
     "english": "Tang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tang_dynasty",
     "tag": "wiki",
@@ -8929,7 +8929,7 @@
   },
   {
     "key": "byzantine_empire_c",
-    "text": "Byzantine Empire",
+    "text": "Imperyong Bisantino",
     "english": "Byzantine Empire",
     "notes": "https://en.wikipedia.org/wiki/Byzantine_Empire",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "GUPTA EMPIRE",
+    "text": "Imperyo sa Gupta",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "Abbasid caliphate",
+    "text": "Kalipato sa Abbasid",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9055,7 +9055,7 @@
   },
   {
     "key": "Mamluk_c",
-    "text": "Mamluk Sultanate",
+    "text": "Sultanato sa Mamluk",
     "english": "Mamluk Sultanate",
     "notes": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
     "tag": "wiki",
@@ -9073,7 +9073,7 @@
   },
   {
     "key": "Al-Ghazali",
-    "text": "Al-ghazali",
+    "text": "Al-Ghazali",
     "english": "Al-Ghazali",
     "notes": "https://en.wikipedia.org/wiki/Al-Ghazali",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "Dê Dinastiya",
+    "text": "Dinastiya sa Lê",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Revival Lê Dinastiya",
+    "text": "Mga Ginoong Trịnh ug mga Ginoong Nguyễn",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",

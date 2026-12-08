@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000年嘅人類歷史可視化",
+    "text": "人類歷史6,000年——時間線",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "人類大事記",
+    "text": "公元前4000年至今嘅人類歷史時間線",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "B.C.E.",
+    "text": "公元前",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "C.E.",
+    "text": "公元",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -145,7 +145,7 @@
   },
   {
     "key": "to",
-    "text": "自",
+    "text": "至",
     "english": "to",
     "notes": "",
     "tag": "text",
@@ -163,7 +163,7 @@
   },
   {
     "key": "Deluge",
-    "text": "洪水",
+    "text": "大洪水",
     "english": "Deluge",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "公元前1513年尼散至公元前1034年",
+    "text": "公元前1513年尼散月至公元前1034年西弗月",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "耶穌在公元29年秋天施洗。",
+    "text": "耶穌喺公元29年秋天受浸",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "評委時間",
+    "text": "士師時代",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "聖殿建成前479年–列王紀上6：1",
+    "text": "直到開始建造聖殿共479年——列王紀上6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "彌賽亞69周–但以理書9：25",
+    "text": "彌賽亞到來有69個七——但以理書9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "服侍耶穌3.5年，于公元33年尼散月14日被處決。",
+    "text": "耶穌傳道3.5年，於公元33年尼散月14日被處決",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "公元前607年至公元前537年–70年（耶利米書25：11）",
+    "text": "公元前607年至公元前537年–70年（耶利米書25:11）",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -451,7 +451,7 @@
   },
   {
     "key": "exile2",
-    "text": "流亡",
+    "text": "被擄",
     "english": "Exile",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7次–2520年到彌賽亞王國，公元1914年（但以理書4：23）",
+    "text": "七期——2520年至公元1914年彌賽亞王國建立（但以理書4:23）",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -541,7 +541,7 @@
   },
   {
     "key": "joshua",
-    "text": "110岁",
+    "text": "110歲",
     "english": "110 years",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "保羅嘅第一次傳教之旅，約公元47-48年，與巴拿巴同约翰·马可",
+    "text": "保羅嘅第一次傳教之旅，約公元47-48年，與巴拿巴同約翰·馬可",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "安提阿嘅割礼問題，約公元49年喺耶路撒冷舉行嘅會議",
+    "text": "安提阿嘅割禮問題，約公元49年喺耶路撒冷舉行嘅會議",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "保羅第一次被囚禁喺罗马，約公元59-61年",
+    "text": "保羅第一次被囚禁喺羅馬，約公元59-61年",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "保羅第二次被囚禁在羅馬，約公元65年，提摩太后書，保羅被處決",
+    "text": "保羅第二次喺羅馬被囚禁，約公元65年，寫成《提摩太後書》，保羅被處決",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "公元前1513年尼散月14日出埃及記",
+    "text": "公元前1513年尼散月14日出離埃及",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "公元前740年撒玛利亚被亞述摧毀",
+    "text": "公元前740年撒馬利亞被亞述摧毀",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "公元前607年，巴比倫在耶路撒冷分裂390年後，耶路撒冷被巴比倫摧毀（以西結書4：5）",
+    "text": "公元前607年，巴比倫喺王國分裂390年後摧毀耶路撒冷（以西結書4:5）",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "公元70年罗马喺提图斯統治下摧毀耶路撒冷",
+    "text": "公元70年羅馬喺提圖斯統治下摧毀耶路撒冷",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "萬國時代的終結，神嘅國度開始喺天上統治公元1914年",
+    "text": "列國嘅時期滿了（路加福音21:24），上帝嘅王國於公元1914年喺天上開始統治",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "杰罗姆（ Jerome ）完成嘅通俗譯本（聖經嘅拉丁文譯本）約公元405年",
+    "text": "耶柔米（Jerome）完成嘅通俗譯本（聖經嘅拉丁文譯本）約公元405年",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "古腾堡聖經印刷1455年",
+    "text": "古騰堡聖經印刷1455年",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "1516年鹿特丹嘅德西德里乌斯·伊拉斯杓（ Desiderius Erasmus ）出版嘅基督教希臘語聖經嘅希臘文本",
+    "text": "1516年鹿特丹嘅伊拉斯謨（Desiderius Erasmus）出版《希臘語經卷》希臘語文本",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "Tyndale 1536年嘅英文聖經翻譯",
+    "text": "廷代爾（Tyndale）1536年英文聖經譯本",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "欽定版聖經1611",
+    "text": "英王欽定本聖經 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "耶穌在公元29年開始服侍（路加福音3：1,21）",
+    "text": "耶穌喺公元29年開始傳道（路加福音3:1, 21）",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "周中≤停止獻祭桎梏但以理書9：27",
+    "text": "一七之半「祭祀同供獻止息」（但以理書9:27）",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "哥尼流在公元36年70周結束時受洗（但以理書9：24）。",
+    "text": "哥尼流喺公元36年70個七結束時受浸（但以理書9:24）",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf於1844年發現咗4世紀嘅西奈抄本",
+    "text": "蒂申多夫（Tischendorf）於1844年發現咗4世紀嘅西奈抄本",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "七十士譯本LXX翻譯",
+    "text": "《七十子譯本》（LXX）譯成",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "1879年出版了第一期《錫安的守望台和基督同系的先驅》",
+    "text": "1879年出版第一期《錫安嘅守望台與基督臨在的先驅》",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "聖經研究者取了一個新名字——耶和華見證人。 1931年，俄亥俄州哥伦布市",
+    "text": "1931年喺俄亥俄州哥倫布市，聖經研究者採用新名稱——耶和華見證人（以賽亞書43:10, 12）",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "1960年6月18日，《聖經新世界譯本》在英國曼徹斯特出版",
+    "text": "1960年6月18日，《聖經新世界譯本》喺英國曼徹斯特發行，喺聖經多處恢復使用耶和華呢個名字",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "2013年年會上修訂嘅《聖經新世界譯本》",
+    "text": "2013年年會發行修訂版《聖經新世界譯本》，專為數碼及網上使用而優化",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "列宁格勒抄本，寫於開羅，公元1008年",
+    "text": "列寧格勒抄本，公元1008年寫於開羅",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "約翰在公元96-98年被擄到拔摩島時寫下了“啟示錄”。",
+    "text": "約翰喺公元96-98年被放逐到拔摩島期間寫下《啟示錄》",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "佛陀–悉达多·乔达摩c.563-c.483 B.C.E",
+    "text": "佛陀——悉達多·喬達摩，約公元前563-483年",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "希吉拉-麥加之旅到麥地622年7月16日",
+    "text": "希吉拉（遷徙）——從麥加到麥地那，622年7月16日",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "公元前1553年，摩西必須逃離埃及——出埃及記2：15，使徒行傳7：23",
+    "text": "公元前1553年，摩西必須逃離埃及——出埃及記2:15，使徒行傳7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "約瑟在17歲時被賣為奴隸——創世記37：2",
+    "text": "約瑟在17歲時被賣為奴隸——創世記37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400年的苦難（使徒行傳7：6）—以實瑪利，公元前1913年，公元前",
+    "text": "400年受苦期（使徒行傳7:6）——以實瑪利，公元前1913年",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "亞歷山大大帝（但以理書11：3 ）",
+    "text": "亞歷山大大帝（但以理書11:3）",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "居魯士大帝，岡比西斯二世，大流士一世公元前490年，薛西斯一世公元前480年（以斯帖嘅老公，但以理書11：2 ）",
+    "text": "居魯士大帝，岡比西斯二世，大流士一世公元前490年，薛西斯一世公元前480年（以斯帖嘅老公，但以理書11:2）",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "塞琉古一世尼卡托（ v5 ）敘利亞到安條克三世（ v10 ）同塞琉古四世（ v18,19 ）落到屋大維（ v20 ）同提比略（ v21-24 ）",
+    "text": "塞琉古一世尼卡托（第5節）敘利亞到安提阿古三世（第10節）同塞琉古四世（第18、19節），直到屋大維（第20節）同提比略（第21-24節）",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1513,7 +1513,7 @@
   },
   {
     "key": "king_north1",
-    "text": "北方之王",
+    "text": "北方王",
     "english": "King of the North",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "托勒密一世、二世、三世、四世（ 11、12節）、五世（ 15節、16節）到公元前31年嘅戰鬥Actium",
+    "text": "托勒密一世、二世、三世、四世（第11、12節）、五世（第15、16節）至公元前31年亞克興戰役",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1549,7 +1549,7 @@
   },
   {
     "key": "king_south1",
-    "text": "南方之王",
+    "text": "南方王",
     "english": "King of the South",
     "notes": "",
     "tag": "text",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "1870年大英帝国嘅，1914年以來嘅英美世界強國",
+    "text": "1870年大英帝國，1914年以來嘅英美世界強國",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1585,7 +1585,7 @@
   },
   {
     "key": "king_south3",
-    "text": "南方之王",
+    "text": "南方王",
     "english": "King of the South",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "德國與威廉一世皇帝1871 （v28）、1914 （v29）、1935 （v30b）、1939 （v31a）",
+    "text": "德國與威廉一世皇帝1871（第28節）、1914（第29節）、1935（第30節下）、1939（第31節上）",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "蘇聯1945-1991 （但以理書11：32-39,40b，41 ）",
+    "text": "蘇聯1945-1991（但以理書11:32-39, 40b, 41）",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "俄羅斯自2017年以來（ w20 May ）",
+    "text": "俄羅斯自2017年起（《守望台》2020年5月號）",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "基督的同在，事物制度的終結（馬太福音24：3），末世（提摩太后書3：1）",
+    "text": "基督的同在，事物制度的終結（馬太福音24:3），末後的日子（提摩太後書3:1）",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1693,7 +1693,7 @@
   },
   {
     "key": "time_of_end2",
-    "text": "最後幾日",
+    "text": "最後的日子",
     "english": "Last days",
     "notes": "",
     "tag": "text",
@@ -1711,7 +1711,7 @@
   },
   {
     "key": "suryavarman2",
-    "text": "苏里亚跋摩二世國王建造吳哥窟1113-1150",
+    "text": "蘇利耶跋摩二世國王建造吳哥窟1113-1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1747,7 +1747,7 @@
   },
   {
     "key": "babel",
-    "text": "巴别塔建成",
+    "text": "巴別塔建成",
     "english": "Tower of Babel built",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400年受害",
+    "text": "400年受苦期",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "罗塞塔石碑公元前196年",
+    "text": "羅塞塔石碑公元前196年",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "希罗多德約公元前484年–約公元前425年，撰寫《歷史》",
+    "text": "希羅多德約公元前484年–約公元前425年，撰寫《歷史》",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "亚里士多德384–公元前322年",
+    "text": "亞里士多德 公元前384-322年",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "托勒密c 100–c. 170 C.E.",
+    "text": "托勒密 約公元100-170年",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "柏拉图約公元前427年–約公元前348年",
+    "text": "柏拉圖約公元前427年–約公元前348年",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "苏格拉底約公元前470年–約公元前399年",
+    "text": "蘇格拉底約公元前470年–約公元前399年",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "西塞罗公元前106-43年",
+    "text": "西塞羅公元前106-43年",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "約公元前590年嘅拉奇字母",
+    "text": "拉吉書信 約公元前590年",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "拉奇浮雕，約公元前681年",
+    "text": "拉吉浮雕，約公元前681年",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "吉爾伽美什史詩（Són-lóqi-unninni）",
+    "text": "吉爾伽美什史詩（Sîn-lēqi-unninni）",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705吴周",
+    "text": "690-705 武周",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2251,7 +2251,7 @@
   },
   {
     "key": "tang-dynasty1_c",
-    "text": "柄腳",
+    "text": "唐",
     "english": "Tang",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "巩河攝政公元前841-828年",
+    "text": "共和行政 公元前841-828年",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "希西屋企擴建西罗亚隧道",
+    "text": "希西家擴建西羅亞水道",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "但以理書2：33緊，41-43嘅預言中，英美人以鐵腳與粘土混合為象徵",
+    "text": "喺但以理書2:33, 41-43嘅預言中，英美世界強國由混著泥土嘅鐵腳所象徵",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "Manetho寫道Aegyptiaca",
+    "text": "曼內托撰寫《埃及史》（Aegyptiaca）",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "大巴比倫的毀滅（啟示錄17：3,15-18;18：9,10）",
+    "text": "大巴比倫的毀滅（啟示錄17:3, 15-18; 18:9, 10）",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "「和平同安全！」 （帖撒羅尼迦前書5:3，呢個係其中一個可能性， QfR 26/2，25/11）",
+    "text": "「平安穩妥！」（帖撒羅尼迦前書5:3，呢個係其中一個可能性，《讀者來函》26/2, 25/11）",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "瑪各歌革的攻擊（以西結書38：1,2,9-12,18-23）",
+    "text": "瑪歌革地的歌革發動攻擊（以西結書38:1, 2, 9-12, 18-23）",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "地上的居民將受到審判，將綿羊和山羊分開（馬太福音25：31-33）",
+    "text": "地上的居民受審判，把綿羊同山羊分開（馬太福音25:31-33）",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "王國統治者聚會 ( 馬太福音 24 : 31 ; 哥林多前書 15 : 50-53 ; 塞薩洛尼亞 4: 15-17)",
+    "text": "王國統治者聚集（馬太福音24:31；哥林多前書15:50-53；帖撒羅尼迦前書4:15-17）",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "阿馬德多之戰 ( 啟示錄 16 : 14,16 ; 以賽亞書 13: 9 ; 彼得前書 3: 12)",
+    "text": "哈米吉多頓大戰（啟示錄16:14, 16；以賽亞書13:9；彼得後書3:12）",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "神國開 1000 年統治 ( 啟示錄 5 : 9,10 ; 20 : 4,6 )",
+    "text": "上帝嘅王國開始1000年統治（啟示錄5:9, 10；20:4, 6）",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "一眾人群捱過阿瑪吉多頓 ( 啟示錄 7: 9,14 ; 詩篇 37: 9-11 )",
+    "text": "大群人渡過哈米吉多頓（啟示錄7:9, 14；詩篇37:9-11）",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "過去 2000 年，世界人口係幾十億",
+    "text": "過去2000年世界人口（以十億計）",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "聖羅馬帝國 – 1512 年後，被稱為德國民族聖羅馬帝國",
+    "text": "神聖羅馬帝國——1512年後稱為德意志民族神聖羅馬帝國",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": "瑪雅文明 – 經典時期",
+    "text": "瑪雅文明——古典時期",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "瑪雅文明 – 經典後時期",
+    "text": "瑪雅文明——後古典時期",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "美洲最大嘅城市，金字塔係建造 c. 200 C.E.",
+    "text": "美洲最大城市，金字塔建於約公元200年",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "迪奧尼西修斯 · 埃克斯古斯，安諾 · 多米尼發明家",
+    "text": "狄奧尼西烏斯·埃克西古斯，公元紀年（Anno Domini）創立者",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "烏馬雅",
+    "text": "倭馬亞王朝",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III 王朝 𝋀𒀕𒆠",
+    "text": "烏爾第三王朝 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "哈穆拉比 𒄩 𝄠 𝊏",
+    "text": "漢謨拉比 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "阿爾 - 克瓦利茲米寫道阿爾 · 賈布爾 ( 代數 )",
+    "text": "花拉子米撰寫《代數》（Al-Jabr）",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": "阿扎爾大學係開羅成立",
+    "text": "艾資哈爾大學喺開羅成立",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": "伊本新浪或阿維塞納",
+    "text": "伊本·西那（阿維森納）",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": "壽命 75 歲",
+    "text": "預期壽命75年",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430 歲：出埃及記 12 : 41 ，加拉太書 3 : 17",
+    "text": "430年：出埃及記12:41，加拉太書3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "計算由瑪雅曆開始 8 月 11 日 ,3114 年公元前 3114 年。",
+    "text": "推算嘅瑪雅曆起始日：公元前3114年8月11日",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "c . 2070 – c 。公元前 1600 年 ;時代先係西周時期暗示",
+    "text": "約公元前2070-1600年；該時代最早見於西周時期記載",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "中國中國王朝",
+    "text": "中國夏朝",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "9 月 3 日，公元前 32 年。",
+    "text": "公元前32年9月3日",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "約瑟同雅各喺埃及團聚 – 公元前 1728 年（世代 45 : 11 ； 47 : 9 ）",
+    "text": "約瑟同雅各喺埃及團聚——公元前1728年（創世記45:11; 47:9）",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": "丹尼爾 11 嘅南方王",
+    "text": "但以理書11章嘅南方王",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "北從丹尼爾 11",
+    "text": "但以理書11章嘅北方王",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "丹尼爾 2 嘅鐵腳",
+    "text": "但以理書2章嘅鐵腿",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "阿根廷科德克斯 c. 505",
+    "text": "《銀抄本》（Codex Argenteus）約公元505年",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2953,7 +2953,7 @@
   },
   {
     "key": "nguyen_dynasty_c",
-    "text": "古伊 · 納",
+    "text": "阮朝",
     "english": "Nguyễn",
     "notes": "2025-09-20",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "阿勒波科德克斯 c. 920",
+    "text": "《阿勒頗抄本》約公元920年",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "破壞者王國與阿蘭斯 435-534",
+    "text": "汪達爾人與阿蘭人王國 435–534",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "c . 481/509 – 843, 梅羅文人到 751, 之後係卡羅林人",
+    "text": "約481/509–843年，墨洛溫王朝至751年，其後為加洛林王朝",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3115,7 +3115,7 @@
   },
   {
     "key": "black_death",
-    "text": "黑色死亡 1346-1353",
+    "text": "黑死病 1346-1353",
     "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "大災難（馬可福音13：19; 但以理書12：1; 馬太福音24：21,22）",
+    "text": "大患難（馬可福音13:19；但以理書12:1；馬太福音24:21, 22）",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "呢條時間綫創建于2023年，係人類歷史上最熱的一年，也是過去125,000年",
+    "text": "呢條時間線製作於2023年，係人類歷史同過去125,000年來最熱嘅一年",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3223,7 +3223,7 @@
   },
   {
     "key": "Seth",
-    "text": "賽斯",
+    "text": "塞特",
     "english": "Seth",
     "notes": "Luke 3:38",
     "tag": "bible",
@@ -3241,7 +3241,7 @@
   },
   {
     "key": "Enosh",
-    "text": "以諾什",
+    "text": "以挪士",
     "english": "Enosh",
     "notes": "Luke 3:38",
     "tag": "bible",
@@ -3259,7 +3259,7 @@
   },
   {
     "key": "Kenan",
-    "text": "凱南",
+    "text": "該南",
     "english": "Kenan (Cainan)",
     "notes": "Genesis 5:12; Luke 3:37",
     "tag": "bible",
@@ -3277,7 +3277,7 @@
   },
   {
     "key": "Mahalalel",
-    "text": "马哈拉雷尔",
+    "text": "瑪勒列",
     "english": "Mahalalel (Mahalaleel)",
     "notes": "Genesis 5:15; Luke 3:37",
     "tag": "bible",
@@ -3295,7 +3295,7 @@
   },
   {
     "key": "Jared",
-    "text": "杰瑞德",
+    "text": "雅列",
     "english": "Jared",
     "notes": "Luke 3:37",
     "tag": "bible",
@@ -3313,7 +3313,7 @@
   },
   {
     "key": "Enoch",
-    "text": "諾",
+    "text": "以諾",
     "english": "Enoch",
     "notes": "Luke 3:37",
     "tag": "bible",
@@ -3367,7 +3367,7 @@
   },
   {
     "key": "Noah",
-    "text": "諾亞",
+    "text": "挪亞",
     "english": "Noah",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3403,7 +3403,7 @@
   },
   {
     "key": "Arpachshad",
-    "text": "阿帕赫沙德",
+    "text": "亞法撒",
     "english": "Arpachshad",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3421,7 +3421,7 @@
   },
   {
     "key": "Shelah",
-    "text": "希拉",
+    "text": "示拉",
     "english": "Shelah",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3439,7 +3439,7 @@
   },
   {
     "key": "Eber",
-    "text": "埃伯",
+    "text": "希伯",
     "english": "Eber",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3457,7 +3457,7 @@
   },
   {
     "key": "Peleg",
-    "text": "佩莱格",
+    "text": "法勒",
     "english": "Peleg",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3475,7 +3475,7 @@
   },
   {
     "key": "Reu",
-    "text": "魯",
+    "text": "呂吳",
     "english": "Reu",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3493,7 +3493,7 @@
   },
   {
     "key": "Serug",
-    "text": "塞魯格",
+    "text": "西鹿",
     "english": "Serug",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3511,7 +3511,7 @@
   },
   {
     "key": "Nahor",
-    "text": "纳霍尔",
+    "text": "拿鶴",
     "english": "Nahor",
     "notes": "Luke 3:34; Genesis 11:24",
     "tag": "bible",
@@ -3529,7 +3529,7 @@
   },
   {
     "key": "Terah",
-    "text": "佢拉",
+    "text": "他拉",
     "english": "Terah",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3547,7 +3547,7 @@
   },
   {
     "key": "Abraham",
-    "text": "亚伯拉罕",
+    "text": "亞伯拉罕",
     "english": "Abraham",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3565,7 +3565,7 @@
   },
   {
     "key": "Isaac",
-    "text": "艾萨克",
+    "text": "以撒",
     "english": "Isaac",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3601,7 +3601,7 @@
   },
   {
     "key": "Joseph",
-    "text": "約瑟夫",
+    "text": "約瑟",
     "english": "Joseph",
     "notes": "Genesis 37:2",
     "tag": "bible",
@@ -3637,7 +3637,7 @@
   },
   {
     "key": "Othniel",
-    "text": "奥特尼尔",
+    "text": "俄陀聶",
     "english": "Othniel",
     "notes": "Judges 3:9-11",
     "tag": "bible",
@@ -3655,7 +3655,7 @@
   },
   {
     "key": "Ehud",
-    "text": "埃胡德",
+    "text": "以笏",
     "english": "Ehud",
     "notes": "Judges 3:15-18",
     "tag": "bible",
@@ -3673,7 +3673,7 @@
   },
   {
     "key": "Shamgar",
-    "text": "沙姆加尔",
+    "text": "珊迦",
     "english": "Shamgar",
     "notes": "Judges 3:31",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "波利克",
+    "text": "巴拉、底波拉、雅億",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3709,7 +3709,7 @@
   },
   {
     "key": "Gideon",
-    "text": "吉迪恩",
+    "text": "基甸",
     "english": "Gideon",
     "notes": "Judges 7:1",
     "tag": "bible",
@@ -3727,7 +3727,7 @@
   },
   {
     "key": "Tola",
-    "text": "托拉",
+    "text": "陀拉",
     "english": "Tola",
     "notes": "Judges 10:1",
     "tag": "bible",
@@ -3745,7 +3745,7 @@
   },
   {
     "key": "Jair",
-    "text": "迨",
+    "text": "崖珥",
     "english": "Jair",
     "notes": "Judges 10:3",
     "tag": "bible",
@@ -3763,7 +3763,7 @@
   },
   {
     "key": "Jephthah",
-    "text": "耶弗佢",
+    "text": "耶弗他",
     "english": "Jephthah",
     "notes": "Judges 11:1",
     "tag": "bible",
@@ -3781,7 +3781,7 @@
   },
   {
     "key": "Ibzan",
-    "text": "伊布讚",
+    "text": "以比讚",
     "english": "Ibzan",
     "notes": "Judges 12:8",
     "tag": "bible",
@@ -3799,7 +3799,7 @@
   },
   {
     "key": "Elon",
-    "text": "伊隆",
+    "text": "以倫",
     "english": "Elon",
     "notes": "Judges 12:11",
     "tag": "bible",
@@ -3817,7 +3817,7 @@
   },
   {
     "key": "Abdon",
-    "text": "阿布頓",
+    "text": "押頓",
     "english": "Abdon",
     "notes": "Judges 12:13",
     "tag": "bible",
@@ -3853,7 +3853,7 @@
   },
   {
     "key": "Samuel",
-    "text": "塞缪尔",
+    "text": "撒母耳",
     "english": "Samuel",
     "notes": "1 Samuel 1:20",
     "tag": "bible",
@@ -3907,7 +3907,7 @@
   },
   {
     "key": "Solomon",
-    "text": "索洛莫",
+    "text": "所羅門",
     "english": "Solomon",
     "notes": "1 Kings 2:1",
     "tag": "bible",
@@ -3925,7 +3925,7 @@
   },
   {
     "key": "Malachi",
-    "text": "玛拉基",
+    "text": "瑪拉基",
     "english": "Malachi",
     "notes": "Malachi 1:1; bible book ",
     "tag": "bible",
@@ -3943,7 +3943,7 @@
   },
   {
     "key": "Ruth",
-    "text": "露絲",
+    "text": "路得",
     "english": "Ruth",
     "notes": "Ruth 1:4; bible book ",
     "tag": "bible",
@@ -3961,7 +3961,7 @@
   },
   {
     "key": "Ezra",
-    "text": "艾拉",
+    "text": "以斯拉",
     "english": "Ezra",
     "notes": "Ezra 7:1; bible book ",
     "tag": "bible",
@@ -3997,7 +3997,7 @@
   },
   {
     "key": "Esther",
-    "text": "以斯帖記",
+    "text": "以斯帖",
     "english": "Esther",
     "notes": "Esther 2:7; bible book ",
     "tag": "bible",
@@ -4015,7 +4015,7 @@
   },
   {
     "key": "Job",
-    "text": "工作",
+    "text": "約伯",
     "english": "Job",
     "notes": "Job 1:1; bible book ",
     "tag": "bible",
@@ -4051,7 +4051,7 @@
   },
   {
     "key": "joshua2",
-    "text": "乔舒亚",
+    "text": "約書亞",
     "english": "Joshua",
     "notes": "Exodus 17:14",
     "tag": "bible",
@@ -4069,7 +4069,7 @@
   },
   {
     "key": "caleb2",
-    "text": "凱勒",
+    "text": "迦勒",
     "english": "Caleb",
     "notes": "Numbers 13:30",
     "tag": "bible",
@@ -4087,7 +4087,7 @@
   },
   {
     "key": "Augustus",
-    "text": "奥古斯都",
+    "text": "奧古斯都",
     "english": "Augustus",
     "notes": "Luke 2:1",
     "tag": "bible",
@@ -4123,7 +4123,7 @@
   },
   {
     "key": "Claudius",
-    "text": "克劳迪斯",
+    "text": "革老丟",
     "english": "Claudius",
     "notes": "Acts 11:28",
     "tag": "bible",
@@ -4159,7 +4159,7 @@
   },
   {
     "key": "jehoiada",
-    "text": "約何亞達",
+    "text": "耶何亞達",
     "english": "Jehoiada",
     "notes": "2 Kings 11:4",
     "tag": "bible",
@@ -4195,7 +4195,7 @@
   },
   {
     "key": "Zerubbabel",
-    "text": "所罗巴伯（路加福音3：27 ）",
+    "text": "所羅巴伯（路加福音3:27）",
     "english": "Zerubbabel (Luke 3:27)",
     "notes": "Luke 3:27",
     "tag": "bible",
@@ -4249,7 +4249,7 @@
   },
   {
     "key": "Sarah",
-    "text": "莎拉",
+    "text": "撒拉",
     "english": "Sarah",
     "notes": "Isaiah 51:2; 2008-1881 BCE – 127 years",
     "tag": "bible",
@@ -4303,7 +4303,7 @@
   },
   {
     "key": "Reumah",
-    "text": "鲁玛",
+    "text": "利瑪",
     "english": "Reumah",
     "notes": "Genesis 22:24; Concubine – 4 sons",
     "tag": "bible",
@@ -4321,7 +4321,7 @@
   },
   {
     "key": "Milcah",
-    "text": "米尔卡",
+    "text": "密迦",
     "english": "Milcah",
     "notes": "Genesis 22:20; 8 sons (Bethuel and 7 more)",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "好多",
+    "text": "羅得",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4357,7 +4357,7 @@
   },
   {
     "key": "Ammon",
-    "text": "Ben-ammi （阿蒙）",
+    "text": "便亞米（亞捫）",
     "english": "Ben-ammi (Ammon)",
     "notes": "Genesis 19:38",
     "tag": "bible",
@@ -4375,7 +4375,7 @@
   },
   {
     "key": "Bethuel",
-    "text": "貝休爾",
+    "text": "彼土利",
     "english": "Bethuel",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4393,7 +4393,7 @@
   },
   {
     "key": "Rebekah",
-    "text": "麗貝卡",
+    "text": "利百加",
     "english": "Rebekah",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4447,7 +4447,7 @@
   },
   {
     "key": "Rachel",
-    "text": "瑞秋",
+    "text": "拉結",
     "english": "Rachel",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4465,7 +4465,7 @@
   },
   {
     "key": "Bilhah",
-    "text": "比爾哈",
+    "text": "辟拉",
     "english": "Bilhah",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4483,7 +4483,7 @@
   },
   {
     "key": "Zilpah",
-    "text": "齐尔帕",
+    "text": "悉帕",
     "english": "Zilpah",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4501,7 +4501,7 @@
   },
   {
     "key": "Reuben",
-    "text": "魯本",
+    "text": "流便",
     "english": "Reuben",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4519,7 +4519,7 @@
   },
   {
     "key": "Simeon",
-    "text": "緬",
+    "text": "西緬",
     "english": "Simeon",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4537,7 +4537,7 @@
   },
   {
     "key": "Levi",
-    "text": "利瓦伊",
+    "text": "利未",
     "english": "Levi",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4591,7 +4591,7 @@
   },
   {
     "key": "Zebulun",
-    "text": "澤布倫",
+    "text": "西布倫",
     "english": "Zebulun",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4609,7 +4609,7 @@
   },
   {
     "key": "Dinah",
-    "text": "黛娜",
+    "text": "底拿",
     "english": "Dinah",
     "notes": "Genesis 34:1",
     "tag": "bible",
@@ -4717,7 +4717,7 @@
   },
   {
     "key": "Benjamin",
-    "text": "本傑明",
+    "text": "便雅憫",
     "english": "Benjamin",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4735,7 +4735,7 @@
   },
   {
     "key": "Dan",
-    "text": "擔",
+    "text": "但",
     "english": "Dan",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4753,7 +4753,7 @@
   },
   {
     "key": "Naphtali",
-    "text": "萘鞘利",
+    "text": "拿弗他利",
     "english": "Naphtali",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4771,7 +4771,7 @@
   },
   {
     "key": "Gad",
-    "text": "迨",
+    "text": "迦得",
     "english": "Gad",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "阿瑟",
+    "text": "亞設",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "烏茲、布兹、凯缪尔、",
+    "text": "烏斯、布斯、基穆理、",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "切塞德，哈佐，",
+    "text": "基薛、哈瑣、",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "皮尔达什，吉德拉夫",
+    "text": "必達、益拉",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "特巴",
+    "text": "提巴",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "加汉姆",
+    "text": "迦含",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "塔哈什",
+    "text": "他轄",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "馬加",
+    "text": "瑪迦",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "玛哈拉特/",
+    "text": "瑪哈拉/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "基礎·數學",
+    "text": "巴實抹",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "鲁埃尔",
+    "text": "流珥",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -4987,7 +4987,7 @@
   },
   {
     "key": "Nahath",
-    "text": "那哈特",
+    "text": "拿哈",
     "english": "Nahath",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5005,7 +5005,7 @@
   },
   {
     "key": "Zerah",
-    "text": "泽拉",
+    "text": "謝拉",
     "english": "Zerah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "米扎",
+    "text": "米撒",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "阿达",
+    "text": "亞黛",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5095,7 +5095,7 @@
   },
   {
     "key": "Teman",
-    "text": "特曼",
+    "text": "提幔",
     "english": "Teman",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5113,7 +5113,7 @@
   },
   {
     "key": "Omar",
-    "text": "奥马尔",
+    "text": "阿抹",
     "english": "Omar",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5131,7 +5131,7 @@
   },
   {
     "key": "Zepho",
-    "text": "澤福",
+    "text": "洗坡",
     "english": "Zepho",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "肯纳兹",
+    "text": "基納斯",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": "科拉，加塔姆",
+    "text": "可拉、迦坦",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5203,7 +5203,7 @@
   },
   {
     "key": "Amalek",
-    "text": "亞瑪力人",
+    "text": "亞瑪力",
     "english": "Amalek",
     "notes": "Genesis 36:12",
     "tag": "bible",
@@ -5221,7 +5221,7 @@
   },
   {
     "key": "Oholibamah",
-    "text": "奥霍利巴马",
+    "text": "奧何利巴瑪",
     "english": "Oholibamah",
     "notes": "Genesis 36:14, 18",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "杰什",
+    "text": "耶烏施",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "贾拉姆",
+    "text": "雅蘭",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5275,7 +5275,7 @@
   },
   {
     "key": "Nebaioth",
-    "text": "尼拜奧特",
+    "text": "尼拜約",
     "english": "Nebaioth",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5293,7 +5293,7 @@
   },
   {
     "key": "Kedar",
-    "text": "凱達爾",
+    "text": "基達",
     "english": "Kedar",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5311,7 +5311,7 @@
   },
   {
     "key": "Mishma",
-    "text": "米什玛",
+    "text": "米施瑪",
     "english": "Mishma",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "阿德比爾，米布薩姆",
+    "text": "亞德別、米比桑",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": "杜馬，馬薩",
+    "text": "度瑪、瑪撒",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "哈達德",
+    "text": "哈達",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5383,7 +5383,7 @@
   },
   {
     "key": "Tema",
-    "text": "特馬",
+    "text": "提瑪",
     "english": "Tema",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "杰图尔",
+    "text": "伊突",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5419,7 +5419,7 @@
   },
   {
     "key": "Naphish",
-    "text": "纳菲什",
+    "text": "拿非施",
     "english": "Naphish",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "凯德玛",
+    "text": "基底瑪",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "凱圖拉",
+    "text": "基杜拉",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5473,7 +5473,7 @@
   },
   {
     "key": "Zimran",
-    "text": "齊姆蘭",
+    "text": "辛蘭",
     "english": "Zimran",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "約克山",
+    "text": "約珊",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5509,7 +5509,7 @@
   },
   {
     "key": "Medan",
-    "text": "曼丹",
+    "text": "米但",
     "english": "Medan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5527,7 +5527,7 @@
   },
   {
     "key": "Midian",
-    "text": "米迪安",
+    "text": "米甸",
     "english": "Midian",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": "伊什巴克",
+    "text": "伊施巴",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "舒亞",
+    "text": "書亞",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5581,7 +5581,7 @@
   },
   {
     "key": "Timna",
-    "text": "蒂姆納",
+    "text": "亭納",
     "english": "Timna",
     "notes": "Genesis 36:12; 1 Chronicles 1:36",
     "tag": "bible",
@@ -5599,7 +5599,7 @@
   },
   {
     "key": "life-expectancy2",
-    "text": "( 詩篇 90 : 10 )",
+    "text": "（詩篇90:10）",
     "english": "(Psalm 90:10)",
     "notes": "Psalm 90:10",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "火腿",
+    "text": "含",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5653,7 +5653,7 @@
   },
   {
     "key": "Sidon",
-    "text": "錫頓",
+    "text": "西頓",
     "english": "Sidon",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5671,7 +5671,7 @@
   },
   {
     "key": "Heth",
-    "text": "希斯",
+    "text": "赫",
     "english": "Heth",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5689,7 +5689,7 @@
   },
   {
     "key": "Jebusite",
-    "text": "耶布斯蒂",
+    "text": "耶布斯人",
     "english": "Jebusite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": "阿摩利人",
+    "text": "亞摩利人",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "吉加西特",
+    "text": "革迦撒人",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "希維特",
+    "text": "希未人",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "阿克特",
+    "text": "亞基人",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "西洋人",
+    "text": "西尼人",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "阿瓦迪特",
+    "text": "亞瓦底人",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "澤馬里特",
+    "text": "洗瑪利人",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "哈馬蒂特",
+    "text": "哈馬人",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5851,7 +5851,7 @@
   },
   {
     "key": "Cush",
-    "text": "擠塞",
+    "text": "古實",
     "english": "Cush",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5869,7 +5869,7 @@
   },
   {
     "key": "Nimrod",
-    "text": "尼姆羅德",
+    "text": "寧錄",
     "english": "Nimrod",
     "notes": "Genesis 10:8",
     "tag": "bible",
@@ -5887,7 +5887,7 @@
   },
   {
     "key": "Mizraim",
-    "text": "米茲拉姆",
+    "text": "麥西",
     "english": "Mizraim",
     "notes": "Genesis 10:13",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "卡斯魯",
+    "text": "加斯路希",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5923,7 +5923,7 @@
   },
   {
     "key": "Japheth",
-    "text": "賈菲斯",
+    "text": "雅弗",
     "english": "Japheth",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5941,7 +5941,7 @@
   },
   {
     "key": "Asshur",
-    "text": "阿屎忽",
+    "text": "亞述",
     "english": "Asshur",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5977,7 +5977,7 @@
   },
   {
     "key": "Aram",
-    "text": "阿拉姆",
+    "text": "阿拉米",
     "english": "Aram",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6013,7 +6013,7 @@
   },
   {
     "key": "Joktan",
-    "text": "約克坦",
+    "text": "約坍",
     "english": "Joktan",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6031,7 +6031,7 @@
   },
   {
     "key": "Almodad",
-    "text": "阿爾莫達德",
+    "text": "阿摩大",
     "english": "Almodad",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6049,7 +6049,7 @@
   },
   {
     "key": "Sheleph",
-    "text": "謝勒夫",
+    "text": "沙列",
     "english": "Sheleph",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "哈薩馬雷斯",
+    "text": "哈薩瑪非",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6103,7 +6103,7 @@
   },
   {
     "key": "Hadoram",
-    "text": "哈多拉姆",
+    "text": "哈多蘭",
     "english": "Hadoram",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6121,7 +6121,7 @@
   },
   {
     "key": "Uzal",
-    "text": "烏扎爾",
+    "text": "烏薩",
     "english": "Uzal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "迪克拉，奧巴爾",
+    "text": "底拉、俄巴勒",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6157,7 +6157,7 @@
   },
   {
     "key": "Abimael",
-    "text": "阿比馬埃爾",
+    "text": "亞比瑪利",
     "english": "Abimael",
     "notes": "Genesis 10:28",
     "tag": "bible",
@@ -6175,7 +6175,7 @@
   },
   {
     "key": "Sheba_Ophir",
-    "text": "謝巴，奧菲爾",
+    "text": "示巴、俄斐",
     "english": "Sheba, Ophir",
     "notes": "Genesis 10:28, 29",
     "tag": "bible",
@@ -6193,7 +6193,7 @@
   },
   {
     "key": "Havilah",
-    "text": "哈維拉",
+    "text": "哈腓拉",
     "english": "Havilah",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6211,7 +6211,7 @@
   },
   {
     "key": "Jobab",
-    "text": "乔巴布",
+    "text": "約巴",
     "english": "Jobab",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) 埃及人：詩篇 105:23",
+    "text": "1) 埃及人：詩篇105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2 ）迦南：約書亞 13:3",
+    "text": "2) 迦南人：約書亞記13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) 阿拉伯人： 12 : 12",
+    "text": "3) 阿拉米人：何西阿書12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "4) 精英：以斯拉 4: 9",
+    "text": "4) 埃蘭人：以斯拉記4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "5) 亞述人：以西結書 27:23",
+    "text": "5) 亞述人：以西結書27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) 非利士： 1 慢性 1:12",
+    "text": "6) 非利士人：歷代志上1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) 埃塞俄比亞 [ 荒地 ] : 2 王 19: 9",
+    "text": "7) 埃塞俄比亞人［古實人］：列王紀下19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8 ）以 Edomites ： 20 : 14-17",
+    "text": "8) 以東人：民數記20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) 潮汐：申命記 23 : 3 、 4",
+    "text": "9) 摩押人：申命記23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) 安蒙石：約書亞 12:2",
+    "text": "10) 亞捫人：約書亞記12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": "11) 米迪亞石：數字 31:2,3",
+    "text": "11) 米甸人：民數記31:2, 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) 阿馬利奇特： 1 撒母耳書 15: 2",
+    "text": "12) 亞瑪力人：撒母耳記上15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) 特曼石：約伯 42:7",
+    "text": "13) 提幔人：約伯記42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "14) 西多尼亞人：撒迦利亞書 9: 2",
+    "text": "14) 西頓人：撒迦利亞書9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6481,7 +6481,7 @@
   },
   {
     "key": "Heth_fn",
-    "text": "15) 希特人：創世記 15:20",
+    "text": "15) 赫人：創世記15:20",
     "english": "15) Hittites: Genesis 15:20",
     "notes": "Genesis 15:20",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) 約書亞 15: 63",
+    "text": "16) 耶布斯人：約書亞記15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "朱迪斯？",
+    "text": "猶滴？",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) 利迪亞人 : 1 : 1 : 17",
+    "text": "17) 呂底亞人：歷代志上1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": "18) 伊斯馬利派：創世記 37:27",
+    "text": "18) 以實瑪利人：創世記37:27",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) 阿摩利人：法官 6:10",
+    "text": "19) 亞摩利人：士師記6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) 希維特 [ 吉峽 ] : 約書亞 9: 3 、 7",
+    "text": "20) 希未人［基遍］：約書亞記9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6607,7 +6607,7 @@
   },
   {
     "key": "Cain",
-    "text": "凱恩",
+    "text": "該隱",
     "english": "Cain",
     "notes": "Genesis 4:1; son Enoch same name as other",
     "tag": "bible",
@@ -6625,7 +6625,7 @@
   },
   {
     "key": "Abel",
-    "text": "阿貝爾",
+    "text": "亞伯",
     "english": "Abel",
     "notes": "Genesis 4:2",
     "tag": "bible",
@@ -6643,7 +6643,7 @@
   },
   {
     "key": "Irad",
-    "text": "伊拉德",
+    "text": "以拿",
     "english": "Irad",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "梅胡賈爾",
+    "text": "米戶雅利",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6679,7 +6679,7 @@
   },
   {
     "key": "Methushael",
-    "text": "梅圖沙爾",
+    "text": "瑪土撒利",
     "english": "Methushael",
     "notes": "Genesis 4:18; son Lamech same as other",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "賈巴爾",
+    "text": "雅八",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "朱巴爾",
+    "text": "猶八",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": "圖巴犬",
+    "text": "杜巴該隱",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -6769,7 +6769,7 @@
   },
   {
     "key": "Naamah",
-    "text": "納馬",
+    "text": "拿瑪",
     "english": "Naamah",
     "notes": "Genesis 4:22; his sister",
     "tag": "bible",
@@ -6805,7 +6805,7 @@
   },
   {
     "key": "Abijah",
-    "text": "阿比雅（阿比雅）",
+    "text": "亞比雅（亞比央）",
     "english": "Abijah (Abijam)",
     "notes": "3 years, also Abijam",
     "tag": "A6-A",
@@ -6823,7 +6823,7 @@
   },
   {
     "key": "Asa",
-    "text": "阿薩",
+    "text": "亞撒",
     "english": "Asa",
     "notes": "A6-A",
     "tag": "A6-A",
@@ -6949,7 +6949,7 @@
   },
   {
     "key": "Uzziah",
-    "text": "乌西雅（亞撒利雅）",
+    "text": "烏西雅（亞撒利雅）",
     "english": "Uzziah (Azariah)",
     "notes": "also Azariah",
     "tag": "A6-A",
@@ -6985,7 +6985,7 @@
   },
   {
     "key": "Nadab",
-    "text": "納達布",
+    "text": "拿答",
     "english": "Nadab",
     "notes": "less than 2",
     "tag": "A6-A",
@@ -7039,7 +7039,7 @@
   },
   {
     "key": "Zimri",
-    "text": "齐姆里",
+    "text": "心利",
     "english": "Zimri",
     "notes": "Only 7 days in ca. 751 BCE",
     "tag": "A6-A",
@@ -7057,7 +7057,7 @@
   },
   {
     "key": "OmriTibni",
-    "text": "Omri同Tibni喺一齐",
+    "text": "暗利同提比尼共同執政",
     "english": "Omri and Tibni together",
     "notes": "4 years Omri and Tibni",
     "tag": "A6-A",
@@ -7075,7 +7075,7 @@
   },
   {
     "key": "Omri",
-    "text": "Omri （單獨）",
+    "text": "暗利（單獨執政）",
     "english": "Omri (alone)",
     "notes": "from 947 Omri alone",
     "tag": "A6-A",
@@ -7147,7 +7147,7 @@
   },
   {
     "key": "Jehoahaz2",
-    "text": "热瓦哈兹",
+    "text": "約哈斯",
     "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
@@ -7165,7 +7165,7 @@
   },
   {
     "key": "JehoahazJehoash",
-    "text": "约哈斯同约阿施",
+    "text": "約哈斯同約阿施",
     "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
@@ -7183,7 +7183,7 @@
   },
   {
     "key": "Jehoash2",
-    "text": "約阿施（獨自一人）",
+    "text": "約阿施（單獨執政）",
     "english": "Jehoash (alone)",
     "notes": "Jehoash (alone)",
     "tag": "A6-A",
@@ -7201,7 +7201,7 @@
   },
   {
     "key": "Jeroboam2",
-    "text": "耶罗波安二世",
+    "text": "耶羅波安二世",
     "english": "Jeroboam II",
     "notes": "",
     "tag": "A6-A",
@@ -7273,7 +7273,7 @@
   },
   {
     "key": "Amos",
-    "text": "阿莫斯",
+    "text": "阿摩司",
     "english": "Amos",
     "notes": "",
     "tag": "A6-A",
@@ -7291,7 +7291,7 @@
   },
   {
     "key": "Joel",
-    "text": "乔尔",
+    "text": "約珥",
     "english": "Joel",
     "notes": "",
     "tag": "A6-A",
@@ -7309,7 +7309,7 @@
   },
   {
     "key": "Jotham",
-    "text": "约坦",
+    "text": "約坦",
     "english": "Jotham",
     "notes": "A6-B",
     "tag": "A6-B",
@@ -7327,7 +7327,7 @@
   },
   {
     "key": "Ahaz",
-    "text": "亚哈斯",
+    "text": "亞哈斯",
     "english": "Ahaz",
     "notes": "",
     "tag": "A6-B",
@@ -7345,7 +7345,7 @@
   },
   {
     "key": "Hezekiah",
-    "text": "希西屋企",
+    "text": "希西家",
     "english": "Hezekiah",
     "notes": "",
     "tag": "A6-B",
@@ -7381,7 +7381,7 @@
   },
   {
     "key": "Amon",
-    "text": "阿蒙",
+    "text": "亞們",
     "english": "Amon",
     "notes": "",
     "tag": "A6-B",
@@ -7417,7 +7417,7 @@
   },
   {
     "key": "Jehoahaz",
-    "text": "约哈斯",
+    "text": "約哈斯",
     "english": "Jehoahaz",
     "notes": "Only 3 months",
     "tag": "A6-B",
@@ -7507,7 +7507,7 @@
   },
   {
     "key": "Shallum",
-    "text": "沙勒姆",
+    "text": "沙龍",
     "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
@@ -7525,7 +7525,7 @@
   },
   {
     "key": "Menahem",
-    "text": "梅纳赫姆",
+    "text": "米拿現",
     "english": "Menahem",
     "notes": "",
     "tag": "A6-B",
@@ -7543,7 +7543,7 @@
   },
   {
     "key": "Pekahiah",
-    "text": "佩卡希亚",
+    "text": "比加轄",
     "english": "Pekahiah",
     "notes": "",
     "tag": "A6-B",
@@ -7561,7 +7561,7 @@
   },
   {
     "key": "Pekah",
-    "text": "佩卡",
+    "text": "比加",
     "english": "Pekah",
     "notes": "",
     "tag": "A6-B",
@@ -7579,7 +7579,7 @@
   },
   {
     "key": "Hoshea",
-    "text": "霍謝",
+    "text": "何細亞",
     "english": "Hoshea",
     "notes": "9 years from c. 748",
     "tag": "A6-B",
@@ -7615,7 +7615,7 @@
   },
   {
     "key": "Isaiah",
-    "text": "以賽亞書",
+    "text": "以賽亞",
     "english": "Isaiah",
     "notes": "",
     "tag": "A6-B",
@@ -7669,7 +7669,7 @@
   },
   {
     "key": "Nahum",
-    "text": "果鴻",
+    "text": "那鴻",
     "english": "Nahum",
     "notes": "",
     "tag": "A6-B",
@@ -7723,7 +7723,7 @@
   },
   {
     "key": "Daniel",
-    "text": "丹尼尔",
+    "text": "但以理",
     "english": "Daniel",
     "notes": "",
     "tag": "A6-B",
@@ -7777,7 +7777,7 @@
   },
   {
     "key": "Babylon",
-    "text": "但以理书 2:32, 36-38; 7:4",
+    "text": "但以理書 2:32, 36-38; 7:4",
     "english": "Daniel 2:32, 36-38; 7:4",
     "notes": "",
     "tag": "B9",
@@ -7795,7 +7795,7 @@
   },
   {
     "key": "Medopersia",
-    "text": "但以理书 2:32, 39; 7:5",
+    "text": "但以理書 2:32, 39; 7:5",
     "english": "Daniel 2:32, 39; 7:5",
     "notes": "",
     "tag": "B9",
@@ -7813,7 +7813,7 @@
   },
   {
     "key": "Greece",
-    "text": "但以理书 2:32, 39; 7:6",
+    "text": "但以理書 2:32, 39; 7:6",
     "english": "Daniel 2:32, 39; 7:6",
     "notes": "",
     "tag": "B9",
@@ -7831,7 +7831,7 @@
   },
   {
     "key": "Rome",
-    "text": "但以理书 2:33, 40; 7:7",
+    "text": "但以理書 2:33, 40; 7:7",
     "english": "Daniel 2:33, 40; 7:7",
     "notes": "",
     "tag": "B9",
@@ -7849,7 +7849,7 @@
   },
   {
     "key": "Angloamerica",
-    "text": "但以理书 2:33, 41-43",
+    "text": "但以理書 2:33, 41-43",
     "english": "Daniel 2:33, 41-43",
     "notes": "",
     "tag": "B9",
@@ -7867,7 +7867,7 @@
   },
   {
     "key": "Babylon_c",
-    "text": "巴比伦",
+    "text": "巴比倫",
     "english": "Babylon",
     "notes": "",
     "tag": "B9",
@@ -7885,7 +7885,7 @@
   },
   {
     "key": "Medopersia_c",
-    "text": "米底亚－波斯",
+    "text": "米底亞－波斯",
     "english": "Medo-Persia",
     "notes": "",
     "tag": "B9",
@@ -7903,7 +7903,7 @@
   },
   {
     "key": "Greece_c",
-    "text": "希腊",
+    "text": "希臘",
     "english": "Greece",
     "notes": "",
     "tag": "B9",
@@ -7921,7 +7921,7 @@
   },
   {
     "key": "Rome_c",
-    "text": "罗马",
+    "text": "羅馬",
     "english": "Rome",
     "notes": "",
     "tag": "B9",
@@ -7975,7 +7975,7 @@
   },
   {
     "key": "daniel2_2",
-    "text": "摧毁耶路撒冷",
+    "text": "摧毀耶路撒冷",
     "english": "destroys Jerusalem",
     "notes": "appendix B9",
     "tag": "B9",
@@ -7993,7 +7993,7 @@
   },
   {
     "key": "daniel2_3",
-    "text": "征服巴比伦",
+    "text": "征服巴比倫",
     "english": "Conquers Babylon",
     "notes": "539 BCE",
     "tag": "B9",
@@ -8011,7 +8011,7 @@
   },
   {
     "key": "daniel2_4",
-    "text": "居鲁士下旨让犹",
+    "text": "居魯士下旨讓猶太人",
     "english": "Cyrus decrees return",
     "notes": "537 BCE",
     "tag": "B9",
@@ -8029,7 +8029,7 @@
   },
   {
     "key": "daniel2_5",
-    "text": "太人返回耶路撒冷",
+    "text": "返回耶路撒冷",
     "english": "of Jews to Jerusalem",
     "notes": "",
     "tag": "B9",
@@ -8047,7 +8047,7 @@
   },
   {
     "key": "daniel2_6",
-    "text": "亚历山大",
+    "text": "亞歷山大大帝",
     "english": "Alexander the Great",
     "notes": "331 BCE",
     "tag": "B9",
@@ -8065,7 +8065,7 @@
   },
   {
     "key": "daniel2_7",
-    "text": "大帝征服波斯",
+    "text": "征服波斯",
     "english": "conquers Persia",
     "notes": "",
     "tag": "B9",
@@ -8083,7 +8083,7 @@
   },
   {
     "key": "daniel2_8",
-    "text": "开始统治以色列",
+    "text": "開始統治以色列",
     "english": "Rules over Israel",
     "notes": "63 BCE",
     "tag": "B9",
@@ -8101,7 +8101,7 @@
   },
   {
     "key": "daniel2_9",
-    "text": "摧毁耶路撒冷",
+    "text": "摧毀耶路撒冷",
     "english": "Destroys Jerusalem",
     "notes": "70 CE",
     "tag": "B9",
@@ -8119,7 +8119,7 @@
   },
   {
     "key": "daniel2_10",
-    "text": "第一次世界大战期间，",
+    "text": "第一次世界大戰期間，",
     "english": "During World War I,",
     "notes": "1914-1918 CE",
     "tag": "B9",
@@ -8137,7 +8137,7 @@
   },
   {
     "key": "daniel2_11",
-    "text": "英美世界霸权崛起",
+    "text": "英美世界霸權崛起",
     "english": "Anglo-American World Power",
     "notes": "",
     "tag": "B9",
@@ -8155,7 +8155,7 @@
   },
   {
     "key": "daniel2_12",
-    "text": "嚟到存在",
+    "text": "應運而生",
     "english": "comes into being",
     "notes": "End 4.2",
     "tag": "B9",
@@ -8263,7 +8263,7 @@
   },
   {
     "key": "70CE",
-    "text": "70 C.E.",
+    "text": "公元70年",
     "english": "70 C.E.",
     "notes": "and something",
     "tag": "B9",
@@ -8281,7 +8281,7 @@
   },
   {
     "key": "1914CE",
-    "text": "1914-1918 公元 1918 年。",
+    "text": "公元1914-1918年",
     "english": "1914-1918 C.E.",
     "notes": "after the year",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "啟示錄12：9",
+    "text": "啟示錄12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8317,7 +8317,7 @@
   },
   {
     "key": "affliction2",
-    "text": "使徒行傳7：6",
+    "text": "使徒行傳7:6",
     "english": "Acts 7:6",
     "notes": "",
     "tag": "scripture",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 年 - 公元前 1513 年。",
+    "text": "公元前1943-1513年",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8425,7 +8425,7 @@
   },
   {
     "key": "Julius",
-    "text": "朱利叶斯",
+    "text": "尤利烏斯",
     "english": "Julius",
     "notes": "https://en.wikipedia.org/wiki/Julius_Caesar",
     "tag": "wiki",
@@ -8515,7 +8515,7 @@
   },
   {
     "key": "covid19",
-    "text": "Covid-19嘅",
+    "text": "Covid-19",
     "english": "Covid-19",
     "notes": "https://en.wikipedia.org/wiki/COVID-19",
     "tag": "wiki",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "尼西亞第一届大公會議",
+    "text": "尼西亞第一屆大公會議",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus紙莎草紙",
+    "text": "奧克西林庫斯莎草紙（Oxyrhynchus Papyri）",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "中國帝國嘅明朝",
+    "text": "中國明朝",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8623,7 +8623,7 @@
   },
   {
     "key": "yuan-dynasty_c",
-    "text": "文",
+    "text": "元朝",
     "english": "Yuan",
     "notes": "https://en.wikipedia.org/wiki/Yuan_dynasty",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "東部周",
+    "text": "東周",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8875,7 +8875,7 @@
   },
   {
     "key": "northern-dynasties_c",
-    "text": "南北朝",
+    "text": "北朝",
     "english": "Northern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Northern_dynasties",
     "tag": "wiki",
@@ -8893,7 +8893,7 @@
   },
   {
     "key": "southern-dynasties_c",
-    "text": "南北朝",
+    "text": "南朝",
     "english": "Southern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Southern_dynasties",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "古普塔帝國",
+    "text": "笈多帝國",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "阿巴斯德卡利法",
+    "text": "阿拔斯哈里發",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9073,7 +9073,7 @@
   },
   {
     "key": "Al-Ghazali",
-    "text": "加扎利",
+    "text": "安薩里",
     "english": "Al-Ghazali",
     "notes": "https://en.wikipedia.org/wiki/Al-Ghazali",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "維拉拉聖經",
+    "text": "烏爾菲拉聖經",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": "Tr ầ n 王朝",
+    "text": "陳朝",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "拉王朝",
+    "text": "黎朝",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Tr ị nh 主同尼古伊主",
+    "text": "鄭主與阮主",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "塞爾吉克帝國",
+    "text": "塞爾柱帝國",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
@@ -9181,7 +9181,7 @@
   },
   {
     "key": "vandals_c",
-    "text": "破壞者",
+    "text": "汪達爾人",
     "english": "Vandals",
     "notes": "https://en.wikipedia.org/wiki/Vandals",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "倫巴德王國",
+    "text": "倫巴第王國",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 років людська історія візуалізована",
+    "text": "6 000 років історії людства — Хронологія",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Графік людства",
+    "text": "Хронологія історії людства від 4000 р. до н. е. до сьогодні",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "до н. е.",
+    "text": "до н. е.",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "н. е.",
+    "text": "н. е.",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -163,7 +163,7 @@
   },
   {
     "key": "Deluge",
-    "text": "Зливати",
+    "text": "Потоп",
     "english": "Deluge",
     "notes": "",
     "tag": "text",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "1593 по 1473 р. до н. е. - 120 років",
+    "text": "1593 по 1473 рр. до н. е. — 120 років",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "Nisan 1513 до н. е.. до ZIV 1034 до н. е.",
+    "text": "Нісан 1513 до н. е. — зів 1034 до н. е.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Ісус охрестив осінь 29 н. е.",
+    "text": "Ісус охрестився восени 29 н. е.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Ізраїль у пустелі 1513 по 1473 рр. до н. е. - 40 років",
+    "text": "Ізраїль у пустелі 1513 по 1473 рр. до н. е. — 40 років",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473 по 1117 рр. до н. е. - 356 років",
+    "text": "1473 по 1117 рр. до н. е. — 356 років",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 років до будівництва храму - 1 Царі 6: 1",
+    "text": "479 років до будівництва храму — 1 Царів 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "69 тижнів до Месії - Даніель 9:25",
+    "text": "69 тижнів до Месії — Даниїла 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "3,5 роки служби Ісуса, виконував Нісан 14 -го, 33 р.е.",
+    "text": "3,5 року служіння Ісуса, страчений 14 нісана 33 н. е.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "Ісус народився 2 до н.е.",
+    "text": "Ісус народився 2 до н. е.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 до 537 до н.е. - 70 років (Єремія 25:11)",
+    "text": "607 до 537 до н. е. — 70 років (Єремії 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -451,7 +451,7 @@
   },
   {
     "key": "exile2",
-    "text": "Заслання",
+    "text": "Вигнання",
     "english": "Exile",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 разів - 2520 років до Месіанського королівства 1914 р. Н. Е. (Даніель 4:23)",
+    "text": "7 часів — 2520 років до Месіанського Царства, 1914 н. е. (Даниїла 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -523,7 +523,7 @@
   },
   {
     "key": "30_year_war",
-    "text": "Тридцять років війни в Європі 1618-1648",
+    "text": "Тридцятилітня війна в Європі 1618–1648",
     "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
@@ -559,7 +559,7 @@
   },
   {
     "key": "caleb",
-    "text": "Більше 85 років",
+    "text": "понад 85 років",
     "english": "more than 85 years",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Перша місіонерська подорож Павла, c. 47-48 C.E. з Барнаба та Джоном Марком",
+    "text": "Перша місіонерська подорож Павла, бл. 47–48 н. е., з Варнавою та Іваном Марком",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Випуск обрізання в Антіохії, конференція в Єрусалимі c. 49 C.E.",
+    "text": "Питання обрізання в Антіохії, нарада в Єрусалимі бл. 49 н. е.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "Друга місіонерська подорож c. 49-52 C.E з Silas (Silvanus)",
+    "text": "Друга місіонерська подорож бл. 49–52 н. е. із Силою (Сильваном)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Третя місіонерська подорож c. 52-56 C.E.",
+    "text": "Третя місіонерська подорож бл. 52–56 н. е.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Павло під вартою в Кесарії c. 56-58 C.E.",
+    "text": "Павло під вартою в Кесарії бл. 56–58 н. е.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "Перше ув'язнення Павла в Римі С. 59-61 C.E.",
+    "text": "Перше ув’язнення Павла в Римі бл. 59–61 н. е.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "Друге ув'язнення Павла в Римі c. 65 CE, 2 Тімоті написано, Павло виконано",
+    "text": "Друге ув’язнення Павла в Римі бл. 65 н. е., написано 2 Тимофія, Павла страчено",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Вихід з Єгипту 14 -го, 1513 р. до н. е.",
+    "text": "Вихід з Єгипту 14 нісана 1513 р. до н. е.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Відділ Ізраїлю 997 р. до н. е.",
+    "text": "Поділ Ізраїлю 997 до н. е.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Знищення Самарії 740 р. до н. е. від Ассирії",
+    "text": "Знищення Самарії 740 до н. е. Ассирією",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Знищення Єрусалиму 607 до н.е. Вавилон, через 390 років після поділу Королівства (Єзекіїль 4: 5)",
+    "text": "Знищення Єрусалима 607 до н. е. Вавилоном, через 390 років після поділу царства (Єзекіїля 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "Храм в Єрусалимі перебудований 515 до н.е.",
+    "text": "Храм у Єрусалимі відбудовано 515 до н. е.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "Єрусалимська стіна відбудована 455 до н.е.",
+    "text": "Єрусалимська стіна відбудована 455 до н. е.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Знищення Єрусалиму 70 C.",
+    "text": "Знищення Єрусалима 70 н. е. Римом під проводом Тита",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Кінець часу Націй (Лука 21:24) Царство Боже починає правити на небі 1914 р.",
+    "text": "Кінець визначених часів народів (Луки 21:24), Боже Царство починає правити на небі 1914 н. е.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -847,7 +847,7 @@
   },
   {
     "key": "became_king",
-    "text": "стає королем у віці",
+    "text": "стає царем у віці",
     "english": "becomes king at age",
     "notes": "2025-04-14",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Вулгейт завершений Джеромом (латинський переклад Біблії) c. 405 C.E.",
+    "text": "Вульгата завершена Єронімом (латинський переклад Біблії) бл. 405 н. е.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "Гутенберг Біблія надрукована 1455",
+    "text": "Біблія Гутенберга надрукована 1455",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Грецький текст християнських грецьких Писань, опублікований Десайдієм Еразмом Роттердама 1516",
+    "text": "Грецький текст Християнських Грецьких Писань, опублікований Дезідерієм Еразмом Роттердамським у 1516 році",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "Англійський переклад Біблії від Tyndale 1536",
+    "text": "Англійський переклад Біблії Тиндейла 1536",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "Король Джеймс Біблія 1611",
+    "text": "Біблія короля Якова 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Ісус починає свою службу 29 н.е. (Лука 3: 1, 21)",
+    "text": "Ісус починає своє служіння 29 н. е. (Луки 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Середина тижня \"Жертва, щоб припинити\" Даніель 9:27",
+    "text": "Середина тижня — «припиниться жертва», Даниїла 9:27",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Корнелій хрестився наприкінці 70 тижнів (Даниїл 9:24) у 36 р. Н. Е.",
+    "text": "Корнелій охрестився наприкінці 70 тижнів (Даниїла 9:24) у 36 н. е.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf виявляє кодекс Синайтік з 4 століття 1844 року",
+    "text": "Тішендорф відкриває Синайський кодекс IV століття в 1844 році",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1081,7 +1081,7 @@
   },
   {
     "key": "dead_sea_scrolls",
-    "text": "Супрониз мертвого моря",
+    "text": "Написано сувої Мертвого моря",
     "english": "Dead Sea Scrolls written",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "Septuagint lxx перекладений",
+    "text": "Переклад Септуагінти (LXX)",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "Перший випуск \"Сіонської вежі та Геральд Христового присутності\" опубліковано в 1879 році",
+    "text": "Перший випуск «Сіонської Вартової башти і вісника Христової присутності» опубліковано в 1879 році",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "Студенти Біблії приймають нове ім'я - свідки Єгови (Ісая 43:10, 12) у Колумбусі, штат Огайо, 1931",
+    "text": "Дослідники Біблії приймають нове ім’я — Свідки Єгови (Ісаї 43:10, 12) у Колумбусі, штат Огайо, 1931",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "Біблійна школа Gilead Watchtower починається в понеділок, 1 лютого 1943 року",
+    "text": "Біблійна школа «Вартової башти» Ґілеад розпочинає роботу в понеділок, 1 лютого 1943 року",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "Переклад Нового Світу Святого Письма, випущений у Манчестері, Англія, 18 червня 1960 року, знову вводить ім'я Єгова у багатьох частинах Біблії",
+    "text": "«Переклад нового світу Святого Письма», випущений у Манчестері, Англія, 18 червня 1960 року, знову вводить ім’я Єгова у багатьох частинах Біблії",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Переглянуто \"Переклад Нового Світу Святого Письма\", опублікований на щорічних зборах 2013 року, оптимізований для використання в цифровому вигляді та в Інтернеті",
+    "text": "Переглянутий «Переклад нового світу Святого Письма», випущений на щорічних зборах 2013 року, оптимізований для використання в цифровому вигляді та в Інтернеті",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "Геополітична ситуація позначена \"Холодна війна\" 1945-1991",
+    "text": "Геополітична ситуація під назвою «Холодна війна», 1945–1991",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "Codex sinaiticus написаний",
+    "text": "Написано Синайський кодекс",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "Codex vaticanus написано",
+    "text": "Написано Ватиканський кодекс",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex, написаний у Каїрі AD 1008",
+    "text": "Ленінградський кодекс, написаний у Каїрі 1008 н. е.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "Джон пише \"Об'явлення\", засланий на Patmos 96-98 C.E.",
+    "text": "Іван пише «Об’явлення» на засланні на острові Патмос 96–98 н. е.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "Будда-Siddhartha Gautama C.563-C.483 до н. е.",
+    "text": "Будда — Сіддхартха Ґаутама, бл. 563 – бл. 483 до н. е.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Будда альтернативно c. 480-400 до н.е.",
+    "text": "Будда альтернативно бл. 480–400 до н. е.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Мохаммед c. 570-632 C.E.",
+    "text": "Мухаммед бл. 570–632 н. е.",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucius C.551-C.479 до н. е.",
+    "text": "Конфуцій, бл. 551 – бл. 479 до н. е.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Подорож Мекка до Медіни 16 липня 622",
+    "text": "Хіджра — подорож з Мекки до Медини, 16 липня 622",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 р. B.C.E. Мойсей повинен уникнути Єгипту - Вихід 2:15, Дії 7:23",
+    "text": "1553 до н. е. Мойсей змушений втекти з Єгипту — Вихід 2:15, Дії 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 р. До н.е. Єгипет отримує 10 чум",
+    "text": "1513 до н. е. На Єгипет спадають 10 кар",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "Йосиф продав як раба у віці 17 років - Ген 37: 2",
+    "text": "Йосипа продано в рабство у віці 17 років — Буття 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 років заподіяння (Дії 7: 6) - Ізмаїл 1913 р. До н.е.",
+    "text": "400 років утиску (Дії 7:6) — Ізмаїл, 1913 до н. е.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "Олександр Великий (Даніель 11: 3)",
+    "text": "Олександр Великий (Даниїла 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Cyrus The Great, Cambyses II, Darius I 490 до н. е., Xerxes I 480 до н. е. (чоловік Естер, Даніель 11: 2)",
+    "text": "Кір Великий, Камбіз II, Дарій I 490 до н. е., Ксеркс I 480 до н. е. (чоловік Естер, Даниїла 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (V5) Сирія до Антіоха III (V10) та Seleucus IV (V18, 19) аж до Октавіана (V20) та Тіберія (V21-24)",
+    "text": "Селевк I Никатор (в. 5), Сирія, до Антіоха III (в. 10) та Селевка IV (в. 18, 19), аж до Октавіана (в. 20) та Тиберія (в. 21–24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1513,7 +1513,7 @@
   },
   {
     "key": "king_north1",
-    "text": "Король Півночі",
+    "text": "Цар Півночі",
     "english": "King of the North",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Птолемея I, II, III, IV (V11, 12), V (V15, 16) до бойового акту 31 до н. е.",
+    "text": "Птолемей I, II, III, IV (в. 11, 12), V (в. 15, 16) до битви при Акції 31 до н. е.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1549,7 +1549,7 @@
   },
   {
     "key": "king_south1",
-    "text": "Король Півдня",
+    "text": "Цар Півдня",
     "english": "King of the South",
     "notes": "",
     "tag": "text",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "Британська імперія 1870, англо-американська світова влада з 1914 року",
+    "text": "Британська імперія 1870, Англо-Американська світова держава з 1914 року",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1585,7 +1585,7 @@
   },
   {
     "key": "king_south3",
-    "text": "Король Півдня",
+    "text": "Цар Півдня",
     "english": "King of the South",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Німеччина з імператором Вільямом I 1871 (V28), 1914 (V29), 1935 (V30B), 1939 (V31A)",
+    "text": "Німеччина з імператором Вільгельмом I: 1871 (в. 28), 1914 (в. 29), 1935 (в. 30б), 1939 (в. 31а)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "Радянський Союз 1945-1991 рр. (Даниїл 11: 32-39, 40b, 41)",
+    "text": "Радянський Союз 1945–1991 рр. (Даниїла 11:32–39, 40б, 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "Росія з 2017 року (W20 травня)",
+    "text": "Росія з 2017 року (w20.05)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Присутність Христа, Висновок системи речей (Матвія 24: 3), останні дні (2 Тимофія 3: 1)",
+    "text": "Присутність Христа, закінчення системи речей (Матвія 24:3), останні дні (2 Тимофія 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1711,7 +1711,7 @@
   },
   {
     "key": "suryavarman2",
-    "text": "Король Сураварман II будує Angkor Wat 1113-1150",
+    "text": "Цар Сур’яварман II будує Ангкор-Ват 1113–1150",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1729,7 +1729,7 @@
   },
   {
     "key": "notre-dame",
-    "text": "Нотр-Дам де Париж побудував 1163-1260",
+    "text": "Собор Паризької Богоматері збудовано 1163–1260",
     "english": "Notre-Dame de Paris built 1163-1260",
     "notes": "",
     "tag": "text",
@@ -1747,7 +1747,7 @@
   },
   {
     "key": "babel",
-    "text": "Бабельна вежа побудована",
+    "text": "Збудовано Вавилонську вежу",
     "english": "Tower of Babel built",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 років заподіяння",
+    "text": "400 років утиску",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1801,7 +1801,7 @@
   },
   {
     "key": "Lots_daughters",
-    "text": "Дочки лота",
+    "text": "Дочки Лота",
     "english": "Daughters of Lot",
     "notes": "",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Розетський камінь 196 до н. е.",
+    "text": "Розетський камінь 196 до н. е.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Геродот c. 484 - c. 425 р. до н. е., пише історії",
+    "text": "Геродот бл. 484 – бл. 425 рр. до н. е., пише «Історію»",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Арістотель 384 - 322 р. до н. е.",
+    "text": "Арістотель 384–322 рр. до н. е.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Клавдій Птолемей c 100 - c. 170 н. е.",
+    "text": "Клавдій Птолемей бл. 100 – бл. 170 н. е.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras c. 570 - c. 495",
+    "text": "Піфагор бл. 570 – бл. 495 рр. до н. е.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Платон c. 427 - c. 348 р. до н. е.",
+    "text": "Платон бл. 427 – бл. 348 рр. до н. е.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Сократ c. 470 - c. 399 р. до н. е.",
+    "text": "Сократ бл. 470 – бл. 399 рр. до н. е.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Йосип Флавій бл. 37 - бл. 100 н. е.",
+    "text": "Йосип Флавій бл. 37 – бл. 100 н. е.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Цицерон 106–43",
+    "text": "Цицерон 106–43 рр. до н. е.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Ліші листи бл. 590 до н. е.",
+    "text": "Листи з Лахіша бл. 590 до н. е.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Лахіші рельєфи бл. 681 до н. е.",
+    "text": "Рельєфи з Лахіша бл. 681 до н. е.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Стела Меша (моабітський камінь) бл. 840 до н. е.",
+    "text": "Стела Меша (Моавітський камінь) бл. 840 до н. е.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2053,7 +2053,7 @@
   },
   {
     "key": "gilgamesh",
-    "text": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "text": "Гільгамеш і Ага 𒇽𒆥𒄄𒀀𒀝𒂵",
     "english": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "notes": "",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "Епос про Гільгамеша",
+    "text": "Епос про Гільгамеша (Сін-лекі-уннінні)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2089,7 +2089,7 @@
   },
   {
     "key": "gregorian",
-    "text": "Грегоріанський календар 1582",
+    "text": "Григоріанський календар 1582",
     "english": "Gregorian calendar 1582",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "c. 1600-1046 рр. до н. е.",
+    "text": "бл. 1600–1046 рр. до н. е.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "c. 1046-771 рр. до н. е.",
+    "text": "бл. 1046–771 рр. до н. е.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "QIN 221-207 р. до н. е.",
+    "text": "Цінь 221–207 рр. до н. е.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 р. до н. е. - 9 н.е.",
+    "text": "207 до н. е. – 9 н. е.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "Три королівства 220-280 н.е.",
+    "text": "Три царства 220–280 н. е.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Шістнадцять королівств 304-439 Cн.е.",
+    "text": "Шістнадцять держав 304–439 рр. н. е.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 Ву Чжоу",
+    "text": "690–705 У Чжоу",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2251,7 +2251,7 @@
   },
   {
     "key": "tang-dynasty1_c",
-    "text": "Дерен",
+    "text": "Тан",
     "english": "Tang",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe Regency 841-828 до н. е.",
+    "text": "Регентство Гунхе 841–828 до н. е.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Ашока (бл. 304-232 р. До н.е.) сприяє буддизму",
+    "text": "Ашока (бл. 304–232 рр. до н. е.) поширює буддизм",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "Єзекія розширює силоам -тунель",
+    "text": "Єзекія розширює Сілоамський тунель",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Англо-американець символізується ногами заліза, змішаним з глиною в пророцтві в Даниїлі 2:33, 41-43",
+    "text": "Англо-Американську світову державу символізують ступні із заліза, змішаного з глиною, у пророцтві з Даниїла 2:33, 41–43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "Мането пише aegyptiaca",
+    "text": "Манефон пише «Єгиптіаку»",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "Знищення Вавилона Великого (Об'явлення 17: 3, 15-18; 18: 9, 10)",
+    "text": "Знищення Вавилона Великого (Об’явлення 17:3, 15–18; 18:9, 10)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "«Мир і безпека!» (1 Фессалонікійців 5:3, це одна з можливостей, QfR 26/2, 25/11)",
+    "text": "«Мир і безпека!» (1 Фессалонікійців 5:3, це одна з можливостей, «Запитання читачів» 26/2, 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "Атака Gog of Magog (Єзекіїль 38: 1, 2, 9-12, 18-23)",
+    "text": "Напад Ґоґа з Маґоґа (Єзекіїля 38:1, 2, 9–12, 18–23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "Мешканці Землі судять, розділяючи овець та кіз (Матвія 25: 31-33)",
+    "text": "Мешканців землі судять, відділяючи овець від кіз (Матвія 25:31–33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "Збір правителів королівства (Матвія 24:31; 1 Коринтян 15: 50-53; 1 Салонійці 4: 15-17)",
+    "text": "Збір правителів Царства (Матвія 24:31; 1 Коринтян 15:50–53; 1 Фессалонікійців 4:15–17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "Битва при Армагеддоні (Об'явлення 16:14, 16; Ісая 13: 9; 2 Петро 3:12)",
+    "text": "Битва при Армагеддоні (Об’явлення 16:14, 16; Ісаї 13:9; 2 Петра 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "Боже Царство починає своє 1000-річне правління (Об'явлення 5: 9, 10; 20: 4, 6)",
+    "text": "Боже Царство починає своє 1000-річне правління (Об’явлення 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "Велика юрба виживає Армагеддон (Об'явлення 7: 9, 14; Псалом 37: 9-11)",
+    "text": "Великий натовп переживає Армагеддон (Об’явлення 7:9, 14; Псалом 37:9–11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "Всесвітнє населення в мільярдах за останні 2000 років",
+    "text": "Населення світу в мільярдах за останні 2000 років",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "Свята Римська імперія - відома як Свята Римська імперія німецької нації після 1512 року",
+    "text": "Священна Римська імперія — відома як Священна Римська імперія германської нації після 1512 року",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "Монгольська імперія 1206 - 1294 н. е.",
+    "text": "Монгольська імперія 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": "Майя Цивілізація - Класичний період",
+    "text": "Цивілізація майя — класичний період",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "Найбільше місто в Америці, піраміди будують c. 200 н. е.",
+    "text": "Найбільше місто в Америці, піраміди збудовані бл. 200 н. е.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Діонісій Енгуус, винахідник Анно Доміні",
+    "text": "Діонісій Малий, винахідник Anno Domini",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "Умейяд",
+    "text": "Омеяди",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III Dynasty 𒋀𒀕𒆠",
+    "text": "Третя династія Уру 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
+    "text": "Хаммурапі 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "Аль-Хваріцмі пише Аль-Джабр (Алгебра)",
+    "text": "Аль-Хорезмі пише «Аль-Джабр» (Алгебра)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": "У Каїрі університет Аль-Азхар створений у Каїрі",
+    "text": "У Каїрі засновано університет Аль-Азхар",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": "Ibn sina або avicenna",
+    "text": "Ібн Сіна або Авіценна",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430 років: Вихід 12:41, Галатам 3:17",
+    "text": "430 років: Вихід 12:41, Галатів 3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "Розрахований початок календаря Майя 11 серпня 3114 р. До н.е.",
+    "text": "Розрахований початок календаря майя 11 серпня 3114 р. до н. е.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "c. 2070 - c. 1600 р. До н.е.; Епоха спочатку згадується в західний період Чжоу",
+    "text": "бл. 2070 – бл. 1600 до н. е.; епоха вперше згадується в період Західної Чжоу",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "3 вересня, 32 до н.е.",
+    "text": "3 вересня 32 до н. е.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Йосиф та Яків возз’єдналися в Єгипті - 1728 р. До н.е. (Ген 45:11; 47: 9)",
+    "text": "Йосип та Яків возз’єдналися в Єгипті — 1728 до н. е. (Буття 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": "Король Півдня від Даніеля 11",
+    "text": "Цар Півдня з Даниїла 11",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "Король Півночі від Даніеля 11",
+    "text": "Цар Півночі з Даниїла 11",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Срі́бний ко́декс (Codex argenteus) c. 505",
+    "text": "Срі́бний ко́декс (Codex Argenteus) бл. 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -3007,7 +3007,7 @@
   },
   {
     "key": "american_civil_war",
-    "text": "Громадянська війна США 1861-65",
+    "text": "Громадянська війна в США 1861–1865 рр.",
     "english": "American Civil War 1861-1865",
     "notes": "April 12, 1861 to May 26, 1865",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Кодекс Алеппо c. 920",
+    "text": "Кодекс Алеппо бл. 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "Королівство вандалів і аланів 435 – 534 рр",
+    "text": "Королівство вандалів і аланів 435 – 534 рр.",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "в. 481/509 – 843, Меровінги до 751, потім Каролінги",
+    "text": "бл. 481/509 – 843, Меровінги до 751, потім Каролінги",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3097,7 +3097,7 @@
   },
   {
     "key": "100_years_war",
-    "text": "Столітня війна 1337-1453 рр",
+    "text": "Столітня війна 1337–1453 рр.",
     "english": "Hundred Years’ War 1337 – 1453",
     "notes": "1337–1453",
     "tag": "text",
@@ -3151,7 +3151,7 @@
   },
   {
     "key": "sui_dynasty_c",
-    "text": "Sui",
+    "text": "Суй",
     "english": "Sui",
     "notes": "2025-11-09",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "Велика скорбота (Марк 13:19; Даниїл 12: 1; Мт 24:21, 22)",
+    "text": "Велика скорбота (Марка 13:19; Даниїла 12:1; Матвія 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "Ця часова шкала створена 2023, найгарячіший рік в історії людства та останні 125 000 р.",
+    "text": "Ця хронологія створена у 2023 році, найспекотнішому році в історії людства та за останні 125 000 років",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3295,7 +3295,7 @@
   },
   {
     "key": "Jared",
-    "text": "Яре́да",
+    "text": "Яре́д",
     "english": "Jared",
     "notes": "Luke 3:37",
     "tag": "bible",
@@ -3583,7 +3583,7 @@
   },
   {
     "key": "Jacob",
-    "text": "Яков",
+    "text": "Яків",
     "english": "Jacob",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Барак",
+    "text": "Барак, Девора, Яїл",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3763,7 +3763,7 @@
   },
   {
     "key": "Jephthah",
-    "text": "Їфтаха",
+    "text": "Їфтах",
     "english": "Jephthah",
     "notes": "Judges 11:1",
     "tag": "bible",
@@ -3925,7 +3925,7 @@
   },
   {
     "key": "Malachi",
-    "text": "Малахії",
+    "text": "Малахія",
     "english": "Malachi",
     "notes": "Malachi 1:1; bible book ",
     "tag": "bible",
@@ -4195,7 +4195,7 @@
   },
   {
     "key": "Zerubbabel",
-    "text": "Зорова́вел (Луки 3:27)",
+    "text": "Зорова́вель (Луки 3:27)",
     "english": "Zerubbabel (Luke 3:27)",
     "notes": "Luke 3:27",
     "tag": "bible",
@@ -4447,7 +4447,7 @@
   },
   {
     "key": "Rachel",
-    "text": "Рахı́л",
+    "text": "Рахı́ль",
     "english": "Rachel",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4609,7 +4609,7 @@
   },
   {
     "key": "Dinah",
-    "text": "Дина",
+    "text": "Діна",
     "english": "Dinah",
     "notes": "Genesis 34:1",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "Маа́ху",
+    "text": "Маа́ха",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "Оголіва́ма",
+    "text": "Басма́т",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "А́дa",
+    "text": "А́да",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "Джокшан",
+    "text": "Йокша́н",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5509,7 +5509,7 @@
   },
   {
     "key": "Medan",
-    "text": "Медана",
+    "text": "Меда́н",
     "english": "Medan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5527,7 +5527,7 @@
   },
   {
     "key": "Midian",
-    "text": "Мідіан",
+    "text": "Мідія́н",
     "english": "Midian",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": "Ішбак",
+    "text": "Їшба́к",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "Шуа",
+    "text": "Шуа́х",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) Єгиптяни: Псалми 105:23",
+    "text": "1) Єгиптяни: Псалом 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2) Ханаанітяни: Джошуа 13:3",
+    "text": "2) Ханаанці: Ісуса Навина 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) Арамейці: Осія 12:12",
+    "text": "3) Арамеї: Осії 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "4) Еламіт: Езра 4:9",
+    "text": "4) Еламіти: Ездри 4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "5) Ассирійці: Єзекіїль 27:23",
+    "text": "5) Ассирійці: Єзекіїля 27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) Филістин: 1 Хроніки 1:12",
+    "text": "6) Філістимляни: 1 Хронік 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Ефіопський [Кушит]: 2 Царі 19:9",
+    "text": "7) Ефіопи [кушити]: 2 Царів 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8) Едомити: числа 20:14-17",
+    "text": "8) Едомляни: Числа 20:14–17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) Моабіт: Второзаконня 23:3, 4",
+    "text": "9) Моавітяни: Повторення Закону 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) Аммоніти: Ісуса Навина 12:2",
+    "text": "10) Аммонітяни: Ісуса Навина 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": "11) Мадіанії: Числа 31:2, 3",
+    "text": "11) Мідіянітяни: Числа 31:2, 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) Амалекіт: 1 Самуїл 15:2",
+    "text": "12) Амаликітяни: 1 Самуїла 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) Теманіти: Йов 42:7",
+    "text": "13) Теманітяни: Йова 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "14) Сідонці: Захарія 9:2",
+    "text": "14) Сидоняни: Захарія 9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) Єбузити: Ісуса Навина 15:63",
+    "text": "16) Євусеї: Ісуса Навина 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) Лідіани: 1 Хронік 1:17",
+    "text": "17) Лідійці: 1 Хронік 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": "18) Ізмаеліти: Буття 37:27",
+    "text": "18) Ізмаїльтяни: Буття 37:27",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) Аморити: Судді 6:10",
+    "text": "19) Амореї: Суддів 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) Хіввея́ни [Гіво́н]: Ісуса Навина 9:3, 7",
+    "text": "20) Хіввея́ни [Гів’он]: Ісуса Навина 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6625,7 +6625,7 @@
   },
   {
     "key": "Abel",
-    "text": "Абель",
+    "text": "Авель",
     "english": "Abel",
     "notes": "Genesis 4:2",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "Мехуджаель",
+    "text": "Мегуяї́л",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6679,7 +6679,7 @@
   },
   {
     "key": "Methushael",
-    "text": "Мафушаель",
+    "text": "Метушаї́л",
     "english": "Methushael",
     "notes": "Genesis 4:18; son Lamech same as other",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "Джабал",
+    "text": "Ява́л",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "Джубал",
+    "text": "Юва́л",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "Зілла",
+    "text": "Цı́лла",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": "Тубал-каїн",
+    "text": "Тува́л-Ка́їн",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -7201,7 +7201,7 @@
   },
   {
     "key": "Jeroboam2",
-    "text": "Єровоам ІІ",
+    "text": "Єровоам II",
     "english": "Jeroboam II",
     "notes": "",
     "tag": "A6-A",
@@ -8173,7 +8173,7 @@
   },
   {
     "key": "607BCE",
-    "text": "607 до н.е.",
+    "text": "607 до н. е.",
     "english": "607 B.C.E.",
     "notes": "accommodate for language",
     "tag": "B9",
@@ -8191,7 +8191,7 @@
   },
   {
     "key": "539BCE",
-    "text": "539 до н. е.",
+    "text": "539 до н. е.",
     "english": "539 B.C.E.",
     "notes": "systems in style:",
     "tag": "B9",
@@ -8209,7 +8209,7 @@
   },
   {
     "key": "537BCE",
-    "text": "537 до н. е.",
+    "text": "537 до н. е.",
     "english": "537 B.C.E.",
     "notes": ">>year 537 before time<<",
     "tag": "B9",
@@ -8227,7 +8227,7 @@
   },
   {
     "key": "331BCE",
-    "text": "331 до н. е.",
+    "text": "331 до н. е.",
     "english": "331 B.C.E.",
     "notes": "so they need a word",
     "tag": "B9",
@@ -8245,7 +8245,7 @@
   },
   {
     "key": "63BCE",
-    "text": "63 до н. е.",
+    "text": "63 до н. е.",
     "english": "63 B.C.E.",
     "notes": "prior to the year",
     "tag": "B9",
@@ -8263,7 +8263,7 @@
   },
   {
     "key": "70CE",
-    "text": "70 н. е.",
+    "text": "70 н. е.",
     "english": "70 C.E.",
     "notes": "and something",
     "tag": "B9",
@@ -8281,7 +8281,7 @@
   },
   {
     "key": "1914CE",
-    "text": "1914—1918",
+    "text": "1914–1918 н. е.",
     "english": "1914-1918 C.E.",
     "notes": "after the year",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "Об'явлення 12: 9",
+    "text": "Об’явлення 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 р. до н. е.",
+    "text": "770–256 рр. до н. е.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 рр. B.C.E.",
+    "text": "1943–1513 рр. до н. е.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 рр. н.е.",
+    "text": "25–220 рр. н. е.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 н.е.",
+    "text": "368–581 н. е.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 н.е.",
+    "text": "420–589 н. е.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8425,7 +8425,7 @@
   },
   {
     "key": "Julius",
-    "text": "Юлія",
+    "text": "Юлій",
     "english": "Julius",
     "notes": "https://en.wikipedia.org/wiki/Julius_Caesar",
     "tag": "wiki",
@@ -8461,7 +8461,7 @@
   },
   {
     "key": "Nero",
-    "text": "Неро",
+    "text": "Нерон",
     "english": "Nero",
     "notes": "https://en.wikipedia.org/wiki/Nero",
     "tag": "wiki",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Гальба, Ото та Вітеллій (рік чотирьох імператорів)",
+    "text": "Гальба, Отон та Вітеллій (Рік чотирьох імператорів)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8515,7 +8515,7 @@
   },
   {
     "key": "covid19",
-    "text": "COVID 19",
+    "text": "COVID-19",
     "english": "Covid-19",
     "notes": "https://en.wikipedia.org/wiki/COVID-19",
     "tag": "wiki",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "Перша рада Нікеї",
+    "text": "Перший Нікейський собор",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "Династія Мін в Імператорському Китаї",
+    "text": "Династія Мін в імператорському Китаї",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Південна пісня",
+    "text": "Південна Сун",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Північна пісня",
+    "text": "Північна Сун",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8695,7 +8695,7 @@
   },
   {
     "key": "Copernicus",
-    "text": "Ніколаус Коперник",
+    "text": "Миколай Коперник",
     "english": "Nicolaus Copernicus",
     "notes": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
     "tag": "wiki",
@@ -8713,7 +8713,7 @@
   },
   {
     "key": "Galileo",
-    "text": "Галілей Галілей",
+    "text": "Галілео Галілей",
     "english": "Galileo Galilei",
     "notes": "https://en.wikipedia.org/wiki/Galileo_Galilei",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "Західний Чжоу",
+    "text": "Західна Чжоу",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "Східний Чжоу",
+    "text": "Східна Чжоу",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "Західний Хань",
+    "text": "Західна Хань",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "Східний Хань",
+    "text": "Східна Хань",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8875,7 +8875,7 @@
   },
   {
     "key": "northern-dynasties_c",
-    "text": "Північні династій",
+    "text": "Північні династії",
     "english": "Northern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Northern_dynasties",
     "tag": "wiki",
@@ -8893,7 +8893,7 @@
   },
   {
     "key": "southern-dynasties_c",
-    "text": "Південні династій",
+    "text": "Південні династії",
     "english": "Southern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Southern_dynasties",
     "tag": "wiki",
@@ -8965,7 +8965,7 @@
   },
   {
     "key": "Genghis",
-    "text": "Гінгіс Хан",
+    "text": "Чингісхан",
     "english": "Genghis Khan",
     "notes": "https://en.wikipedia.org/wiki/Genghis_Khan",
     "tag": "wiki",
@@ -8983,7 +8983,7 @@
   },
   {
     "key": "inca_empire_c",
-    "text": "Імперія Інка",
+    "text": "Імперія інків",
     "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "Імперія Гупта",
+    "text": "Імперія Гуптів",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "Аббасідний халіфат",
+    "text": "Аббасидський халіфат",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9055,7 +9055,7 @@
   },
   {
     "key": "Mamluk_c",
-    "text": "Мамлюк султанат",
+    "text": "Мамлюцький султанат",
     "english": "Mamluk Sultanate",
     "notes": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "Вульфіла Біблія",
+    "text": "Біблія Вульфіли",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": "Династія Трầн",
+    "text": "Династія Чан",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "Династія Lê",
+    "text": "Династія Ле",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Відродження династії Lê",
+    "text": "Правителі Чінь та Нгуєн",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "імперія сельджуків",
+    "text": "Імперія Сельджуків",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "Ломбардське королівство",
+    "text": "Лангобардське королівство",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 años de historia humana visualizados",
+    "text": "6000 años de historia humana — Una línea de tiempo",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Cronología de la humanidad",
+    "text": "Cronología de la historia humana desde 4000 a.e.c. hasta la actualidad",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Jesús bautizó en el otoño de 29 e.c.",
+    "text": "Jesús fue bautizado en el otoño de 29 e.c.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Israel en el desierto 1513 a 1473 a.e.c. - 40 años",
+    "text": "Israel en el desierto 1513 a 1473 a.e.c. – 40 años",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "La hora de los jueces",
+    "text": "Época de los jueces",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "Tres años y medio de servicio a Jesús, ejecutado el 14 de Nisán de 33 E.C.",
+    "text": "3,5 años de ministerio de Jesús, ejecutado el 14 de nisán de 33 e.c.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Cuestión de circuncisión en Antioquía, conferencia en Jerusalén c. 49 e.c.",
+    "text": "Cuestión de la circuncisión en Antioquía, conferencia en Jerusalén c. 49 e.c.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "El segundo encarcelamiento de Pablo en Roma c. 65 e.c., 2 Timoteo escrito, Pablo ejecutado",
+    "text": "Segundo encarcelamiento de Pablo en Roma c. 65 e.c., se escribe 2 Timoteo, Pablo es ejecutado",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Fin del tiempo de las naciones (Lucas 21:24), el reino de Dios comienza a gobernar en el cielo 1914 e.c.",
+    "text": "Fin del tiempo de las naciones (Lucas 21:24), el Reino de Dios comienza a gobernar en el cielo en 1914 e.c.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "Biblia de Gutenberg impresa en 1455.",
+    "text": "Biblia de Gutenberg impresa en 1455",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Texto griego de las Escrituras Griegas Cristianas publicado por Desiderio Erasmo de Rotterdam 1516",
+    "text": "Texto griego de las Escrituras Griegas Cristianas publicado por Desiderio Erasmo de Róterdam en 1516",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -919,7 +919,7 @@
   },
   {
     "key": "luther",
-    "text": "Traducción de la Biblia de Lutero 1522",
+    "text": "Traducción de la Biblia de Lutero en septiembre de 1522",
     "english": "Luther Bible translation in September 1522",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "Biblia King James 1611",
+    "text": "Biblia del Rey Jacobo 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "mitad de semana “el sacrificio cesará” Daniel 9:27",
+    "text": "Mitad de semana: “el sacrificio cesará” (Daniel 9:27)",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1027,7 +1027,7 @@
   },
   {
     "key": "columbus",
-    "text": "fin del periodo precolombino en las américas 1492",
+    "text": "Fin del periodo precolombino en América, 1492",
     "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
@@ -1045,7 +1045,7 @@
   },
   {
     "key": "declaration_independence",
-    "text": "Declaración de independencia en América 1776",
+    "text": "Declaración de Independencia de las 13 colonias en América, 1776",
     "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "El primer número de “Zion’s Watch Tower and Herald of Christ’s Presence” se publica en 1879",
+    "text": "El primer número de “La Torre del Vigía de Sión y Heraldo de la Presencia de Cristo” (Zion’s Watch Tower) se publica en 1879",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "Los Estudiantes de la Biblia adoptaron un nuevo nombre: Testigos de Jehová (Isaías 43:10, 12) en Columbus, Ohio, 1931.",
+    "text": "Los Estudiantes de la Biblia adoptaron un nuevo nombre: Testigos de Jehová (Isaías 43:10, 12) en Columbus, Ohio, 1931",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "La “Traducción del Nuevo Mundo de las Santas Escrituras”, publicada en Manchester, Inglaterra, el 18 de junio de 1960, reintroduce el nombre Jehová en muchas partes de la Biblia.",
+    "text": "La “Traducción del Nuevo Mundo de las Santas Escrituras”, publicada en Manchester, Inglaterra, el 18 de junio de 1960, reintroduce el nombre Jehová en muchas partes de la Biblia",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Códice de Leningrado escrito en El Cairo en 1008 d.c.",
+    "text": "Códice de Leningrado escrito en El Cairo en 1008 e.c.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "Juan escribe “revelación” mientras estaba exiliado en Patmos 96-98 e.c.",
+    "text": "Juan escribe “Apocalipsis” mientras estaba exiliado en Patmos 96-98 e.c.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "El Buda – Siddhartha Gautama c.563-c.483 a.e.c.",
+    "text": "El Buda – Siddhartha Gautama c. 563 – c. 483 a.e.c.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Buda alternativamente c. 480-400 a.e.c.",
+    "text": "Buda, según otra datación, c. 480-400 a.e.c.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucio c.551-c.479 a.e.c.",
+    "text": "Confucio c. 551 – c. 479 a.e.c.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 a.e.c. Egipto recibe 10 plagas.",
+    "text": "1513 a.e.c. Egipto recibe 10 plagas",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "Inflicción de 400 años (Hechos 7:6) – Ismael 1913 a.e.c.",
+    "text": "Aflicción de 400 años (Hechos 7:6) – Ismael 1913 a.e.c.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleuco I Nicator (v5) Siria hasta Antíoco III (v10) y Seleuco IV (v18, 19) hasta Octavio (v20) y Tiberio (v21-24)",
+    "text": "Seleuco I Nicator (v. 5) Siria hasta Antíoco III (v. 10) y Seleuco IV (v. 18, 19) hasta Octavio (v. 20) y Tiberio (v. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1513,7 +1513,7 @@
   },
   {
     "key": "king_north1",
-    "text": "Rey del norte",
+    "text": "Rey del Norte",
     "english": "King of the North",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolomeo I, II, III, IV (v11, 12), V (v15, 16) a la batalla Actium 31 a.e.c.",
+    "text": "Ptolomeo I, II, III, IV (v. 11, 12), V (v. 15, 16) hasta la batalla de Accio, 31 a.e.c.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Alemania con el emperador Guillermo I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "Alemania con el emperador Guillermo I 1871 (v. 28), 1914 (v. 29), 1935 (v. 30b), 1939 (v. 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "Rusia desde 2017 (w20 de mayo)",
+    "text": "Rusia desde 2017 (w20.05)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 años de imposición",
+    "text": "400 años de aflicción",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Piedra de Rosetta 196 a.C.",
+    "text": "Piedra de Rosetta 196 a.e.c.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Heródoto c. 484-c. 425 aC, escribe Las Historias",
+    "text": "Heródoto c. 484 – c. 425 a.e.c., escribe Las Historias",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristóteles 384 – 322 a.C.",
+    "text": "Aristóteles 384 – 322 a.e.c.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptolomeo c 100 – c. 170 E.C.",
+    "text": "Ptolomeo c. 100 – c. 170 e.c.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pitágoras c. 570-c. 495 aC",
+    "text": "Pitágoras c. 570 – c. 495 a.e.c.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Platón c. 427-c. 348 a.C.",
+    "text": "Platón c. 427 – c. 348 a.e.c.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Sócrates c. 470-c. 399 a.C.",
+    "text": "Sócrates c. 470 – c. 399 a.e.c.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josefo c. 37-c. 100 d.C.",
+    "text": "Josefo c. 37 – c. 100 e.c.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Cicerón 106-43 a. C.",
+    "text": "Cicerón 106-43 a.e.c.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Letras de Laquis c. 590 a.e.c.",
+    "text": "Cartas de Lakís c. 590 a.e.c.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Relieves de Laquis c. 681 a.e.c.",
+    "text": "Relieves de Lakís c. 681 a.e.c.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Estela de Mesha (piedra moabita) c. 840 a.e.c.",
+    "text": "Estela de Mesá (piedra moabita) c. 840 a.e.c.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Ashoka (c. 304-232 a. C.) promueve el budismo",
+    "text": "Ashoka (c. 304-232 a.e.c.) promueve el budismo",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Anglo-americano está simbolizado por los pies de hierro mezclados con barro en la profecía de Daniel 2:33, 41-43",
+    "text": "La potencia mundial angloamericana está simbolizada por los pies de hierro mezclado con barro en la profecía de Daniel 2:33, 41-43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "Batalla de Armagedón (Revelación 16:14, 16; Isaías 13:9; 2 Pedro 3:12)",
+    "text": "Batalla de Armagedón (Apocalipsis 16:14, 16; Isaías 13:9; 2 Pedro 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "El Reino de Dios comienza su reinado de 1000 años (Revelación 5:9, 10; 20:4, 6)",
+    "text": "El Reino de Dios comienza su reinado de 1000 años (Apocalipsis 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "Una gran muchedumbre sobrevive al Armagedón (Revelación 7:9, 14; Salmos 37:9-11)",
+    "text": "Una gran muchedumbre sobrevive al Armagedón (Apocalipsis 7:9, 14; Salmo 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2521,7 +2521,7 @@
   },
   {
     "key": "khmer_empire_c",
-    "text": "Imperio Jemer - Edad dorada: Suryavarman II - Angkor Wat",
+    "text": "Imperio jemer - Período de Angkor",
     "english": "Khmer Empire - Angkor period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "ciudad más grande de América, se construyen pirámides c. 200 E.C.",
+    "text": "ciudad más grande de América, se construyen pirámides c. 200 e.c.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Dionisio Exiguus, inventor del Anno Domini",
+    "text": "Dionisio el Exiguo, inventor del Anno Domini",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi𒄩𒄠𒈬𒊏𒁉",
+    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "El comienzo calculado del calendario maya 11 de agosto, 3114 a.e.c.",
+    "text": "Inicio calculado del calendario maya: 11 de agosto de 3114 a.e.c.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "do. 2070 - c. 1600 aC, menciones más tempranas durante el período de Zhou occidental",
+    "text": "c. 2070 – c. 1600 a.e.c.; época aludida por primera vez durante el período Zhou occidental",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "3 de septiembre, 32 a.e.c.",
+    "text": "3 de septiembre de 32 a.e.c.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Joseph y Jacob se reunieron en Egipto - 1728 a.e.c. (Gen 45:11; 47: 9)",
+    "text": "José y Jacob se reunieron en Egipto – 1728 a.e.c. (Génesis 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -3007,7 +3007,7 @@
   },
   {
     "key": "american_civil_war",
-    "text": "Guerra civil americana 1861-1865",
+    "text": "Guerra de Secesión estadounidense 1861-1865",
     "english": "American Civil War 1861-1865",
     "notes": "April 12, 1861 to May 26, 1865",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "do. 481/509 – 843, merovingio hasta 751, luego carolingio",
+    "text": "c. 481/509 – 843, merovingios hasta 751, luego carolingios",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3115,7 +3115,7 @@
   },
   {
     "key": "black_death",
-    "text": "Muerte negra 1346-1353",
+    "text": "Peste negra 1346-1353",
     "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "La Gran Tribulación (Mar 13:19; Dan 12:1; Mat 24:21, 22)",
+    "text": "La Gran Tribulación (Marcos 13:19; Daniel 12:1; Mateo 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "Línea de tiempo creada en 2023, el año más caluroso de la historia y los últimos 125.000 años.",
+    "text": "Línea de tiempo creada en 2023, el año más caluroso de la historia y los últimos 125.000 años",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": "Duma, Massa",
+    "text": "Dumá, Masá",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5599,7 +5599,7 @@
   },
   {
     "key": "life-expectancy2",
-    "text": "(SalmoS 90:10)",
+    "text": "(Salmo 90:10)",
     "english": "(Psalm 90:10)",
     "notes": "Psalm 90:10",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "Jamón",
+    "text": "Cam",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5671,7 +5671,7 @@
   },
   {
     "key": "Heth",
-    "text": "heth",
+    "text": "Het",
     "english": "Heth",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5689,7 +5689,7 @@
   },
   {
     "key": "Jebusite",
-    "text": "jebuseo",
+    "text": "Jebuseo",
     "english": "Jebusite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": "amorreo",
+    "text": "Amorreo",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "girgasita",
+    "text": "Guirgaseo",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "hevita",
+    "text": "Heveo",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "Arquita",
+    "text": "Arqueo",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "sinita",
+    "text": "Sineo",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "arvadita",
+    "text": "Arvadeo",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "zemarita",
+    "text": "Zemareo",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "hamatita",
+    "text": "Hamateo",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5869,7 +5869,7 @@
   },
   {
     "key": "Nimrod",
-    "text": "nimrod",
+    "text": "Nimrod",
     "english": "Nimrod",
     "notes": "Genesis 10:8",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "Casluh",
+    "text": "Casluhim",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -6049,7 +6049,7 @@
   },
   {
     "key": "Sheleph",
-    "text": "Sheleph",
+    "text": "Sélef",
     "english": "Sheleph",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "Hazarmaveth",
+    "text": "Hazarmávet",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6085,7 +6085,7 @@
   },
   {
     "key": "Jerah",
-    "text": "Jerá",
+    "text": "Jérah",
     "english": "Jerah",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6121,7 +6121,7 @@
   },
   {
     "key": "Uzal",
-    "text": "uzal",
+    "text": "Uzal",
     "english": "Uzal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "Diklá, Obal",
+    "text": "Diclá, Obal",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6157,7 +6157,7 @@
   },
   {
     "key": "Abimael",
-    "text": "abimael",
+    "text": "Abimael",
     "english": "Abimael",
     "notes": "Genesis 10:28",
     "tag": "bible",
@@ -6175,7 +6175,7 @@
   },
   {
     "key": "Sheba_Ophir",
-    "text": "Saba, Ofir",
+    "text": "Seba, Ofir",
     "english": "Sheba, Ophir",
     "notes": "Genesis 10:28, 29",
     "tag": "bible",
@@ -6193,7 +6193,7 @@
   },
   {
     "key": "Havilah",
-    "text": "Havila",
+    "text": "Havilá",
     "english": "Havilah",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Etíope [cusita]: 2 Reyes 19:9",
+    "text": "7) Etíopes [cusitas]: 2 Reyes 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 a.c.",
+    "text": "770-256 a.e.c.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "Imperio tangut",
+    "text": "Xia occidental",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "Zhou Occidental",
+    "text": "Zhou occidental",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "Zhou Oriental",
+    "text": "Zhou oriental",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8929,7 +8929,7 @@
   },
   {
     "key": "byzantine_empire_c",
-    "text": "Imperio Bizantino",
+    "text": "Imperio bizantino",
     "english": "Byzantine Empire",
     "notes": "https://en.wikipedia.org/wiki/Byzantine_Empire",
     "tag": "wiki",
@@ -8947,7 +8947,7 @@
   },
   {
     "key": "ottoman_empire_c",
-    "text": "Imperio Otomano",
+    "text": "Imperio otomano",
     "english": "Ottoman Empire",
     "notes": "https://en.wikipedia.org/wiki/Ottoman_Empire",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Señorío Trịnh y Señorío Nguyễn",
+    "text": "Señores Trịnh y señores Nguyễn",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "Reino Lombardo",
+    "text": "Reino lombardo",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

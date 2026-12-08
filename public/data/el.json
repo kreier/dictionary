@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 χρόνια ανθρώπινη ιστορία απεικόνισε",
+    "text": "6.000 Χρόνια Ανθρώπινης Ιστορίας — Χρονοδιάγραμμα",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Χρονοδιάγραμμα της ανθρωπότητας",
+    "text": "Χρονοδιάγραμμα της ανθρώπινης ιστορίας από το 4000 Π.Κ.Χ. έως σήμερα",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -145,7 +145,7 @@
   },
   {
     "key": "to",
-    "text": "να",
+    "text": "έως",
     "english": "to",
     "notes": "",
     "tag": "text",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "1593 έως 1473 π.Χ. - 120 χρόνια",
+    "text": "1593 έως 1473 Π.Κ.Χ. - 120 χρόνια",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "1513 Νισάν π.Χ. έως 1034 Ζιβ π.Χ.",
+    "text": "Νισάν 1513 Π.Κ.Χ. έως Ζιβ 1034 Π.Κ.Χ.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Ο Ιησούς βαφτίστηκε το φθινόπωρο 29 C.E.",
+    "text": "Ο Ιησούς βαφτίστηκε το φθινόπωρο 29 Κ.Χ.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Ο Ισραήλ στην έρημο από το 1513 έως το 1473 π.Χ. – 40 χρόνια",
+    "text": "Ο Ισραήλ στην έρημο από το 1513 έως το 1473 Π.Κ.Χ. – 40 χρόνια",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473 έως 1117 π.Χ. – 356 έτη",
+    "text": "1473 έως 1117 Π.Κ.Χ. – 356 έτη",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "Χρόνος των δικαστών",
+    "text": "Εποχή των Κριτών",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 χρόνια μέχρι την κατασκευή του ναού - 1 Βασιλέων 6: 1",
+    "text": "479 χρόνια μέχρι την κατασκευή του ναού - 1 Βασιλέων 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "3,5 χρόνια της υπηρεσίας του Ιησού, εκτελέστηκε Nisan 14η, 33 C.E.",
+    "text": "3,5 χρόνια διακονίας του Ιησού, εκτελέστηκε στις 14 Νισάν, 33 Κ.Χ.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "Ο Ιησούς γεννήθηκε 2 π.Χ.",
+    "text": "Ο Ιησούς γεννήθηκε 2 Π.Κ.Χ.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 έως 537 π.Χ. - 70 χρόνια (Ιερεμίας 25:11)",
+    "text": "607 έως 537 Π.Κ.Χ. - 70 χρόνια (Ιερεμίας 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 φορές - 2520 χρόνια στο Μεσσιανικό Βασίλειο 1914 C.E. (Δανιήλ 4:23)",
+    "text": "7 καιροί – 2.520 χρόνια έως τη Μεσσιανική Βασιλεία το 1914 Κ.Χ. (Δανιήλ 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "Παγκόσμιος Πόλεμος - 1914-1918 C.E.",
+    "text": "Α΄ Παγκόσμιος Πόλεμος – 1914–1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "Β 'Παγκόσμιο Πόλεμο - 1939-1945 C.E.",
+    "text": "Β΄ Παγκόσμιος Πόλεμος – 1939–1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -523,7 +523,7 @@
   },
   {
     "key": "30_year_war",
-    "text": "Τριάντα χρόνια πολέμου στην Ευρώπη 1618-1648",
+    "text": "Τριακονταετής Πόλεμος στην Ευρώπη 1618-1648",
     "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Πρώτο ιεραποστολικό ταξίδι του Παύλου, περίπου 47-48 μ.Χ., μαζί με τον Βαρνάβα και τον Ιωάννη Μάρκο",
+    "text": "Πρώτο ιεραποστολικό ταξίδι του Παύλου, περ. 47-48 Κ.Χ., μαζί με τον Βαρνάβα και τον Ιωάννη Μάρκο",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Θέμα περιτομής στην Αντιόχεια, Συνέδριο στην Ιερουσαλήμ γ. 49 C.E.",
+    "text": "Ζήτημα περιτομής στην Αντιόχεια, σύσκεψη στην Ιερουσαλήμ, περ. 49 Κ.Χ.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "Δεύτερο ιεραποστολικό ταξίδι, περίπου 49-52 μ.Χ., μαζί με τον Σίλα (Σιλβάνο)",
+    "text": "Δεύτερο ιεραποστολικό ταξίδι, περ. 49-52 Κ.Χ., μαζί με τον Σίλα (Σιλβάνο)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Τρίτο ιεραποστολικό ταξίδι, περίπου 52-56 μ.Χ.",
+    "text": "Τρίτο ιεραποστολικό ταξίδι, περ. 52-56 Κ.Χ.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Ο Παύλος υπό κράτηση στην Καισάρεια, περίπου το 56-58 μ.Χ.",
+    "text": "Ο Παύλος υπό κράτηση στην Καισάρεια, περ. 56-58 Κ.Χ.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "Η πρώτη φυλάκιση του Παύλου στη Ρώμη, περίπου το 59-61 μ.Χ.",
+    "text": "Η πρώτη φυλάκιση του Παύλου στη Ρώμη, περ. 59-61 Κ.Χ.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "Η δεύτερη φυλάκιση του Παύλου στη Ρώμη, γύρω στο 65 μ.Χ., συγγραφή της Β΄ Επιστολής προς τον Τιμόθεο, εκτέλεση του Παύλου",
+    "text": "Η δεύτερη φυλάκιση του Παύλου στη Ρώμη, περ. 65 Κ.Χ., συγγραφή της Β΄ Επιστολής προς τον Τιμόθεο, εκτέλεση του Παύλου",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Εξόδου από την Αίγυπτο στο Nisan 14th, 1513 π.Χ.",
+    "text": "Έξοδος από την Αίγυπτο στις 14 Νισάν, 1513 Π.Κ.Χ.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Τμήμα του Ισραήλ 997 π.Χ.",
+    "text": "Διαίρεση του Ισραήλ 997 Π.Κ.Χ.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Καταστροφή της Σαμαριάς 740 π.Χ. από την Ασσυρία",
+    "text": "Καταστροφή της Σαμαριάς 740 Π.Κ.Χ. από την Ασσυρία",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Καταστροφή της Ιερουσαλήμ 607 π.Χ. από τη Βαβυλώνα, 390 χρόνια μετά τη διαίρεση του βασιλείου (Ιεζεκιήλ 4: 5)",
+    "text": "Καταστροφή της Ιερουσαλήμ 607 Π.Κ.Χ. από τη Βαβυλώνα, 390 χρόνια μετά τη διαίρεση του βασιλείου (Ιεζεκιήλ 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "Ο ναός στην Ιερουσαλήμ ανακατασκευάστηκε 515 π.Χ.",
+    "text": "Ο ναός στην Ιερουσαλήμ ανακατασκευάστηκε 515 Π.Κ.Χ.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "Το τοίχο της Ιερουσαλήμ ανακατασκευάστηκε 455 π.Χ.",
+    "text": "Το τείχος της Ιερουσαλήμ ανοικοδομήθηκε το 455 Π.Κ.Χ.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Καταστροφή της Ιερουσαλήμ 70 π.Χ. από τη Ρώμη κάτω από τον Τίτο",
+    "text": "Καταστροφή της Ιερουσαλήμ το 70 Κ.Χ. από τη Ρώμη υπό τον Τίτο",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Με το τέλος της εποχής των εθνών (Λουκάς 21:24), η Βασιλεία του Θεού αρχίζει να βασιλεύει στον ουρανό το 1914 μ.Χ.",
+    "text": "Με το τέλος της εποχής των εθνών (Λουκάς 21:24), η Βασιλεία του Θεού αρχίζει να βασιλεύει στον ουρανό το 1914 Κ.Χ.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Η Βουλγάτα, που ολοκληρώθηκε από τον Ιερώνυμο (λατινική μετάφραση της Βίβλου), γύρω στο 405 μ.Χ.",
+    "text": "Η Βουλγάτα, που ολοκληρώθηκε από τον Ιερώνυμο (λατινική μετάφραση της Βίβλου), περ. 405 Κ.Χ.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Ελληνικό κείμενο των Χριστιανικών Ελληνικών Γραφών που εκδόθηκε από τον Δεσίδηρο Εράσμο του Ρότερνταμ το 1516",
+    "text": "Ελληνικό κείμενο των Χριστιανικών Ελληνικών Γραφών που εκδόθηκε από τον Δεσίδεριο Έρασμο του Ρότερνταμ το 1516",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Ο Ιησούς ξεκινά το έργο Του το 29 μ.Χ. (Λουκάς 3:1, 21)",
+    "text": "Ο Ιησούς ξεκινά τη διακονία του το 29 Κ.Χ. (Λουκάς 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Μέση εβδομάδα \"Θυσία για να σταματήσει\" Δανιήλ 9:27",
+    "text": "Στο μέσο της εβδομάδας «θα πάψει η θυσία» (Δανιήλ 9:27)",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Ο Κορνήλιος βαφτίστηκε στο τέλος των 70 εβδομάδων (Δανιήλ 9:24) στις 36 π.Χ.",
+    "text": "Ο Κορνήλιος βαφτίστηκε στο τέλος των 70 εβδομάδων (Δανιήλ 9:24) το 36 Κ.Χ.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1081,7 +1081,7 @@
   },
   {
     "key": "dead_sea_scrolls",
-    "text": "Γράφτηκε γραπτά κύλινδρα Νεκρά Θάλασσας",
+    "text": "Γράφτηκαν τα Χειρόγραφα της Νεκράς Θάλασσας",
     "english": "Dead Sea Scrolls written",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "Το πρώτο τεύχος του \"Πύργου Παρακολούθησης του Σιών\" και του Herald of Christ's Presence \"δημοσιεύεται το 1879",
+    "text": "Το πρώτο τεύχος της «Σκοπιάς της Σιών και Κήρυκα της Παρουσίας του Χριστού» δημοσιεύεται το 1879",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "Η Σχολή Γραφής της Γραφής της Γραφής αρχίζει τη Δευτέρα 1 Φεβρουαρίου 1943",
+    "text": "Η Βιβλική Σχολή Γαλαάδ της Σκοπιάς αρχίζει τη Δευτέρα 1 Φεβρουαρίου 1943",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "Η \"Νέο Κόσμος μετάφραση των Αγίων Γραφών\" που κυκλοφόρησε στο Μάντσεστερ της Αγγλίας στις 18 Ιουνίου 1960, επαναφέρει το όνομα Ιεχωβά σε πολλά μέρη της Βίβλου",
+    "text": "Η «Μετάφραση Νέου Κόσμου των Αγίων Γραφών» που κυκλοφόρησε στο Μάντσεστερ της Αγγλίας στις 18 Ιουνίου 1960, επαναφέρει το όνομα Ιεχωβά σε πολλά μέρη της Βίβλου",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Αναθεωρημένη \"Μετάφραση του Νέου Κόσμου των Αγίων Γραφών\" που κυκλοφόρησε στην ετήσια συνάντηση του 2013, βελτιστοποιημένη για να χρησιμοποιηθεί ψηφιακά και σε απευθείας σύνδεση",
+    "text": "Αναθεωρημένη «Μετάφραση Νέου Κόσμου των Αγίων Γραφών» που κυκλοφόρησε στην ετήσια συνάντηση του 2013, βελτιστοποιημένη για να χρησιμοποιηθεί ψηφιακά και διαδικτυακά",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Ο Κώδικας του Λένινγκραντ, που γράφτηκε στο Κάιρο το 1008 μ.Χ.",
+    "text": "Ο Κώδικας του Λένινγκραντ, που γράφτηκε στο Κάιρο το 1008 Κ.Χ.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "Ο Ιωάννης γράφει την «Αποκάλυψη» ενώ βρίσκεται εξόριστος στην Πάτμο, το 96-98 μ.Χ.",
+    "text": "Ο Ιωάννης γράφει την «Αποκάλυψη» ενώ βρίσκεται εξόριστος στην Πάτμο, το 96-98 Κ.Χ.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "Ο Βούδας – Σιντάρτα Γκαουτάμα, περ. 563–περ. 483 π.Χ.",
+    "text": "Ο Βούδας – Σιντάρτα Γκαουτάμα, περ. 563–περ. 483 Π.Κ.Χ.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Ο Βούδας, εναλλακτικά, περίπου 480-400 π.Χ.",
+    "text": "Ο Βούδας, εναλλακτικά, περ. 480-400 Π.Κ.Χ.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Κομφούκιος, περ. 551–περ. 479 π.Χ.",
+    "text": "Κομφούκιος, περ. 551–περ. 479 Π.Κ.Χ.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Χιτζρά – Το ταξίδι από τη Μέκκα στη Μεδίνα, 16 Ιουλίου 622",
+    "text": "Εγίρα – Το ταξίδι από τη Μέκκα στη Μεδίνα, 16 Ιουλίου 622",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 π.Χ. Ο Μωυσής αναγκάζεται να διαφύγει από την Αίγυπτο – Έξοδος 2:15, Πράξεις 7:23",
+    "text": "1553 Π.Κ.Χ. Ο Μωυσής αναγκάζεται να διαφύγει από την Αίγυπτο – Έξοδος 2:15, Πράξεις 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 π.Χ. Η Αίγυπτος πλήττεται από 10 πληγές",
+    "text": "1513 Π.Κ.Χ. Η Αίγυπτος πλήττεται από 10 πληγές",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 χρόνια καταδίκης (Πράξεις 7:6) – Ισμαήλ 1913 π.Χ.",
+    "text": "400 χρόνια κάκωσης (Πράξεις 7:6) – Ισμαήλ 1913 Π.Κ.Χ.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Κύρος ο Μέγας, Καμβύσης Β΄, Δαρείος Α΄ 490 π.Χ., Ξέρξης Α΄ 480 π.Χ. (σύζυγος της Εσθήρ, Δανιήλ 11:2)",
+    "text": "Κύρος ο Μέγας, Καμβύσης Β΄, Δαρείος Α΄ 490 Π.Κ.Χ., Ξέρξης Α΄ 480 Π.Κ.Χ. (σύζυγος της Εσθήρ, Δανιήλ 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Σέλευκος Α΄ Νικάτωρ (v5) από τη Συρία έως τον Αντίοχο Γ΄ (v10) και τον Σέλευκο Δ΄ (v18, 19) έως τον Οκταβιανό (v20) και τον Τιβέριο (v21-24)",
+    "text": "Σέλευκος Α΄ Νικάτωρ (εδ. 5) από τη Συρία έως τον Αντίοχο Γ΄ (εδ. 10) και τον Σέλευκο Δ΄ (εδ. 18, 19) έως τον Οκταβιανό (εδ. 20) και τον Τιβέριο (εδ. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Πτολεμαίος Α΄, Β΄, Γ΄, Δ΄ (v11, 12), Ε΄ (v15, 16) έως τη μάχη του Άκτιου το 31 π.Χ.",
+    "text": "Πτολεμαίος Α΄, Β΄, Γ΄, Δ΄ (εδ. 11, 12), Ε΄ (εδ. 15, 16) έως τη μάχη του Άκτιου το 31 Π.Κ.Χ.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Γερμανία με τον αυτοκράτορα Γουλιέλμο Α΄: 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "Γερμανία με τον αυτοκράτορα Γουλιέλμο Α΄: 1871 (εδ. 28), 1914 (εδ. 29), 1935 (εδ. 30β), 1939 (εδ. 31α)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "Ρωσία από το 2017 (μέχρι τις 20 Μαΐου)",
+    "text": "Ρωσία από το 2017 (w20.05)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Η παρουσία του Χριστού, το τέλος του παρόντος κόσμου (Ματθαίος 24:3), οι έσχατες ημέρες (2 Τιμόθεο 3:1)",
+    "text": "Η παρουσία του Χριστού, η τελική περίοδος του συστήματος πραγμάτων (Ματθαίος 24:3), οι τελευταίες ημέρες (2 Τιμόθεο 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Πέτρα της Ροζέτας, 196 π.Χ.",
+    "text": "Πέτρα της Ροζέτας, 196 Π.Κ.Χ.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Ο Ηρόδοτος (περ. 484 – περ. 425 π.Χ.) γράφει το έργο «Ιστορίες»",
+    "text": "Ο Ηρόδοτος (περ. 484 – περ. 425 Π.Κ.Χ.) γράφει το έργο «Ιστορίες»",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Αριστοτέλης 384 – 322 π.Χ.",
+    "text": "Αριστοτέλης 384 – 322 Π.Κ.Χ.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Πτολεμαίος, περ. 100 – περ. 170 μ.Χ.",
+    "text": "Πτολεμαίος, περ. 100 – περ. 170 Κ.Χ.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Πυθαγόρας, περ. 570 – περ. 495 π.Χ.",
+    "text": "Πυθαγόρας, περ. 570 – περ. 495 Π.Κ.Χ.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Πλάτωνας, περ. 427 – περ. 348 π.Χ.",
+    "text": "Πλάτωνας, περ. 427 – περ. 348 Π.Κ.Χ.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Σωκράτης, περ. 470 – περ. 399 π.Χ.",
+    "text": "Σωκράτης, περ. 470 – περ. 399 Π.Κ.Χ.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Ιώσηπος, περ. 37 – περ. 100 μ.Χ.",
+    "text": "Ιώσηπος, περ. 37 – περ. 100 Κ.Χ.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Κικέρων 106–43 π.Χ.",
+    "text": "Κικέρων 106–43 Π.Κ.Χ.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Επιστολές της Λαχίς, περίπου το 590 π.Χ.",
+    "text": "Επιστολές της Λαχίς, περ. 590 Π.Κ.Χ.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Αναγλύφα της Λαχίς, περ. 681 π.Χ.",
+    "text": "Αναγλύφα της Λαχίς, περ. 681 Π.Κ.Χ.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Στήλη του Μωάβ (Μωαβίτικη πέτρα) περ. 840 π.Κ.Ε.",
+    "text": "Στήλη του Μησά (Μωαβιτική λίθος) περ. 840 Π.Κ.Χ.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "περ. 1600-1046 π.Χ.",
+    "text": "περ. 1600-1046 Π.Κ.Χ.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "περ. 1046-771 π.Χ.",
+    "text": "περ. 1046-771 Π.Κ.Χ.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Τσίν 221-207 π.Χ.",
+    "text": "Τσιν 221-207 Π.Κ.Χ.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 π.Χ. – 9 Κ.Ε.",
+    "text": "207 Π.Κ.Χ. – 9 Κ.Χ.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "Τρία Βασίλεια 220-280 Κ.Ε.",
+    "text": "Τρία Βασίλεια 220-280 Κ.Χ.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Δεκαέξι Βασίλεια 304-439 Κ.Ε.",
+    "text": "Δεκαέξι Βασίλεια 304-439 Κ.Χ.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Αντιβασιλεία του Γκονγκχέ 841-828 π.Χ.",
+    "text": "Αντιβασιλεία του Γκονγκχέ 841-828 Π.Κ.Χ.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Ασόκα (περ. 304-232 π.Χ.) προωθεί τον Βουδισμό",
+    "text": "Ασόκα (περ. 304-232 Π.Κ.Χ.) προωθεί τον Βουδισμό",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Η Αγγλοαμερικανική συμβολίζεται από τα πόδια από σίδερο αναμεμιγμένα με πηλό στην προφητεία του Δανιήλ 2:33, 41-43",
+    "text": "Η Αγγλοαμερικανική Παγκόσμια Δύναμη συμβολίζεται από τα πόδια από σίδερο αναμεμιγμένο με πηλό στην προφητεία του Δανιήλ 2:33, 41-43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "«Ειρήνη και ασφάλεια!» (1 Θεσσαλονικείς 5:3, αυτή είναι μια πιθανότητα, ΣΚ 26/2, 25/11)",
+    "text": "«Ειρήνη και ασφάλεια!» (1 Θεσσαλονικείς 5:3, αυτή είναι μια πιθανότητα, ΕΑ 26/2, 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "Μογγολική Αυτοκρατορία 1206 - 1294 Κ.Χ.",
+    "text": "Μογγολική Αυτοκρατορία 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": "Πολιτισμός Maya - Κλασική περίοδος",
+    "text": "Πολιτισμός των Μάγια – Κλασική περίοδος",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "Πολιτισμός Maya - Μετακλασική περίοδο",
+    "text": "Πολιτισμός των Μάγια – Μετακλασική περίοδος",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "Η μεγαλύτερη πόλη στην Αμερική, οι πυραμίδες χτίζουν γ. 200 Κ.Χ.",
+    "text": "Η μεγαλύτερη πόλη στην Αμερική, οι πυραμίδες χτίζονται περ. 200 Κ.Χ.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Dionysius exiguus, εφευρέτης του Anno Domini",
+    "text": "Διονύσιος ο Μικρός, εφευρέτης του Anno Domini",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "Umayyad",
+    "text": "Ομεϋάδες",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur iii δυναστεία 𒋀𒀕𒆠",
+    "text": "Γ΄ Δυναστεία της Ουρ 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "Ο al-khwarizmi γράφει al-jabr (άλγεβρα)",
+    "text": "Ο Αλ-Χουαρίζμι γράφει το Αλ-Τζαμπρ (Άλγεβρα)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": "Το Πανεπιστήμιο Al-Azhar ιδρύθηκε στο Κάιρο",
+    "text": "Το Πανεπιστήμιο Αλ-Αζχάρ ιδρύθηκε στο Κάιρο",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": "Ibn Sina ή Avicenna",
+    "text": "Ιμπν Σίνα ή Αβικέννας",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "Υπολογισμένη αρχή του ημερολογίου Maya 11 Αυγούστου 3114 Π.Κ.Χ.",
+    "text": "Υπολογισμένη αρχή του ημερολογίου των Μάγια 11 Αυγούστου 3114 Π.Κ.Χ.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "ντο. 2070 - γ. 1600 Π.Κ.Χ. Η εποχή αναφέρθηκε για πρώτη φορά κατά τη διάρκεια της περιόδου Western Zhou",
+    "text": "περ. 2070 – περ. 1600 Π.Κ.Χ.· η εποχή αναφέρθηκε για πρώτη φορά κατά την περίοδο των Δυτικών Τζόου",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "Δυναστεία XIA στην Κίνα",
+    "text": "Δυναστεία Σια στην Κίνα",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Ο Ιωσήφ και ο Ιακώβ επανενώθηκαν στην Αίγυπτο - 1728 Π.Κ.Χ. (Γένεση 45:11 · 47: 9)",
+    "text": "Ο Ιωσήφ και ο Ιακώβ επανενώθηκαν στην Αίγυπτο - 1728 Π.Κ.Χ. (Γένεση 45:11 · 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "Σίδερο από το Δανιήλ 2",
+    "text": "Σιδερένια σκέλη από τον Δανιήλ 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Κώδικας Χαλεπίου γ. 920",
+    "text": "Κώδικας Χαλεπίου περ. 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "ντο. 481/509 – 843, Μεροβίγγεια μέχρι το 751, στη συνέχεια Καρολίγγεια",
+    "text": "περ. 481/509 – 843, Μεροβίγγειοι μέχρι το 751, έπειτα Καρολίγγειοι",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "Η Μεγάλη Θλίψη (Μάρκος 13:19 · Δανιήλ 12: 1, Ματ 24:21, 22)",
+    "text": "Η Μεγάλη Θλίψη (Μάρκος 13:19 · Δανιήλ 12:1· Ματθ. 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "Αυτό το χρονοδιάγραμμα δημιουργείται το 2023, το πιο ζεστό έτος στην ανθρώπινη ιστορία και τα τελευταία 125.000 χρόνια",
+    "text": "Αυτό το χρονοδιάγραμμα δημιουργήθηκε το 2023, το πιο ζεστό έτος στην ανθρώπινη ιστορία και τα τελευταία 125.000 χρόνια",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3259,7 +3259,7 @@
   },
   {
     "key": "Kenan",
-    "text": "Καϊνάν (Καϊνάν)",
+    "text": "Κενάν (Καϊνάν)",
     "english": "Kenan (Cainan)",
     "notes": "Genesis 5:12; Luke 3:37",
     "tag": "bible",
@@ -3277,7 +3277,7 @@
   },
   {
     "key": "Mahalalel",
-    "text": "Μααλαλεήλ Μααλαλήλ (Μααλαλήλ)",
+    "text": "Μααλαλεήλ (Μαλελεήλ)",
     "english": "Mahalalel (Mahalaleel)",
     "notes": "Genesis 5:15; Luke 3:37",
     "tag": "bible",
@@ -3637,7 +3637,7 @@
   },
   {
     "key": "Othniel",
-    "text": "Οθνίελ",
+    "text": "Γοθονιήλ",
     "english": "Othniel",
     "notes": "Judges 3:9-11",
     "tag": "bible",
@@ -3655,7 +3655,7 @@
   },
   {
     "key": "Ehud",
-    "text": "Εχίδα",
+    "text": "Αώδ",
     "english": "Ehud",
     "notes": "Judges 3:15-18",
     "tag": "bible",
@@ -3673,7 +3673,7 @@
   },
   {
     "key": "Shamgar",
-    "text": "Σαμγκάρ",
+    "text": "Σαμεγάρ",
     "english": "Shamgar",
     "notes": "Judges 3:31",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Βαράκ, Δεβώρα, Ιαήλ",
+    "text": "Βαράκ, Δεββώρα, Ιαήλ",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3727,7 +3727,7 @@
   },
   {
     "key": "Tola",
-    "text": "Τόλα",
+    "text": "Θωλά",
     "english": "Tola",
     "notes": "Judges 10:1",
     "tag": "bible",
@@ -3781,7 +3781,7 @@
   },
   {
     "key": "Ibzan",
-    "text": "Ιβζάν",
+    "text": "Αβαισάν",
     "english": "Ibzan",
     "notes": "Judges 12:8",
     "tag": "bible",
@@ -3799,7 +3799,7 @@
   },
   {
     "key": "Elon",
-    "text": "Έλον",
+    "text": "Αιλών",
     "english": "Elon",
     "notes": "Judges 12:11",
     "tag": "bible",
@@ -3817,7 +3817,7 @@
   },
   {
     "key": "Abdon",
-    "text": "Άμπντον",
+    "text": "Αβδών",
     "english": "Abdon",
     "notes": "Judges 12:13",
     "tag": "bible",
@@ -4015,7 +4015,7 @@
   },
   {
     "key": "Job",
-    "text": "Δουλειά",
+    "text": "Ιώβ",
     "english": "Job",
     "notes": "Job 1:1; bible book ",
     "tag": "bible",
@@ -4051,7 +4051,7 @@
   },
   {
     "key": "joshua2",
-    "text": "Ιησούς του ναυή",
+    "text": "Ιησούς του Ναυή",
     "english": "Joshua",
     "notes": "Exodus 17:14",
     "tag": "bible",
@@ -4069,7 +4069,7 @@
   },
   {
     "key": "caleb2",
-    "text": "Κάλεμπ",
+    "text": "Χάλεβ",
     "english": "Caleb",
     "notes": "Numbers 13:30",
     "tag": "bible",
@@ -4213,7 +4213,7 @@
   },
   {
     "key": "Jacob2",
-    "text": "Ιάκωβος/",
+    "text": "Ιακώβ/",
     "english": "Jacob/",
     "notes": "Luke 3:34; Jacob/Israel 1858-1711 – 147 years ",
     "tag": "bible",
@@ -4249,7 +4249,7 @@
   },
   {
     "key": "Sarah",
-    "text": "Σάρα",
+    "text": "Σάρρα",
     "english": "Sarah",
     "notes": "Isaiah 51:2; 2008-1881 BCE – 127 years",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "Παρτίδα",
+    "text": "Λωτ",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4357,7 +4357,7 @@
   },
   {
     "key": "Ammon",
-    "text": "Μπεν-αμμί (Αμμών)",
+    "text": "Βεν-αμμί (Αμμών)",
     "english": "Ben-ammi (Ammon)",
     "notes": "Genesis 19:38",
     "tag": "bible",
@@ -4429,7 +4429,7 @@
   },
   {
     "key": "Leah",
-    "text": "Λία",
+    "text": "Λεία",
     "english": "Leah",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4465,7 +4465,7 @@
   },
   {
     "key": "Bilhah",
-    "text": "Βίλχα",
+    "text": "Βαλλά",
     "english": "Bilhah",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4483,7 +4483,7 @@
   },
   {
     "key": "Zilpah",
-    "text": "Ζιλφά",
+    "text": "Ζελφά",
     "english": "Zilpah",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4501,7 +4501,7 @@
   },
   {
     "key": "Reuben",
-    "text": "Ρούμπεν",
+    "text": "Ρουβήν",
     "english": "Reuben",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4537,7 +4537,7 @@
   },
   {
     "key": "Levi",
-    "text": "Λεβί",
+    "text": "Λευί",
     "english": "Levi",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4609,7 +4609,7 @@
   },
   {
     "key": "Dinah",
-    "text": "Ντίνα",
+    "text": "Δείνα",
     "english": "Dinah",
     "notes": "Genesis 34:1",
     "tag": "bible",
@@ -4735,7 +4735,7 @@
   },
   {
     "key": "Dan",
-    "text": "Νταν",
+    "text": "Δαν",
     "english": "Dan",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4771,7 +4771,7 @@
   },
   {
     "key": "Gad",
-    "text": "Βουκέντρο",
+    "text": "Γαδ",
     "english": "Gad",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "Άσερ",
+    "text": "Ασήρ",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "Τσέσεντ, Χάζο,",
+    "text": "Χεσέδ, Χαζώ,",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Πιλντάς, Τζιντλάφ",
+    "text": "Πιλδάς, Ιδλάφ",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "Τεβά",
+    "text": "Τεβάχ",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "Γκάχαμ",
+    "text": "Γαχάμ",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "Μπέιζμαθ",
+    "text": "Βασεμάθ",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "Ρεουέλ",
+    "text": "Ραγουήλ",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -5023,7 +5023,7 @@
   },
   {
     "key": "Shammah",
-    "text": "Σαμά",
+    "text": "Σαμμάχ",
     "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "Άντα",
+    "text": "Αδά",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5113,7 +5113,7 @@
   },
   {
     "key": "Omar",
-    "text": "Ομάρ",
+    "text": "Ωμάρ",
     "english": "Omar",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "Κενάζ",
+    "text": "Κενέζ",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": "Κορά, Γατάμ",
+    "text": "Κορέ, Γατάμ",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "Τζέους",
+    "text": "Ιεούς",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "Τζαλάμ",
+    "text": "Ιαλάμ",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "Άμπιλ, Μίμπσαμ",
+    "text": "Αδβεήλ, Μιβσάμ",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5347,7 +5347,7 @@
   },
   {
     "key": "Dumah_Massa",
-    "text": "Ντούμα, Μάσα",
+    "text": "Δουμά, Μασσά",
     "english": "Dumah, Massa",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "Χαδάδ",
+    "text": "Αδάδ",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5383,7 +5383,7 @@
   },
   {
     "key": "Tema",
-    "text": "Θέμα",
+    "text": "Θεμά",
     "english": "Tema",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "Τζετούρ",
+    "text": "Ιετούρ",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "Κεδάμα",
+    "text": "Κεδεμά",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "Κετούρα",
+    "text": "Χετούρα",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5473,7 +5473,7 @@
   },
   {
     "key": "Zimran",
-    "text": "Ζιμράν",
+    "text": "Ζεμβράν",
     "english": "Zimran",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "Τζοκσάν",
+    "text": "Ιοξάν",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5509,7 +5509,7 @@
   },
   {
     "key": "Medan",
-    "text": "Μεντάν",
+    "text": "Μαδάν",
     "english": "Medan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": "Ισμπάκ",
+    "text": "Ιεσβώκ",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5581,7 +5581,7 @@
   },
   {
     "key": "Timna",
-    "text": "Τιμνά",
+    "text": "Θαμνά",
     "english": "Timna",
     "notes": "Genesis 36:12; 1 Chronicles 1:36",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "Ζαμπόν",
+    "text": "Χαμ",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": "Αμοραίος",
+    "text": "Αμορραίος",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "Γεργασίτης",
+    "text": "Γεργεσαίος",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "Χιβίτης",
+    "text": "Ευαίος",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "Αμαθαίος",
+    "text": "Αιμαθίτης",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "Κασλούχ",
+    "text": "Χασλουΐμ",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5959,7 +5959,7 @@
   },
   {
     "key": "Lud",
-    "text": "Λουντ",
+    "text": "Λουδ",
     "english": "Lud",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "Χαζαρμαβέθ",
+    "text": "Ασαρμαβέθ",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6103,7 +6103,7 @@
   },
   {
     "key": "Hadoram",
-    "text": "Χαντοράμ",
+    "text": "Χαδωράμ",
     "english": "Hadoram",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "Ντίκλα, Οβάλ",
+    "text": "Δικλά, Οβάλ",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6211,7 +6211,7 @@
   },
   {
     "key": "Jobab",
-    "text": "Ιωβάμπ",
+    "text": "Ιωβάβ",
     "english": "Jobab",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) Αιγύπτιοι: Ψαλμοί 105:23",
+    "text": "1) Αιγύπτιοι: Ψαλμός 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Αιθιοπικός [Κουσίτης]: 2 Βασιλέων 19:9",
+    "text": "7) Αιθίοπες [Χουσίτες]: 2 Βασιλέων 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) Ιεβουσαίτες: Ιησούς του Ναυή 15:63",
+    "text": "16) Ιεβουσαίοι: Ιησούς του Ναυή 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) Χεβαίοι [Γαβαών]: Ιησούς του Ναυή 9:3, 7",
+    "text": "20) Ευαίοι [Γαβαών]: Ιησούς του Ναυή 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6643,7 +6643,7 @@
   },
   {
     "key": "Irad",
-    "text": "Ιράντ",
+    "text": "Ιράδ",
     "english": "Irad",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "Τζαμπάλ",
+    "text": "Ιαβάλ",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "Τζουμπάλ",
+    "text": "Ιουβάλ",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "Ζίλα",
+    "text": "Ζιλλά",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -6931,7 +6931,7 @@
   },
   {
     "key": "Amaziah",
-    "text": "Αμασία",
+    "text": "Αμασίας",
     "english": "Amaziah",
     "notes": "",
     "tag": "A6-A",
@@ -7057,7 +7057,7 @@
   },
   {
     "key": "OmriTibni",
-    "text": "Ο Όμρι και ο Τιβνί μαζί",
+    "text": "Ο Αμβρί και ο Θαβνί μαζί",
     "english": "Omri and Tibni together",
     "notes": "4 years Omri and Tibni",
     "tag": "A6-A",
@@ -7075,7 +7075,7 @@
   },
   {
     "key": "Omri",
-    "text": "Όμρι (μόνος)",
+    "text": "Αμβρί (μόνος)",
     "english": "Omri (alone)",
     "notes": "from 947 Omri alone",
     "tag": "A6-A",
@@ -7147,7 +7147,7 @@
   },
   {
     "key": "Jehoahaz2",
-    "text": "Ιωαχάζ",
+    "text": "Ιωάχαζ",
     "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
@@ -7255,7 +7255,7 @@
   },
   {
     "key": "Jonah",
-    "text": "Γρουσούζης",
+    "text": "Ιωνάς",
     "english": "Jonah",
     "notes": "",
     "tag": "A6-A",
@@ -7291,7 +7291,7 @@
   },
   {
     "key": "Joel",
-    "text": "Τζόελ",
+    "text": "Ιωήλ",
     "english": "Joel",
     "notes": "",
     "tag": "A6-A",
@@ -7507,7 +7507,7 @@
   },
   {
     "key": "Shallum",
-    "text": "Σάλουμ",
+    "text": "Σαλλούμ",
     "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
@@ -7543,7 +7543,7 @@
   },
   {
     "key": "Pekahiah",
-    "text": "Φεκαίας",
+    "text": "Φεκαΐας",
     "english": "Pekahiah",
     "notes": "",
     "tag": "A6-B",
@@ -7615,7 +7615,7 @@
   },
   {
     "key": "Isaiah",
-    "text": "Ησάιας",
+    "text": "Ησαΐας",
     "english": "Isaiah",
     "notes": "",
     "tag": "A6-B",
@@ -7705,7 +7705,7 @@
   },
   {
     "key": "Habakkuk",
-    "text": "Αβακούμ",
+    "text": "Αββακούμ",
     "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
@@ -7759,7 +7759,7 @@
   },
   {
     "key": "Obadiah",
-    "text": "Οβαδίας",
+    "text": "Αβδιού",
     "english": "Obadiah",
     "notes": "",
     "tag": "A6-B",
@@ -7777,7 +7777,7 @@
   },
   {
     "key": "Babylon",
-    "text": "Δανιήλ 2:32, 36-38· 7:4",
+    "text": "Δανιήλ 2:32, 36-38· 7:4",
     "english": "Daniel 2:32, 36-38; 7:4",
     "notes": "",
     "tag": "B9",
@@ -7795,7 +7795,7 @@
   },
   {
     "key": "Medopersia",
-    "text": "Δανιήλ 2:32, 39· 7:5",
+    "text": "Δανιήλ 2:32, 39· 7:5",
     "english": "Daniel 2:32, 39; 7:5",
     "notes": "",
     "tag": "B9",
@@ -7813,7 +7813,7 @@
   },
   {
     "key": "Greece",
-    "text": "Δανιήλ 2:32, 39· 7:6",
+    "text": "Δανιήλ 2:32, 39· 7:6",
     "english": "Daniel 2:32, 39; 7:6",
     "notes": "",
     "tag": "B9",
@@ -7831,7 +7831,7 @@
   },
   {
     "key": "Rome",
-    "text": "Δανιήλ 2:33, 40· 7:7",
+    "text": "Δανιήλ 2:33, 40· 7:7",
     "english": "Daniel 2:33, 40; 7:7",
     "notes": "",
     "tag": "B9",
@@ -8245,7 +8245,7 @@
   },
   {
     "key": "63BCE",
-    "text": "63 Π.Κ.Χ",
+    "text": "63 Π.Κ.Χ.",
     "english": "63 B.C.E.",
     "notes": "prior to the year",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "Αποκάλυψη 12: 9",
+    "text": "Αποκάλυψη 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8317,7 +8317,7 @@
   },
   {
     "key": "affliction2",
-    "text": "Πράξεις 7: 6",
+    "text": "Πράξεις 7:6",
     "english": "Acts 7:6",
     "notes": "",
     "tag": "scripture",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 π.Χ.",
+    "text": "770-256 Π.Κ.Χ.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 B.C.E.",
+    "text": "1943 - 1513 Π.Κ.Χ.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 μ.Χ.",
+    "text": "25-220 Κ.Χ.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 CE",
+    "text": "368-581 Κ.Χ.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 μ.Χ.",
+    "text": "420-589 Κ.Χ.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Galba, Otho και Vitellius (έτος των τεσσάρων αυτοκράτορων)",
+    "text": "Γάλβας, Όθων και Βιτέλλιος (Έτος των Τεσσάρων Αυτοκρατόρων)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8497,7 +8497,7 @@
   },
   {
     "key": "Vespasian",
-    "text": "Εσασιανός",
+    "text": "Βεσπασιανός",
     "english": "Vespasian",
     "notes": "https://en.wikipedia.org/wiki/Vespasian",
     "tag": "wiki",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "Πρώτο Συμβούλιο της Νίκαιας",
+    "text": "Πρώτη Σύνοδος της Νίκαιας",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus papyri",
+    "text": "Πάπυροι της Οξυρρύγχου",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8569,7 +8569,7 @@
   },
   {
     "key": "p52",
-    "text": "Παπύρος p52",
+    "text": "Πάπυρος P52",
     "english": "Papyrus P52",
     "notes": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
     "tag": "wiki",
@@ -8587,7 +8587,7 @@
   },
   {
     "key": "qing-dynasty_c",
-    "text": "Δυναστεία Qing",
+    "text": "Δυναστεία Τσινγκ",
     "english": "Qing dynasty",
     "notes": "https://en.wikipedia.org/wiki/Qing_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Νότιο τραγούδι",
+    "text": "Νότια Σονγκ",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Βόρειο τραγούδι",
+    "text": "Βόρεια Σονγκ",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "Δυτική Xia",
+    "text": "Δυτική Σια",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8695,7 +8695,7 @@
   },
   {
     "key": "Copernicus",
-    "text": "Nicolaus Copernicus",
+    "text": "Νικόλαος Κοπέρνικος",
     "english": "Nicolaus Copernicus",
     "notes": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
     "tag": "wiki",
@@ -8713,7 +8713,7 @@
   },
   {
     "key": "Galileo",
-    "text": "Γαλιλαίο Γαλιλαίο",
+    "text": "Γαλιλαίος Γαλιλέι",
     "english": "Galileo Galilei",
     "notes": "https://en.wikipedia.org/wiki/Galileo_Galilei",
     "tag": "wiki",
@@ -8731,7 +8731,7 @@
   },
   {
     "key": "Newton",
-    "text": "Isaac Newton",
+    "text": "Ισαάκ Νεύτων",
     "english": "Isaac Newton",
     "notes": "https://en.wikipedia.org/wiki/Isaac_Newton",
     "tag": "wiki",
@@ -8749,7 +8749,7 @@
   },
   {
     "key": "shang-dynasty_c",
-    "text": "Δυναστεία",
+    "text": "Δυναστεία Σανγκ",
     "english": "Shang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Shang_dynasty",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "Δυτικό Zhou",
+    "text": "Δυτική Τζόου",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "Ανατολικός Zhou",
+    "text": "Ανατολική Τζόου",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "Δυτικός Χαν",
+    "text": "Δυτική Χαν",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "Ανατολικός Χαν",
+    "text": "Ανατολική Χαν",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8893,7 +8893,7 @@
   },
   {
     "key": "southern-dynasties_c",
-    "text": "Νότια δυναστείες",
+    "text": "Νότιες δυναστείες",
     "english": "Southern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Southern_dynasties",
     "tag": "wiki",
@@ -8929,7 +8929,7 @@
   },
   {
     "key": "byzantine_empire_c",
-    "text": "Βυζαντινή αυτοκρατορία",
+    "text": "Βυζαντινή Αυτοκρατορία",
     "english": "Byzantine Empire",
     "notes": "https://en.wikipedia.org/wiki/Byzantine_Empire",
     "tag": "wiki",
@@ -8947,7 +8947,7 @@
   },
   {
     "key": "ottoman_empire_c",
-    "text": "Οθωμανική αυτοκρατορία",
+    "text": "Οθωμανική Αυτοκρατορία",
     "english": "Ottoman Empire",
     "notes": "https://en.wikipedia.org/wiki/Ottoman_Empire",
     "tag": "wiki",
@@ -8983,7 +8983,7 @@
   },
   {
     "key": "inca_empire_c",
-    "text": "Αυτοκρατορία",
+    "text": "Αυτοκρατορία των Ίνκα",
     "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "Gupta αυτοκρατορία",
+    "text": "Αυτοκρατορία των Γκούπτα",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9019,7 +9019,7 @@
   },
   {
     "key": "Teotihuacan_c",
-    "text": "Τζοτιχουένος",
+    "text": "Τεοτιουακάν",
     "english": "Teotihuacan",
     "notes": "https://en.wikipedia.org/wiki/Teotihuacan",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "Χαλιφάτο Abbasid",
+    "text": "Χαλιφάτο των Αββασιδών",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9055,7 +9055,7 @@
   },
   {
     "key": "Mamluk_c",
-    "text": "Σουλτανάτο Mamluk",
+    "text": "Σουλτανάτο των Μαμελούκων",
     "english": "Mamluk Sultanate",
     "notes": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
     "tag": "wiki",
@@ -9073,7 +9073,7 @@
   },
   {
     "key": "Al-Ghazali",
-    "text": "Al-Ghazali",
+    "text": "Αλ-Γκαζαλί",
     "english": "Al-Ghazali",
     "notes": "https://en.wikipedia.org/wiki/Al-Ghazali",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "Βίβλος Wulfila",
+    "text": "Βίβλος του Ουλφίλα",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": "Δυναστεία των Trần",
+    "text": "Δυναστεία Τραν",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "Lê δυναστεία",
+    "text": "Δυναστεία Λε",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Άρχοντες Trịnh και άρχοντες Nguyễn",
+    "text": "Άρχοντες Τριν και άρχοντες Νγκουγιέν",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "αυτοκρατορία των Σελτζούκων",
+    "text": "Αυτοκρατορία των Σελτζούκων",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",

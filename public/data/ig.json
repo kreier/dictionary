@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "Afọ 6000 akụkọ ihe mere eme mmadụ na-ahụ anya",
+    "text": "Afọ 6,000 nke Akụkọ Ihe Mere Eme Mmadụ — Usoro Oge",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Oge nke ihe a kpọrọ mmadụ",
+    "text": "Usoro oge nke akụkọ ihe mere eme mmadụ site na 4000 T.O.N.K. ruo ugbu a",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "B.C.E.",
+    "text": "T.O.N.K.",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "C.E.",
+    "text": "O.N.K.",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "1593 ruo 1473 T.O.A. - afọ 120",
+    "text": "1593 ruo 1473 T.O.N.K. - afọ 120",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "Nisan 1513 T.O.A. to Ziv 1034 T.O.A.",
+    "text": "Nisan 1513 T.O.N.K. ruo Ziv 1034 T.O.N.K.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Jizọs mere baptizim n'oge mgbụsị akwụkwọ 29 O.A.",
+    "text": "E mere Jizọs baptizim n'oge mgbụsị akwụkwọ 29 O.N.K.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Israel nọ n'ọhịa 1513 ruo 1473 T.O.A. - afọ 40",
+    "text": "Izrel nọ n'ọzara 1513 ruo 1473 T.O.N.K. – afọ 40",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473 ruo 1117 T.O.A. - afọ 356",
+    "text": "1473 ruo 1117 T.O.N.K. - afọ 356",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 afọ ruo mgbe ụlọ nsọ na-ewu - 1 Ndị Eze 6:1",
+    "text": "Afọ 479 ruo mgbe e wuru ụlọ nsọ – 1 Ndị Eze 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "Afọ 3.5 nke ozi Jizọs, gburu Nisan 14th, 33 O.A.",
+    "text": "Afọ 3.5 nke ozi Jizọs, e gburu ya na Naịsan 14, 33 O.N.K.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "A mụrụ Jizọs n'afọ 2 T.O.A.",
+    "text": "A mụrụ Jizọs n'afọ 2 T.O.N.K.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 ruo 537 T.O.A. - afọ 70 (Jeremaịa 25:11)",
+    "text": "607 ruo 537 T.O.N.K. – afọ 70 (Jeremaya 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -451,7 +451,7 @@
   },
   {
     "key": "exile2",
-    "text": "a chụgara n'agha",
+    "text": "Mkpọrọ n'ala ọzọ",
     "english": "Exile",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "Ugboro 7 - afọ 2520 ruo Alaeze Mesaya 1914 O.A. (Daniel 4:23)",
+    "text": "Ugboro 7 - afọ 2520 ruo Alaeze Mesaya 1914 O.N.K. (Daniel 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "Agha Ụwa Mbụ - 1914–1918 O.A.",
+    "text": "Agha Ụwa Mbụ – 1914–1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "Agha Ụwa nke Abụọ - 1939–1945 O.A.",
+    "text": "Agha Ụwa nke Abụọ – 1939–1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -541,7 +541,7 @@
   },
   {
     "key": "joshua",
-    "text": "110 afọ",
+    "text": "Afọ 110",
     "english": "110 years",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Njem Ozi Ala Ọzọ mbụ nke Pọl, ihe dị ka 47-48 OA na Banabas na Jọn Mak",
+    "text": "Njem Ozi Ala Ọzọ mbụ nke Pọl, ihe dị ka 47-48 O.N.K. na Banabas na Jọn Mak",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Okwu ibi úgwù n'Antiọk, nzukọ dị na Jeruselem ihe dị ka afọ 49 O.A.",
+    "text": "Okwu ibi úgwù n'Antiọk, nzukọ dị na Jeruselem ihe dị ka afọ 49 O.N.K.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "Njem Ozi Ala Ọzọ nke Abụọ c. 49-52 OA na Silas (Silvanus)",
+    "text": "Njem Ozi Ala Ọzọ nke Abụọ ihe dị ka 49-52 O.N.K. na Silas (Silvanus)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Njem Ozi Ala Ọzọ nke Atọ c. 52-56 O.A.",
+    "text": "Njem Ozi Ala Ọzọ nke Atọ ihe dị ka 52-56 O.N.K.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Pọl nọ n'ụlọ mkpọrọ na Sesaria c. 56-58 O.A.",
+    "text": "Pọl nọ n'ụlọ mkpọrọ na Sesaria ihe dị ka 56-58 O.N.K.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "A tụọ Pọl mkpọrọ mbụ na Rom 59-61 O.A.",
+    "text": "Mkpọrọ mbụ Pọl nọrọ na Rom ihe dị ka 59-61 O.N.K.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "Mkpọrọ nke abụọ Pọl na Rom 65 OA, 2 Timoti dere, Pọl gburu",
+    "text": "Mkpọrọ nke abụọ Pọl nọrọ na Rom ihe dị ka 65 O.N.K., e dere 2 Timoti, e gburu Pọl",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Ọpụpụ site n'Ijipt na Nisan 14th, 1513 T.O.A.",
+    "text": "Ọpụpụ site n'Ijipt na Naịsan 14, 1513 T.O.N.K.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Nkewa nke Israel 997 BCE",
+    "text": "Nkewa nke Izrel 997 T.O.N.K.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Mbibi nke Sameria 740 T.O.A. nke Asiria",
+    "text": "Mbibi nke Sameria na 740 T.O.N.K. site n'aka Asịrịa",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Mbibi nke Jerusalem 607 T.O.A. site na Babilọn, afọ 390 mgbe nkewa nke alaeze ahụ gasịrị (Ezikiel 4: 5)",
+    "text": "Mbibi nke Jeruselem 607 T.O.N.K. site n'aka Babilọn, afọ 390 mgbe nkewa nke alaeze ahụ gasịrị (Ezikiel 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "E wughachiri ụlọ nsọ dị na Jeruselem n'afọ 515 T.O.A.",
+    "text": "E wughachiri ụlọ nsọ dị na Jeruselem n'afọ 515 T.O.N.K.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "E wughachiri mgbidi Jeruselem n'afọ 455 T.O.A.",
+    "text": "E wughachiri mgbidi Jeruselem n'afọ 455 T.O.N.K.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Mbibi nke Jerusalem 70 O.A. site rome n'okpuru Titus",
+    "text": "Mbibi nke Jeruselem 70 O.N.K. site n'aka Rom n'okpuru Taịtọs",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Ọgwụgwụ oge nke mba dị iche iche (Luk 21:24), alaeze Chineke malitere ịchị n'eluigwe n'afọ 1914 O.A.",
+    "text": "Ọgwụgwụ oge nke mba dị iche iche (Luk 21:24), alaeze Chineke malitere ịchị n'eluigwe n'afọ 1914 O.N.K.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Vulgate dechara site Jerome (Latin translation of the Bible) c. 405 O.A.",
+    "text": "Jerom dechara Vulgate (nsụgharị Baịbụl n'asụsụ Latịn) ihe dị ka 405 O.N.K.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Ihe odide Grik nke Akwụkwọ Nsọ Grik nke Ndị Kraịst bipụtara Desiderius Erasmus nke Rotterdam 1516",
+    "text": "Desiderius Erasmus nke Rotterdam bipụtara ederede Grik nke Akwụkwọ Nsọ Grik nke Ndị Kraịst na 1516",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -919,7 +919,7 @@
   },
   {
     "key": "luther",
-    "text": "Nsụgharị Baịbụl Luther na September 1522",
+    "text": "Nsụgharị Baịbụl Luther na Septemba 1522",
     "english": "Luther Bible translation in September 1522",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "Nsụgharị Baịbụl Bekee nke Tyndale 1536 sụgharịrị",
+    "text": "Nsụgharị Baịbụl Bekee nke Tyndale 1536",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King James Bible 1611",
+    "text": "Baịbụl King James 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Jizọs malitere ọrụ ya 29 OA (Luk 3:1, 21)",
+    "text": "Jizọs malitere ọrụ ya 29 O.N.K. (Luk 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Kọnịliọs mere baptizim ná ngwụsị izu 70 (Daniel 9:24) na 36 O.A.",
+    "text": "E mere Kọnịliọs baptizim ná ngwụsị izu 70 (Daniel 9:24) na 36 O.N.K.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1027,7 +1027,7 @@
   },
   {
     "key": "columbus",
-    "text": "Oge njedebe nke oge tupu Columbia na America 1492",
+    "text": "Ọgwụgwụ nke oge tupu Columbus abịa n'Amerịka 1492",
     "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
@@ -1045,7 +1045,7 @@
   },
   {
     "key": "declaration_independence",
-    "text": "Nkwupụta nke nnwere onwe nke 13 colonies na America 1776",
+    "text": "Nkwupụta nnwere onwe nke mba 13 nọ n'okpuru ọchịchị n'Amerịka 1776",
     "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "E bipụtara mbipụta mbụ nke \"Zion's Watch Tower and Herald of Christ's Presence\" na 1879",
+    "text": "E bipụtara mbipụta mbụ nke “Ụlọ Nche Zayọn na Onye Na-ekwupụta Ọnụnọ Kraịst” na 1879",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1153,7 +1153,7 @@
   },
   {
     "key": "gilead_school",
-    "text": "Ụlọ Akwụkwọ Gilied malitere na Mọnde, Febụwarị 1, 1943",
+    "text": "Ụlọ Akwụkwọ Baịbụl Watchtower nke Gilied malitere na Mọnde, Febụwarị 1, 1943",
     "english": "Watchtower Bible School of Gilead begins on Monday, February 1, 1943",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "“Nsụgharị Ụwa Ọhụrụ nke Akwụkwọ Nsọ” e wepụtara na Manchester, England na June 18, 1960, eweghachighachiri aha Jehova n’ọtụtụ akụkụ nke Bible",
+    "text": "“Nsụgharị Ụwa Ọhụrụ nke Akwụkwọ Nsọ” e wepụtara na Manchester, England na Juun 18, 1960, weghachiri aha Jehova n’ọtụtụ akụkụ Baịbụl",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Revised \"New World Translation of the Holy Scriptures\" wepụtara na nzukọ kwa afọ 2013, kachasị mma iji mee ihe na dijitalụ na ntanetị",
+    "text": "E wepụtara “Baịbụl Nsọ—Nsụgharị Ụwa Ọhụrụ” e degharịrị edegharị na nzukọ kwa afọ 2013, nke e mere ka ọ dị mfe iji na kọmputa na n'ịntanetị",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "Ọnọdụ geopolitical kpọrọ \"Agha Nzuzo\" 1945-1991",
+    "text": "Ọnọdụ ndọrọ ndọrọ ọchịchị mba ụwa a kpọrọ “Agha Oyi” 1945-1991",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "Codex Sinaiticus dere",
+    "text": "E dere Codex Sinaiticus",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "Codex Vaticanus dere",
+    "text": "E dere Codex Vaticanus",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex e dere na Cairo AD 1008",
+    "text": "E dere Leningrad Codex na Cairo 1008 O.N.K.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "Jọn dere \"mkpughe\" mgbe a chụgara ya n'agha na Patmọs 96-98 O.A.",
+    "text": "Jọn dere “Mkpughe” mgbe a chụgara ya n'àgwàetiti Patmọs 96-98 O.N.K.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "Buddha - Siddhartha Gautama c.563-c.483 T.O.E",
+    "text": "Buddha – Siddhartha Gautama ihe dị ka 563 – ihe dị ka 483 T.O.N.K.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Buddha alternatively c. 480-400 T.O.A.",
+    "text": "Buddha n'ụzọ ọzọ ihe dị ka 480-400 T.O.N.K.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Mohammed c. 570-632 O.A.",
+    "text": "Mohammed ihe dị ka 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucius c.551-c.479 T.O.A.",
+    "text": "Confucius ihe dị ka 551 – ihe dị ka 479 T.O.N.K.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Njem Mecca ka Medina 16 July 622",
+    "text": "Hijrah – Njem site na Mecca gaa Medina, Julaị 16, 622",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 T.O.A. Mozis aghaghị ịgbanahụ Ijipt - Ọpụpụ 2:15, Ọrụ 7:23",
+    "text": "1553 T.O.N.K. Mozis aghaghị ịgbanahụ Ijipt - Ọpụpụ 2:15, Ọrụ 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 T.O.E Ijipt na-enweta ihe otiti 10",
+    "text": "1513 T.O.N.K. Ijipt na-enweta ihe otiti 10",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "Josef rere dị ka ohu mgbe ọ dị afọ 17 - Gen 37:2",
+    "text": "E rere Josef dị ka ohu mgbe ọ dị afọ 17 – Jen 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 afọ infliction (Ọrụ 7:6) - Ishmael 1913 T.O.A",
+    "text": "Mmekpa ahụ́ nke afọ 400 (Ọrụ 7:6) – Ishmel 1913 T.O.N.K.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "Alexander OnyeUkwu (Daniel 11:3)",
+    "text": "Alegzanda Onye Ukwu (Daniel 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Saịrọs Onye Ukwu, Cambyses II, Darayọs Nke Mbụ 490 TOA, Xerxes I 480 TOA (di Esta, Daniel 11:2)",
+    "text": "Saịrọs Onye Ukwu, Cambyses II, Darayọs Nke Mbụ 490 T.O.N.K., Xerxes I 480 T.O.N.K. (di Esta, Daniel 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (v5) Siria ruo Antiọkus III (v10) na Seleucus IV (v18, 19) ruo Octavian (v20) na Tiberius (v21-24)",
+    "text": "Seleucus I Nicator (ama. 5) Siria ruo Antiọkus III (ama. 10) na Seleucus IV (ama. 18, 19) ruo Octavian (ama. 20) na Tiberius (ama. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) ruo n'agha Actium 31 T.O.A.",
+    "text": "Ptolemy I, II, III, IV (ama. 11, 12), V (ama. 15, 16) ruo n'agha Actium 31 T.O.N.K.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "Alaeze Ukwu Britain 1870, Anglo-American World Power kemgbe 1914",
+    "text": "Alaeze Ukwu Briten 1870, Ike Ọchịchị Ụwa nke Briten na Amerịka kemgbe 1914",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Germany na Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "Jamanị ya na Eze Ukwu William Mbụ 1871 (ama. 28), 1914 (ama. 29), 1935 (ama. 30b), 1939 (ama. 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1621,7 +1621,7 @@
   },
   {
     "key": "king_north3",
-    "text": "North",
+    "text": "Ugwu",
     "english": "North",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
+    "text": "Sọviet Yuniọn 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "Russia kemgbe 2017 (w20 May)",
+    "text": "Rọshịa kemgbe 2017 (w20 Mee)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Ọnụnọ nke Kraịst, Mmechi nke usoro ihe (Matiu 24: 3), ụbọchị ikpeazụ (2 Timoti 3: 1)",
+    "text": "Ọnụnọ nke Kraịst, Mmechi nke usoro ihe (Matiu 24:3), ụbọchị ikpeazụ (2 Timoti 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 afọ infliction",
+    "text": "Mmekpa ahụ́ nke afọ 400",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Rosetta nkume 196 T.O.A.",
+    "text": "Nkume Rosetta 196 T.O.N.K.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodotus c. 484 - c. 425 BC, na-ede The Histories",
+    "text": "Herodotus ihe dị ka 484 – 425 T.O.N.K., dere Akụkọ Ihe Mere Eme",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristotle 384 - 322 BC",
+    "text": "Aristotle 384 – 322 T.O.N.K.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptolemy c 100 - ihe dị ka 170 O.A.",
+    "text": "Ptolemy ihe dị ka 100 – ihe dị ka 170 O.N.K.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras c. 570 - c. 495 BC",
+    "text": "Pythagoras ihe dị ka 570 – ihe dị ka 495 T.O.N.K.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Plato c. 427 - c. 348 BC",
+    "text": "Plato ihe dị ka 427 – ihe dị ka 348 T.O.N.K.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Socrates c. 470 - c. 399 BC",
+    "text": "Socrates ihe dị ka 470 – ihe dị ka 399 T.O.N.K.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 - ihe dị ka 100 O.A.",
+    "text": "Josephus ihe dị ka 37 – ihe dị ka 100 O.N.K.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Cicero 106–43 BC",
+    "text": "Cicero 106–43 T.O.N.K.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Akwụkwọ ozi Lachish c. 590 T.O.A.",
+    "text": "Akwụkwọ ozi Lekish ihe dị ka 590 T.O.N.K.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Lachish reliefs c. 681 T.O.A.",
+    "text": "Ihe a tụrụ atụ nke Lekish ihe dị ka 681 T.O.N.K.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Mesha Stele (nkume Moab) ihe dị ka 840 T.O.A.",
+    "text": "Nkume Mesha (nkume Moab) ihe dị ka 840 T.O.N.K.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "Epic nke Gilgamesh (Sîn-lēqi-unninni)",
+    "text": "Akụkọ dike nke Gilgamesh (Sîn-lēqi-unninni)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2089,7 +2089,7 @@
   },
   {
     "key": "gregorian",
-    "text": "Gregorian calender 1582",
+    "text": "Kalenda Gregorian 1582",
     "english": "Gregorian calendar 1582",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "c. 1600-1046 BC",
+    "text": "ihe dị ka 1600-1046 T.O.N.K.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "c. 1046-771 BC",
+    "text": "ihe dị ka 1046-771 T.O.N.K.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Qin 221-207 BC",
+    "text": "Qin 221-207 T.O.N.K.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 BC - 9 OA",
+    "text": "207 T.O.N.K. – 9 O.N.K.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "Alaeze atọ 220-280 OA",
+    "text": "Alaeze atọ 220-280 O.N.K.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Alaeze iri na isii 304-439 OA",
+    "text": "Alaeze iri na isii 304-439 O.N.K.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe Regency 841-828 BC",
+    "text": "Ọchịchị Gonghe 841-828 T.O.N.K.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Ashoka (c. 304-232 BC) na-akwalite okpukpe Buddha",
+    "text": "Ashoka (ihe dị ka 304-232 T.O.N.K.) na-akwalite okpukpe Buddha",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Anglo-American na-anọchi anya ụkwụ ígwè gwakọtara ụrọ na amụma dị na Daniel 2:33, 41-43",
+    "text": "E ji ụkwụ ígwè a gwakọtara ụrọ nọchite anya Ike Ọchịchị Ụwa nke Briten na Amerịka n'amụma dị na Daniel 2:33, 41-43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "Mwakpo Gọg nke Maggọg (Ezikiel 38:1, 2, 9-12, 18-23)",
+    "text": "Mwakpo nke Gọg nke Megọg (Ezikiel 38:1, 2, 9-12, 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "Ekpere ndị bi n’ụwa ikpe, na-ekewa atụrụ na ewu (Matiu 25:31-33)",
+    "text": "E kpere ndị bi n’ụwa ikpe, na-ekewa atụrụ na ewu (Matiu 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "Alaeze Chineke malitere ịchị otu narị afọ ya (Mkpughe 5:9, 10; 20:4, 6)",
+    "text": "Alaeze Chineke malitere ọchịchị otu puku afọ ya (Mkpughe 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "Alaeze Ukwu Rom dị nsọ - mgbe Alaeze Ukwu Rom dị nsọ nke 1512 nke Mba Germany gasịrị",
+    "text": "Alaeze Ukwu Rom Dị Nsọ – nke a maara dị ka Alaeze Ukwu Rom Dị Nsọ nke Mba Jamanị mgbe 1512 gasịrị",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "Alaeze Ukwu Mongol 1206 - 1294 O.A.",
+    "text": "Alaeze Ukwu Mongol 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2575,7 +2575,7 @@
   },
   {
     "key": "maya_classic_c",
-    "text": "Mmepeanya Maya - oge kpochapụwo",
+    "text": "Mmepeanya Maya – oge Klasik",
     "english": "Maya civilization – Classic period",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "Mmepeanya Maya - oge postclassic",
+    "text": "Mmepeanya Maya – oge Postclassic",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "Obodo kasị ukwuu n'Amerịka, pyramid na-ewu ihe dị ka afọ 200 O.A.",
+    "text": "Obodo kasị ukwuu n'Amerịka, e wuru pyramid ihe dị ka 200 O.N.K.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": "Ogologo ndụ 75 afọ",
+    "text": "Ogologo ndụ afọ 75",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430 afọ: Ọpụpụ 12:41, Ndị Galeshia 3:17",
+    "text": "Afọ 430: Ọpụpụ 12:41, Ndị Galeshia 3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "Gbakọọ mmalite nke kalenda Maya August 11, 3114 T.O.A.",
+    "text": "Mmalite kalenda Maya a gbakọrọ na Ọgọst 11, 3114 T.O.N.K.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "c. 2070 - c. 1600 BC, mbụ kwuru n'oge Western Zhou oge",
+    "text": "ihe dị ka 2070 – ihe dị ka 1600 T.O.N.K.; e bu ụzọ kwuo maka ya n'oge Ọdịda Anyanwụ Zhou",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "Xia Dynasty na China",
+    "text": "Ọchịchị eze Xia na China",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "Septemba 3rd, 32 T.O.A.",
+    "text": "Septemba 3, 32 T.O.N.K.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Josef na Jekọb jikọtara ọnụ n'Ijipt - 1728 T.O.A. (Jen 45:11; 47:9)",
+    "text": "Josef na Jekọb jikọtara ọnụ n'Ijipt - 1728 T.O.N.K. (Jen 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": "Southern Ngbandi - Daniel 11",
+    "text": "Eze Ndịda – Daniel 11",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "Eze Ugwu Daniel 11",
+    "text": "Eze Ugwu – Daniel 11",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "Iron ụkwụ si Daniel 2",
+    "text": "Ụkwụ ígwè site na Daniel 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus c. 505",
+    "text": "Codex Argenteus ihe dị ka 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Codex Aleppo c. 920",
+    "text": "Codex Aleppo ihe dị ka 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "Alaeze nke Vandals na Alans 435 – 534",
+    "text": "Alaeze nke ndị Vandal na ndị Alan 435 – 534",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "c. 481/509 – 843, Merovingian rue 751, emesia Carolingian.",
+    "text": "ihe dị ka 481/509 – 843, Merovingian ruo 751, emesia Carolingian",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3097,7 +3097,7 @@
   },
   {
     "key": "100_years_war",
-    "text": "Agha narị afọ 1337 - 1453",
+    "text": "Agha Otu Narị Afọ 1337 – 1453",
     "english": "Hundred Years’ War 1337 – 1453",
     "notes": "1337–1453",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "Oké Mkpagbu ahụ (Mak 13:19; Daniel 12:1; Matt 24:21, 22)",
+    "text": "Oké Mkpagbu ahụ (Mak 13:19; Daniel 12:1; Mat 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3259,7 +3259,7 @@
   },
   {
     "key": "Kenan",
-    "text": "Kaịnan",
+    "text": "Kinan (Kenan)",
     "english": "Kenan (Cainan)",
     "notes": "Genesis 5:12; Luke 3:37",
     "tag": "bible",
@@ -3277,7 +3277,7 @@
   },
   {
     "key": "Mahalalel",
-    "text": "Mahalalel",
+    "text": "Mahalalel (Mahalaliel)",
     "english": "Mahalalel (Mahalaleel)",
     "notes": "Genesis 5:15; Luke 3:37",
     "tag": "bible",
@@ -3637,7 +3637,7 @@
   },
   {
     "key": "Othniel",
-    "text": "Othniel",
+    "text": "Ọtniel",
     "english": "Othniel",
     "notes": "Judges 3:9-11",
     "tag": "bible",
@@ -3655,7 +3655,7 @@
   },
   {
     "key": "Ehud",
-    "text": "Ehud",
+    "text": "Ihọd",
     "english": "Ehud",
     "notes": "Judges 3:15-18",
     "tag": "bible",
@@ -3673,7 +3673,7 @@
   },
   {
     "key": "Shamgar",
-    "text": "Shamgar",
+    "text": "Shamga",
     "english": "Shamgar",
     "notes": "Judges 3:31",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Barak",
+    "text": "Berak, Debọra, Jel",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3709,7 +3709,7 @@
   },
   {
     "key": "Gideon",
-    "text": "Gideon",
+    "text": "Gidiọn",
     "english": "Gideon",
     "notes": "Judges 7:1",
     "tag": "bible",
@@ -3745,7 +3745,7 @@
   },
   {
     "key": "Jair",
-    "text": "Jair",
+    "text": "Jea",
     "english": "Jair",
     "notes": "Judges 10:3",
     "tag": "bible",
@@ -3799,7 +3799,7 @@
   },
   {
     "key": "Elon",
-    "text": "Elon",
+    "text": "Ilọn",
     "english": "Elon",
     "notes": "Judges 12:11",
     "tag": "bible",
@@ -3817,7 +3817,7 @@
   },
   {
     "key": "Abdon",
-    "text": "Abdon",
+    "text": "Abdọn",
     "english": "Abdon",
     "notes": "Judges 12:13",
     "tag": "bible",
@@ -3835,7 +3835,7 @@
   },
   {
     "key": "Samson",
-    "text": "Samson",
+    "text": "Samsịn",
     "english": "Samson",
     "notes": "Judges 13:24",
     "tag": "bible",
@@ -3853,7 +3853,7 @@
   },
   {
     "key": "Samuel",
-    "text": "Samuel",
+    "text": "Samụel",
     "english": "Samuel",
     "notes": "1 Samuel 1:20",
     "tag": "bible",
@@ -3889,7 +3889,7 @@
   },
   {
     "key": "David",
-    "text": "David",
+    "text": "Devid",
     "english": "David",
     "notes": "1 Samuel 16:13",
     "tag": "bible",
@@ -3907,7 +3907,7 @@
   },
   {
     "key": "Solomon",
-    "text": "Solomon",
+    "text": "Sọlọmọn",
     "english": "Solomon",
     "notes": "1 Kings 2:1",
     "tag": "bible",
@@ -3943,7 +3943,7 @@
   },
   {
     "key": "Ruth",
-    "text": "Ruth",
+    "text": "Rut",
     "english": "Ruth",
     "notes": "Ruth 1:4; bible book ",
     "tag": "bible",
@@ -3979,7 +3979,7 @@
   },
   {
     "key": "Nehemiah",
-    "text": "Nehemaịa",
+    "text": "Nehemaya",
     "english": "Nehemiah",
     "notes": "Nehemiah 1:1; bible book ",
     "tag": "bible",
@@ -3997,7 +3997,7 @@
   },
   {
     "key": "Esther",
-    "text": "Esther",
+    "text": "Esta",
     "english": "Esther",
     "notes": "Esther 2:7; bible book ",
     "tag": "bible",
@@ -4051,7 +4051,7 @@
   },
   {
     "key": "joshua2",
-    "text": "Joshua",
+    "text": "Jọshụa",
     "english": "Joshua",
     "notes": "Exodus 17:14",
     "tag": "bible",
@@ -4069,7 +4069,7 @@
   },
   {
     "key": "caleb2",
-    "text": "Caleb",
+    "text": "Keleb",
     "english": "Caleb",
     "notes": "Numbers 13:30",
     "tag": "bible",
@@ -4087,7 +4087,7 @@
   },
   {
     "key": "Augustus",
-    "text": "Augustus",
+    "text": "Ọgọstọs",
     "english": "Augustus",
     "notes": "Luke 2:1",
     "tag": "bible",
@@ -4105,7 +4105,7 @@
   },
   {
     "key": "Tiberius",
-    "text": "Tiberius",
+    "text": "Taịbiriọs",
     "english": "Tiberius",
     "notes": "Luke 3:1",
     "tag": "bible",
@@ -4123,7 +4123,7 @@
   },
   {
     "key": "Claudius",
-    "text": "Claudius",
+    "text": "Klọdiọs",
     "english": "Claudius",
     "notes": "Acts 11:28",
     "tag": "bible",
@@ -4141,7 +4141,7 @@
   },
   {
     "key": "persia2",
-    "text": "Persia",
+    "text": "Peshịa",
     "english": "Persia",
     "notes": "Esther 1:3",
     "tag": "bible",
@@ -4159,7 +4159,7 @@
   },
   {
     "key": "jehoiada",
-    "text": "Jehoiada",
+    "text": "Jehoyada",
     "english": "Jehoiada",
     "notes": "2 Kings 11:4",
     "tag": "bible",
@@ -4177,7 +4177,7 @@
   },
   {
     "key": "Haggai",
-    "text": "Haggai",
+    "text": "Hagaị",
     "english": "Haggai",
     "notes": "Haggai 1:1; bible book",
     "tag": "bible",
@@ -4195,7 +4195,7 @@
   },
   {
     "key": "Zerubbabel",
-    "text": "Zerubbabel (Luk 3:27)",
+    "text": "Zerụbabel (Luk 3:27)",
     "english": "Zerubbabel (Luke 3:27)",
     "notes": "Luke 3:27",
     "tag": "bible",
@@ -4213,7 +4213,7 @@
   },
   {
     "key": "Jacob2",
-    "text": "Jacob/",
+    "text": "Jekọb/",
     "english": "Jacob/",
     "notes": "Luke 3:34; Jacob/Israel 1858-1711 – 147 years ",
     "tag": "bible",
@@ -4231,7 +4231,7 @@
   },
   {
     "key": "Israel",
-    "text": "Israel",
+    "text": "Izrel",
     "english": "Israel",
     "notes": "Genesis 35:10",
     "tag": "bible",
@@ -4249,7 +4249,7 @@
   },
   {
     "key": "Sarah",
-    "text": "Sarah",
+    "text": "Sera",
     "english": "Sarah",
     "notes": "Isaiah 51:2; 2008-1881 BCE – 127 years",
     "tag": "bible",
@@ -4267,7 +4267,7 @@
   },
   {
     "key": "Hagar",
-    "text": "Hagar",
+    "text": "Hega",
     "english": "Hagar",
     "notes": "Genesis 21:14",
     "tag": "bible",
@@ -4285,7 +4285,7 @@
   },
   {
     "key": "Haran",
-    "text": "Haran",
+    "text": "Heran",
     "english": "Haran",
     "notes": "Genesis 11:26",
     "tag": "bible",
@@ -4303,7 +4303,7 @@
   },
   {
     "key": "Reumah",
-    "text": "Reumah",
+    "text": "Riuma",
     "english": "Reumah",
     "notes": "Genesis 22:24; Concubine – 4 sons",
     "tag": "bible",
@@ -4321,7 +4321,7 @@
   },
   {
     "key": "Milcah",
-    "text": "Milcah",
+    "text": "Milka",
     "english": "Milcah",
     "notes": "Genesis 22:20; 8 sons (Bethuel and 7 more)",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "Lot",
+    "text": "Lọt",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4357,7 +4357,7 @@
   },
   {
     "key": "Ammon",
-    "text": "Ben-ammi (Amọn)",
+    "text": "Ben-amaị (Amọn)",
     "english": "Ben-ammi (Ammon)",
     "notes": "Genesis 19:38",
     "tag": "bible",
@@ -4375,7 +4375,7 @@
   },
   {
     "key": "Bethuel",
-    "text": "Bethuel",
+    "text": "Betuel",
     "english": "Bethuel",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4393,7 +4393,7 @@
   },
   {
     "key": "Rebekah",
-    "text": "Rebekah",
+    "text": "Rebeka",
     "english": "Rebekah",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4411,7 +4411,7 @@
   },
   {
     "key": "Laban",
-    "text": "Laban",
+    "text": "Leban",
     "english": "Laban",
     "notes": "Genesis 24:29",
     "tag": "bible",
@@ -4429,7 +4429,7 @@
   },
   {
     "key": "Leah",
-    "text": "Leah",
+    "text": "Lia",
     "english": "Leah",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4447,7 +4447,7 @@
   },
   {
     "key": "Rachel",
-    "text": "Rachel",
+    "text": "Rechel",
     "english": "Rachel",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4465,7 +4465,7 @@
   },
   {
     "key": "Bilhah",
-    "text": "Bilhah",
+    "text": "Bilha",
     "english": "Bilhah",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4483,7 +4483,7 @@
   },
   {
     "key": "Zilpah",
-    "text": "Zilpah",
+    "text": "Zilpa",
     "english": "Zilpah",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4501,7 +4501,7 @@
   },
   {
     "key": "Reuben",
-    "text": "Reuben",
+    "text": "Ruben",
     "english": "Reuben",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4519,7 +4519,7 @@
   },
   {
     "key": "Simeon",
-    "text": "Simeon",
+    "text": "Simiọn",
     "english": "Simeon",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4537,7 +4537,7 @@
   },
   {
     "key": "Levi",
-    "text": "Levi",
+    "text": "Livaị",
     "english": "Levi",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4573,7 +4573,7 @@
   },
   {
     "key": "Issachar",
-    "text": "Issachar",
+    "text": "Isaka",
     "english": "Issachar",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4591,7 +4591,7 @@
   },
   {
     "key": "Zebulun",
-    "text": "Zebulun",
+    "text": "Zebụlọn",
     "english": "Zebulun",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4609,7 +4609,7 @@
   },
   {
     "key": "Dinah",
-    "text": "Dinah",
+    "text": "Daịna",
     "english": "Dinah",
     "notes": "Genesis 34:1",
     "tag": "bible",
@@ -4645,7 +4645,7 @@
   },
   {
     "key": "Edom",
-    "text": "Edom",
+    "text": "Idọm",
     "english": "Edom",
     "notes": "Genesis 36:1",
     "tag": "bible",
@@ -4663,7 +4663,7 @@
   },
   {
     "key": "Ishmael",
-    "text": "Ishmael",
+    "text": "Ishmel",
     "english": "Ishmael",
     "notes": "Genesis 16:16",
     "tag": "bible",
@@ -4699,7 +4699,7 @@
   },
   {
     "key": "Ephraim",
-    "text": "na Ephraim)",
+    "text": "na Ifrem)",
     "english": "and Ephraim)",
     "notes": "Genesis 41:52",
     "tag": "bible",
@@ -4753,7 +4753,7 @@
   },
   {
     "key": "Naphtali",
-    "text": "Naphtali",
+    "text": "Naftalaị",
     "english": "Naphtali",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "Asher",
+    "text": "Asha",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "Uz, Buz, Kemuel,",
+    "text": "Ọz, Bọz, Kemuel,",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4825,7 +4825,7 @@
   },
   {
     "key": "Milcah2",
-    "text": "Chesed, Hazo,",
+    "text": "Kesed, Hezo,",
     "english": "Chesed, Hazo,",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Pildash, Jidlaph",
+    "text": "Pildash, Jidlaf",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "Tebah",
+    "text": "Tiba",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "Gaham",
+    "text": "Geham",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "Tahash",
+    "text": "Tehash",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "Maacah",
+    "text": "Meaka",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "Mahalath/",
+    "text": "Mahalat/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "Basemath",
+    "text": "Basemat",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "Reuel",
+    "text": "Riuel",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -4987,7 +4987,7 @@
   },
   {
     "key": "Nahath",
-    "text": "Nahath",
+    "text": "Nehat",
     "english": "Nahath",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5005,7 +5005,7 @@
   },
   {
     "key": "Zerah",
-    "text": "Zerah",
+    "text": "Zira",
     "english": "Zerah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5023,7 +5023,7 @@
   },
   {
     "key": "Shammah",
-    "text": "Schammah",
+    "text": "Shama",
     "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "Mizzah",
+    "text": "Miza",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "Adah",
+    "text": "Eda",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5077,7 +5077,7 @@
   },
   {
     "key": "Eliphaz",
-    "text": "Eliphaz",
+    "text": "Elịfaz",
     "english": "Eliphaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5095,7 +5095,7 @@
   },
   {
     "key": "Teman",
-    "text": "Teman",
+    "text": "Timan",
     "english": "Teman",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5113,7 +5113,7 @@
   },
   {
     "key": "Omar",
-    "text": "Omar",
+    "text": "Oma",
     "english": "Omar",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5131,7 +5131,7 @@
   },
   {
     "key": "Zepho",
-    "text": "Zepho",
+    "text": "Zifo",
     "english": "Zepho",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "Kenaz",
+    "text": "Kinaz",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5167,7 +5167,7 @@
   },
   {
     "key": "Korah",
-    "text": "Korah",
+    "text": "Kora",
     "english": "Korah",
     "notes": "Genesis 36:16",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": "Kora, Gatam",
+    "text": "Kora, Getam",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5221,7 +5221,7 @@
   },
   {
     "key": "Oholibamah",
-    "text": "Oholibamah",
+    "text": "Oholibama",
     "english": "Oholibamah",
     "notes": "Genesis 36:14, 18",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "Jeush",
+    "text": "Jiọsh",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "Jalam",
+    "text": "Jelam",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5275,7 +5275,7 @@
   },
   {
     "key": "Nebaioth",
-    "text": "Nebaioth",
+    "text": "Nebeyọt",
     "english": "Nebaioth",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5293,7 +5293,7 @@
   },
   {
     "key": "Kedar",
-    "text": "Kedar",
+    "text": "Kida",
     "english": "Kedar",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "Adbeel, Mibsam",
+    "text": "Adbiel, Mibsam",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "Hadad",
+    "text": "Hedad",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5383,7 +5383,7 @@
   },
   {
     "key": "Tema",
-    "text": "Tema",
+    "text": "Tima",
     "english": "Tema",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5401,7 +5401,7 @@
   },
   {
     "key": "Jetur",
-    "text": "Jetur",
+    "text": "Jitọ",
     "english": "Jetur",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5419,7 +5419,7 @@
   },
   {
     "key": "Naphish",
-    "text": "Naphish",
+    "text": "Nefish",
     "english": "Naphish",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "Kedemah",
+    "text": "Kidema",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "Keturah",
+    "text": "Kitura",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "Jokshan",
+    "text": "Jọkshan",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5509,7 +5509,7 @@
   },
   {
     "key": "Medan",
-    "text": "Medan",
+    "text": "Midan",
     "english": "Medan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "Shuah",
+    "text": "Shụa",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "apata ụkwụ ezi",
+    "text": "Ham",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5671,7 +5671,7 @@
   },
   {
     "key": "Heth",
-    "text": "Heth",
+    "text": "Het",
     "english": "Heth",
     "notes": "Genesis 10:15",
     "tag": "bible",
@@ -5689,7 +5689,7 @@
   },
   {
     "key": "Jebusite",
-    "text": "Jebusite",
+    "text": "Onye Jebus",
     "english": "Jebusite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5707,7 +5707,7 @@
   },
   {
     "key": "Amorite",
-    "text": "Amorite",
+    "text": "Onye Amọraịt",
     "english": "Amorite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "Girgashite",
+    "text": "Onye Gịgash",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "Hivite",
+    "text": "Onye Haịv",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "Arkite",
+    "text": "Onye Ak",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "Sinite",
+    "text": "Onye Saịn",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "Arvadite",
+    "text": "Onye Avad",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "Zemarit",
+    "text": "Onye Zema",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "ndi Hamathite",
+    "text": "Onye Hemat",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5851,7 +5851,7 @@
   },
   {
     "key": "Cush",
-    "text": "Kush",
+    "text": "Kọsh",
     "english": "Cush",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5869,7 +5869,7 @@
   },
   {
     "key": "Nimrod",
-    "text": "Nimrod",
+    "text": "Nimrọd",
     "english": "Nimrod",
     "notes": "Genesis 10:8",
     "tag": "bible",
@@ -5887,7 +5887,7 @@
   },
   {
     "key": "Mizraim",
-    "text": "Mizraim",
+    "text": "Mizrem",
     "english": "Mizraim",
     "notes": "Genesis 10:13",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "Casluh",
+    "text": "Kaslọ",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5941,7 +5941,7 @@
   },
   {
     "key": "Asshur",
-    "text": "Asụsụ",
+    "text": "Ashọ",
     "english": "Asshur",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5959,7 +5959,7 @@
   },
   {
     "key": "Lud",
-    "text": "Lud",
+    "text": "Lọd",
     "english": "Lud",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -5977,7 +5977,7 @@
   },
   {
     "key": "Aram",
-    "text": "Aram",
+    "text": "Eram",
     "english": "Aram",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6049,7 +6049,7 @@
   },
   {
     "key": "Sheleph",
-    "text": "Sheleph",
+    "text": "Shilef",
     "english": "Sheleph",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "Hazarmaret",
+    "text": "Hazamevet",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6085,7 +6085,7 @@
   },
   {
     "key": "Jerah",
-    "text": "Jerah",
+    "text": "Jira",
     "english": "Jerah",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6121,7 +6121,7 @@
   },
   {
     "key": "Uzal",
-    "text": "Uzal",
+    "text": "Ọzal",
     "english": "Uzal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "Diklah, Obal",
+    "text": "Dikla, Obal",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6157,7 +6157,7 @@
   },
   {
     "key": "Abimael",
-    "text": "Abimael",
+    "text": "Abimel",
     "english": "Abimael",
     "notes": "Genesis 10:28",
     "tag": "bible",
@@ -6175,7 +6175,7 @@
   },
   {
     "key": "Sheba_Ophir",
-    "text": "Sheba, Ofia",
+    "text": "Shiba, Ofa",
     "english": "Sheba, Ophir",
     "notes": "Genesis 10:28, 29",
     "tag": "bible",
@@ -6193,7 +6193,7 @@
   },
   {
     "key": "Havilah",
-    "text": "Havilah",
+    "text": "Havila",
     "english": "Havilah",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) Ndị Ara: Hosea 12:12",
+    "text": "3) Ndị Aram: Hosia 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "5) Ndị Asiria: Ezikiel 27:23",
+    "text": "5) Ndị Asịrịa: Ezikiel 27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Etiopia [Ndị Kush]: 2 Ndị Eze 19:9",
+    "text": "7) Ndị Etiopia [Ndị Kọsh]: 2 Ndị Eze 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) Ụmụ Amọn: Jọshụa 12:2",
+    "text": "10) Ndị Amọn: Jọshụa 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) Ndị Amalek: 1 Samuel 15:2",
+    "text": "12) Ndị Amalek: 1 Samụel 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) Ndị Teman: Job 42:7",
+    "text": "13) Ndị Timan: Job 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "Judith?",
+    "text": "Judit?",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) Ndị Lidia: 1 Ihe E Mere 1:17",
+    "text": "17) Ndị Lọd: 1 Ihe E Mere 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) Ndị Hivaị [Gibiọn]: Jọshụa 9:3, 7",
+    "text": "20) Ndị Haịv [Gibịọn]: Jọshụa 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6643,7 +6643,7 @@
   },
   {
     "key": "Irad",
-    "text": "Irad",
+    "text": "Aịrad",
     "english": "Irad",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "Mehujael",
+    "text": "Mehujel",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6679,7 +6679,7 @@
   },
   {
     "key": "Methushael",
-    "text": "Methushael",
+    "text": "Metushel",
     "english": "Methushael",
     "notes": "Genesis 4:18; son Lamech same as other",
     "tag": "bible",
@@ -6733,7 +6733,7 @@
   },
   {
     "key": "Zillah",
-    "text": "Zillah",
+    "text": "Zila",
     "english": "Zillah",
     "notes": "Genesis 4:19; Adah is also a wife of Esau",
     "tag": "bible",
@@ -6769,7 +6769,7 @@
   },
   {
     "key": "Naamah",
-    "text": "Neamah",
+    "text": "Naama",
     "english": "Naamah",
     "notes": "Genesis 4:22; his sister",
     "tag": "bible",
@@ -6787,7 +6787,7 @@
   },
   {
     "key": "Rehoboam",
-    "text": "Rehoboam",
+    "text": "Rihoboam",
     "english": "Rehoboam",
     "notes": "first king of southern kingdom of Juda",
     "tag": "A6-A",
@@ -6805,7 +6805,7 @@
   },
   {
     "key": "Abijah",
-    "text": "Abijah (Abijam)",
+    "text": "Abịja (Abịjam)",
     "english": "Abijah (Abijam)",
     "notes": "3 years, also Abijam",
     "tag": "A6-A",
@@ -6823,7 +6823,7 @@
   },
   {
     "key": "Asa",
-    "text": "Asa",
+    "text": "Esa",
     "english": "Asa",
     "notes": "A6-A",
     "tag": "A6-A",
@@ -6841,7 +6841,7 @@
   },
   {
     "key": "Jehoshaphat",
-    "text": "Jehoshaphat",
+    "text": "Jehọshafat",
     "english": "Jehoshaphat",
     "notes": "",
     "tag": "A6-A",
@@ -6877,7 +6877,7 @@
   },
   {
     "key": "Ahaziah",
-    "text": "Ahaziah",
+    "text": "Ahazaya",
     "english": "Ahaziah",
     "notes": "",
     "tag": "A6-A",
@@ -6895,7 +6895,7 @@
   },
   {
     "key": "Athaliah",
-    "text": "Queen Athaliah",
+    "text": "Eze Nwaanyị Atalaya",
     "english": "Queen Athaliah",
     "notes": "Queen Athaliah",
     "tag": "A6-A",
@@ -6931,7 +6931,7 @@
   },
   {
     "key": "Amaziah",
-    "text": "Amaziah",
+    "text": "Amazaya",
     "english": "Amaziah",
     "notes": "",
     "tag": "A6-A",
@@ -6949,7 +6949,7 @@
   },
   {
     "key": "Uzziah",
-    "text": "Uzziah (Azaraia)",
+    "text": "Ụzaya (Azaraya)",
     "english": "Uzziah (Azariah)",
     "notes": "also Azariah",
     "tag": "A6-A",
@@ -6985,7 +6985,7 @@
   },
   {
     "key": "Nadab",
-    "text": "Nadab",
+    "text": "Nedab",
     "english": "Nadab",
     "notes": "less than 2",
     "tag": "A6-A",
@@ -7003,7 +7003,7 @@
   },
   {
     "key": "Baasha",
-    "text": "Baasha",
+    "text": "Basha",
     "english": "Baasha",
     "notes": "",
     "tag": "A6-A",
@@ -7021,7 +7021,7 @@
   },
   {
     "key": "Elah",
-    "text": "Elah",
+    "text": "Ila",
     "english": "Elah",
     "notes": "",
     "tag": "A6-A",
@@ -7039,7 +7039,7 @@
   },
   {
     "key": "Zimri",
-    "text": "Zimri",
+    "text": "Zimraị",
     "english": "Zimri",
     "notes": "Only 7 days in ca. 751 BCE",
     "tag": "A6-A",
@@ -7147,7 +7147,7 @@
   },
   {
     "key": "Jehoahaz2",
-    "text": "Jeoahaz",
+    "text": "Jehoahaz",
     "english": "Jehoahaz",
     "notes": "",
     "tag": "A6-A",
@@ -7165,7 +7165,7 @@
   },
   {
     "key": "JehoahazJehoash",
-    "text": "Jeoahaz na Jehoash",
+    "text": "Jehoahaz na Jehoash",
     "english": "Jehoahaz and Jehoash",
     "notes": "For 3 years Jeoahaz and Jeoash reigned together",
     "tag": "A6-A",
@@ -7237,7 +7237,7 @@
   },
   {
     "key": "Elisha",
-    "text": "Elisha",
+    "text": "Ịlaịsha",
     "english": "Elisha",
     "notes": "",
     "tag": "A6-A",
@@ -7273,7 +7273,7 @@
   },
   {
     "key": "Amos",
-    "text": "Amos",
+    "text": "Emọs",
     "english": "Amos",
     "notes": "",
     "tag": "A6-A",
@@ -7291,7 +7291,7 @@
   },
   {
     "key": "Joel",
-    "text": "Joel",
+    "text": "Jowel",
     "english": "Joel",
     "notes": "",
     "tag": "A6-A",
@@ -7309,7 +7309,7 @@
   },
   {
     "key": "Jotham",
-    "text": "Jotham",
+    "text": "Jotam",
     "english": "Jotham",
     "notes": "A6-B",
     "tag": "A6-B",
@@ -7327,7 +7327,7 @@
   },
   {
     "key": "Ahaz",
-    "text": "Ahaz",
+    "text": "Ehaz",
     "english": "Ahaz",
     "notes": "",
     "tag": "A6-B",
@@ -7345,7 +7345,7 @@
   },
   {
     "key": "Hezekiah",
-    "text": "Hezekiah",
+    "text": "Hezekaya",
     "english": "Hezekiah",
     "notes": "",
     "tag": "A6-B",
@@ -7381,7 +7381,7 @@
   },
   {
     "key": "Amon",
-    "text": "Amon",
+    "text": "Emọn",
     "english": "Amon",
     "notes": "",
     "tag": "A6-B",
@@ -7435,7 +7435,7 @@
   },
   {
     "key": "Jehoiakim",
-    "text": "Jehoiakim",
+    "text": "Jehoyakim",
     "english": "Jehoiakim",
     "notes": "",
     "tag": "A6-B",
@@ -7453,7 +7453,7 @@
   },
   {
     "key": "Jehoiachin",
-    "text": "Jehoiachin",
+    "text": "Jehoyakin",
     "english": "Jehoiachin",
     "notes": "Only 3 months 10 days",
     "tag": "A6-B",
@@ -7507,7 +7507,7 @@
   },
   {
     "key": "Shallum",
-    "text": "Schallum",
+    "text": "Shalọm",
     "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
@@ -7543,7 +7543,7 @@
   },
   {
     "key": "Pekahiah",
-    "text": "Pekahiah",
+    "text": "Pekahaya",
     "english": "Pekahiah",
     "notes": "",
     "tag": "A6-B",
@@ -7561,7 +7561,7 @@
   },
   {
     "key": "Pekah",
-    "text": "Pekah",
+    "text": "Pika",
     "english": "Pekah",
     "notes": "",
     "tag": "A6-B",
@@ -7579,7 +7579,7 @@
   },
   {
     "key": "Hoshea",
-    "text": "Hoshea",
+    "text": "Hoshịa",
     "english": "Hoshea",
     "notes": "9 years from c. 748",
     "tag": "A6-B",
@@ -7597,7 +7597,7 @@
   },
   {
     "key": "Hosea",
-    "text": "Hosea",
+    "text": "Hosia",
     "english": "Hosea",
     "notes": "",
     "tag": "A6-B",
@@ -7669,7 +7669,7 @@
   },
   {
     "key": "Nahum",
-    "text": "Nahum",
+    "text": "Nehọm",
     "english": "Nahum",
     "notes": "",
     "tag": "A6-B",
@@ -7705,7 +7705,7 @@
   },
   {
     "key": "Habakkuk",
-    "text": "Habakuk",
+    "text": "Habakọk",
     "english": "Habakkuk",
     "notes": "",
     "tag": "A6-B",
@@ -7759,7 +7759,7 @@
   },
   {
     "key": "Obadiah",
-    "text": "Obadiah",
+    "text": "Obadaya",
     "english": "Obadiah",
     "notes": "",
     "tag": "A6-B",
@@ -8083,7 +8083,7 @@
   },
   {
     "key": "daniel2_8",
-    "text": "Ndi Rom chịwara Izrel",
+    "text": "Ndị Rom chịwara Izrel",
     "english": "Rules over Israel",
     "notes": "63 BCE",
     "tag": "B9",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 BC",
+    "text": "770-256 T.O.N.K.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 T.O.A.",
+    "text": "1943 - 1513 T.O.N.K.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 OA",
+    "text": "25-220 O.N.K.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 OA",
+    "text": "368-581 O.N.K.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 OA",
+    "text": "420-589 O.N.K.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Galba, Otho na Vitellius (Afọ nke Eze Ukwu Anọ)",
+    "text": "Galba, Otho na Vitellius (Afọ nke Ndị Eze Ukwu Anọ)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8533,7 +8533,7 @@
   },
   {
     "key": "nicaea1",
-    "text": "Mbụ Council nke Nicaea",
+    "text": "Nzukọ Mbụ nke Nicaea",
     "english": "First Council of Nicaea",
     "notes": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus Papyri",
+    "text": "Akwụkwọ Papyrus Oxyrhynchus",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8587,7 +8587,7 @@
   },
   {
     "key": "qing-dynasty_c",
-    "text": "Qing dynasty",
+    "text": "Ọchịchị eze Qing",
     "english": "Qing dynasty",
     "notes": "https://en.wikipedia.org/wiki/Qing_dynasty",
     "tag": "wiki",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "Ming dynasty na alaeze ukwu China",
+    "text": "Ọchịchị eze Ming na China oge ochie",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Southern Song",
+    "text": "Ndịda Song",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Northern Song",
+    "text": "Ugwu Song",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "Western Xia",
+    "text": "Ọdịda Anyanwụ Xia",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8749,7 +8749,7 @@
   },
   {
     "key": "shang-dynasty_c",
-    "text": "Shang Dynasty",
+    "text": "Ọchịchị eze Shang",
     "english": "Shang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Shang_dynasty",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "Western Zhou",
+    "text": "Ọdịda Anyanwụ Zhou",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "Eastern Zhou",
+    "text": "Ọwụwa Anyanwụ Zhou",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "Western Han",
+    "text": "Ọdịda Anyanwụ Han",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "Eastern Han",
+    "text": "Ọwụwa Anyanwụ Han",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8875,7 +8875,7 @@
   },
   {
     "key": "northern-dynasties_c",
-    "text": "Northern Dynasties",
+    "text": "Ọchịchị eze ndị dị n'Ugwu",
     "english": "Northern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Northern_dynasties",
     "tag": "wiki",
@@ -8893,7 +8893,7 @@
   },
   {
     "key": "southern-dynasties_c",
-    "text": "Southern Dynasties",
+    "text": "Ọchịchị eze ndị dị na Ndịda",
     "english": "Southern dynasties",
     "notes": "https://en.wikipedia.org/wiki/Northern_and_Southern_dynasties#Southern_dynasties",
     "tag": "wiki",
@@ -8911,7 +8911,7 @@
   },
   {
     "key": "tang-dynasty2_c",
-    "text": "Tang Dynasty",
+    "text": "Ọchịchị eze Tang",
     "english": "Tang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tang_dynasty",
     "tag": "wiki",
@@ -8983,7 +8983,7 @@
   },
   {
     "key": "inca_empire_c",
-    "text": "Inca alaeze ukwu",
+    "text": "Alaeze Ukwu Inca",
     "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "Alaeze Gupta",
+    "text": "Alaeze Ukwu Gupta",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "Abbasid Caliphate",
+    "text": "Ọchịchị Caliphate Abbasid",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9055,7 +9055,7 @@
   },
   {
     "key": "Mamluk_c",
-    "text": "Mamluk Sultanate",
+    "text": "Ọchịchị Sultanate Mamluk",
     "english": "Mamluk Sultanate",
     "notes": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "Akwụkwọ Nsọ",
+    "text": "Baịbụl Wulfila",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": "Ọchịchị ndị eze",
+    "text": "Ọchịchị eze Trần",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "Lê usoro eze",
+    "text": "Ọchịchị eze Lê",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Trinh lords na Nguyễn nwe",
+    "text": "Ndị ọchịchị Trịnh na ndị ọchịchị Nguyễn",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "Seljuk alaeze",
+    "text": "Alaeze Ukwu Seljuk",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
@@ -9181,7 +9181,7 @@
   },
   {
     "key": "vandals_c",
-    "text": "Ndị na-emebi ihe",
+    "text": "Ndị Vandal",
     "english": "Vandals",
     "notes": "https://en.wikipedia.org/wiki/Vandals",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "Obodo Lombard",
+    "text": "Alaeze Lombard",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

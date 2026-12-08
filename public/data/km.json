@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "ប្រវត្តិសាស្ត្រមនុស្សជាតិ អំឡុងពេល ៦០០០ឆ្នាំ",
+    "text": "ប្រវត្តិសាស្ត្រមនុស្សជាតិ ៦០០០ ឆ្នាំ — តារាងពេលវេលា",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "ការកំណត់ពេលវេលារបស់មនុស្ស",
+    "text": "តារាងពេលវេលានៃប្រវត្តិសាស្ត្រមនុស្សជាតិពីឆ្នាំ ៤០០០ មុន គ.ស. ដល់បច្ចុប្បន្ន",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "B.C.E.",
+    "text": "មុន គ.ស.",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "C.E.",
+    "text": "គ.ស.",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "១៥៩៣ ដល់ ១៤៧៣ មុនគ.ស. - ១២០ ឆ្នាំ។",
+    "text": "១៥៩៣ ដល់ ១៤៧៣ មុន គ.ស. – ១២០ ឆ្នាំ",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "ខែ​ណែសាន ឆ្នាំ ១៥១៣ មុន គ.ស. ទៅ ស៊ីវ ១០៣៤ មុនគ។",
+    "text": "ខែ​ណែសាន ឆ្នាំ ១៥១៣ មុន គ.ស. ទៅ ស៊ីវ ១០៣៤ មុន គ.ស.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "ព្រះ​យេស៊ូ​បាន​ធ្វើ​បុណ្យ​ជ្រមុជ​ទឹក​នៅ​រដូវ​ស្លឹក​ឈើ​ជ្រុះ ឆ្នាំ ២៩ គ.ស.",
+    "text": "ព្រះយេស៊ូបានទទួលបុណ្យជ្រមុជទឹកនៅរដូវស្លឹកឈើជ្រុះ ឆ្នាំ ២៩ គ.ស.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "អ៊ីស្រាអែលនៅទីរហោស្ថានពីឆ្នាំ ១៥១៣ ដល់ ១៤៧៣ មុនគ. - ៤០ ឆ្នាំ។",
+    "text": "អ៊ីស្រាអែលនៅទីរហោស្ថានពីឆ្នាំ ១៥១៣ ដល់ ១៤៧៣ មុន គ.ស. – ៤០ ឆ្នាំ",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "១៤៧៣ ដល់ ១១១៧ មុនគ.ស -- ៣៥៦ឆ្នាំ",
+    "text": "១៤៧៣ ដល់ ១១១៧ មុន គ.ស. – ៣៥៦ ឆ្នាំ",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "ចន្លោះពេលវេលានៃចៅក្រម",
+    "text": "សម័យពួកចៅហ្វាយ",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "៤៧៩ ឆ្នាំ​រហូត​ដល់​ការ​សាងសង់​ព្រះវិហារ​បរិសុទ្ធ — ពង្សាវតារក្សត្រ​ទី ១៦:១",
+    "text": "៤៧៩ ឆ្នាំរហូតដល់ការសាងសង់វិហារ – ពង្សាវតារក្សត្រទី ១ ៦:១",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "៦៩ សប្តាហ៍ដល់ព្រះមេស្ស៊ី - ដានីយ៉ែល ៩: ២៥",
+    "text": "៦៩ សប្ដាហ៍ដល់ព្រះមេស្ស៊ី – ដានីយ៉ែល ៩:២៥",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "៣.៥ ឆ្នាំ​នៃ​ការ​បម្រើ​ព្រះ​យេស៊ូ ត្រូវ​ប្រហារ​ជីវិត​ថ្ងៃ​ទី ១៤ ខែ​ណែសាន ឆ្នាំ ៣៣ គ.ស.",
+    "text": "កិច្ចបម្រើរបស់ព្រះយេស៊ូរយៈពេល ៣,៥ ឆ្នាំ ត្រូវបានប្រហារជីវិតនៅថ្ងៃទី ១៤ ខែណៃសាន ឆ្នាំ ៣៣ គ.ស.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "ព្រះយេស៊ូវ​បាន​ប្រសូត​នៅ​ឆ្នាំ ២ មុនគ.ស.",
+    "text": "ព្រះយេស៊ូ​បាន​ប្រសូត​នៅ​ឆ្នាំ ២ មុន គ.ស.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "៦០៧ ដល់ ៥៣៧ មុនគ.ស. — ៧០ ឆ្នាំ (យេរេមា ២៥:១១)",
+    "text": "៦០៧ ដល់ ៥៣៧ មុន គ.ស. — ៧០ ឆ្នាំ (យេរេមា ២៥:១១)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "សង្គ្រាមលោកលើកទី ១ - ១៩១៤-១៩១៨ គ.",
+    "text": "សង្គ្រាមលោកលើកទី ១ – ១៩១៤-១៩១៨",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "សង្គ្រាមលោកលើកទី ២ - ១៩៣៩-១៩៤៥ គ.",
+    "text": "សង្គ្រាមលោកលើកទី ២ – ១៩៣៩-១៩៤៥",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -541,7 +541,7 @@
   },
   {
     "key": "joshua",
-    "text": "១១០ ឆ្នាំ។",
+    "text": "១១០ ឆ្នាំ",
     "english": "110 years",
     "notes": "",
     "tag": "text",
@@ -559,7 +559,7 @@
   },
   {
     "key": "caleb",
-    "text": "ជាង ៨៥ ឆ្នាំ។",
+    "text": "ជាង ៨៥ ឆ្នាំ",
     "english": "more than 85 years",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "ដំណើរផ្សងព្រេងដំបូងរបស់ប៉ុល គ. ៤៧–៤៨ គ.ស. ជាមួយ​បាណាបាស និង​យ៉ូហាន ម៉ាកុស",
+    "text": "ដំណើរផ្សព្វផ្សាយសាសនាលើកទី ១ របស់ប៉ុល ប្រហែលឆ្នាំ ៤៧–៤៨ គ.ស. ជាមួយបាណាបាស និងយ៉ូហាន ម៉ាកុស",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "បញ្ហាកាត់ស្បែកនៅក្រុងអាន់ទីយ៉ូក សន្និសីទនៅទីក្រុងយេរូសាឡឹម គ. ៤៩ គ.ស.",
+    "text": "បញ្ហាកាត់ស្បែកនៅក្រុងអាន់ទីយ៉ូក សន្និសីទនៅក្រុងយេរូសាឡឹម ប្រហែលឆ្នាំ ៤៩ គ.ស.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "ដំណើរផ្សងព្រេងទីពីរ គ. ៤៩-៥២ គ.ស. ជាមួយស៊ីឡាស (ស៊ីលវ៉ានុស)",
+    "text": "ដំណើរផ្សព្វផ្សាយសាសនាលើកទី ២ ប្រហែលឆ្នាំ ៤៩–៥២ គ.ស. ជាមួយស៊ីឡាស (ស៊ីលវ៉ានុស)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "ដំណើរផ្សងព្រេងទីបី គ. ៥២-៥៦ គ.ស.",
+    "text": "ដំណើរផ្សព្វផ្សាយសាសនាលើកទី ៣ ប្រហែលឆ្នាំ ៥២–៥៦ គ.ស.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "ប៉ូល​ដែល​ជាប់​ឃុំឃាំង​នៅ​សេសារា គ. ៥៦-៥៨ គ.ស.",
+    "text": "ប៉ុល​ដែល​ជាប់​ឃុំឃាំង​នៅ​សេសារា ប្រហែលឆ្នាំ ៥៦-៥៨ គ.ស.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "ការជាប់គុកដំបូងរបស់ប៉ូលនៅទីក្រុងរ៉ូម គ. ៥៩-៦១ គ.ស.",
+    "text": "ការជាប់គុកលើកទី ១ របស់ប៉ុលនៅក្រុងរ៉ូម ប្រហែលឆ្នាំ ៥៩-៦១ គ.ស.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "ការជាប់គុកលើកទីពីររបស់ប៉ូលនៅទីក្រុងរ៉ូម គ. ៦៥ គ.ស. ធីម៉ូថេទី២ បានសរសេរថា ប៉ុលបានប្រហារជីវិត",
+    "text": "ការជាប់គុកលើកទី ២ របស់ប៉ុលនៅក្រុងរ៉ូម ប្រហែលឆ្នាំ ៦៥ គ.ស. សំបុត្រធីម៉ូថេទី ២ ត្រូវបានសរសេរ ប៉ុលត្រូវបានប្រហារជីវិត",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "ផ្នែកនៃអ៊ីស្រាអែល ៩៩៧ មុនគ.ស",
+    "text": "ការបែកបាក់នគរអ៊ីស្រាអែល ឆ្នាំ ៩៩៧ មុន គ.ស.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "ការបំផ្លិចបំផ្លាញស្រុកសាម៉ារី ៧៤០ មុនគ.ស. ដោយ អាស្ស៊ីរី",
+    "text": "ការបំផ្លិចបំផ្លាញស្រុកសាម៉ារី ៧៤០ មុន គ.ស. ដោយអាស្ស៊ីរី",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "ការបំផ្លិចបំផ្លាញក្រុងយេរូសាឡឹម ៦០៧ មុនគ. ដោយបាប៊ីឡូន ៣៩០ ឆ្នាំបន្ទាប់ពីការបែកបាក់នៃនគរ (អេសេគាល ៤: ៥)",
+    "text": "ការបំផ្លិចបំផ្លាញក្រុងយេរូសាឡឹម ៦០៧ មុន គ.ស. ដោយបាប៊ីឡូន ៣៩០ ឆ្នាំបន្ទាប់ពីការបែកបាក់នៃនគរ (អេសេគាល ៤:៥)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "ប្រាសាទ​នៅ​ក្រុង​យេរូសាឡឹម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ ៥១៥ មុន​គ.ស.",
+    "text": "ប្រាសាទ​នៅ​ក្រុង​យេរូសាឡឹម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ ៥១៥ មុន គ.ស.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "ជញ្ជាំង​ក្រុង​យេរូសាឡិម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ ៤៥៥ មុនគ.ស.",
+    "text": "ជញ្ជាំង​ក្រុង​យេរូសាឡិម​បាន​កសាង​ឡើង​វិញ​នៅ​ឆ្នាំ ៤៥៥ មុន គ.ស.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "ការបំផ្លិចបំផ្លាញក្រុងយេរូសាឡិមឆ្នាំ ៧០ នៃគ.ស. ដោយទីក្រុងរ៉ូមនៅក្រោមទីតុស",
+    "text": "ការបំផ្លិចបំផ្លាញក្រុងយេរូសាឡិម ឆ្នាំ ៧០ គ.ស. ដោយទីក្រុងរ៉ូមនៅក្រោមទីតុស",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Vulgate បានបញ្ចប់ដោយ Jerome (ការបកប្រែជាឡាតាំងនៃព្រះគម្ពីរ) គ. ៤០៥ គ.ស.",
+    "text": "គម្ពីរ Vulgate បញ្ចប់ដោយ Jerome (ការបកប្រែព្រះគម្ពីរជាភាសាឡាតាំង) ប្រហែល ៤០៥ គ.ស.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -883,7 +883,7 @@
   },
   {
     "key": "gutenberg",
-    "text": "សៀវភៅ Gutenberg បោះពុម្ពឆ្នាំ ១៤៥៥",
+    "text": "ព្រះគម្ពីរ Gutenberg បោះពុម្ពឆ្នាំ ១៤៥៥",
     "english": "Gutenberg Bible printed 1455",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "អត្ថបទជាភាសាក្រិចនៃបទគម្ពីរភាសាក្រិចរបស់គ្រិស្តបរិស័ទ បោះពុម្ពដោយ Desiderius Erasmus នៃទីក្រុង Rotterdam ឆ្នាំ ១៥១៦",
+    "text": "អត្ថបទភាសាក្រិកនៃបទគម្ពីរគ្រិស្តសាសនាជាភាសាក្រិក បោះពុម្ពដោយ Desiderius Erasmus នៃក្រុង Rotterdam ឆ្នាំ ១៥១៦",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -919,7 +919,7 @@
   },
   {
     "key": "luther",
-    "text": "ការ​បក​ប្រែ Luther Bible នៅ​ខែ​កញ្ញា ឆ្នាំ ១៥២២",
+    "text": "ការ​បក​ប្រែព្រះគម្ពីរ Luther នៅ​ខែ​កញ្ញា ឆ្នាំ ១៥២២",
     "english": "Luther Bible translation in September 1522",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King James Bible ១៦១១",
+    "text": "ព្រះគម្ពីរ King James ១៦១១",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "កូនេលាស​បាន​ទទួល​បុណ្យ​ជ្រមុជ​ទឹក​នៅ​ចុង​បញ្ចប់​នៃ ៧០ សប្តាហ៍ (ដានីយ៉ែល ៩:២៤) ក្នុង​ឆ្នាំ ៣៦្ គ.ស.",
+    "text": "កូនេលាស​បាន​ទទួល​បុណ្យ​ជ្រមុជ​ទឹក​នៅ​ចុង​បញ្ចប់​នៃ ៧០ សប្តាហ៍ (ដានីយ៉ែល ៩:២៤) ក្នុង​ឆ្នាំ ៣៦ គ.ស.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1045,7 +1045,7 @@
   },
   {
     "key": "declaration_independence",
-    "text": "ការប្រកាសឯករាជ្យនៃអាណានិគមចំនួន ១៣្ នៅអាមេរិក ១៧៧៦",
+    "text": "ការប្រកាសឯករាជ្យនៃអាណានិគមចំនួន ១៣ នៅអាមេរិក ១៧៧៦",
     "english": "Declaration of Independence of 13 colonies in America 1776",
     "notes": "",
     "tag": "text",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf រកឃើញ Codex Sinaiticus ពីសតវត្សទី ៤ ក្នុងឆ្នាំ ១៨៤៤",
+    "text": "Tischendorf រកឃើញសាស្ត្រាស្លឹករឹត Codex Sinaiticus ពីសតវត្សទី ៤ ក្នុងឆ្នាំ ១៨៤៤",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "Septuagint LXX បកប្រែ",
+    "text": "គម្ពីរ Septuagint (LXX) ត្រូវបានបកប្រែ",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "សៀវភៅ​ដំបូង​នៃ​«​ប៉ម​យាម​ស៊ីយ៉ូន​និង​ការ​ប្រកាស​អំពី​វត្តមាន​របស់​ព្រះ​គ្រីស្ទ» ត្រូវ​បាន​បោះពុម្ព​ក្នុង​ឆ្នាំ ១៨៧៩",
+    "text": "សៀវភៅ​ដំបូង​នៃ«ប៉ម​យាម​ស៊ីយ៉ូន​និង​ការ​ប្រកាស​អំពី​វត្តមាន​របស់​ព្រះ​គ្រីស្ទ» ត្រូវ​បាន​បោះពុម្ព​ក្នុង​ឆ្នាំ ១៨៧៩",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "«ការ​បក​ប្រែ​ពិភព​លោក​ថ្មី​នៃ​បទ​គម្ពីរ​បរិសុទ្ធ» ដែល​បាន​ចេញ​ផ្សាយ​នៅ​ក្រុង Manchester ប្រទេស​អង់គ្លេស នៅ​ថ្ងៃ​ទី១៨ ខែ​មិថុនា ឆ្នាំ​១៩៦០ បង្ហាញ​ព្រះ​នាម​ព្រះ​យេហូវ៉ា​ឡើង​វិញ​ក្នុង​ផ្នែក​ជា​ច្រើន​នៃ​គម្ពីរ។",
+    "text": "«គម្ពីរបរិសុទ្ធ—សេចក្ដីបកប្រែពិភពលោកថ្មី» ដែល​បាន​ចេញ​ផ្សាយ​នៅ​ក្រុងម៉ាន់ឆេស្ទើរ ប្រទេស​អង់គ្លេស នៅ​ថ្ងៃ​ទី១៨ ខែ​មិថុនា ឆ្នាំ​១៩៦០ បង្ហាញ​ព្រះ​នាម​ព្រះ​យេហូវ៉ា​ឡើង​វិញ​ក្នុង​ផ្នែក​ជា​ច្រើន​នៃ​គម្ពីរ",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "បានកែប្រែ «ការបកប្រែពិភពលោកថ្មីនៃបទគម្ពីរបរិសុទ្ធ» ដែលបានចេញផ្សាយនៅក្នុងកិច្ចប្រជុំប្រចាំឆ្នាំ ២០១៣ ដែលត្រូវបានកែលម្អឱ្យប្រើជាឌីជីថល និងតាមអ៊ីនធឺណិត។",
+    "text": "«គម្ពីរបរិសុទ្ធ—សេចក្ដីបកប្រែពិភពលោកថ្មី» កំណែកែប្រែ ដែលបានចេញផ្សាយនៅក្នុងកិច្ចប្រជុំប្រចាំឆ្នាំ ២០១៣ ដែលត្រូវបានកែលម្អឲ្យប្រើជាឌីជីថល និងតាមអ៊ីនធឺណិត",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "ស្ថានភាពភូមិសាស្ត្រនយោបាយ បានដាក់ស្លាកថា \"សង្គ្រាមត្រជាក់\" ឆ្នាំ ១៩៤៥-១៩៩១",
+    "text": "ស្ថានភាពភូមិសាស្ត្រនយោបាយ បានដាក់ស្លាកថា «សង្គ្រាមត្រជាក់» ឆ្នាំ ១៩៤៥-១៩៩១",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "Codex Sinaiticus បានសរសេរ",
+    "text": "សាស្ត្រាស្លឹករឹត Codex Sinaiticus ត្រូវបានសរសេរ",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "Codex Vaticanus បានសរសេរ",
+    "text": "សាស្ត្រាស្លឹករឹត Codex Vaticanus ត្រូវបានសរសេរ",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex បានសរសេរនៅក្នុង Cairo AD ១០០៨",
+    "text": "សាស្ត្រាស្លឹករឹត Leningrad Codex ត្រូវបានសរសេរនៅក្រុងគែរ ឆ្នាំ ១០០៨ គ.ស.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "យ៉ូហាន​សរសេរ « វិវរណៈ » ពេល​ត្រូវ​និរទេស​នៅ​ប៉ាត់ម៉ុស ៩៦-៩៨ គ.ស.",
+    "text": "យ៉ូហាន​សរសេរ «ការបើកបង្ហាញ» ពេល​ត្រូវ​និរទេស​នៅ​ប៉ាត់ម៉ុស ៩៦-៩៨ គ.ស.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "ព្រះពុទ្ធ - សត្ថាធិប្បាយ ហ្គោតាម៉ា ៥៦៣ - ៤៨៣ មុន​គ.ស.",
+    "text": "ព្រះពុទ្ធ – សិទ្ធត្ថ គោតម ប្រហែលឆ្នាំ ៥៦៣ – ប្រហែលឆ្នាំ ៤៨៣ មុន គ.ស.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "ព្រះពុទ្ធ​ជំនួស គ. ៤៨០-៤០០ មុន​គ.ស.",
+    "text": "ព្រះពុទ្ធ តាមការប៉ាន់ស្មានមួយទៀត ប្រហែលឆ្នាំ ៤៨០-៤០០ មុន គ.ស.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "លោក ម៉ូហាំម៉ាត់ គ. ៥៧០-៦៣២ គ.ស.",
+    "text": "លោក ម៉ូហាំម៉ាត់ ប្រហែលឆ្នាំ ៥៧០-៦៣២",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "ខុងជឺ c.៥៥១-c.៤៧៩ មុន​គ.ស.",
+    "text": "ខុងជឺ ប្រហែល ៥៥១–ប្រហែល ៤៧៩ មុន គ.ស.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "ហ៊ីជីរ៉ា - ដំណើរ មេកា ទៅ មេឌីណាថ្ងៃទី ១៦ ខែកក្កដាឆ្នាំ ៦២២",
+    "text": "ហ៊ីជ្រា – ដំណើរពីមេកាទៅមេឌីណា ថ្ងៃទី ១៦ ខែកក្កដា ឆ្នាំ ៦២២",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "១៥៥៣ មុនគ.ស. ម៉ូសេ​ត្រូវ​រត់​គេច​ពី​ស្រុក​អេស៊ីព្ទ - និក្ខមនំ ២:១៥, កិច្ចការ ៧:២៣",
+    "text": "១៥៥៣ មុន គ.ស. ម៉ូសេ​ត្រូវ​រត់​គេច​ពី​ស្រុក​អេស៊ីព្ទ - និក្ខមនំ ២:១៥, កិច្ចការ ៧:២៣",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "១៥១៣ មុនគ.ស. អេហ្ស៊ីបទទួលគ្រោះកាចចំនួន១០",
+    "text": "១៥១៣ មុន គ.ស. អេហ្ស៊ីបទទួលគ្រោះកាចចំនួន ១០",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "ការ​ធ្វើ​បាប ៤០០ ឆ្នាំ (កិច្ចការ ៧:៦) – អ៊ីសម៉ាអែល ១៩១៣ មុន​គ.ស.",
+    "text": "ការធ្វើទុក្ខបុកម្នេញ ៤០០ ឆ្នាំ (កិច្ចការ ៧:៦) – អ៊ីសម៉ាអែល ឆ្នាំ ១៩១៣ មុន គ.ស.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "ស៊ីរូសដ៏អស្ចារ្យ, ខេមប៊ីស៊ូសII, ដាយរូស I ៤៩០ មុន​គ.ស., សេកសេស I ៤៨០ មុន​គ.ស. (ប្តីរបស់ អេសធើរ, ដានីយ៉ែល ១១:២)",
+    "text": "ស៊ីរូសមហារាជ, កាំប៊ីសេសទី ២, ដារីយូសទី ១ ៤៩០ មុន គ.ស., ស៊ើកស៊ីសទី ១ ៤៨០ មុន គ.ស. (ស្វាមីរបស់អេសធើរ, ដានីយ៉ែល ១១:២)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (v៥) Syria ទៅ Antiochus III (v១០) និង Seleucus IV (v១៨, ១៩) ចុះទៅ Octavian (v២០) និង Tiberius (v២១-២៤)",
+    "text": "សេលូគូសទី ១ នីកាទ័រ (ខ ៥) ស៊ីរី ដល់ អាន់ទីយ៉ូគូសទី ៣ (ខ ១០) និង សេលូគូសទី ៤ (ខ ១៨, ១៩) រហូតដល់ អុកតាវៀន (ខ ២០) និង ទីបេរីយូស (ខ ២១-២៤)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (v១១, ១២), V (v១៥, ១៦) ទៅកាន់សមរភូមិ Actium ៣១ មុន​គ.ស.",
+    "text": "តូលេមីទី ១, ទី ២, ទី ៣, ទី ៤ (ខ ១១, ១២), ទី ៥ (ខ ១៥, ១៦) រហូតដល់សមរភូមិអាក់ទីយ៉ូម ៣១ មុន គ.ស.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "ប្រទេសអាល្លឺម៉ង់ជាមួយអធិរាជ William ១ ១៨៧១ (v២៨), ១៩១៤ (v២៩), ១៩៣៥ (v៣០b), ១៩៣៩ (v៣១a)",
+    "text": "អាល្លឺម៉ង់ ជាមួយអធិរាជវីល្លៀមទី ១ ១៨៧១ (ខ ២៨), ១៩១៤ (ខ ២៩), ១៩៣៥ (ខ ៣០ខ), ១៩៣៩ (ខ ៣១ក)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "សហភាពសូវៀត ១៩៤៥-១៩៩១១ (ដានីយ៉ែល ១១:៣២-៣៩, ៤០b, ៤១)",
+    "text": "សហភាពសូវៀត ១៩៤៥-១៩៩១ (ដានីយ៉ែល ១១:៣២-៣៩, ៤០ខ, ៤១)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "វត្តមាន​របស់​ព្រះ​គ្រីស្ទ ការ​សន្និដ្ឋាន​នៃ​របៀប​របប​ពិភព​លោក (ម៉ាថាយ ២៤:៣) គ្រា​ចុង​ក្រោយ​បង្អស់ (២ធីម៉ូថេ ៣:១)",
+    "text": "វត្តមាន​របស់​ព្រះ​គ្រីស្ទ ការ​សន្និដ្ឋាន​នៃ​របៀប​របប​ពិភព​លោក (ម៉ាថាយ ២៤:៣) គ្រា​ចុង​ក្រោយ​បង្អស់ (២ ធីម៉ូថេ ៣:១)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1693,7 +1693,7 @@
   },
   {
     "key": "time_of_end2",
-    "text": "ថ្ងៃ​ចុងក្រោយ",
+    "text": "គ្រា​ចុងក្រោយ",
     "english": "Last days",
     "notes": "",
     "tag": "text",
@@ -1747,7 +1747,7 @@
   },
   {
     "key": "babel",
-    "text": "ប៉ម បាបិល ត្រូវបានសាងសង់",
+    "text": "ប៉មបាបិលត្រូវបានសាងសង់",
     "english": "Tower of Babel built",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "៤០០ឆ្នាំ នៅក្នុងការចម្លង",
+    "text": "ការធ្វើទុក្ខបុកម្នេញ ៤០០ ឆ្នាំ",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1819,7 +1819,7 @@
   },
   {
     "key": "Moab",
-    "text": "​ម៉ូអាប់ (កូនស្រីច្បង)",
+    "text": "ម៉ូអាប់ (កូនស្រីច្បង)",
     "english": "Moab (older daughter)",
     "notes": "Genesis 19:37",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "ថ្ម រ៉ូសេតា ១៩៦ មុនគ.",
+    "text": "ថ្មរ៉ូសេតា ១៩៦ មុន គ.ស.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "ហេរ៉ូដូតុស គ. ៤៨៤ – គ. ៤២៥ មុនគ.ស សរសេរ \"ប្រវត្តិសាស្ត្រ\"",
+    "text": "ហេរ៉ូដូតុស ប្រហែល ៤៨៤–៤២៥ មុន គ.ស. សរសេរ «ប្រវត្តិសាស្ត្រ»",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "អារីស្តូត ៣៨៤-៣២២ មុនគ",
+    "text": "អារីស្តូត ៣៨៤-៣២២ មុន គ.ស.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "តូលេមី ១០០ - គ។ ១៧០ គ.ស.",
+    "text": "តូលេមី ប្រហែល ១០០ – ប្រហែល ១៧០ គ.ស.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "ភីថាហ្គោរ៉ាស គ. ៥៧០ – គ. ៤៩៥ មុនគ",
+    "text": "ភីថាហ្គោរ៉ាស ប្រហែល ៥៧០ – ប្រហែល ៤៩៥ មុន គ.ស.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "ផ្លាតូ គ. ៤២៧ – គ. ៣៤៨ មុនគ",
+    "text": "ផ្លាតូ ប្រហែល ៤២៧ – ប្រហែល ៣៤៨ មុន គ.ស.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "សូក្រាត គ. ៤៧០ – គ. ៣៩៩ មុនគ",
+    "text": "សូក្រាត ប្រហែល ៤៧០ – ប្រហែល ៣៩៩ មុន គ.ស.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "យ៉ូសែប គ. ៣៧ – គ. ១០០គ.ស.",
+    "text": "យ៉ូសែប ប្រហែល ៣៧ – ប្រហែល ១០០ គ.ស.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "ស៊ីសេរ៉ូ ១០៦-៤៣ មុនគ",
+    "text": "ស៊ីសេរ៉ូ ១០៦-៤៣ មុន គ.ស.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "អក្សរឡាចស៊ីស គ. ៥៩០ មុនគ.ស.",
+    "text": "សំបុត្រឡាគីស ប្រហែល ៥៩០ មុន គ.ស.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "ការធូរស្បើយ ក្រុងឡាគីស គ. ៦៨១ មុនគ.ស.",
+    "text": "ចម្លាក់លៀនក្រុងឡាគីស ប្រហែល ៦៨១ មុន គ.ស.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "មេសា ស្ទីល (ថ្ម ពួកម៉ូអាប់) គ. ៨៤០ មុនគ.ស.",
+    "text": "មេសា ស្ទីល (ថ្មពួកម៉ូអាប់) ប្រហែល ៨៤០ មុន គ.ស.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2053,7 +2053,7 @@
   },
   {
     "key": "gilgamesh",
-    "text": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
+    "text": "ហ្គីលហ្គាម៉េស និងអាហ្គា 𒇽𒆥𒄄𒀀𒀝𒂵",
     "english": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "notes": "",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "វីរភាពនៃ ហ្គីហ្គាមេស (Sîn-lēqi-unninni)",
+    "text": "វីរភាពនៃហ្គីលហ្គាម៉េស (Sîn-lēqi-unninni)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "គ. ១៦០០-១០៤៦ មុនគ.ស",
+    "text": "ប្រហែល ១៦០០-១០៤៦ មុន គ.ស.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "គ. ១០៤៦-៧៧១ មុនគ.ស",
+    "text": "ប្រហែល ១០៤៦-៧៧១ មុន គ.ស.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "ឈីន ២២១-២០៧ មុនគ",
+    "text": "ឈីន ២២១-២០៧ មុន គ.ស.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "២០៧ មុនគ.ស – ៩ គ.ស",
+    "text": "២០៧ មុន គ.ស. – ៩ គ.ស.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "នគរបី ២២០-២៨០ គ.ស",
+    "text": "នគរបី ២២០-២៨០ គ.ស.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "នគរដប់ប្រាំមួយ ៣០៤-៤៣៩ គ.ស",
+    "text": "នគរដប់ប្រាំមួយ ៣០៤-៤៣៩ គ.ស.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "៦៩០-៧០៥ Wu Zhou",
+    "text": "៦៩០-៧០៥ វូចូវ",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "រាជវង្សហ្គុនហេ ៨៤១-៨២៨ មុនគ.ស",
+    "text": "រាជានុសិទ្ធិគុងហឺ ឆ្នាំ ៨៤១-៨២៨ មុន គ.ស.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "អសោក (ប្រហែល ៣០៤-២៣២ មុនគ.ស) ផ្សព្វផ្សាយសាសនាព្រះពុទ្ធ",
+    "text": "អសោក (ប្រហែល ៣០៤-២៣២ មុន គ.ស.) ផ្សព្វផ្សាយសាសនាព្រះពុទ្ធ",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "អង់គ្លេស​អាម៉េរិក ត្រូវ​បាន​តំណាង​ដោយ​ជើង​ដែក​លាយ​នឹង​ដីឥដ្ឋ នៅ​ក្នុង​ទំនាយ​នៅ​ក្នុង ដានីយ៉ែល ២:៣៣, ៤១-៤៣។",
+    "text": "មហាអំណាចពិភពលោកអង់គ្លេស-អាមេរិកត្រូវបានតំណាងដោយប្រអប់ជើងធ្វើពីដែកលាយដីឥដ្ឋនៅក្នុងទំនាយក្នុងដានីយ៉ែល ២:៣៣, ៤១-៤៣",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "ម៉ាណេតូ សរសេរ អេហ្ស៊ីប",
+    "text": "ម៉ាណេថូសរសេរសៀវភៅ Aegyptiaca",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "ការ​បំផ្លាញ​បាប៊ីឡូន​ដ៏​អស្ចារ្យ (វិវរណៈ ១៧:៣, ១៥​-​១៨; ១៨:៩, ១០)",
+    "text": "ការ​បំផ្លាញ​បាប៊ីឡូន​ដ៏​ជា​ធំ (ការបើកបង្ហាញ ១៧:៣, ១៥-១៨; ១៨:៩, ១០)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "“សន្តិភាព និងសន្តិសុខ!” (ថែស្សាឡូនីចទី១ ៥:៣ នេះជាលទ្ធភាពមួយ QfR ២៦/២, ២៥/១១)",
+    "text": "«មានសន្តិភាពនិងសន្តិសុខហើយ!» (១ ថែស្សាឡូនិច ៥:៣ នេះជាលទ្ធភាពមួយ QfR ២៦/២, ២៥/១១)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "ការ​វាយ​ប្រហារ​របស់​កុក​នៃ​ស្រុក​ម៉ាកូក (អេសេគាល ៣៨:១, ២, ៩-១២, ១៨-២៣)",
+    "text": "ការ​វាយ​ប្រហារ​របស់​កូក​នៃ​ស្រុក​ម៉ាកូក (អេសេគាល ៣៨:១, ២, ៩-១២, ១៨-២៣)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "អ្នក​នៅ​លើ​ផែនដី​នឹង​ត្រូវ​កាត់​ទោស ដោយ​ញែក​ចៀម និង​ពពែ (ម៉ាថាយ ២៥:៣១-៣៣)",
+    "text": "អ្នកនៅលើផែនដីត្រូវបានវិនិច្ឆ័យ ដោយញែកចៀម និងពពែ (ម៉ាថាយ ២៥:៣១-៣៣)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "ការ​ប្រមូល​អ្នក​គ្រប់​គ្រង​រាជាណាចក្រ (ម៉ាថាយ ២៤:៣១; កូរិនថូសទី១ ១៥:៥០-៥៣; ថែស្សាឡូនីចទី១ ៤:១៥-១៧)",
+    "text": "ការ​ប្រមូល​អ្នក​គ្រប់​គ្រង​រាជាណាចក្រ (ម៉ាថាយ ២៤:៣១; ១ កូរិនថូស ១៥:៥០-៥៣; ១ ថែស្សាឡូនិច ៤:១៥-១៧)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "សមរភូមិអើម៉ាគេដូន (វិវរណៈ ១៦:១៤, ១៦; អេសាយ ១៣:៩; ពេត្រុសទី២ ៣:១២)",
+    "text": "សមរភូមិអើម៉ាគេដូន (ការបើកបង្ហាញ ១៦:១៤, ១៦; អេសាយ ១៣:៩; ពេត្រុសទី ២ ៣:១២)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "រាជាណាចក្រ​របស់​ព្រះ​ចាប់​ផ្ដើម​រជ្ជកាល​១០០០​ឆ្នាំ (វិវរណៈ ៥:៩, ១០; ២០:៤, ៦)",
+    "text": "រាជាណាចក្រ​របស់​ព្រះ​ចាប់​ផ្ដើម​រជ្ជកាល​១០០០​ឆ្នាំ (ការបើកបង្ហាញ ៥:៩, ១០; ២០:៤, ៦)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "មនុស្ស​មួយ​ហ្វូង​យ៉ាង​ធំ​បាន​រួច​ជីវិត​ពី​អើម៉ាគេដូន (វិវរណៈ ៧:៩, ១៤; ទំនុកតម្កើង ៣៧:៩​-​១១)",
+    "text": "មនុស្ស​មួយ​ហ្វូង​យ៉ាង​ធំ​បាន​រួច​ជីវិត​ពី​អើម៉ាគេដូន (ការបើកបង្ហាញ ៧:៩, ១៤; ទំនុកតម្កើង ៣៧:៩-១១)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "ចំនួនប្រជាជនពិភពលោករាប់ពាន់លានក្នុងរយៈពេល ២០០០ ឆ្នាំចុងក្រោយនេះ។",
+    "text": "ចំនួនប្រជាជនពិភពលោកគិតជាពាន់លាននាក់ក្នុងរយៈពេល ២០០០ ឆ្នាំចុងក្រោយ",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "ចក្រភពរ៉ូម៉ាំងបរិសុទ្ធ - បន្ទាប់ពីឆ្នាំ ១៥១២ ចក្រភពរ៉ូមបរិសុទ្ធនៃប្រជាជាតិអាល្លឺម៉ង់",
+    "text": "ចក្រភពរ៉ូម៉ាំងបរិសុទ្ធ – ក្រោយឆ្នាំ ១៥១២ ត្រូវបានគេស្គាល់ថាជាចក្រភពរ៉ូម៉ាំងបរិសុទ្ធនៃប្រជាជាតិអាល្លឺម៉ង់",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "ចក្រភពម៉ុងហ្គោល ១២០៦ - ១២៩៤ គ.",
+    "text": "ចក្រភពម៉ុងហ្គោល ១២០៦ – ១២៩៤",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "ទីក្រុងធំជាងគេនៅអាមេរិក ពីរ៉ាមីតសាងសង់ គ. ២០០ គ.ស.",
+    "text": "ទីក្រុងធំជាងគេនៅអាមេរិក ពីរ៉ាមីតសាងសង់ប្រហែល ២០០ គ.ស.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "ឌីអូនីស៊ីស តិចតួច អ្នកបង្កើត អាណូ ដូមីនី",
+    "text": "ឌីអូនីស៊ីស អ៊ិចស៊ីហ្គូស (Dionysius Exiguus) អ្នកបង្កើត Anno Domini",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "អ៊ូម៉ាយ៉ាត",
+    "text": "អ៊ូម៉ាយ៉ាដ",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III dynasty 𒋀𒀕𒆠",
+    "text": "រាជវង្សអ៊ើរទី ៣ 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
+    "text": "ហាំមូរ៉ាប៊ី 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "អាល់-ឃវ៉ារីសមី សរសេរ Al-Jabr (ពិជគណិត)",
+    "text": "អាល់-ឃវ៉ារីសមី សរសេរសៀវភៅ អាល់-ចាប្រ៍ (ពិជគណិត)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": "សាកលវិទ្យាល័យ អាល់អាហ្សា ត្រូវបានបង្កើតឡើងនៅទីក្រុងគែរ",
+    "text": "សាកលវិទ្យាល័យអាល់អាហ្សា ត្រូវបានបង្កើតឡើងនៅទីក្រុងគែរ",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": "អ៊ីប៊ីនស៊ីណា ឬ អាវីសេណា",
+    "text": "អ៊ីប៊ីនស៊ីណា ឬអាវីសេណា",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": "អាយុកាលមធ្យម 75 ឆ្នាំ",
+    "text": "អាយុកាលមធ្យម ៧៥ ឆ្នាំ",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430 ឆ្នាំ: និក្ខមនំ 12:41, កាឡាទី 3:17",
+    "text": "៤៣០ ឆ្នាំ៖ និក្ខមនំ ១២:៤១, កាឡាទី ៣:១៧",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "គណនាការចាប់ផ្តើមនៃប្រតិទិន MAMA ថ្ងៃទី 11 ខែសីហាឆ្នាំ 31114 B.C.E.",
+    "text": "ការចាប់ផ្ដើមដែលបានគណនានៃប្រតិទិនម៉ាយ៉ា ថ្ងៃទី ១១ ខែសីហា ឆ្នាំ ៣១១៤ មុន គ.ស.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "គ។ 2070 - គ។ 1600 មុនគ។ ស។ សម័យដំបូងត្រូវបានសំដៅក្នុងកំឡុងពេលចូវខាងលិច",
+    "text": "ប្រហែល ២០៧០ – ប្រហែល ១៦០០ មុន គ.ស.; សម័យកាលនេះត្រូវបានលើកឡើងដំបូងក្នុងសម័យចូវខាងលិច",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "រាជវង្សស៊ីស៊ីនៅប្រទេសចិន",
+    "text": "រាជវង្សសៀនៅប្រទេសចិន",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "ថ្ងៃទី 3 ខែកញ្ញា, 32 b.c.e.",
+    "text": "ថ្ងៃទី ៣ ខែកញ្ញា ឆ្នាំ ៣២ មុន គ.ស.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "យ៉ូសែបនិងយ៉ាកុបបានជួបគ្នានៅស្រុកអេស៊ីប - 1728 B.C.E. (លោកុប្បត្តិ 45:11; 47: 9)",
+    "text": "យ៉ូសែប និងយ៉ាកុបបានជួបគ្នាឡើងវិញនៅស្រុកអេស៊ីប – ១៧២៨ មុន គ.ស. (លោកុប្បត្តិ ៤៥:១១; ៤៧:៩)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2881,7 +2881,7 @@
   },
   {
     "key": "king_south_light_c",
-    "text": "ស្តេចខាងត្បូងចាប់ពីដានីយ៉ែល 11",
+    "text": "ស្ដេចខាងត្បូងចាប់ពីដានីយ៉ែល ១១",
     "english": "King of the South from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2899,7 +2899,7 @@
   },
   {
     "key": "king_north_light_c",
-    "text": "ស្តេចខាងជើងពីដានីយ៉ែល 11",
+    "text": "ស្ដេចខាងជើងចាប់ពីដានីយ៉ែល ១១",
     "english": "King of the North from Daniel 11",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "ជើងដែកពីដានីយ៉ែល 2",
+    "text": "ជើងដែកពីដានីយ៉ែល ២",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus គ. ៥០៥",
+    "text": "សាស្ត្រាស្លឹករឹត Codex Argenteus ប្រហែល ៥០៥",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -2971,7 +2971,7 @@
   },
   {
     "key": "edo_c",
-    "text": "សម័យ Edo នៅប្រទេសជប៉ុន",
+    "text": "សម័យអេដូនៅជប៉ុន",
     "english": "Edo period in Japan",
     "notes": "Edo period (Tokugawa shogunate)",
     "tag": "text",
@@ -3007,7 +3007,7 @@
   },
   {
     "key": "american_civil_war",
-    "text": "សង្គ្រាមស៊ីវិលអាមេរិក 1861-1865",
+    "text": "សង្គ្រាមស៊ីវិលអាមេរិក ១៨៦១-១៨៦៥",
     "english": "American Civil War 1861-1865",
     "notes": "April 12, 1861 to May 26, 1865",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "អាឡិបប៉ូ Codex គ. ៩២០",
+    "text": "សាស្ត្រាស្លឹករឹតអាឡិបប៉ូ ប្រហែល ៩២០",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "ព្រះរាជាណាចក្រ Vandals និង Alans 435 - 534",
+    "text": "អាណាចក្រវ៉ាន់ដាល់ និងអាឡាន់ ៤៣៥–៥៣៤",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "គ. 481/509 – 843 Merovingian រហូតដល់ 751 បន្ទាប់មក Carolingian",
+    "text": "ប្រហែល ៤៨១/៥០៩–៨៤៣ មេរ៉ូវីងហ្គៀន រហូតដល់ ៧៥១ បន្ទាប់មកការ៉ូឡាំងហ្គៀន",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3079,7 +3079,7 @@
   },
   {
     "key": "francia_c",
-    "text": "ព្រះរាជាណាចក្រ Franks",
+    "text": "អាណាចក្រហ្វ្រង់",
     "english": "Kingdom of the Franks",
     "notes": "",
     "tag": "text",
@@ -3115,7 +3115,7 @@
   },
   {
     "key": "black_death",
-    "text": "ការស្លាប់ខ្មៅ 1346-1353",
+    "text": "មរណភាពខ្មៅ ១៣៤៦-១៣៥៣",
     "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "ចន្លោះពេលវេលានេះត្រូវបានបង្កើតឡើងក្នុងឆ្នាំ២០២៣ ដែលជាឆ្នាំដែលមានអាកាសធាតុក្តៅបំផុតក្នុងប្រវត្តិសាស្ត្រមនុស្សជាតិ តាំងពី១២៥ ០០០ឆ្នាំមុន",
+    "text": "តារាងពេលវេលានេះត្រូវបានបង្កើតឡើងក្នុងឆ្នាំ ២០២៣ ដែលជាឆ្នាំក្ដៅបំផុតក្នុងប្រវត្តិសាស្ត្រមនុស្សជាតិ និងក្នុងរយៈពេល ១២៥ ០០០ ឆ្នាំចុងក្រោយ",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3205,7 +3205,7 @@
   },
   {
     "key": "Adam",
-    "text": "អាដាម​",
+    "text": "អាដាម",
     "english": "Adam",
     "notes": "Luke 3:38",
     "tag": "bible",
@@ -3277,7 +3277,7 @@
   },
   {
     "key": "Mahalalel",
-    "text": "ម៉ាហាលាល​",
+    "text": "ម៉ាហាឡាលែល",
     "english": "Mahalalel (Mahalaleel)",
     "notes": "Genesis 5:15; Luke 3:37",
     "tag": "bible",
@@ -3385,7 +3385,7 @@
   },
   {
     "key": "Shem",
-    "text": "សិម​",
+    "text": "សិម",
     "english": "Shem",
     "notes": "Luke 3:36",
     "tag": "bible",
@@ -3439,7 +3439,7 @@
   },
   {
     "key": "Eber",
-    "text": "ហេបឺរ​",
+    "text": "ហេបឺរ",
     "english": "Eber",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "​បារ៉ាក់​",
+    "text": "បារ៉ាក់ ដេបូរ៉ា យ៉ាអែល",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3709,7 +3709,7 @@
   },
   {
     "key": "Gideon",
-    "text": "គេឌាន​",
+    "text": "គេឌាន",
     "english": "Gideon",
     "notes": "Judges 7:1",
     "tag": "bible",
@@ -3727,7 +3727,7 @@
   },
   {
     "key": "Tola",
-    "text": "ថូឡា​",
+    "text": "ថូឡា",
     "english": "Tola",
     "notes": "Judges 10:1",
     "tag": "bible",
@@ -3745,7 +3745,7 @@
   },
   {
     "key": "Jair",
-    "text": "​យ៉ាអៀ",
+    "text": "យ៉ាអៀ",
     "english": "Jair",
     "notes": "Judges 10:3",
     "tag": "bible",
@@ -3817,7 +3817,7 @@
   },
   {
     "key": "Abdon",
-    "text": "​អាប់ដូន",
+    "text": "អាប់ដូន",
     "english": "Abdon",
     "notes": "Judges 12:13",
     "tag": "bible",
@@ -3835,7 +3835,7 @@
   },
   {
     "key": "Samson",
-    "text": "​សាំសុន",
+    "text": "សាំសុន",
     "english": "Samson",
     "notes": "Judges 13:24",
     "tag": "bible",
@@ -4069,7 +4069,7 @@
   },
   {
     "key": "caleb2",
-    "text": "កាលែប​",
+    "text": "កាលែប",
     "english": "Caleb",
     "notes": "Numbers 13:30",
     "tag": "bible",
@@ -4087,7 +4087,7 @@
   },
   {
     "key": "Augustus",
-    "text": "អូគូស",
+    "text": "អូហ្គូស្តូស",
     "english": "Augustus",
     "notes": "Luke 2:1",
     "tag": "bible",
@@ -4105,7 +4105,7 @@
   },
   {
     "key": "Tiberius",
-    "text": "ទីប៊ែរ",
+    "text": "ទីបេរីយូស",
     "english": "Tiberius",
     "notes": "Luke 3:1",
     "tag": "bible",
@@ -4123,7 +4123,7 @@
   },
   {
     "key": "Claudius",
-    "text": "ក្លូឌាស។",
+    "text": "ក្លូឌីយូស",
     "english": "Claudius",
     "notes": "Acts 11:28",
     "tag": "bible",
@@ -4357,7 +4357,7 @@
   },
   {
     "key": "Ammon",
-    "text": "​បេនអាំមី (​អាំម៉ូន)",
+    "text": "បេន-អាំមី (អាំម៉ូន)",
     "english": "Ben-ammi (Ammon)",
     "notes": "Genesis 19:38",
     "tag": "bible",
@@ -4429,7 +4429,7 @@
   },
   {
     "key": "Leah",
-    "text": "​លេអា​",
+    "text": "លេអា",
     "english": "Leah",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4447,7 +4447,7 @@
   },
   {
     "key": "Rachel",
-    "text": "​រ៉ាជែល​",
+    "text": "រ៉ាជែល",
     "english": "Rachel",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4465,7 +4465,7 @@
   },
   {
     "key": "Bilhah",
-    "text": "​ប៊ីលហា​",
+    "text": "ប៊ីលហា",
     "english": "Bilhah",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4483,7 +4483,7 @@
   },
   {
     "key": "Zilpah",
-    "text": "​ស៊ីលផា​",
+    "text": "ស៊ីលផា",
     "english": "Zilpah",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4501,7 +4501,7 @@
   },
   {
     "key": "Reuben",
-    "text": "រូបេន​",
+    "text": "រូបេន",
     "english": "Reuben",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4519,7 +4519,7 @@
   },
   {
     "key": "Simeon",
-    "text": "ស៊ីម្មាន",
+    "text": "ស៊ីម៉ូន",
     "english": "Simeon",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4591,7 +4591,7 @@
   },
   {
     "key": "Zebulun",
-    "text": "​សេប៊ូឡូន",
+    "text": "សេប៊ូឡូន",
     "english": "Zebulun",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4609,7 +4609,7 @@
   },
   {
     "key": "Dinah",
-    "text": "​ឌីណា​",
+    "text": "ឌីណា",
     "english": "Dinah",
     "notes": "Genesis 34:1",
     "tag": "bible",
@@ -4627,7 +4627,7 @@
   },
   {
     "key": "Esau",
-    "text": "​អេសាវ​/",
+    "text": "អេសាវ/",
     "english": "Esau/",
     "notes": "Genesis 36:1",
     "tag": "bible",
@@ -4717,7 +4717,7 @@
   },
   {
     "key": "Benjamin",
-    "text": "​បេនយ៉ាមីន",
+    "text": "បេនយ៉ាមីន",
     "english": "Benjamin",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4753,7 +4753,7 @@
   },
   {
     "key": "Naphtali",
-    "text": "​ណែបថាលី",
+    "text": "ណែបថាលី",
     "english": "Naphtali",
     "notes": "Genesis 35:25",
     "tag": "bible",
@@ -4789,7 +4789,7 @@
   },
   {
     "key": "Asher",
-    "text": "​អេស៊ើរ",
+    "text": "អេស៊ើរ",
     "english": "Asher",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "គឺ​អ៊ូ​, ប៊ូស, ​កេមូអែល,",
+    "text": "អ៊ូស, ប៊ូស, កេមូអែល,",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "​ម៉ាអាកា",
+    "text": "ម៉ាអាកា",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "​បាសេម៉ាត",
+    "text": "បាសេម៉ាត",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "​មីសសា",
+    "text": "មីសសា",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "​អាដា",
+    "text": "អាដា",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5149,7 +5149,7 @@
   },
   {
     "key": "Kenaz",
-    "text": "​កេណាស",
+    "text": "កេណាស",
     "english": "Kenaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5167,7 +5167,7 @@
   },
   {
     "key": "Korah",
-    "text": "​កូរ៉ា",
+    "text": "កូរ៉ា",
     "english": "Korah",
     "notes": "Genesis 36:16",
     "tag": "bible",
@@ -5185,7 +5185,7 @@
   },
   {
     "key": "Korah_Gatam",
-    "text": "Korah, Gatam",
+    "text": "កូរ៉ា, កាថាំ",
     "english": "Korah, Gatam",
     "notes": "Genesis 36:11, 16",
     "tag": "bible",
@@ -5203,7 +5203,7 @@
   },
   {
     "key": "Amalek",
-    "text": "អាម៉ាលេក​",
+    "text": "អាម៉ាលេក",
     "english": "Amalek",
     "notes": "Genesis 36:12",
     "tag": "bible",
@@ -5221,7 +5221,7 @@
   },
   {
     "key": "Oholibamah",
-    "text": "​អូហូលីបាម៉ា​",
+    "text": "អូហូលីបាម៉ា",
     "english": "Oholibamah",
     "notes": "Genesis 36:14, 18",
     "tag": "bible",
@@ -5275,7 +5275,7 @@
   },
   {
     "key": "Nebaioth",
-    "text": "​ណេបេយ៉ោត",
+    "text": "ណេបេយ៉ោត",
     "english": "Nebaioth",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5293,7 +5293,7 @@
   },
   {
     "key": "Kedar",
-    "text": "​កេដា",
+    "text": "កេដា",
     "english": "Kedar",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5329,7 +5329,7 @@
   },
   {
     "key": "Adbeel_Mibsam",
-    "text": "Adbeel, Mibsam",
+    "text": "អាដបេអែល, មីបសាំ",
     "english": "Adbeel, Mibsam",
     "notes": "Genesis 25:13",
     "tag": "bible",
@@ -5365,7 +5365,7 @@
   },
   {
     "key": "Hadad",
-    "text": "តេម៉ា",
+    "text": "ហាដាដ",
     "english": "Hadad",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "​កេដេម៉ា",
+    "text": "កេដេម៉ា",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5455,7 +5455,7 @@
   },
   {
     "key": "Keturah",
-    "text": "​កេទូរ៉ា។",
+    "text": "កេទូរ៉ា",
     "english": "Keturah",
     "notes": "Genesis 25:1",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "​ស៊ូអាក។",
+    "text": "ស៊ូអា",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5581,7 +5581,7 @@
   },
   {
     "key": "Timna",
-    "text": "តាចា",
+    "text": "ធីមណា",
     "english": "Timna",
     "notes": "Genesis 36:12; 1 Chronicles 1:36",
     "tag": "bible",
@@ -5599,7 +5599,7 @@
   },
   {
     "key": "life-expectancy2",
-    "text": "(ទំនុកដំកើង 90:10)",
+    "text": "(ទំនុកតម្កើង ៩០:១០)",
     "english": "(Psalm 90:10)",
     "notes": "Psalm 90:10",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "Girgashite",
+    "text": "កឺកាស៊ី",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5851,7 +5851,7 @@
   },
   {
     "key": "Cush",
-    "text": "គុជ",
+    "text": "គូស",
     "english": "Cush",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -6121,7 +6121,7 @@
   },
   {
     "key": "Uzal",
-    "text": "Uzal",
+    "text": "អ៊ូសាល់",
     "english": "Uzal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6139,7 +6139,7 @@
   },
   {
     "key": "Diklah_Obal",
-    "text": "Diklah, Obal",
+    "text": "ឌីកឡា, អូបាល់",
     "english": "Diklah, Obal",
     "notes": "Genesis 10:27",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "៤) អេឡាម៖ អែសរ៉ា ៤:៩",
+    "text": "៤) ជនជាតិអេឡាម៖ អែសរ៉ា ៤:៩",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "៥) អាសស៊ើរ៖ អេសេគាល ២៧:២៣",
+    "text": "៥) ជនជាតិអាសស៊ើរ៖ អេសេគាល ២៧:២៣",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "៦) ភីលីស្ទីន៖ ១ របាក្សត្រ ១:១២",
+    "text": "៦) ជនជាតិភីលីស្ទីន៖ ១ របាក្សត្រ ១:១២",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) អេត្យូពី [Cushite]: 2 Kings 19:9",
+    "text": "៧) ជនជាតិអេត្យូពី [គូស]៖ ពង្សាវតារក្សត្រទី ២ ១៩:៩",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "៨) ជន​ជាតិ​អេដុម៖ ជនគណនា ២០:១៤​-​១៧",
+    "text": "៨) ជន​ជាតិ​អេដុម៖ ជនគណនា ២០:១៤-១៧",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "១០) អាំម៉ូន៖ យ៉ូស្វេ ១២:២",
+    "text": "១០) ជនជាតិអាំម៉ូន៖ យ៉ូស្វេ ១២:២",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "១២) ជន​ជាតិ​អាម៉ាលេកៈ ១សាំយូអែល ១៥:២",
+    "text": "១២) ជនជាតិអាម៉ាលេក៖ ១ សាំយូអែល ១៥:២",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "១៣) ពួក​ថេម៉ានៈ យ៉ូប ៤២:៧",
+    "text": "១៣) ជនជាតិថេម៉ាន៖ យ៉ូប ៤២:៧",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "១៤) ស៊ីដូនៈ សាការី ៩:២",
+    "text": "១៤) ជនជាតិស៊ីដូន៖ សាការី ៩:២",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6481,7 +6481,7 @@
   },
   {
     "key": "Heth_fn",
-    "text": "១៥) ជន​ជាតិ​ហេតៈ លោកុប្បត្តិ ១៥:២០",
+    "text": "១៥) ជនជាតិហេត៖ លោកុប្បត្តិ ១៥:២០",
     "english": "15) Hittites: Genesis 15:20",
     "notes": "Genesis 15:20",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "១៦) យេប៊ូសៈ យ៉ូស្វេ ១៥:៦៣",
+    "text": "១៦) ជនជាតិយេប៊ូស៖ យ៉ូស្វេ ១៥:៦៣",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "Judith?",
+    "text": "យូឌីត?",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "១៧) លីឌាន៖ ១ របាក្សត្រ ១:១៧",
+    "text": "១៧) ជនជាតិលីឌា៖ ១ របាក្សត្រ ១:១៧",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": "១៨) អ៊ីសម៉ាអែល៖ លោកុប្បត្តិ ៣៧:២៧",
+    "text": "១៨) ជនជាតិអ៊ីសម៉ាអែល៖ លោកុប្បត្តិ ៣៧:២៧",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "១៩) អាម៉ូរី៖ ចៅហ្វាយ ៦:១០",
+    "text": "១៩) ជនជាតិអាម៉ូរី៖ ពួកចៅហ្វាយ ៦:១០",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "២០) សាសន៍​ហ៊ីវី [គីបៀន]៖ យ៉ូស្វេ ៩:៣, ៧",
+    "text": "២០) ជនជាតិហេវី [គីបៀន]៖ យ៉ូស្វេ ៩:៣, ៧",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "ចាបាល។",
+    "text": "ចាបាល",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "ជូបល។",
+    "text": "ជូបល",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6805,7 +6805,7 @@
   },
   {
     "key": "Abijah",
-    "text": "អាប៊ីយ៉ា (​អាប៊ីយ៉ាម​)",
+    "text": "អាប៊ីយ៉ា (អាប៊ីយ៉ាម)",
     "english": "Abijah (Abijam)",
     "notes": "3 years, also Abijam",
     "tag": "A6-A",
@@ -6949,7 +6949,7 @@
   },
   {
     "key": "Uzziah",
-    "text": "អូសៀស (​អាសារៀ​)",
+    "text": "អូសៀស (អាសារៀ)",
     "english": "Uzziah (Azariah)",
     "notes": "also Azariah",
     "tag": "A6-A",
@@ -7075,7 +7075,7 @@
   },
   {
     "key": "Omri",
-    "text": "អំរី (​ម្នាក់​ឯង​)",
+    "text": "អំរី (ម្នាក់​ឯង)",
     "english": "Omri (alone)",
     "notes": "from 947 Omri alone",
     "tag": "A6-A",
@@ -7183,7 +7183,7 @@
   },
   {
     "key": "Jehoash2",
-    "text": "យេហូអាស (​ម្នាក់​ឯង​)",
+    "text": "យេហូអាស (ម្នាក់​ឯង)",
     "english": "Jehoash (alone)",
     "notes": "Jehoash (alone)",
     "tag": "A6-A",
@@ -7777,7 +7777,7 @@
   },
   {
     "key": "Babylon",
-    "text": "ដានីយ៉ែល ២:៣២, ៣៦​-​៣៨; ៧:៤",
+    "text": "ដានីយ៉ែល ២:៣២, ៣៦-៣៨; ៧:៤",
     "english": "Daniel 2:32, 36-38; 7:4",
     "notes": "",
     "tag": "B9",
@@ -7849,7 +7849,7 @@
   },
   {
     "key": "Angloamerica",
-    "text": "ដានីយ៉ែល ២:៣៣, ៤១​-​៤៣",
+    "text": "ដានីយ៉ែល ២:៣៣, ៤១-៤៣",
     "english": "Daniel 2:33, 41-43",
     "notes": "",
     "tag": "B9",
@@ -7885,7 +7885,7 @@
   },
   {
     "key": "Medopersia_c",
-    "text": "មេឌី​ពើស៊ី",
+    "text": "មេឌី-ពើស៊ី",
     "english": "Medo-Persia",
     "notes": "",
     "tag": "B9",
@@ -7939,7 +7939,7 @@
   },
   {
     "key": "Angloamerica_c",
-    "text": "អង់គ្លេស​អាម៉េរិក",
+    "text": "អង់គ្លេស-អាមេរិក",
     "english": "Anglo-America",
     "notes": "",
     "tag": "B9",
@@ -7957,7 +7957,7 @@
   },
   {
     "key": "daniel2_1",
-    "text": "ស្ដេច​នេប៊ូក្នេសា​បំផ្លាញ",
+    "text": "ស្ដេច​នេប៊ូក្នេសា",
     "english": "King Nebuchadnezzar",
     "notes": "607 BCE",
     "tag": "B9",
@@ -7975,7 +7975,7 @@
   },
   {
     "key": "daniel2_2",
-    "text": "ការធ្លាក់ចុះនៃយេរូសាឡិម",
+    "text": "បំផ្លាញក្រុងយេរូសាឡិម",
     "english": "destroys Jerusalem",
     "notes": "appendix B9",
     "tag": "B9",
@@ -7993,7 +7993,7 @@
   },
   {
     "key": "daniel2_3",
-    "text": "ការត្រួតត្រានៃបាប៉ីឡូន",
+    "text": "ដណ្ដើមយកក្រុងបាប៊ីឡូន",
     "english": "Conquers Babylon",
     "notes": "539 BCE",
     "tag": "B9",
@@ -8011,7 +8011,7 @@
   },
   {
     "key": "daniel2_4",
-    "text": "ស៊ីរូស​បង្គាប់​ពួក​យូដា​ឲ្យ​ទៅ​",
+    "text": "ស៊ីរូស​បង្គាប់​ពួក​យូដា​ឲ្យ​ទៅ",
     "english": "Cyrus decrees return",
     "notes": "537 BCE",
     "tag": "B9",
@@ -8047,7 +8047,7 @@
   },
   {
     "key": "daniel2_6",
-    "text": "អាឡិចសង់​ដ៏​ខ្លាំង​ក្លា​",
+    "text": "អាឡិចសង់​ដ៏​ខ្លាំង​ក្លា",
     "english": "Alexander the Great",
     "notes": "331 BCE",
     "tag": "B9",
@@ -8065,7 +8065,7 @@
   },
   {
     "key": "daniel2_7",
-    "text": "ការត្រួតត្រានៃពើស៉ី",
+    "text": "ដណ្ដើមយកពើស៊ី",
     "english": "conquers Persia",
     "notes": "",
     "tag": "B9",
@@ -8101,7 +8101,7 @@
   },
   {
     "key": "daniel2_9",
-    "text": "ការធ្លាក់ចុះនៃយេរូសាឡិម",
+    "text": "បំផ្លាញក្រុងយេរូសាឡិម",
     "english": "Destroys Jerusalem",
     "notes": "70 CE",
     "tag": "B9",
@@ -8137,7 +8137,7 @@
   },
   {
     "key": "daniel2_11",
-    "text": "មហាអំណាចអង់គ្លេសអាម៉េរិច",
+    "text": "មហាអំណាចពិភពលោកអង់គ្លេស-អាមេរិក",
     "english": "Anglo-American World Power",
     "notes": "",
     "tag": "B9",
@@ -8155,7 +8155,7 @@
   },
   {
     "key": "daniel2_12",
-    "text": "ចាប់ផ្តើមកាន់កាប់",
+    "text": "ចាប់ផ្ដើមកើតឡើង",
     "english": "comes into being",
     "notes": "End 4.2",
     "tag": "B9",
@@ -8173,7 +8173,7 @@
   },
   {
     "key": "607BCE",
-    "text": "ឆ្នាំ​៦០៧ មុន​គ.ស.",
+    "text": "ឆ្នាំ​៦០៧ មុន គ.ស.",
     "english": "607 B.C.E.",
     "notes": "accommodate for language",
     "tag": "B9",
@@ -8191,7 +8191,7 @@
   },
   {
     "key": "539BCE",
-    "text": "ឆ្នាំ​៥៣៩ មុន​គ.ស.",
+    "text": "ឆ្នាំ​៥៣៩ មុន គ.ស.",
     "english": "539 B.C.E.",
     "notes": "systems in style:",
     "tag": "B9",
@@ -8209,7 +8209,7 @@
   },
   {
     "key": "537BCE",
-    "text": "ឆ្នាំ​៥៣៧ មុន​គ.ស.",
+    "text": "ឆ្នាំ​៥៣៧ មុន គ.ស.",
     "english": "537 B.C.E.",
     "notes": ">>year 537 before time<<",
     "tag": "B9",
@@ -8227,7 +8227,7 @@
   },
   {
     "key": "331BCE",
-    "text": "ឆ្នាំ​៣៣១ មុន​គ.ស.",
+    "text": "ឆ្នាំ​៣៣១ មុន គ.ស.",
     "english": "331 B.C.E.",
     "notes": "so they need a word",
     "tag": "B9",
@@ -8245,7 +8245,7 @@
   },
   {
     "key": "63BCE",
-    "text": "ឆ្នាំ​៦៣ មុន​គ.ស.",
+    "text": "ឆ្នាំ​៦៣ មុន គ.ស.",
     "english": "63 B.C.E.",
     "notes": "prior to the year",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "វិវរណៈ ១២:៩",
+    "text": "ការបើកបង្ហាញ ១២:៩",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "៧៧០-២៥៦ មុនគ.ស",
+    "text": "៧៧០-២៥៦ មុន គ.ស.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "ឆ្នាំ 1943 - 1513 B.C.E.",
+    "text": "១៩៤៣ – ១៥១៣ មុន គ.ស.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "២៥-២២០ គ.ស",
+    "text": "២៥-២២០ គ.ស.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "៣៦៨-៥៨១ គ.ស",
+    "text": "៣៦៨-៥៨១ គ.ស.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "៤២០-៥៨៩ គ.ស",
+    "text": "៤២០-៥៨៩ គ.ស.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "អាល់បាណាសា ផងដែរ។",
+    "text": "សាស្ត្រាស្លឹករឹតអុកស៊ីរីនគូស",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8569,7 +8569,7 @@
   },
   {
     "key": "p52",
-    "text": "ផងដែរ។ P៥២",
+    "text": "សាស្ត្រាស្លឹករឹត P៥២",
     "english": "Papyrus P52",
     "notes": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
     "tag": "wiki",
@@ -8623,7 +8623,7 @@
   },
   {
     "key": "yuan-dynasty_c",
-    "text": "យន់",
+    "text": "យ័ន",
     "english": "Yuan",
     "notes": "https://en.wikipedia.org/wiki/Yuan_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "ចម្រៀងភាគខាងត្បូង",
+    "text": "សុងខាងត្បូង",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "ចម្រៀងខាងជើង",
+    "text": "សុងខាងជើង",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8749,7 +8749,7 @@
   },
   {
     "key": "shang-dynasty_c",
-    "text": "រាជវង្ស ស៊ាង",
+    "text": "រាជវង្សសាង",
     "english": "Shang dynasty",
     "notes": "https://en.wikipedia.org/wiki/Shang_dynasty",
     "tag": "wiki",
@@ -8929,7 +8929,7 @@
   },
   {
     "key": "byzantine_empire_c",
-    "text": "ចក្រភព ប៊ីហ្សីនទីន",
+    "text": "ចក្រភពប៊ីហ្សង់ទីន",
     "english": "Byzantine Empire",
     "notes": "https://en.wikipedia.org/wiki/Byzantine_Empire",
     "tag": "wiki",
@@ -8983,7 +8983,7 @@
   },
   {
     "key": "inca_empire_c",
-    "text": "អាណាចក្រ Inca",
+    "text": "ចក្រភពអ៊ីនកា",
     "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
@@ -9001,7 +9001,7 @@
   },
   {
     "key": "gupta_empire_c",
-    "text": "ចក្រភព ហ្គូតា",
+    "text": "ចក្រភពហ្គុបតា",
     "english": "Gupta Empire",
     "notes": "https://en.wikipedia.org/wiki/Gupta_Empire",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "កាលីហ្វត អាបាស៊ី",
+    "text": "កាលីហ្វតអាបាស៊ី",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "ព្រះគម្ពីរ Wulfila",
+    "text": "ព្រះគម្ពីរវូលហ្វីឡា",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "អាណាចក្រ Seljuk",
+    "text": "ចក្រភពសេលជុក",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "ព្រះរាជាណាចក្រ Lombard",
+    "text": "ព្រះរាជាណាចក្រឡុមបាដ",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",

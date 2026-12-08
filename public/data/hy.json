@@ -1,7 +1,7 @@
 [
   {
     "key": "pdf_title",
-    "text": "6000 տարի մարդկային պատմություն արտացոլվեց",
+    "text": "Մարդկության պատմության 6000 տարիները — Ժամանակագրություն",
     "english": "6,000 Years of Human History — A Timeline",
     "notes": "2026-12-01",
     "tag": "text",
@@ -19,7 +19,7 @@
   },
   {
     "key": "pdf_subject",
-    "text": "Մարդկության ժամանակացույց",
+    "text": "Մարդկության պատմության ժամանակագրությունը մ.թ.ա. 4000 թ.-ից մինչ օրս",
     "english": "Timeline of human history from 4000 B.C.E. to present",
     "notes": "Timeline of humankind",
     "tag": "text",
@@ -37,7 +37,7 @@
   },
   {
     "key": "BCE",
-    "text": "Ք.ա.",
+    "text": "մ.թ.ա.",
     "english": "B.C.E.",
     "notes": "appendix B9",
     "tag": "B9",
@@ -55,7 +55,7 @@
   },
   {
     "key": "CE",
-    "text": "Ք.Ե.",
+    "text": "մ.թ.",
     "english": "C.E.",
     "notes": "",
     "tag": "B9",
@@ -145,7 +145,7 @@
   },
   {
     "key": "to",
-    "text": "դեպի",
+    "text": "մինչև",
     "english": "to",
     "notes": "",
     "tag": "text",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "1593-ից 1473 B.C.E. - 120 տարի",
+    "text": "մ.թ.ա. 1593-ից 1473 թթ. — 120 տարի",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "Nisan 1513 B.C.E. ZIV 1034 B.C.E.",
+    "text": "Մ.թ.ա. 1513 թ. նիսանից մինչև մ.թ.ա. 1034 թ. զիվ",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Հիսուսը մկրտվեց Աշուն 29 C.E:",
+    "text": "Հիսուսը մկրտվեց մ.թ. 29 թ. աշնանը",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -253,7 +253,7 @@
   },
   {
     "key": "years",
-    "text": "ամիս",
+    "text": "տարի",
     "english": "years",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Իսրայելը անապատում 1513-ից 1473 B.C.E. - 40 տարի",
+    "text": "Իսրայելն անապատում մ.թ.ա. 1513-ից 1473 թթ. — 40 տարի",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473-ից 1117 B.C.E. - 356 տարի",
+    "text": "մ.թ.ա. 1473-ից 1117 թթ. — 356 տարի",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -361,7 +361,7 @@
   },
   {
     "key": "temple2",
-    "text": "479 տարի մինչեւ տաճարի կառուցումը - 1 Թագավորներ 6: 1",
+    "text": "479 տարի մինչև տաճարի կառուցումը — 1 Թագավորներ 6:1",
     "english": "479 years until the temple construction – 1 Kings 6:1",
     "notes": "1034 BCE",
     "tag": "text",
@@ -379,7 +379,7 @@
   },
   {
     "key": "69weeks2",
-    "text": "69 շաբաթ դեպի Մեսիան - Դանիել 9:25",
+    "text": "69 շաբաթ մինչև Մեսիան — Դանիել 9:25",
     "english": "69 weeks to the Messiah – Daniel 9:25",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "Հիսուսի ծառայության 3.5 տարի, մահապատժի ենթարկված Նիսան 14-րդ, 33 C.E:",
+    "text": "Հիսուսի ծառայության 3,5 տարին, մահապատժի ենթարկվեց նիսանի 14-ին, մ.թ. 33 թ.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "Հիսուսը ծնվել է 2 B.C.E.",
+    "text": "Հիսուսը ծնվել է մ.թ.ա. 2 թ.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607-ից 537 B.C.E. - 70 տարի (Երեմիա 25:11)",
+    "text": "մ.թ.ա. 607-ից 537 թթ. — 70 տարի (Երեմիա 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 անգամ - 2520 տարի դեպի Մեսիական Թագավորություն 1914 C.E. (Դանիել 4:23)",
+    "text": "7 ժամանակ — 2520 տարի մինչև Մեսիական Թագավորությունը՝ մ.թ. 1914 թ. (Դանիել 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "I - 1914-1918 C.E.",
+    "text": "Առաջին համաշխարհային պատերազմ — 1914–1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "Երկրորդ աշխարհամարտ - 1939-1945 C.E.",
+    "text": "Երկրորդ աշխարհամարտ — 1939–1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Պողոսի առաջին միսիոներական ճանապարհորդությունը, գ. 47-48 C.E. Բառնաբասով եւ John ոն Մարկով",
+    "text": "Պողոսի առաջին միսիոներական ճանապարհորդությունը, մոտ մ.թ. 47-48 թթ., Բառնաբասի և Հովհաննես Մարկոսի հետ",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Թլփատության հարցը Անտիոքում քաղաքում, Երուսաղեմում կայացած գիտաժողով գ. 49 C.E.",
+    "text": "Թլփատության հարցը Անտիոքում, խորհրդաժողով Երուսաղեմում մոտ մ.թ. 49 թ.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "Երկրորդ միսիոներական ճանապարհորդություն գ. 49-52 C.E Silas- ի հետ (Silvanus)",
+    "text": "Երկրորդ միսիոներական ճանապարհորդությունը մոտ մ.թ. 49-52 թթ.՝ Սիղասի (Սիղվանոսի) հետ",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Երրորդ միսիոներական ճանապարհորդություն գ. 52-56 C.E.",
+    "text": "Երրորդ միսիոներական ճանապարհորդությունը մոտ մ.թ. 52-56 թթ.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Պողոսը կալանքի տակ է Կեսարիայում գ. 56-58 C.E.",
+    "text": "Պողոսը կալանքի տակ է Կեսարիայում մոտ մ.թ. 56-58 թթ.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "Պողոսի առաջին ազատազրկումը Հռոմում գ. 59-61 C.E.",
+    "text": "Պողոսի առաջին բանտարկությունը Հռոմում մոտ մ.թ. 59-61 թթ.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "Պողոսի երկրորդ բանտարկությունը Հռոմում գ. 65 մ.թ., 2 Տիմոթեոս գրված, Պողոսը մահապատժի է ենթարկել",
+    "text": "Պողոսի երկրորդ բանտարկությունը Հռոմում մոտ մ.թ. 65 թ., գրվում է 2 Տիմոթեոսը, Պողոսը մահապատժի է ենթարկվում",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Եգիպտոսից Եգիպտոսից 14-րդ, 1513 B.C.e.",
+    "text": "Ելքը Եգիպտոսից նիսանի 14-ին, մ.թ.ա. 1513 թ.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Իսրայելի բաժին 997 մ.թ.",
+    "text": "Իսրայելի բաժանումը՝ մ.թ.ա. 997 թ.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Սամարիայի ոչնչացում 740 B.C.E. Ասորեստանի կողմից",
+    "text": "Սամարիայի ոչնչացումը մ.թ.ա. 740 թ. Ասորեստանի կողմից",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Երուսաղեմի ոչնչացում 607 B.C.E. Բաբելոնի կողմից Թագավորության բաժանումից 390 տարի անց (Եզեկիել 4: 5)",
+    "text": "Երուսաղեմի ոչնչացումը մ.թ.ա. 607 թ. Բաբելոնի կողմից՝ թագավորության բաժանումից 390 տարի անց (Եզեկիել 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "Տաճարը Երուսաղեմում վերակառուցվել է 515 B.C.E.",
+    "text": "Երուսաղեմի տաճարը վերակառուցվել է մ.թ.ա. 515 թ.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "Երուսաղեմի պատը վերակառուցվել է 455 B.C.E.",
+    "text": "Երուսաղեմի պարիսպը վերակառուցվել է մ.թ.ա. 455 թ.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Երուսաղեմի ոչնչացում 70 C.E. Հռոմի կողմից Տիտոսի տակ",
+    "text": "Երուսաղեմի ոչնչացումը մ.թ. 70 թ. Հռոմի կողմից՝ Տիտոսի գլխավորությամբ",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Ազգերի ժամանակի ավարտը (Ղուկաս 21:24) Աստծու Թագավորությունը սկսում է իշխել երկնքում 1914 թ. C.E:",
+    "text": "Ազգերի ժամանակի ավարտը (Ղուկաս 21:24), Աստծու Թագավորությունը սկսում է իշխել երկնքում մ.թ. 1914 թ.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Վուլգատն ավարտեց Jerome (Աստվածաշնչի լատինական թարգմանությունը) գ. 405 C.E.",
+    "text": "Վուլգատան ավարտվել է Հերոնիմոսի կողմից (Աստվածաշնչի լատիներեն թարգմանությունը) մոտ մ.թ. 405 թ.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -901,7 +901,7 @@
   },
   {
     "key": "erasmus",
-    "text": "Քրիստոնեական Հունական Գրությունների հունարեն տեքստը Հրապարակված է Desiderius Erasmus- ի Rotterdam 1516",
+    "text": "Քրիստոնեական Հունարեն Գրությունների հունարեն տեքստը հրատարակվել է Ռոտերդամցի Դեզիդերիուս Էրազմուսի կողմից 1516 թ.",
     "english": "Greek text of Christian Greek Scriptures published by Desiderius Erasmus of Rotterdam 1516",
     "notes": "",
     "tag": "text",
@@ -937,7 +937,7 @@
   },
   {
     "key": "tyndale",
-    "text": "Անգլերեն Աստվածաշնչի թարգմանություն, Tyndale 1536",
+    "text": "Աստվածաշնչի անգլերեն թարգմանությունը Թինդալի կողմից, 1536 թ.",
     "english": "English Bible translation by Tyndale 1536",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King եյմս Աստվածաշունչ 1611",
+    "text": "Ջեյմս թագավորի Աստվածաշունչ, 1611 թ.",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Հիսուսը սկսում է իր ծառայությունը ԵԽ 29-ին (Ղուկաս 3: 1, 21)",
+    "text": "Հիսուսը սկսում է իր ծառայությունը մ.թ. 29 թ.-ին (Ղուկաս 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Շաբաթվա կեսին «զոհաբերություն դադարեցնելու» Դանիելին 9:27",
+    "text": "Շաբաթվա կեսին «զոհը կդադարի» (Դանիել 9:27)",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Կոռնելիոսը մկրտվեց 70 շաբաթվա վերջում (Դանիել 9:24) 36 C.E- ում:",
+    "text": "Կոռնելիոսը մկրտվեց 70 շաբաթվա վերջում (Դանիել 9:24) մ.թ. 36 թ.-ին",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1027,7 +1027,7 @@
   },
   {
     "key": "columbus",
-    "text": "1492-ում գտնվող նախա-կոլումբիական շրջանի ավարտը",
+    "text": "Ամերիկայում նախակոլումբոսյան շրջանի ավարտը՝ 1492 թ.",
     "english": "End of the pre-Columbian period in the Americas 1492",
     "notes": "",
     "tag": "text",
@@ -1063,7 +1063,7 @@
   },
   {
     "key": "tischendorf",
-    "text": "Tischendorf- ը 1844-ին հայտնաբերում է Codex Sinaiticus- ը",
+    "text": "Տիշենդորֆը 1844 թ.-ին հայտնաբերում է 4-րդ դարի Սինայական ձեռագիրը",
     "english": "Tischendorf discovers the Codex Sinaiticus from the 4th century in 1844",
     "notes": "",
     "tag": "text",
@@ -1081,7 +1081,7 @@
   },
   {
     "key": "dead_sea_scrolls",
-    "text": "Dead Sea Scrolls գրված է",
+    "text": "Մեռյալ ծովի մագաղաթները գրված են",
     "english": "Dead Sea Scrolls written",
     "notes": "",
     "tag": "text",
@@ -1099,7 +1099,7 @@
   },
   {
     "key": "septuagint",
-    "text": "Septuagint LXX Թարգմանեց",
+    "text": "Յոթանասնից (LXX) թարգմանությունը",
     "english": "Septuagint LXX translated",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "«Սիոնի ժամացույցի աշտարակի եւ Քրիստոսի ներկայության հերոս» -ի առաջին համարը լույս է տեսել 1879 թվականին",
+    "text": "«Սիոնի Դիտարան և Քրիստոսի ներկայության ավետաբեր» ամսագրի առաջին համարը լույս է տեսել 1879 թ.",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1135,7 +1135,7 @@
   },
   {
     "key": "jehovahs_witnesses",
-    "text": "Աստվածաշունչ ուսումնասիրողները նոր անուն են ընդունում. Եհովայի վկաներ (Եսայիա 43:10, 12) Օհայո, Օհայո, 1931 թ",
+    "text": "Աստվածաշունչ ուսումնասիրողները նոր անուն են ընդունում՝ Եհովայի վկաներ (Եսայիա 43:10, 12), Կոլումբուս, Օհայո, 1931 թ.",
     "english": "The Bible Students adopt a new name – Jehovah’s Witnesses (Isaiah 43:10, 12) in Columbus, Ohio, 1931",
     "notes": "include scripture",
     "tag": "text",
@@ -1171,7 +1171,7 @@
   },
   {
     "key": "new_world_translation1",
-    "text": "1960-ի հունիսի 18-ին Անգլիայի «Մանչեսթեր» -ի «Սուրբ Գրությունների» նոր աշխարհը թողարկվեց «Նոր աշխարհը",
+    "text": "«Սուրբ Գրությունների նոր աշխարհ թարգմանությունը» թողարկվում է Մանչեսթերում (Անգլիա) 1960 թ. հունիսի 18-ին՝ վերականգնելով Եհովա անունը Աստվածաշնչի բազմաթիվ հատվածներում",
     "english": "“New World Translation of the Holy Scriptures” released in Manchester, England on June 18, 1960, reintroduces the name Jehovah in many parts of the Bible",
     "notes": "hightlight reintroduction of Jehovah’s name",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "2013-ի տարեկան ժողովում լույս տեսավ «Սուրբ Գրությունների նոր աշխարհ թարգմանությունը», որը օպտիմիզացված էր, օգտագործվելու թվայնորեն եւ առցանց",
+    "text": "2013-ի տարեկան ժողովում լույս տեսավ «Սուրբ Գրությունների նոր աշխարհ թարգմանությունը», որը օպտիմիզացված էր, օգտագործվելու թվայնորեն և առցանց",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1225,7 +1225,7 @@
   },
   {
     "key": "codex_sinaiticus",
-    "text": "Codex Sinaiticus գրված է",
+    "text": "Սինայական ձեռագիրը գրված է",
     "english": "Codex Sinaiticus written",
     "notes": "",
     "tag": "text",
@@ -1243,7 +1243,7 @@
   },
   {
     "key": "codex_vaticanus",
-    "text": "Codex Vaticanus գրված է",
+    "text": "Վատիկանյան ձեռագիրը գրված է",
     "english": "Codex Vaticanus written",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex գրված է Կահիրեում 1008-ում",
+    "text": "Լենինգրադյան ձեռագիրը գրվել է Կահիրեում մ.թ. 1008 թ.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "John ոնը գրում է «Հայտնություն», իսկ աքսորվել է Patmos 96-98 C.E- ում:",
+    "text": "Հովհաննեսը գրում է «Հայտնությունը»՝ Պատմոսում աքսորված լինելով մ.թ. 96-98 թթ.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "Բուդդա - Սիդհարթա Գաուտամա C.563-C.483 B.C.E",
+    "text": "Բուդդա — Սիդհարթա Գաուտամա, մոտ մ.թ.ա. 563 – մոտ 483 թթ.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Բուդդա Այլընտրանքորեն գ. 480-400 B.C.E.",
+    "text": "Բուդդա, այլընտրանքային՝ մոտ մ.թ.ա. 480-400 թթ.",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Մոհամմեդ գ. 570-632 C.E.",
+    "text": "Մուհամմադ, մոտ 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucius C.551-C.479 B.C.E.",
+    "text": "Կոնֆուցիոս, մոտ մ.թ.ա. 551 – մոտ մ.թ.ա. 479 թթ.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Journey անապարհորդություն Մեքքա Մեդինա 16 հուլիսի 622",
+    "text": "Հիջրա — ճանապարհորդություն Մեքքայից Մեդինա, 622 թ. հուլիսի 16",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 B.C.E. Մովսեսը պետք է փախչի Եգիպտոս - Ելից 2:15, Գործք 7:23",
+    "text": "Մ.թ.ա. 1553 թ. Մովսեսը փախչում է Եգիպտոսից — Ելից 2:15, Գործեր 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 B.C.e Եգիպտոսը ստանում է 10 պատուհաս",
+    "text": "Մ.թ.ա. 1513 թ. Եգիպտոսը ստանում է 10 պատուհաս",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "Հովսեփը ոզեֆը վաճառվել է որպես ստրուկ 17 տարեկան հասակում - Gen 37: 2",
+    "text": "Հովսեփը վաճառվում է որպես ստրուկ 17 տարեկանում — Ծննդոց 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 տարվա բռնություն (Գործք 7: 6) - Իսմայել 1913 B.C.e",
+    "text": "400 տարվա նեղությունը (Գործեր 7:6) — Իսմայել մ.թ.ա. 1913 թ.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1459,7 +1459,7 @@
   },
   {
     "key": "Alexander",
-    "text": "Ալեքսանդր Մեծը (Դանիել 11: 3)",
+    "text": "Ալեքսանդր Մեծը (Դանիել 11:3)",
     "english": "Alexander the Great (Daniel 11:3)",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Cyrus the Great, Cambyses II, Darius I 490 մ.թ.ա., Xerxes I 480 մ.թ.ա. (Եսթեր, Դանիել 11: 2)",
+    "text": "Կյուրոս Մեծ, Կամբյուսես II, Դարեհ I մ.թ.ա. 490 թ., Քսերքսես I մ.թ.ա. 480 թ. (Եսթերի ամուսինը, Դանիել 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus i Nicator (v5) Սիրիա Անտիոքոս III (V10) եւ Seleucus IV (V18, 19) դեպի Օկտավյան (V20) եւ Tiberius (V21-24)",
+    "text": "Սելևկոս I Նիկատոր (հ. 5)՝ Սիրիայից մինչև Անտիոքոս III (հ. 10) և Սելևկոս IV (հ. 18, 19), ապա Օկտավիանոս (հ. 20) և Տիբերիոս (հ. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemy I, II, III, IV (V11, 12), v (v15, 16) մարտական ​​ակտուալ actium 31 b.c.e.",
+    "text": "Պտղոմեոս I, II, III, IV (հ. 11, 12), V (հ. 15, 16)՝ մինչև Ակտիումի ճակատամարտը մ.թ.ա. 31 թ.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1567,7 +1567,7 @@
   },
   {
     "key": "king_south2",
-    "text": "British Empire 1870, անգլո-ամերիկյան աշխարհի իշխանությունը 1914 թվականից ի վեր",
+    "text": "Բրիտանական կայսրություն 1870 թ., անգլո-ամերիկյան աշխարհակալ ուժը 1914 թ.-ից",
     "english": "British Empire 1870, Anglo-American World Power since 1914",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Գերմանիան Emperor William I 1871 (V28), 1914 (V29), 1935 (V30B), 1939 (V31A)",
+    "text": "Գերմանիան՝ կայսր Վիլհելմ I-ով 1871 թ. (հ. 28), 1914 (հ. 29), 1935 (հ. 30բ), 1939 (հ. 31ա)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1639,7 +1639,7 @@
   },
   {
     "key": "king_north4",
-    "text": "Խորհրդային Միություն 1945-1991 (Դանիել 11: 32-39, 40 բ, 41)",
+    "text": "Խորհրդային Միություն 1945-1991 (Դանիել 11:32-39, 40բ, 41)",
     "english": "Soviet Union 1945-1991 (Daniel 11:32-39, 40b, 41)",
     "notes": "",
     "tag": "text",
@@ -1657,7 +1657,7 @@
   },
   {
     "key": "king_north5",
-    "text": "Ռուսաստանը 2017 թվականից (մայիսի)",
+    "text": "Ռուսաստանը 2017 թ.-ից (w20 մայիս)",
     "english": "Russia since 2017 (w20 May)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Քրիստոսի առկայություն, իրերի համակարգի եզրակացություն (Մատթեոս 24: 3), վերջին օրերը (2 Տիմոթեոս 3: 1)",
+    "text": "Քրիստոսի ներկայությունը, իրերի համակարգի վախճանը (Մատթեոս 24:3), վերջին օրերը (2 Տիմոթեոս 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1711,7 +1711,7 @@
   },
   {
     "key": "suryavarman2",
-    "text": "King Suryavarman II- ը կառուցում է Angkor Wat 1113-1150- ը",
+    "text": "Սուրյավարման II թագավորը կառուցում է Անգկոր Վատը 1113-1150 թթ.",
     "english": "King Suryavarman II builds Angkor Wat 1113-1150",
     "notes": "",
     "tag": "text",
@@ -1729,7 +1729,7 @@
   },
   {
     "key": "notre-dame",
-    "text": "Notre-Dame de Paris- ը կառուցեց 1163-1260",
+    "text": "Փարիզի Աստվածամոր տաճարը կառուցվել է 1163-1260 թթ.",
     "english": "Notre-Dame de Paris built 1163-1260",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 տարվա բռնություն",
+    "text": "400 տարվա նեղությունը",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1801,7 +1801,7 @@
   },
   {
     "key": "Lots_daughters",
-    "text": "Լոտի դուստրերը",
+    "text": "Ղովտի դուստրերը",
     "english": "Daughters of Lot",
     "notes": "",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Rosetta Stone 196 B.C.E.",
+    "text": "Ռոզետայի քարը՝ մ.թ.ա. 196 թ.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodotus c. 484 - գ. 425 մ.թ.ա., գրում է պատմությունները",
+    "text": "Հերոդոտոս, մոտ մ.թ.ա. 484 – 425 թթ., գրում է «Պատմություն» աշխատությունը",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristotle 384 - 322 մ.թ.ա.",
+    "text": "Արիստոտել, մ.թ.ա. 384 – 322 թթ.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptoleme C 100 - C. 170 C.E.",
+    "text": "Պտղոմեոս, մոտ մ.թ. 100 – մոտ 170 թթ.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras գ. 570 - գ. 495 մ.թ.ա.",
+    "text": "Պյութագորաս, մոտ մ.թ.ա. 570 – մոտ 495 թթ.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Պլատո գ. 427 - գ. 348 մ.թ.ա.",
+    "text": "Պլատոն, մոտ մ.թ.ա. 427 – մոտ 348 թթ.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Սոկրատես գ. 470 - գ. 399 մ.թ.ա.",
+    "text": "Սոկրատես, մոտ մ.թ.ա. 470 – մոտ 399 թթ.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 - գ. 100 C.E.",
+    "text": "Հովսեփոս, մոտ մ.թ. 37 – մոտ 100 թթ.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Cicero 106-43 մ.թ.ա.",
+    "text": "Կիկերոն, մ.թ.ա. 106-43 թթ.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Լաչիշ տառեր գ. 590 B.C.E.",
+    "text": "Լաքիշի նամակները մոտ մ.թ.ա. 590 թ.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Lachish Reliefs c. 681 B.C.E.",
+    "text": "Լաքիշի հարթաքանդակները մոտ մ.թ.ա. 681 թ.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Mesha stele (Moabite Stone) գ. 840 B.C.E.",
+    "text": "Մեշայի կոթողը (Մովաբյան քար) մոտ մ.թ.ա. 840 թ.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2053,7 +2053,7 @@
   },
   {
     "key": "gilgamesh",
-    "text": "Գիլգամեշներ եւ Ագա",
+    "text": "Գիլգամեշ և Ագա 𒇽𒆥𒄄𒀀𒀝𒂵",
     "english": "Gilgamesh and Aga 𒇽𒆥𒄄𒀀𒀝𒂵",
     "notes": "",
     "tag": "text",
@@ -2071,7 +2071,7 @@
   },
   {
     "key": "epic_gilgamesh",
-    "text": "Gilgamesh (sîn-lēqi-unninni) Epic",
+    "text": "Գիլգամեշի էպոս (Սին-լեքի-ուննինի)",
     "english": "Epic of Gilgamesh (Sîn-lēqi-unninni)",
     "notes": "",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "գ. 1600-1046 մ.թ.ա.",
+    "text": "մոտ մ.թ.ա. 1600-1046 թթ.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "գ. 1046-771 մ.թ.ա.",
+    "text": "մոտ մ.թ.ա. 1046-771 թթ.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Qin 221-207 մ.թ.ա.",
+    "text": "Ցին մ.թ.ա. 221-207 թթ.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 մ.թ.ա. 9 մ.թ.",
+    "text": "մ.թ.ա. 207 – մ.թ. 9 թթ.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Վաթսուն թագավորություններ 304-439 մ.թ.",
+    "text": "Տասնվեց թագավորություն 304-439 մ.թ.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2233,7 +2233,7 @@
   },
   {
     "key": "wu-zhou",
-    "text": "690-705 Ուու Ժո",
+    "text": "690-705 Ու Չժոու",
     "english": "690-705 Wu Zhou",
     "notes": "",
     "tag": "text",
@@ -2251,7 +2251,7 @@
   },
   {
     "key": "tang-dynasty1_c",
-    "text": "Շիվ",
+    "text": "Թան",
     "english": "Tang",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe Regency 841-828 մ.թ.ա.",
+    "text": "Գոնհե խնամակալություն մ.թ.ա. 841-828 թթ.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2287,7 +2287,7 @@
   },
   {
     "key": "Ashoka",
-    "text": "Աշոկա (գ. 304-232 մ.թ.ա.) Խթանում է բուդդիզմը",
+    "text": "Աշոկա (մոտ մ.թ.ա. 304-232 թթ.) խթանում է բուդդիզմը",
     "english": "Ashoka (c. 304-232 B.C.E.) promotes Buddhism",
     "notes": "",
     "tag": "text",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "Եզեկիան երկարացնում է Siloam թունելը",
+    "text": "Եզեկիան երկարացնում է Սիլովամի թունելը",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Անգլո-ամերիկացին խորհրդանշում է Դանիելում 2:33, 41-43-ում մարգարեության մեջ խառնած երկաթի ոտքերով",
+    "text": "Անգլո-ամերիկյան աշխարհակալ ուժը խորհրդանշվում է Դանիել 2:33, 41-43-ի մարգարեության մեջ կավի հետ խառնված երկաթե ոտնաթաթերով",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2341,7 +2341,7 @@
   },
   {
     "key": "Manetho",
-    "text": "Մանեթոն գրում է Agyptiaca- ն",
+    "text": "Մանեթոն գրում է «Եգիպտիակա» (Aegyptiaca)",
     "english": "Manetho writes Aegyptiaca",
     "notes": "",
     "tag": "text",
@@ -2359,7 +2359,7 @@
   },
   {
     "key": "destruction_babylon",
-    "text": "Բաբելոնի մեծի ոչնչացում (Հայտնություն 17: 3, 15-18; 18: 9, 10)",
+    "text": "Բաբելոնի մեծի ոչնչացումը (Հայտնություն 17:3, 15-18; 18:9, 10)",
     "english": "Destruction of Babylon the Great (Revelation 17:3, 15-18; 18:9, 10)",
     "notes": "beginning of great tribulation (GT)",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "«Խաղաղություն և անվտանգություն». (1 Թեսաղոնիկեցիս 5:3, սա մեկ հնարավորություն է, QfR 26/2, 25/11)",
+    "text": "«Խաղաղություն և անվտանգություն» (1 Թեսաղոնիկեցիներ 5:3, սա մեկ հնարավորություն է, QfR 26/2, 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2395,7 +2395,7 @@
   },
   {
     "key": "gog_of_magog",
-    "text": "Մագոգի Գոգի հարձակումը (Եզեկի նահանգ 3, 2, 9-12, 18-23)",
+    "text": "Մագոգի Գոգի հարձակումը (Եզեկիել 38:1, 2, 9-12, 18-23)",
     "english": "Attack of Gog of Magog (Ezekiel 38:1, 2, 9-12, 18-23)",
     "notes": "end of GT",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "Երկրի բնակիչները դատվում են, ոչխարներ եւ այծեր առանձնացնում են (Մատթեոս 25: 31-33)",
+    "text": "Երկրի բնակիչները դատվում են, ոչխարները բաժանվում են այծերից (Մատթեոս 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2431,7 +2431,7 @@
   },
   {
     "key": "anointed",
-    "text": "Թագավորության տիրակալների հավաքում (Մատթեոս 24:31; 1 Կորնթացիներ 15: 50-53; 1 Թեսաղոնիկեցիներ 4: 15-17)",
+    "text": "Թագավորության տիրակալների հավաքում (Մատթեոս 24:31; 1 Կորնթացիներ 15:50-53; 1 Թեսաղոնիկեցիներ 4:15-17)",
     "english": "Gathering of Kingdom rulers (Matthew 24:31; 1 Corinthians 15:50-53; 1 Thessalonians 4:15-17)",
     "notes": "end of GT",
     "tag": "text",
@@ -2449,7 +2449,7 @@
   },
   {
     "key": "armageddon",
-    "text": "Արմագեդոնի ճակատամարտը (Հայտնություն 16:14, 16; Եսայիա 13: 9; 2 Պետ. 3:12)",
+    "text": "Արմագեդոնի ճակատամարտը (Հայտնություն 16:14, 16; Եսայիա 13:9; 2 Պետ. 3:12)",
     "english": "Battle of Armageddon (Revelation 16:14, 16; Isaiah 13:9; 2 Peter 3:12)",
     "notes": "end of system of things",
     "tag": "text",
@@ -2467,7 +2467,7 @@
   },
   {
     "key": "millennium",
-    "text": "Աստծո Թագավորությունը սկսում է իր 1000-ամյա թագավորությունը (Հայտնություն 5: 9, 10; 20: 4, 6)",
+    "text": "Աստծու Թագավորությունը սկսում է իր 1000-ամյա թագավորությունը (Հայտնություն 5:9, 10; 20:4, 6)",
     "english": "God’s Kingdom begins its 1000-year reign (Revelation 5:9, 10; 20:4, 6)",
     "notes": "",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "Մեծ ամբոխը գոյատեւում է Արմագեդոնում (Հայտնություն 7: 9, 14; Սաղմոս 37: 9-11)",
+    "text": "Մեծ բազմությունը գոյատևում է Արմագեդոնում (Հայտնություն 7:9, 14; Սաղմոս 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2503,7 +2503,7 @@
   },
   {
     "key": "world_population",
-    "text": "Բնակչությունը միլիարդներով վերջին 2000 տարիների ընթացքում",
+    "text": "Աշխարհի բնակչությունը միլիարդներով վերջին 2000 տարիների ընթացքում",
     "english": "World population in billions in the last 2000 years",
     "notes": "",
     "tag": "text",
@@ -2521,7 +2521,7 @@
   },
   {
     "key": "khmer_empire_c",
-    "text": "Խմեր կայսրություն - Angkor ժամանակաշրջան",
+    "text": "Խմերական կայսրություն — Անգկորի ժամանակաշրջան",
     "english": "Khmer Empire - Angkor period",
     "notes": "",
     "tag": "text",
@@ -2539,7 +2539,7 @@
   },
   {
     "key": "holy_roman_empire_c",
-    "text": "Սուրբ Հռոմեական կայսրություն - 1512-ից հետո հայտնի է գերմանական ազգի Սուրբ Հռոմեական կայսրություն",
+    "text": "Սուրբ Հռոմեական կայսրություն — 1512 թ.-ից հետո հայտնի է որպես Գերմանական ազգի Սուրբ Հռոմեական կայսրություն",
     "english": "Holy Roman Empire – known as Holy Roman Empire of the German Nation after 1512",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "Mongol Empire 1206 - 1294 C.E.",
+    "text": "Մոնղոլական կայսրություն 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2593,7 +2593,7 @@
   },
   {
     "key": "maya_postclassic_c",
-    "text": "Մայա քաղաքակրթություն - Postclassic ժամանակաշրջան",
+    "text": "Մայա քաղաքակրթություն — Հետդասական ժամանակաշրջան",
     "english": "Maya civilization – Postclassic period",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "Ամերիկայի ամենամեծ քաղաքը, բուրգերը կառուցում են գ. 200 C.E.",
+    "text": "Ամերիկայի ամենամեծ քաղաքը, բուրգերը կառուցվել են մոտ մ.թ. 200 թ.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2629,7 +2629,7 @@
   },
   {
     "key": "Dionysius_Exiguus",
-    "text": "Dionysius Exiguus, Anno Domini- ի գյուտարար",
+    "text": "Դիոնիսիոս Փոքր, Anno Domini-ի ստեղծողը",
     "english": "Dionysius Exiguus, inventor of Anno Domini",
     "notes": "",
     "tag": "text",
@@ -2647,7 +2647,7 @@
   },
   {
     "key": "Umayyad_c",
-    "text": "Umayyad",
+    "text": "Օմայյաններ",
     "english": "Umayyad",
     "notes": "",
     "tag": "text",
@@ -2665,7 +2665,7 @@
   },
   {
     "key": "ur3",
-    "text": "Ur III դինաստիա 𒋀𒀕𒆠",
+    "text": "Ուր III դինաստիա 𒋀𒀕𒆠",
     "english": "Ur III Dynasty 𒋀𒀕𒆠",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
+    "text": "Համմուրաբի 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2701,7 +2701,7 @@
   },
   {
     "key": "Al-Khwarizmi",
-    "text": "al-khwarizmi- ն ասում է «Ալ-Յաբր» -ը (հանրահաշիվ)",
+    "text": "Ալ-Խուարիզմին գրում է «Ալ-Ջաբր» (Հանրահաշիվ)",
     "english": "al-Khwarizmi writes Al-Jabr (Algebra)",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": "Կահիրեում ստեղծվում է ալ-Ազարի համալսարան",
+    "text": "Կահիրեում հիմնադրվում է ալ-Ազհարի համալսարանը",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2737,7 +2737,7 @@
   },
   {
     "key": "Ibn-Sina",
-    "text": "Ibn Sina կամ Avicenna",
+    "text": "Իբն Սինա կամ Ավիցեննա",
     "english": "Ibn Sina or Avicenna",
     "notes": "",
     "tag": "text",
@@ -2755,7 +2755,7 @@
   },
   {
     "key": "life-expectancy",
-    "text": "Կյանքի տեւողությունը 75 տարի",
+    "text": "Կյանքի տևողությունը 75 տարի",
     "english": "Life expectancy 75 years",
     "notes": "",
     "tag": "text",
@@ -2773,7 +2773,7 @@
   },
   {
     "key": "430years_c",
-    "text": "430 տարի. Ելից 12:41, Գաղատացիս 3:17",
+    "text": "430 տարի. Ելից 12:41, Գաղատացիներ 3:17",
     "english": "430 years: Exodus 12:41, Galatians 3:17",
     "notes": "2024-12-24",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "Մայայի օրացույցի հաշվարկված սկիզբ Օգոստոսի 11, 3114 B.C.E.",
+    "text": "Մայաների օրացույցի հաշվարկված սկիզբը՝ մ.թ.ա. 3114 թ. օգոստոսի 11",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "գ. 2070 - գ. Մ.թ.ա. 1600; ERA- ն առաջին անգամ ակնարկեց արեւմտյան Ժոու շրջանում",
+    "text": "մոտ մ.թ.ա. 2070 – մոտ 1600 թթ.՝ դարաշրջանը առաջին անգամ հիշատակվել է Արևմտյան Չժոու շրջանում",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2827,7 +2827,7 @@
   },
   {
     "key": "xia-dynasty2_c",
-    "text": "Xia Dynasty- ը Չինաստանում",
+    "text": "Սյա դինաստիան Չինաստանում",
     "english": "Xia dynasty in China",
     "notes": "",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "Սեպտեմբերի 3-ին, 32 B.C.E.",
+    "text": "Մ.թ.ա. 32 թ. սեպտեմբերի 3-ին",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Հովսեփը ոզեֆը եւ Հակոբը վերամիավորվեցին Եգիպտոսում `1728 B.C.E. (Gen 45:11; 47: 9)",
+    "text": "Հովսեփն ու Հակոբը վերամիավորվում են Եգիպտոսում — մ.թ.ա. 1728 թ. (Ծննդոց 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "Երկաթե ոտքեր Դանիել 2-ից",
+    "text": "Երկաթե սրունքներ Դանիել 2-ից",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus գ. 505 թ",
+    "text": "Արծաթե ձեռագիր (Codex Argenteus), մոտ 505 թ.",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -3007,7 +3007,7 @@
   },
   {
     "key": "american_civil_war",
-    "text": "Ամերիկյան քաղաքացիական պատերազմ 1861-1865 թթ",
+    "text": "Ամերիկյան քաղաքացիական պատերազմ 1861-1865 թթ.",
     "english": "American Civil War 1861-1865",
     "notes": "April 12, 1861 to May 26, 1865",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Հալեպի կանոնագիրք գ. 920 թ",
+    "text": "Հալեպի կանոնագիրք, մոտ 920 թ.",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "Վանդալների և Ալանների թագավորություն 435 – 534 թթ",
+    "text": "Վանդալների և Ալանների թագավորություն 435 – 534 թթ.",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "գ. 481/509 – 843, Մերովինգյան մինչև 751, ապա Կարոլինգյան",
+    "text": "մոտ 481/509 – 843, Մերովինգյան մինչև 751, ապա Կարոլինգյան",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3097,7 +3097,7 @@
   },
   {
     "key": "100_years_war",
-    "text": "Հարյուրամյա պատերազմ 1337 - 1453 թթ",
+    "text": "Հարյուրամյա պատերազմ 1337 - 1453 թթ.",
     "english": "Hundred Years’ War 1337 – 1453",
     "notes": "1337–1453",
     "tag": "text",
@@ -3115,7 +3115,7 @@
   },
   {
     "key": "black_death",
-    "text": "Սև մահ 1346-1353 թթ",
+    "text": "Սև մահ 1346-1353 թթ.",
     "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "Մեծ նեղությունը (Մարկոս ​​13:19; Դանիէլ 12.1; 22)",
+    "text": "Մեծ նեղությունը (Մարկոս 13:19; Դանիել 12:1; Մատթեոս 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3187,7 +3187,7 @@
   },
   {
     "key": "timeline_created",
-    "text": "Այս ժամանակացույցը ստեղծվում է 2023 թվականին, մարդկության պատմության ամենաթեժ տարին եւ վերջին 125,000 տարիները",
+    "text": "Այս ժամանակացույցը ստեղծվել է 2023 թվականին, մարդկության պատմության և վերջին 125 000 տարիների ամենաշոգ տարում",
     "english": "This timeline was created in 2023, the hottest year in human history and the last 125,000 years",
     "notes": "",
     "tag": "text",
@@ -3331,7 +3331,7 @@
   },
   {
     "key": "Methuselah",
-    "text": "Մաթուսաղայ",
+    "text": "Մաթուսաղա",
     "english": "Methuselah",
     "notes": "Luke 3:37",
     "tag": "bible",
@@ -3421,7 +3421,7 @@
   },
   {
     "key": "Shelah",
-    "text": "Սաղայ",
+    "text": "Սաղա",
     "english": "Shelah",
     "notes": "Luke 3:35",
     "tag": "bible",
@@ -3529,7 +3529,7 @@
   },
   {
     "key": "Terah",
-    "text": "Թարայ",
+    "text": "Թարա",
     "english": "Terah",
     "notes": "Luke 3:34",
     "tag": "bible",
@@ -3601,7 +3601,7 @@
   },
   {
     "key": "Joseph",
-    "text": "Հովսեփը",
+    "text": "Հովսեփ",
     "english": "Joseph",
     "notes": "Genesis 37:2",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Բարագ",
+    "text": "Բարակ, Դեբորա, Հայել",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3745,7 +3745,7 @@
   },
   {
     "key": "Jair",
-    "text": "Ձի",
+    "text": "Հայիր",
     "english": "Jair",
     "notes": "Judges 10:3",
     "tag": "bible",
@@ -3763,7 +3763,7 @@
   },
   {
     "key": "Jephthah",
-    "text": "Շֆթա",
+    "text": "Հեփթայե",
     "english": "Jephthah",
     "notes": "Judges 11:1",
     "tag": "bible",
@@ -3799,7 +3799,7 @@
   },
   {
     "key": "Elon",
-    "text": "Տերոն",
+    "text": "Եղոն",
     "english": "Elon",
     "notes": "Judges 12:11",
     "tag": "bible",
@@ -3871,7 +3871,7 @@
   },
   {
     "key": "Saul",
-    "text": "Սեր",
+    "text": "Սավուղ",
     "english": "Saul",
     "notes": "1 Samuel 9:2",
     "tag": "bible",
@@ -3961,7 +3961,7 @@
   },
   {
     "key": "Ezra",
-    "text": "Էզրա",
+    "text": "Եզրաս",
     "english": "Ezra",
     "notes": "Ezra 7:1; bible book ",
     "tag": "bible",
@@ -3997,7 +3997,7 @@
   },
   {
     "key": "Esther",
-    "text": "Էսեր",
+    "text": "Եսթեր",
     "english": "Esther",
     "notes": "Esther 2:7; bible book ",
     "tag": "bible",
@@ -4051,7 +4051,7 @@
   },
   {
     "key": "joshua2",
-    "text": "Joshua",
+    "text": "Հեսու",
     "english": "Joshua",
     "notes": "Exodus 17:14",
     "tag": "bible",
@@ -4069,7 +4069,7 @@
   },
   {
     "key": "caleb2",
-    "text": "Քեյլեբ",
+    "text": "Քաղեբ",
     "english": "Caleb",
     "notes": "Numbers 13:30",
     "tag": "bible",
@@ -4141,7 +4141,7 @@
   },
   {
     "key": "persia2",
-    "text": "Պարսկերեն",
+    "text": "Պարսկաստան",
     "english": "Persia",
     "notes": "Esther 1:3",
     "tag": "bible",
@@ -4159,7 +4159,7 @@
   },
   {
     "key": "jehoiada",
-    "text": "Էհովաադա",
+    "text": "Հովիադա",
     "english": "Jehoiada",
     "notes": "2 Kings 11:4",
     "tag": "bible",
@@ -4177,7 +4177,7 @@
   },
   {
     "key": "Haggai",
-    "text": "Հագ",
+    "text": "Անգե",
     "english": "Haggai",
     "notes": "Haggai 1:1; bible book",
     "tag": "bible",
@@ -4231,7 +4231,7 @@
   },
   {
     "key": "Israel",
-    "text": "Նսեմ",
+    "text": "Իսրայել",
     "english": "Israel",
     "notes": "Genesis 35:10",
     "tag": "bible",
@@ -4267,7 +4267,7 @@
   },
   {
     "key": "Hagar",
-    "text": "Տական",
+    "text": "Ագար",
     "english": "Hagar",
     "notes": "Genesis 21:14",
     "tag": "bible",
@@ -4285,7 +4285,7 @@
   },
   {
     "key": "Haran",
-    "text": "Խավ",
+    "text": "Խառան",
     "english": "Haran",
     "notes": "Genesis 11:26",
     "tag": "bible",
@@ -4303,7 +4303,7 @@
   },
   {
     "key": "Reumah",
-    "text": "Ռեվա",
+    "text": "Ռեումա",
     "english": "Reumah",
     "notes": "Genesis 22:24; Concubine – 4 sons",
     "tag": "bible",
@@ -4321,7 +4321,7 @@
   },
   {
     "key": "Milcah",
-    "text": "Միլ",
+    "text": "Մելքա",
     "english": "Milcah",
     "notes": "Genesis 22:20; 8 sons (Bethuel and 7 more)",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "Լերձում",
+    "text": "Ղովտ",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4393,7 +4393,7 @@
   },
   {
     "key": "Rebekah",
-    "text": "Ռեբեկան",
+    "text": "Ռեբեկա",
     "english": "Rebekah",
     "notes": "Genesis 22:23",
     "tag": "bible",
@@ -4411,7 +4411,7 @@
   },
   {
     "key": "Laban",
-    "text": "Լաբանի",
+    "text": "Լաբան",
     "english": "Laban",
     "notes": "Genesis 24:29",
     "tag": "bible",
@@ -4447,7 +4447,7 @@
   },
   {
     "key": "Rachel",
-    "text": "Ռեյչել",
+    "text": "Ռաքել",
     "english": "Rachel",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4501,7 +4501,7 @@
   },
   {
     "key": "Reuben",
-    "text": "Ռուբլի",
+    "text": "Ռուբեն",
     "english": "Reuben",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4537,7 +4537,7 @@
   },
   {
     "key": "Levi",
-    "text": "Լեւի",
+    "text": "Լևի",
     "english": "Levi",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4573,7 +4573,7 @@
   },
   {
     "key": "Issachar",
-    "text": "Իսթար",
+    "text": "Իսաքար",
     "english": "Issachar",
     "notes": "Genesis 35:23",
     "tag": "bible",
@@ -4627,7 +4627,7 @@
   },
   {
     "key": "Esau",
-    "text": "Եսավը",
+    "text": "Եսավ/",
     "english": "Esau/",
     "notes": "Genesis 36:1",
     "tag": "bible",
@@ -4645,7 +4645,7 @@
   },
   {
     "key": "Edom",
-    "text": "Եռամիկոս",
+    "text": "Եդոմ",
     "english": "Edom",
     "notes": "Genesis 36:1",
     "tag": "bible",
@@ -4699,7 +4699,7 @@
   },
   {
     "key": "Ephraim",
-    "text": "եւ Եփրեմ)",
+    "text": "և Եփրեմ)",
     "english": "and Ephraim)",
     "notes": "Genesis 41:52",
     "tag": "bible",
@@ -4717,7 +4717,7 @@
   },
   {
     "key": "Benjamin",
-    "text": "Բենջամին",
+    "text": "Բենիամին",
     "english": "Benjamin",
     "notes": "Genesis 35:24",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Փալդասը, Հետլափն",
+    "text": "Փեղդաս, Հեդլափ",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4861,7 +4861,7 @@
   },
   {
     "key": "Tebah",
-    "text": "Արբան",
+    "text": "Թաբեկ",
     "english": "Tebah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4879,7 +4879,7 @@
   },
   {
     "key": "Gaham",
-    "text": "Հայհոա",
+    "text": "Գահամ",
     "english": "Gaham",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4933,7 +4933,7 @@
   },
   {
     "key": "Mahalath",
-    "text": "Մայելեթին՝/",
+    "text": "Մահալաթ/",
     "english": "Mahalath/",
     "notes": "Genesis 28:8, 9",
     "tag": "bible",
@@ -4951,7 +4951,7 @@
   },
   {
     "key": "Basemath",
-    "text": "Հիմծառկոտ",
+    "text": "Բասեմաթ",
     "english": "Basemath",
     "notes": "Genesis 36:3, 4",
     "tag": "bible",
@@ -4969,7 +4969,7 @@
   },
   {
     "key": "Reuel",
-    "text": "Ռեէլա",
+    "text": "Ռագուել",
     "english": "Reuel",
     "notes": "Genesis 36:13, 17",
     "tag": "bible",
@@ -5005,7 +5005,7 @@
   },
   {
     "key": "Zerah",
-    "text": "Զայան",
+    "text": "Զարա",
     "english": "Zerah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5023,7 +5023,7 @@
   },
   {
     "key": "Shammah",
-    "text": "Շամմ",
+    "text": "Շամմա",
     "english": "Shammah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5041,7 +5041,7 @@
   },
   {
     "key": "Mizzah",
-    "text": "Մածուցիկ",
+    "text": "Մեզա",
     "english": "Mizzah",
     "notes": "Genesis 36:13",
     "tag": "bible",
@@ -5059,7 +5059,7 @@
   },
   {
     "key": "Adah",
-    "text": "Ադդա",
+    "text": "Ադա",
     "english": "Adah",
     "notes": "Genesis 36:11, 12, 15, 16",
     "tag": "bible",
@@ -5077,7 +5077,7 @@
   },
   {
     "key": "Eliphaz",
-    "text": "Տոհմ",
+    "text": "Եղիփազ",
     "english": "Eliphaz",
     "notes": "Genesis 36:11",
     "tag": "bible",
@@ -5167,7 +5167,7 @@
   },
   {
     "key": "Korah",
-    "text": "Կորեա",
+    "text": "Կորխ",
     "english": "Korah",
     "notes": "Genesis 36:16",
     "tag": "bible",
@@ -5221,7 +5221,7 @@
   },
   {
     "key": "Oholibamah",
-    "text": "Օլիբաման",
+    "text": "Օհոլիբամա",
     "english": "Oholibamah",
     "notes": "Genesis 36:14, 18",
     "tag": "bible",
@@ -5239,7 +5239,7 @@
   },
   {
     "key": "Jeush",
-    "text": "Շիշ",
+    "text": "Հեուս",
     "english": "Jeush",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5257,7 +5257,7 @@
   },
   {
     "key": "Jalam",
-    "text": "Հեգլոմ",
+    "text": "Հեղոմ",
     "english": "Jalam",
     "notes": "Genesis 36:14",
     "tag": "bible",
@@ -5311,7 +5311,7 @@
   },
   {
     "key": "Mishma",
-    "text": "Ոչխար",
+    "text": "Մասմա",
     "english": "Mishma",
     "notes": "Genesis 25:14",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "Նոքշան",
+    "text": "Հեկսան",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5509,7 +5509,7 @@
   },
   {
     "key": "Medan",
-    "text": "Մեդայել",
+    "text": "Մադան",
     "english": "Medan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "Շուհի",
+    "text": "Սովե",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "Խոզապուխտ",
+    "text": "Քամ",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "Գիրգաշիտ",
+    "text": "Գերգեսացի",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5743,7 +5743,7 @@
   },
   {
     "key": "Hivite",
-    "text": "Հիվիտ",
+    "text": "Խևացի",
     "english": "Hivite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "Արկիտե",
+    "text": "Արկացի",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5779,7 +5779,7 @@
   },
   {
     "key": "Sinite",
-    "text": "Սինիտ",
+    "text": "Սինացի",
     "english": "Sinite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5797,7 +5797,7 @@
   },
   {
     "key": "Arvadite",
-    "text": "Արվադիտ",
+    "text": "Արվադացի",
     "english": "Arvadite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5815,7 +5815,7 @@
   },
   {
     "key": "Zemarite",
-    "text": "Զեմարիտ",
+    "text": "Զեմարացի",
     "english": "Zemarite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5833,7 +5833,7 @@
   },
   {
     "key": "Hamathite",
-    "text": "Համաթիտ",
+    "text": "Համաթացի",
     "english": "Hamathite",
     "notes": "Genesis 10:18",
     "tag": "bible",
@@ -5869,7 +5869,7 @@
   },
   {
     "key": "Nimrod",
-    "text": "Նեբրոդ",
+    "text": "Նեբրովթ",
     "english": "Nimrod",
     "notes": "Genesis 10:8",
     "tag": "bible",
@@ -5923,7 +5923,7 @@
   },
   {
     "key": "Japheth",
-    "text": "Յաֆեթ",
+    "text": "Հաբեթ",
     "english": "Japheth",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -6013,7 +6013,7 @@
   },
   {
     "key": "Joktan",
-    "text": "Ջոկտան",
+    "text": "Հոկտան",
     "english": "Joktan",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6085,7 +6085,7 @@
   },
   {
     "key": "Jerah",
-    "text": "Ջերա",
+    "text": "Երահ",
     "english": "Jerah",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6211,7 +6211,7 @@
   },
   {
     "key": "Jobab",
-    "text": "Ջոբաբ",
+    "text": "Հոբաբ",
     "english": "Jobab",
     "notes": "Genesis 10:29",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) Եգիպտացիներ՝ Սաղմոս 105։23",
+    "text": "1) Եգիպտացիներ՝ Սաղմոս 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6247,7 +6247,7 @@
   },
   {
     "key": "Canaan_fn",
-    "text": "2) Քանանացիներ՝ Հեսու 13։3",
+    "text": "2) Քանանացիներ՝ Հեսու 13:3",
     "english": "2) Canaanites: Joshua 13:3",
     "notes": "Joshua 13:3",
     "tag": "bible",
@@ -6265,7 +6265,7 @@
   },
   {
     "key": "Aram_fn",
-    "text": "3) Արամեցիներ՝ Ովսեա 12։12",
+    "text": "3) Արամեցիներ՝ Օսեե 12:12",
     "english": "3) Arameans: Hosea 12:12",
     "notes": "Hosea 12:12",
     "tag": "bible",
@@ -6283,7 +6283,7 @@
   },
   {
     "key": "Elam_fn",
-    "text": "4) Էլամացիներ՝ Եզրաս 4։9",
+    "text": "4) Էլամացիներ՝ Եզրաս 4:9",
     "english": "4) Elamites: Ezra 4:9",
     "notes": "Ezra 4:9",
     "tag": "bible",
@@ -6301,7 +6301,7 @@
   },
   {
     "key": "Asshur_fn",
-    "text": "5) Ասորեստանցիներ՝ Եզեկիել 27։23",
+    "text": "5) Ասորեստանցիներ՝ Եզեկիել 27:23",
     "english": "5) Assyrians: Ezekiel 27:23",
     "notes": "Ezekiel 27:23",
     "tag": "bible",
@@ -6319,7 +6319,7 @@
   },
   {
     "key": "Casluh_fn",
-    "text": "6) Փղշտացիներ՝ 1 Տարեգրություն 1։12",
+    "text": "6) Փղշտացիներ՝ 1 Տարեգրություն 1:12",
     "english": "6) Philistines: 1 Chronicles 1:12",
     "notes": "1 Chronicles 1:12",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Եթովպացի [քուշի]՝ 2 Թագավորներ 19։9",
+    "text": "7) Եթովպացիներ [քուշացիներ]՝ 2 Թագավորներ 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6355,7 +6355,7 @@
   },
   {
     "key": "Edom_fn",
-    "text": "8) Եդովմացիներ՝ Թվեր 20։14-17",
+    "text": "8) Եդովմացիներ՝ Թվեր 20:14-17",
     "english": "8) Edomites: Numbers 20:14-17",
     "notes": "Numbers 20:14-17",
     "tag": "bible",
@@ -6373,7 +6373,7 @@
   },
   {
     "key": "Moab_fn",
-    "text": "9) Մովաբացիներ. Բ Օրինաց 23։3, 4",
+    "text": "9) Մովաբացիներ՝ 2 Օրենք 23:3, 4",
     "english": "9) Moabites: Deuteronomy 23:3, 4",
     "notes": "Deuteronomy 23:3, 4",
     "tag": "bible",
@@ -6391,7 +6391,7 @@
   },
   {
     "key": "Ammon_fn",
-    "text": "10) Ամմոնացիներ՝ Հեսու 12։2",
+    "text": "10) Ամմոնացիներ՝ Հեսու 12:2",
     "english": "10) Ammonites: Joshua 12:2",
     "notes": "Joshua 12:2",
     "tag": "bible",
@@ -6409,7 +6409,7 @@
   },
   {
     "key": "Midian_fn",
-    "text": "11) մադիանացիներ՝ Թվեր 31։2, 3",
+    "text": "11) Մադիանացիներ՝ Թվեր 31:2, 3",
     "english": "11) Midianites: Numbers 31:2, 3",
     "notes": "Numbers 31:2, 3",
     "tag": "bible",
@@ -6427,7 +6427,7 @@
   },
   {
     "key": "Amalek_fn",
-    "text": "12) Ամաղեկացիներ՝ 1 Սամուել 15։2",
+    "text": "12) Ամաղեկացիներ՝ 1 Սամուել 15:2",
     "english": "12) Amalekites: 1 Samuel 15:2",
     "notes": "1 Samuel 15:2",
     "tag": "bible",
@@ -6445,7 +6445,7 @@
   },
   {
     "key": "Teman_fn",
-    "text": "13) Թեմանացիներ՝ Հոբ 42։7",
+    "text": "13) Թեմանացիներ՝ Հոբ 42:7",
     "english": "13) Temanites: Job 42:7",
     "notes": "Job 42:7",
     "tag": "bible",
@@ -6463,7 +6463,7 @@
   },
   {
     "key": "Sidon_fn",
-    "text": "14) Սիդոնացիներ՝ Զաքարիա 9։2",
+    "text": "14) Սիդոնացիներ՝ Զաքարիա 9:2",
     "english": "14) Sidonians: Zechariah 9:2",
     "notes": "Zechariah 9:2",
     "tag": "bible",
@@ -6481,7 +6481,7 @@
   },
   {
     "key": "Heth_fn",
-    "text": "15) Խեթեր՝ Ծննդոց 15։20",
+    "text": "15) Խեթացիներ՝ Ծննդոց 15:20",
     "english": "15) Hittites: Genesis 15:20",
     "notes": "Genesis 15:20",
     "tag": "bible",
@@ -6499,7 +6499,7 @@
   },
   {
     "key": "Jebusite_fn",
-    "text": "16) Հեբուսացիներ՝ Հեսու 15։63",
+    "text": "16) Հեբուսացիներ՝ Հեսու 15:63",
     "english": "16) Jebusites: Joshua 15:63",
     "notes": "Joshua 15:63",
     "tag": "bible",
@@ -6517,7 +6517,7 @@
   },
   {
     "key": "Judith",
-    "text": "Ջուդիթի՞ն։",
+    "text": "Հուդիթ՞",
     "english": "Judith?",
     "notes": "Genesis 26:34, 35",
     "tag": "bible",
@@ -6535,7 +6535,7 @@
   },
   {
     "key": "Lud_fn",
-    "text": "17) Լիդիացիներ՝ 1 Տարեգրություն 1։17",
+    "text": "17) Լիդիացիներ՝ 1 Տարեգրություն 1:17",
     "english": "17) Lydians: 1 Chronicles 1:17",
     "notes": "1 Chronicles 1:17; Jewish Antiquities, I, 143, 144 [vi, 4]",
     "tag": "bible",
@@ -6553,7 +6553,7 @@
   },
   {
     "key": "Ishmael_fn",
-    "text": "18) Իսմայելացիներ՝ Ծննդոց 37։27",
+    "text": "18) Իսմայելացիներ՝ Ծննդոց 37:27",
     "english": "18) Ishmaelites: Genesis 37:27",
     "notes": "Genesis 37:27",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) Ամորհացիներ՝ Դատավորներ 6։10",
+    "text": "19) Ամորհացիներ՝ Դատավորներ 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6589,7 +6589,7 @@
   },
   {
     "key": "Hivite_fn",
-    "text": "20) Խևացիներ [Գաբաոն]՝ Հեսու 9։3, 7",
+    "text": "20) Խևացիներ [Գաբաոն]՝ Հեսու 9:3, 7",
     "english": "20) Hivites [Gibeon]: Joshua 9:3, 7",
     "notes": "Joshua 9:3, 7; Gibeonites",
     "tag": "bible",
@@ -6697,7 +6697,7 @@
   },
   {
     "key": "Jabal",
-    "text": "Ջաբալ",
+    "text": "Հաբալ",
     "english": "Jabal",
     "notes": "Genesis 4:20; living in tents, have livestock",
     "tag": "bible",
@@ -6715,7 +6715,7 @@
   },
   {
     "key": "Jubal",
-    "text": "Ջուբալ",
+    "text": "Հուբալ",
     "english": "Jubal",
     "notes": "Genesis 4:21; play harp and pipe",
     "tag": "bible",
@@ -6751,7 +6751,7 @@
   },
   {
     "key": "Tubal-cain",
-    "text": "Tubal-cain",
+    "text": "Թուբալ-Կայեն",
     "english": "Tubal-cain",
     "notes": "Genesis 4:22; tool of copper and iron",
     "tag": "bible",
@@ -7057,7 +7057,7 @@
   },
   {
     "key": "OmriTibni",
-    "text": "Ամրի և Թաբնի",
+    "text": "Ամրի և Թաբնի միասին",
     "english": "Omri and Tibni together",
     "notes": "4 years Omri and Tibni",
     "tag": "A6-A",
@@ -7219,7 +7219,7 @@
   },
   {
     "key": "Elijah",
-    "text": "Ալիխա",
+    "text": "Եղիա",
     "english": "Elijah",
     "notes": "",
     "tag": "A6-A",
@@ -7237,7 +7237,7 @@
   },
   {
     "key": "Elisha",
-    "text": "Ալիգա",
+    "text": "Եղիսե",
     "english": "Elisha",
     "notes": "",
     "tag": "A6-A",
@@ -7777,7 +7777,7 @@
   },
   {
     "key": "Babylon",
-    "text": "Դանիել 2:32, 36-38; 7: 4",
+    "text": "Դանիել 2:32, 36-38; 7:4",
     "english": "Daniel 2:32, 36-38; 7:4",
     "notes": "",
     "tag": "B9",
@@ -7795,7 +7795,7 @@
   },
   {
     "key": "Medopersia",
-    "text": "Դանիել 2:32, 39; 7: 5",
+    "text": "Դանիել 2:32, 39; 7:5",
     "english": "Daniel 2:32, 39; 7:5",
     "notes": "",
     "tag": "B9",
@@ -7813,7 +7813,7 @@
   },
   {
     "key": "Greece",
-    "text": "Դանիել 2:32, 39; 7: 6",
+    "text": "Դանիել 2:32, 39; 7:6",
     "english": "Daniel 2:32, 39; 7:6",
     "notes": "",
     "tag": "B9",
@@ -7831,7 +7831,7 @@
   },
   {
     "key": "Rome",
-    "text": "Դանիել 2:33, 40; 7: 7",
+    "text": "Դանիել 2:33, 40; 7:7",
     "english": "Daniel 2:33, 40; 7:7",
     "notes": "",
     "tag": "B9",
@@ -8299,7 +8299,7 @@
   },
   {
     "key": "7times",
-    "text": "Հայտնություն 12: 9",
+    "text": "Հայտնություն 12:9",
     "english": "Revelation 12:9",
     "notes": "",
     "tag": "scripture",
@@ -8317,7 +8317,7 @@
   },
   {
     "key": "affliction2",
-    "text": "Գործեր 7: 6",
+    "text": "Գործեր 7:6",
     "english": "Acts 7:6",
     "notes": "",
     "tag": "scripture",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 - 1513 B.C.E.",
+    "text": "1943 – 1513 մ.թ.ա.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 մ",
+    "text": "25-220 մ.թ.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 CE",
+    "text": "368-581 մ.թ.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 մ",
+    "text": "420-589 մ.թ.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8425,7 +8425,7 @@
   },
   {
     "key": "Julius",
-    "text": "Ուլուս",
+    "text": "Հուլիոս",
     "english": "Julius",
     "notes": "https://en.wikipedia.org/wiki/Julius_Caesar",
     "tag": "wiki",
@@ -8443,7 +8443,7 @@
   },
   {
     "key": "Caligula",
-    "text": "Կալիգա",
+    "text": "Կալիգուլա",
     "english": "Caligula",
     "notes": "https://en.wikipedia.org/wiki/Caligula",
     "tag": "wiki",
@@ -8461,7 +8461,7 @@
   },
   {
     "key": "Nero",
-    "text": "Անոր",
+    "text": "Ներոն",
     "english": "Nero",
     "notes": "https://en.wikipedia.org/wiki/Nero",
     "tag": "wiki",
@@ -8479,7 +8479,7 @@
   },
   {
     "key": "Galba-Otho-Vitellius",
-    "text": "Գալբա, Օթո եւ Վիտելիուս (չորս կայսրերի տարի)",
+    "text": "Գալբա, Օթո և Վիտելիուս (չորս կայսրերի տարի)",
     "english": "Galba, Otho and Vitellius (Year of the Four Emperors)",
     "notes": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors",
     "tag": "wiki",
@@ -8497,7 +8497,7 @@
   },
   {
     "key": "Vespasian",
-    "text": "Vespasian",
+    "text": "Վեսպասիանոս",
     "english": "Vespasian",
     "notes": "https://en.wikipedia.org/wiki/Vespasian",
     "tag": "wiki",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus պապիրի",
+    "text": "Օքսիրինխոսի պապիրուսներ",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8569,7 +8569,7 @@
   },
   {
     "key": "p52",
-    "text": "Papyrus P52",
+    "text": "Պապիրուս P52",
     "english": "Papyrus P52",
     "notes": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
     "tag": "wiki",
@@ -8587,7 +8587,7 @@
   },
   {
     "key": "qing-dynasty_c",
-    "text": "Qing Dynasty",
+    "text": "Ցին դինաստիա",
     "english": "Qing dynasty",
     "notes": "https://en.wikipedia.org/wiki/Qing_dynasty",
     "tag": "wiki",
@@ -8605,7 +8605,7 @@
   },
   {
     "key": "ming-dynasty_c",
-    "text": "Ming Dynasty- ը կայսերական Չինաստանում",
+    "text": "Մին դինաստիան կայսերական Չինաստանում",
     "english": "Ming dynasty in imperial China",
     "notes": "https://en.wikipedia.org/wiki/Ming_dynasty",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Հարավային երգ",
+    "text": "Հարավային Սուն",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Հյուսիսային երգ",
+    "text": "Հյուսիսային Սուն",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8677,7 +8677,7 @@
   },
   {
     "key": "western-xia_c",
-    "text": "Արեւմտյան Xia",
+    "text": "Արևմտյան Սիա",
     "english": "Western Xia",
     "notes": "https://en.wikipedia.org/wiki/Western_Xia",
     "tag": "wiki",
@@ -8695,7 +8695,7 @@
   },
   {
     "key": "Copernicus",
-    "text": "Նիկոլաուս Կոպեռնիկոս",
+    "text": "Նիկողայոս Կոպեռնիկոս",
     "english": "Nicolaus Copernicus",
     "notes": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
     "tag": "wiki",
@@ -8713,7 +8713,7 @@
   },
   {
     "key": "Galileo",
-    "text": "Գալիլեա Գալիլե",
+    "text": "Գալիլեո Գալիլեյ",
     "english": "Galileo Galilei",
     "notes": "https://en.wikipedia.org/wiki/Galileo_Galilei",
     "tag": "wiki",
@@ -8767,7 +8767,7 @@
   },
   {
     "key": "western-zhou_c",
-    "text": "Արեւմտյան Ժո",
+    "text": "Արևմտյան Չժոու",
     "english": "Western Zhou",
     "notes": "https://en.wikipedia.org/wiki/Western_Zhou",
     "tag": "wiki",
@@ -8785,7 +8785,7 @@
   },
   {
     "key": "eastern-zhou_c",
-    "text": "Արեւելյան Ժո",
+    "text": "Արևելյան Չժոու",
     "english": "Eastern Zhou",
     "notes": "https://en.wikipedia.org/wiki/Eastern_Zhou",
     "tag": "wiki",
@@ -8803,7 +8803,7 @@
   },
   {
     "key": "western-han_c",
-    "text": "Արեւմտյան Հան",
+    "text": "Արևմտյան Հան",
     "english": "Western Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
     "tag": "wiki",
@@ -8821,7 +8821,7 @@
   },
   {
     "key": "eastern-han_c",
-    "text": "Արեւելյան Հան",
+    "text": "Արևելյան Հան",
     "english": "Eastern Han",
     "notes": "https://en.wikipedia.org/wiki/Han_dynasty#Eastern_Han_(25%E2%80%93220_AD)",
     "tag": "wiki",
@@ -8839,7 +8839,7 @@
   },
   {
     "key": "three-kingdoms_c",
-    "text": "Շապիկ",
+    "text": "Չինաստան",
     "english": "China",
     "notes": "https://en.wikipedia.org/wiki/China",
     "tag": "wiki",
@@ -8857,7 +8857,7 @@
   },
   {
     "key": "sixteen-kingdoms_c",
-    "text": "Շապիկ",
+    "text": "Չինաստան",
     "english": "China",
     "notes": "https://en.wikipedia.org/wiki/China",
     "tag": "wiki",
@@ -8965,7 +8965,7 @@
   },
   {
     "key": "Genghis",
-    "text": "Ողբալի",
+    "text": "Չինգիս խան",
     "english": "Genghis Khan",
     "notes": "https://en.wikipedia.org/wiki/Genghis_Khan",
     "tag": "wiki",
@@ -8983,7 +8983,7 @@
   },
   {
     "key": "inca_empire_c",
-    "text": "Inca Empire",
+    "text": "Ինկերի կայսրություն",
     "english": "Inca Empire",
     "notes": "https://en.wikipedia.org/wiki/Inca_Empire",
     "tag": "wiki",
@@ -9019,7 +9019,7 @@
   },
   {
     "key": "Teotihuacan_c",
-    "text": "Teotihuacan",
+    "text": "Տեոտիուական",
     "english": "Teotihuacan",
     "notes": "https://en.wikipedia.org/wiki/Teotihuacan",
     "tag": "wiki",
@@ -9037,7 +9037,7 @@
   },
   {
     "key": "Abbasid_c",
-    "text": "Abbasid Caliphate",
+    "text": "Աբբասյան խալիֆայություն",
     "english": "Abbasid Caliphate",
     "notes": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
     "tag": "wiki",
@@ -9073,7 +9073,7 @@
   },
   {
     "key": "Al-Ghazali",
-    "text": "Ալ-Ղազալին",
+    "text": "Ալ-Ղազալի",
     "english": "Al-Ghazali",
     "notes": "https://en.wikipedia.org/wiki/Al-Ghazali",
     "tag": "wiki",
@@ -9109,7 +9109,7 @@
   },
   {
     "key": "tran_dynasty_c",
-    "text": "Trần դինաստիա",
+    "text": "Չան դինաստիա",
     "english": "Trần dynasty",
     "notes": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "Lê դինաստիա",
+    "text": "Լե դինաստիա",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9145,7 +9145,7 @@
   },
   {
     "key": "revival_le_dynasty_c",
-    "text": "Trịnh տերերը և Nguyễn տերերը",
+    "text": "Չին և Նգուեն տոհմերը",
     "english": "Trịnh lords and Nguyễn lords",
     "notes": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty",
     "tag": "wiki",

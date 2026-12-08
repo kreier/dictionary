@@ -145,7 +145,7 @@
   },
   {
     "key": "to",
-    "text": "naar",
+    "text": "tot",
     "english": "to",
     "notes": "",
     "tag": "text",
@@ -181,7 +181,7 @@
   },
   {
     "key": "moses2",
-    "text": "1593 tot 1473 v.G.T. – 120 jaar",
+    "text": "1593 tot 1473 v.Chr. – 120 jaar",
     "english": "1593 to 1473 B.C.E. – 120 years",
     "notes": "",
     "tag": "text",
@@ -199,7 +199,7 @@
   },
   {
     "key": "temple1",
-    "text": "Nisan 1513 v.G.T. tot Ziv 1034 v.G.T.",
+    "text": "Nisan 1513 v.Chr. tot Ziv 1034 v.Chr.",
     "english": "Nisan 1513 B.C.E. to Ziv 1034 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -217,7 +217,7 @@
   },
   {
     "key": "69weeks",
-    "text": "Jezus doopte in de herfst van 29 G.T.",
+    "text": "Jezus gedoopt in de herfst van 29 n.Chr.",
     "english": "Jesus baptized autumn 29 C.E.",
     "notes": "",
     "tag": "text",
@@ -307,7 +307,7 @@
   },
   {
     "key": "wilderness",
-    "text": "Israël in de wildernis 1513 tot 1473 v.G.T. – 40 jaar",
+    "text": "Israël in de wildernis 1513 tot 1473 v.Chr. – 40 jaar",
     "english": "Israel in the wilderness 1513 to 1473 B.C.E. – 40 years",
     "notes": "",
     "tag": "text",
@@ -325,7 +325,7 @@
   },
   {
     "key": "timespan_judges",
-    "text": "1473 tot 1117 v.G.T. – 356 jaar",
+    "text": "1473 tot 1117 v.Chr. – 356 jaar",
     "english": "1473 to 1117 B.C.E. – 356 years",
     "notes": "",
     "tag": "text",
@@ -343,7 +343,7 @@
   },
   {
     "key": "timespan_judges2",
-    "text": "Tijd van de juryleden",
+    "text": "Tijd van de rechters",
     "english": "Time of the judges",
     "notes": "",
     "tag": "text",
@@ -397,7 +397,7 @@
   },
   {
     "key": "jesus_service",
-    "text": "3,5 jaar Jezus-dienst, geëxecuteerd op 14 Nisan 33 G.T.",
+    "text": "3,5 jaar bediening van Jezus, terechtgesteld op 14 Nisan 33 n.Chr.",
     "english": "3.5 years of Jesus’ service, executed Nisan 14, 33 C.E.",
     "notes": "",
     "tag": "text",
@@ -415,7 +415,7 @@
   },
   {
     "key": "jesus_life",
-    "text": "Jezus geboren in 2 v.G.T.",
+    "text": "Jezus geboren in 2 v.Chr.",
     "english": "Jesus born 2 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -433,7 +433,7 @@
   },
   {
     "key": "exile",
-    "text": "607 tot 537 v.G.T. – 70 jaar (Jeremia 25:11)",
+    "text": "607 tot 537 v.Chr. – 70 jaar (Jeremia 25:11)",
     "english": "607 to 537 B.C.E. – 70 years (Jeremiah 25:11)",
     "notes": "",
     "tag": "text",
@@ -451,7 +451,7 @@
   },
   {
     "key": "exile2",
-    "text": "Verbannen",
+    "text": "Ballingschap",
     "english": "Exile",
     "notes": "",
     "tag": "text",
@@ -469,7 +469,7 @@
   },
   {
     "key": "7times2",
-    "text": "7 keer – 2520 jaar tot het Messiaanse koninkrijk 1914 G.T. (Daniël 4:23)",
+    "text": "7 tijden – 2520 jaar tot het Messiaanse Koninkrijk, 1914 n.Chr. (Daniël 4:23)",
     "english": "7 times – 2520 years to the Messianic Kingdom 1914 C.E. (Daniel 4:23)",
     "notes": "",
     "tag": "text",
@@ -487,7 +487,7 @@
   },
   {
     "key": "ww1",
-    "text": "Eerste Wereldoorlog – 1914–1918 G.T.",
+    "text": "Eerste Wereldoorlog – 1914–1918",
     "english": "World War I – 1914–1918",
     "notes": "",
     "tag": "text",
@@ -505,7 +505,7 @@
   },
   {
     "key": "ww2",
-    "text": "Tweede Wereldoorlog – 1939–1945 CE",
+    "text": "Tweede Wereldoorlog – 1939–1945",
     "english": "World War II – 1939–1945",
     "notes": "",
     "tag": "text",
@@ -523,7 +523,7 @@
   },
   {
     "key": "30_year_war",
-    "text": "Dertigjarige oorlog in Europa 1618-1648",
+    "text": "Dertigjarige Oorlog in Europa 1618-1648",
     "english": "Thirty Years’ War in Europe 1618-1648",
     "notes": "",
     "tag": "text",
@@ -577,7 +577,7 @@
   },
   {
     "key": "missionary1",
-    "text": "Eerste zendingsreis van Paulus, ca. 47-48 G.T. met Barnabas en Johannes Marcus",
+    "text": "Eerste zendingsreis van Paulus, ca. 47-48 n.Chr. met Barnabas en Johannes Marcus",
     "english": "First Missionary Journey of Paul, c. 47-48 C.E. with Barnabas and John Mark",
     "notes": "",
     "tag": "text",
@@ -595,7 +595,7 @@
   },
   {
     "key": "circumcision",
-    "text": "Besnijdeniskwestie in Antiochië, conferentie in Jeruzalem ca. 49 CE",
+    "text": "Besnijdeniskwestie in Antiochië, conferentie in Jeruzalem ca. 49 n.Chr.",
     "english": "Circumcision issue at Antioch, conference in Jerusalem c. 49 C.E.",
     "notes": "",
     "tag": "text",
@@ -613,7 +613,7 @@
   },
   {
     "key": "missionary2",
-    "text": "Tweede zendingsreis c. 49-52 CE met Silas (Silvanus)",
+    "text": "Tweede zendingsreis ca. 49-52 n.Chr. met Silas (Silvanus)",
     "english": "Second Missionary Journey c. 49-52 C.E. with Silas (Silvanus)",
     "notes": "",
     "tag": "text",
@@ -631,7 +631,7 @@
   },
   {
     "key": "missionary3",
-    "text": "Derde zendingsreis c. 52-56 G.T.",
+    "text": "Derde zendingsreis ca. 52-56 n.Chr.",
     "english": "Third Missionary Journey c. 52-56 C.E.",
     "notes": "",
     "tag": "text",
@@ -649,7 +649,7 @@
   },
   {
     "key": "caesarea",
-    "text": "Paulus in hechtenis in Caesarea c. 56-58 G.T.",
+    "text": "Paulus in hechtenis in Caesarea ca. 56-58 n.Chr.",
     "english": "Paul in custody in Caesarea c. 56-58 C.E.",
     "notes": "",
     "tag": "text",
@@ -667,7 +667,7 @@
   },
   {
     "key": "rome1",
-    "text": "Paulus’ eerste gevangenschap in Rome ca. 59-61 G.T.",
+    "text": "Paulus’ eerste gevangenschap in Rome ca. 59-61 n.Chr.",
     "english": "Paul’s first imprisonment in Rome c. 59-61 C.E.",
     "notes": "",
     "tag": "text",
@@ -685,7 +685,7 @@
   },
   {
     "key": "rome2",
-    "text": "Paulus’ tweede gevangenschap in Rome ca. 65 G.T., 2 Timotheüs geschreven, Paulus geëxecuteerd",
+    "text": "Paulus’ tweede gevangenschap in Rome ca. 65 n.Chr., 2 Timotheüs geschreven, Paulus geëxecuteerd",
     "english": "Paul’s second imprisonment in Rome c. 65 C.E., 2 Timothy written, Paul executed",
     "notes": "",
     "tag": "text",
@@ -703,7 +703,7 @@
   },
   {
     "key": "event_exodus",
-    "text": "Uittocht uit Egypte op 14 Nisan 1513 v.G.T.",
+    "text": "Uittocht uit Egypte op 14 Nisan 1513 v.Chr.",
     "english": "Exodus from Egypt on Nisan 14th, 1513 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -721,7 +721,7 @@
   },
   {
     "key": "event_division_kingdom",
-    "text": "Verdeling van Israël 997 v.Chr",
+    "text": "Verdeling van Israël 997 v.Chr.",
     "english": "Division of Israel 997 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -739,7 +739,7 @@
   },
   {
     "key": "event_destruction_samaria",
-    "text": "Vernietiging van Samaria 740 v.G.T. door Assyrië",
+    "text": "Vernietiging van Samaria 740 v.Chr. door Assyrië",
     "english": "Destruction of Samaria 740 B.C.E. by Assyria",
     "notes": "Destruction of Samaria 740 B.C.E. by Assyria",
     "tag": "text",
@@ -757,7 +757,7 @@
   },
   {
     "key": "event_destruction_jerusalem1",
-    "text": "Vernietiging van Jeruzalem 607 v.G.T. door Babylon, 390 jaar na de verdeling van het koninkrijk (Ezechiël 4:5)",
+    "text": "Vernietiging van Jeruzalem 607 v.Chr. door Babylon, 390 jaar na de verdeling van het koninkrijk (Ezechiël 4:5)",
     "english": "Destruction of Jerusalem 607 B.C.E. by Babylon, 390 years after the division of the kingdom (Ezekiel 4:5)",
     "notes": "",
     "tag": "text",
@@ -775,7 +775,7 @@
   },
   {
     "key": "event_temple_rebuilt",
-    "text": "Tempel in Jeruzalem herbouwd 515 v.G.T.",
+    "text": "Tempel in Jeruzalem herbouwd 515 v.Chr.",
     "english": "Temple in Jerusalem rebuilt 515 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -793,7 +793,7 @@
   },
   {
     "key": "event_jerusalem_rebuilt",
-    "text": "De muur van Jeruzalem werd in 455 v.G.T. herbouwd.",
+    "text": "Muur van Jeruzalem herbouwd 455 v.Chr.",
     "english": "Jerusalem wall rebuilt 455 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -811,7 +811,7 @@
   },
   {
     "key": "event_destruction_jerusalem2",
-    "text": "Vernietiging van Jeruzalem 70 G.T. door Rome onder Titus",
+    "text": "Vernietiging van Jeruzalem 70 n.Chr. door Rome onder Titus",
     "english": "Destruction of Jerusalem 70 C.E. by Rome under Titus",
     "notes": "",
     "tag": "text",
@@ -829,7 +829,7 @@
   },
   {
     "key": "event_1914",
-    "text": "Einde van de tijd der natiën (Lukas 21:24), Gods koninkrijk begint in de hemel te regeren 1914 G.T.",
+    "text": "Einde van de tijd der natiën (Lukas 21:24), Gods koninkrijk begint in de hemel te regeren 1914 n.Chr.",
     "english": "End of the time of the nations (Luke 21:24), God’s Kingdom starts to rule in heaven 1914 C.E.",
     "notes": "include scripture Luke 21:24",
     "tag": "text",
@@ -865,7 +865,7 @@
   },
   {
     "key": "vulgate",
-    "text": "Vulgaat aangevuld door Hiëronymus (Latijnse vertaling van de bijbel) c. 405 CE",
+    "text": "Vulgaat voltooid door Hiëronymus (Latijnse vertaling van de Bijbel) ca. 405 n.Chr.",
     "english": "Vulgate completed by Jerome (Latin translation of the Bible) c. 405 C.E.",
     "notes": "",
     "tag": "text",
@@ -955,7 +955,7 @@
   },
   {
     "key": "king_james",
-    "text": "King Jamesbijbel 1611",
+    "text": "King James-bijbel 1611",
     "english": "King James Bible 1611",
     "notes": "",
     "tag": "text",
@@ -973,7 +973,7 @@
   },
   {
     "key": "69weeks3",
-    "text": "Jezus begint zijn dienst in 29 GT (Lukas 3:1, 21)",
+    "text": "Jezus begint zijn dienst in 29 n.Chr. (Lukas 3:1, 21)",
     "english": "Jesus starts his service 29 C.E. (Luke 3:1, 21)",
     "notes": "",
     "tag": "text",
@@ -991,7 +991,7 @@
   },
   {
     "key": "ransom",
-    "text": "Midden van de week “offer om op te houden” Daniël 9:27",
+    "text": "Helft van de week „slachtoffer en offergave doen ophouden” (Daniël 9:27)",
     "english": "Middle of week “sacrifice to cease” Daniel 9:27",
     "notes": "",
     "tag": "text",
@@ -1009,7 +1009,7 @@
   },
   {
     "key": "cornelius",
-    "text": "Cornelius doopte aan het einde van de zeventig weken (Daniël 9:24) in 36 G.T.",
+    "text": "Cornelius gedoopt aan het einde van 70 weken (Daniël 9:24) in 36 n.Chr.",
     "english": "Cornelius baptized at the end of 70 weeks (Daniel 9:24) in 36 C.E.",
     "notes": "",
     "tag": "text",
@@ -1081,7 +1081,7 @@
   },
   {
     "key": "dead_sea_scrolls",
-    "text": "Dode Zeerollen geschreven",
+    "text": "Dode-Zeerollen geschreven",
     "english": "Dead Sea Scrolls written",
     "notes": "",
     "tag": "text",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "watchtower",
-    "text": "De eerste uitgave van “Zion’s Watch Tower and Herald of Christ’s Presence” verschijnt in 1879",
+    "text": "De eerste uitgave van „Zion’s Watch Tower and Herald of Christ’s Presence” verschijnt in 1879",
     "english": "First issue of “Zion’s Watch Tower and Herald of Christ’s Presence” published in 1879",
     "notes": "",
     "tag": "text",
@@ -1189,7 +1189,7 @@
   },
   {
     "key": "new_world_translation2",
-    "text": "Herziene ‘Nieuwe-Wereldvertaling van de Heilige Schrift’ uitgebracht tijdens de jaarvergadering van 2013, geoptimaliseerd voor digitaal en online gebruik",
+    "text": "Herziene „Nieuwe-Wereldvertaling van de Heilige Schrift” uitgebracht tijdens de jaarvergadering van 2013, geoptimaliseerd voor digitaal en online gebruik",
     "english": "Revised “New World Translation of the Holy Scriptures” released at annual meeting 2013, optimized to be used digitally and online",
     "notes": "new edition with digital and online in mind",
     "tag": "text",
@@ -1207,7 +1207,7 @@
   },
   {
     "key": "cold_war",
-    "text": "Geopolitieke situatie met het label ‘Koude Oorlog’ 1945-1991",
+    "text": "Geopolitieke situatie met het label „Koude Oorlog” 1945-1991",
     "english": "Geopolitical situation labeled “Cold War” 1945-1991",
     "notes": "",
     "tag": "text",
@@ -1261,7 +1261,7 @@
   },
   {
     "key": "leningrad_codex",
-    "text": "Leningrad Codex geschreven in Caïro in 1008 na Christus",
+    "text": "Codex van Leningrad geschreven in Caïro in 1008 n.Chr.",
     "english": "Leningrad Codex written in Cairo 1008 C.E.",
     "notes": "",
     "tag": "text",
@@ -1279,7 +1279,7 @@
   },
   {
     "key": "john",
-    "text": "Johannes schrijft ‘openbaring’ terwijl hij in ballingschap was op Patmos van 96 tot 98 G.T.",
+    "text": "Johannes schrijft „Openbaring” tijdens zijn ballingschap op Patmos, 96-98 n.Chr.",
     "english": "John writes “Revelation” while exiled on Patmos 96-98 C.E.",
     "notes": "",
     "tag": "text",
@@ -1297,7 +1297,7 @@
   },
   {
     "key": "buddha",
-    "text": "De Boeddha – Siddhartha Gautama ca. 563-ca. 483 v.G.T",
+    "text": "De Boeddha – Siddhartha Gautama ca. 563-ca. 483 v.Chr.",
     "english": "The Buddha – Siddhartha Gautama c. 563–c. 483 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1315,7 +1315,7 @@
   },
   {
     "key": "buddha2",
-    "text": "Boeddha alternatief c. 480-400 v.G.T.",
+    "text": "Boeddha (alternatief: ca. 480-400 v.Chr.)",
     "english": "Buddha alternatively c. 480-400 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1333,7 +1333,7 @@
   },
   {
     "key": "mohammed",
-    "text": "Mohammed c. 570-632 G.T.",
+    "text": "Mohammed ca. 570-632",
     "english": "Mohammed c. 570-632",
     "notes": "",
     "tag": "text",
@@ -1351,7 +1351,7 @@
   },
   {
     "key": "confucius",
-    "text": "Confucius ca. 551-ca. 479 v.G.T.",
+    "text": "Confucius ca. 551-ca. 479 v.Chr.",
     "english": "Confucius c. 551–c. 479 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1369,7 +1369,7 @@
   },
   {
     "key": "hijrah",
-    "text": "Hijrah - Reis van Mekka naar Medina, 16 juli 622",
+    "text": "Hidzjra – Reis van Mekka naar Medina, 16 juli 622",
     "english": "Hijrah – Journey from Mecca to Medina, July 16, 622",
     "notes": "",
     "tag": "text",
@@ -1387,7 +1387,7 @@
   },
   {
     "key": "moses_escape",
-    "text": "1553 v.G.T. Mozes moet Egypte ontvluchten – Exodus 2:15, Handelingen 7:23",
+    "text": "1553 v.Chr. Mozes moet Egypte ontvluchten – Exodus 2:15, Handelingen 7:23",
     "english": "1553 B.C.E. Moses has to escape Egypt – Exodus 2:15, Acts 7:23",
     "notes": "",
     "tag": "text",
@@ -1405,7 +1405,7 @@
   },
   {
     "key": "10plagues",
-    "text": "1513 v.G.T. Egypte krijgt tien plagen",
+    "text": "1513 v.Chr. Egypte krijgt tien plagen",
     "english": "1513 B.C.E. Egypt receives 10 plagues",
     "notes": "",
     "tag": "text",
@@ -1423,7 +1423,7 @@
   },
   {
     "key": "joseph_sold",
-    "text": "Jozef werd op 17-jarige leeftijd als slaaf verkocht – Gen 37:2",
+    "text": "Jozef werd op 17-jarige leeftijd als slaaf verkocht – Genesis 37:2",
     "english": "Joseph sold as a slave at the age of 17 – Gen 37:2",
     "notes": "",
     "tag": "text",
@@ -1441,7 +1441,7 @@
   },
   {
     "key": "affliction",
-    "text": "400 jaar durende straf (Handelingen 7:6) – Ismaël 1913 v.G.T.",
+    "text": "400-jarige onderdrukking (Handelingen 7:6) – Ismaël 1913 v.Chr.",
     "english": "400-year affliction (Acts 7:6) – Ishmael 1913 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1477,7 +1477,7 @@
   },
   {
     "key": "persia",
-    "text": "Cyrus de Grote, Cambyses II, Darius I 490 BCE, Xerxes I 480 BCE (echtgenoot van Esther, Daniël 11:2)",
+    "text": "Cyrus de Grote, Cambyses II, Darius I 490 v.Chr., Xerxes I 480 v.Chr. (echtgenoot van Esther, Daniël 11:2)",
     "english": "Cyrus the Great, Cambyses II, Darius I 490 B.C.E., Xerxes I 480 B.C.E. (husband of Esther, Daniel 11:2)",
     "notes": "",
     "tag": "text",
@@ -1495,7 +1495,7 @@
   },
   {
     "key": "king_north",
-    "text": "Seleucus I Nicator (v5) Syrië tot Antiochus III (v10) en Seleucus IV (v18, 19) tot Octavianus (v20) en Tiberius (v21-24)",
+    "text": "Seleucus I Nicator (vs. 5), Syrië, tot Antiochus III (vs. 10) en Seleucus IV (vs. 18, 19) tot Octavianus (vs. 20) en Tiberius (vs. 21-24)",
     "english": "Seleucus I Nicator (v5) Syria to Antiochus III (v10) and Seleucus IV (v18, 19) down to Octavian (v20) and Tiberius (v21-24)",
     "notes": "",
     "tag": "text",
@@ -1531,7 +1531,7 @@
   },
   {
     "key": "king_south",
-    "text": "Ptolemaeus I, II, III, IV (v11, 12), V (v15, 16) naar de slag Actium 31 v.G.T.",
+    "text": "Ptolemaeus I, II, III, IV (vs. 11, 12), V (vs. 15, 16) tot de Slag bij Actium, 31 v.Chr.",
     "english": "Ptolemy I, II, III, IV (v11, 12), V (v15, 16) to the Battle of Actium 31 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1603,7 +1603,7 @@
   },
   {
     "key": "king_north2",
-    "text": "Duitsland met keizer Willem I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
+    "text": "Duitsland met keizer Willem I 1871 (vs. 28), 1914 (vs. 29), 1935 (vs. 30b), 1939 (vs. 31a)",
     "english": "Germany with Emperor William I 1871 (v28), 1914 (v29), 1935 (v30b), 1939 (v31a)",
     "notes": "",
     "tag": "text",
@@ -1675,7 +1675,7 @@
   },
   {
     "key": "time_of_end",
-    "text": "Aanwezigheid van Christus, conclusie van het samenstel van dingen (Matteüs 24:3), de laatste dagen (2 Timotheüs 3:1)",
+    "text": "Aanwezigheid van Christus, besluit van het samenstel van dingen (Mattheüs 24:3), de laatste dagen (2 Timotheüs 3:1)",
     "english": "Presence of Christ, Conclusion of the system of things (Matthew 24:3), the last days (2 Timothy 3:1)",
     "notes": "scriptures written out",
     "tag": "text",
@@ -1729,7 +1729,7 @@
   },
   {
     "key": "notre-dame",
-    "text": "Notre Dame de Paris, gebouwd tussen 1163 en 1260",
+    "text": "Notre-Dame de Paris, gebouwd 1163-1260",
     "english": "Notre-Dame de Paris built 1163-1260",
     "notes": "",
     "tag": "text",
@@ -1765,7 +1765,7 @@
   },
   {
     "key": "affliction1",
-    "text": "400 jaar toebrengen",
+    "text": "400-jarige onderdrukking",
     "english": "400-year affliction",
     "notes": "Acts 7:6",
     "tag": "text",
@@ -1783,7 +1783,7 @@
   },
   {
     "key": "Lots_wife",
-    "text": "Lot's vrouw",
+    "text": "Lots vrouw",
     "english": "Lot’s wife",
     "notes": "",
     "tag": "text",
@@ -1837,7 +1837,7 @@
   },
   {
     "key": "rosetta",
-    "text": "Rosetta-steen 196 v.G.T.",
+    "text": "Steen van Rosetta 196 v.Chr.",
     "english": "Rosetta stone 196 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1855,7 +1855,7 @@
   },
   {
     "key": "Herodotus",
-    "text": "Herodotus c. 484 - ca. 425 voor Christus, schrijft The Histories",
+    "text": "Herodotus ca. 484 – ca. 425 v.Chr., schrijft Historiën",
     "english": "Herodotus c. 484–425 B.C.E., writes The Histories",
     "notes": "Father of History",
     "tag": "text",
@@ -1873,7 +1873,7 @@
   },
   {
     "key": "Aristotle",
-    "text": "Aristoteles 384 – 322 v.Chr",
+    "text": "Aristoteles 384 – 322 v.Chr.",
     "english": "Aristotle 384 – 322 B.C.E.",
     "notes": "The First Teacher, The Philosopher",
     "tag": "text",
@@ -1891,7 +1891,7 @@
   },
   {
     "key": "Ptolemy",
-    "text": "Ptolemaeus c 100 – c. 170 G.T.",
+    "text": "Ptolemaeus ca. 100 – ca. 170 n.Chr.",
     "english": "Ptolemy c. 100 – c. 170 C.E.",
     "notes": "",
     "tag": "text",
@@ -1909,7 +1909,7 @@
   },
   {
     "key": "Pythagoras",
-    "text": "Pythagoras c. 570 - ca. 495 v.Chr",
+    "text": "Pythagoras ca. 570 - ca. 495 v.Chr.",
     "english": "Pythagoras c. 570 – c. 495 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1927,7 +1927,7 @@
   },
   {
     "key": "Plato",
-    "text": "Plato c. 427 – ca. 348 v.Chr",
+    "text": "Plato ca. 427 – ca. 348 v.Chr.",
     "english": "Plato c. 427 – c. 348 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1945,7 +1945,7 @@
   },
   {
     "key": "Socrates",
-    "text": "Socrates c. 470 – ca. 399 v.Chr",
+    "text": "Socrates ca. 470 – ca. 399 v.Chr.",
     "english": "Socrates c. 470 – c. 399 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -1963,7 +1963,7 @@
   },
   {
     "key": "Josephus",
-    "text": "Josephus c. 37 – ca. 100 CE",
+    "text": "Josephus ca. 37 – ca. 100 n.Chr.",
     "english": "Josephus c. 37 – c. 100 C.E.",
     "notes": "",
     "tag": "text",
@@ -1981,7 +1981,7 @@
   },
   {
     "key": "Cicero",
-    "text": "Cicero 106–43 v.Chr",
+    "text": "Cicero 106–43 v.Chr.",
     "english": "Cicero 106–43 BC",
     "notes": "influence on Latin language, 3 Jan 106 BC – 7 Dec 43 BC",
     "tag": "text",
@@ -1999,7 +1999,7 @@
   },
   {
     "key": "lachish_letters",
-    "text": "Lachise brieven c. 590 v.G.T.",
+    "text": "Brieven van Lachis, ca. 590 v.Chr.",
     "english": "Lachish letters c. 590 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2017,7 +2017,7 @@
   },
   {
     "key": "lachish_reliefs",
-    "text": "Lachise reliëfs c. 681 v.G.T.",
+    "text": "Reliëfs van Lachis, ca. 681 v.Chr.",
     "english": "Lachish reliefs c. 681 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2035,7 +2035,7 @@
   },
   {
     "key": "mesha_stele",
-    "text": "Mesha Stele (Moabitische steen) c. 840 v.G.T.",
+    "text": "Stele van Mesha (Moabitische steen) ca. 840 v.Chr.",
     "english": "Mesha Stele (Moabite stone) c. 840 B.C.E.",
     "notes": "w25/12 study article 50 paragraph 6",
     "tag": "text",
@@ -2107,7 +2107,7 @@
   },
   {
     "key": "shang-dynasty",
-    "text": "C. 1600-1046 v.Chr",
+    "text": "ca. 1600-1046 v.Chr.",
     "english": "c. 1600-1046 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2125,7 +2125,7 @@
   },
   {
     "key": "western-zhou",
-    "text": "C. 1046-771 v.Chr",
+    "text": "ca. 1046-771 v.Chr.",
     "english": "c. 1046-771 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2143,7 +2143,7 @@
   },
   {
     "key": "qin-dynasty",
-    "text": "Qin 221-207 v.Chr",
+    "text": "Qin 221-207 v.Chr.",
     "english": "Qin 221-207 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2161,7 +2161,7 @@
   },
   {
     "key": "western-han",
-    "text": "207 v.Chr. - 9 n.Chr",
+    "text": "207 v.Chr. - 9 n.Chr.",
     "english": "207 BC – 9 CE",
     "notes": "",
     "tag": "text",
@@ -2179,7 +2179,7 @@
   },
   {
     "key": "three-kingdoms",
-    "text": "Drie koninkrijken 220-280 CE",
+    "text": "Drie koninkrijken 220-280 n.Chr.",
     "english": "Three kingdoms 220-280 C.E.",
     "notes": "",
     "tag": "text",
@@ -2197,7 +2197,7 @@
   },
   {
     "key": "sixteen-kingdoms",
-    "text": "Zestien koninkrijken 304-439 CE",
+    "text": "Zestien koninkrijken 304-439 n.Chr.",
     "english": "Sixteen kingdoms 304-439 C.E.",
     "notes": "",
     "tag": "text",
@@ -2269,7 +2269,7 @@
   },
   {
     "key": "gonghe",
-    "text": "Gonghe-regentschap 841-828 v.Chr",
+    "text": "Gonghe-regentschap 841-828 v.Chr.",
     "english": "Gonghe Regency 841-828 B.C.E.",
     "notes": "",
     "tag": "text",
@@ -2305,7 +2305,7 @@
   },
   {
     "key": "siloam-tunnel",
-    "text": "Hizkia breidt de Siloam-tunnel uit",
+    "text": "Hizkia breidt de Siloamtunnel uit",
     "english": "Hezekiah extends Siloam tunnel",
     "notes": "c. 742-732 BC",
     "tag": "text",
@@ -2323,7 +2323,7 @@
   },
   {
     "key": "Angloamerica2",
-    "text": "Anglo-Amerikaans wordt gesymboliseerd door de voeten van ijzer vermengd met klei in de profetie in Daniël 2:33, 41-43",
+    "text": "De Engels-Amerikaanse wereldmacht wordt gesymboliseerd door de voeten van ijzer vermengd met klei in de profetie in Daniël 2:33, 41-43",
     "english": "The Anglo-American World Power is symbolized by the feet of iron mixed with clay in the prophecy in Daniel 2:33, 41-43",
     "notes": "",
     "tag": "text",
@@ -2377,7 +2377,7 @@
   },
   {
     "key": "peace_security",
-    "text": "“Vrede en veiligheid!” (1 Tessalonicenzen 5:3, dit is één mogelijkheid, QfR 26/2, 25/11)",
+    "text": "„Vrede en veiligheid!” (1 Thessalonicenzen 5:3, dit is één mogelijkheid, VvL 26/2, 25/11)",
     "english": "“Peace and security!” (1 Thessalonians 5:3, this is one possibility, QfR 26/2, 25/11)",
     "notes": "one possibility, see Questions from Readers",
     "tag": "text",
@@ -2413,7 +2413,7 @@
   },
   {
     "key": "sheep_goat",
-    "text": "De bewoners van de aarde worden geoordeeld, waarbij schapen en geiten worden gescheiden (Matteüs 25:31-33)",
+    "text": "De bewoners van de aarde worden geoordeeld, waarbij schapen en bokken worden gescheiden (Mattheüs 25:31-33)",
     "english": "Earth’s inhabitants are judged, separating sheep and goats (Matthew 25:31-33)",
     "notes": "end of GT",
     "tag": "text",
@@ -2485,7 +2485,7 @@
   },
   {
     "key": "great_crowd",
-    "text": "Een grote schare overleeft Armageddon (Openbaring 7:9, 14; Psalm 37:9-11)",
+    "text": "Een grote menigte overleeft Armageddon (Openbaring 7:9, 14; Psalm 37:9-11)",
     "english": "A great crowd survives Armageddon (Revelation 7:9, 14; Psalm 37:9-11)",
     "notes": "",
     "tag": "text",
@@ -2557,7 +2557,7 @@
   },
   {
     "key": "mongol_empire",
-    "text": "Mongoolse Rijk 1206 – 1294 G.T.",
+    "text": "Mongoolse Rijk 1206 – 1294",
     "english": "Mongol Empire 1206 – 1294",
     "notes": "",
     "tag": "text",
@@ -2611,7 +2611,7 @@
   },
   {
     "key": "Teotihuacan",
-    "text": "Grootste stad in Amerika, piramides gebouwd c. 200 CE",
+    "text": "Grootste stad in Amerika, piramides gebouwd ca. 200 n.Chr.",
     "english": "Largest city in the Americas, pyramids built c. 200 C.E.",
     "notes": "",
     "tag": "text",
@@ -2683,7 +2683,7 @@
   },
   {
     "key": "hammurabi",
-    "text": "Hammurabi𒄩𒄠𒈬𒊏𒁉",
+    "text": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "english": "Hammurabi 𒄩𒄠𒈬𒊏𒁉",
     "notes": "",
     "tag": "text",
@@ -2719,7 +2719,7 @@
   },
   {
     "key": "al-azhar",
-    "text": "De Al-Azhar Universiteit is gevestigd in Caïro",
+    "text": "De Al-Azhar-universiteit opgericht in Caïro",
     "english": "Al-Azhar University established in Cairo",
     "notes": "",
     "tag": "text",
@@ -2791,7 +2791,7 @@
   },
   {
     "key": "maya_calendar",
-    "text": "Berekend begin van de Maya-kalender op 11 augustus 3114 v.G.T.",
+    "text": "Berekend begin van de Maya-kalender op 11 augustus 3114 v.Chr.",
     "english": "Calculated beginning of Maya calendar August 11, 3114 B.C.E.",
     "notes": "2024-12-25",
     "tag": "text",
@@ -2809,7 +2809,7 @@
   },
   {
     "key": "xia-dynasty2",
-    "text": "C. 2070 – ca. 1600 voor Christus; Er werd voor het eerst gezinspeeld tijdens de Westelijke Zhou-periode",
+    "text": "ca. 2070 – ca. 1600 v.Chr.; tijdperk voor het eerst vermeld tijdens de Westelijke Zhou-periode",
     "english": "c. 2070 – c. 1600 B.C.E.; era first alluded to during the Western Zhou period",
     "notes": "2025-01-02",
     "tag": "text",
@@ -2845,7 +2845,7 @@
   },
   {
     "key": "tres_zapotes",
-    "text": "3 september 32 v.G.T.",
+    "text": "3 september 32 v.Chr.",
     "english": "September 3rd, 32 B.C.E.",
     "notes": "2024-12-31",
     "tag": "text",
@@ -2863,7 +2863,7 @@
   },
   {
     "key": "joseph_jacob_reunited",
-    "text": "Jozef en Jakob herenigd in Egypte – 1728 v.G.T. (Genesis 45:11; 47:9)",
+    "text": "Jozef en Jakob herenigd in Egypte – 1728 v.Chr. (Genesis 45:11; 47:9)",
     "english": "Joseph and Jacob reunited in Egypt – 1728 B.C.E. (Gen 45:11; 47:9)",
     "notes": "2025-01-01",
     "tag": "text",
@@ -2917,7 +2917,7 @@
   },
   {
     "key": "daniel2_iron_c",
-    "text": "IJzeren poten uit Daniel 2",
+    "text": "IJzeren benen uit Daniël 2",
     "english": "Iron legs from Daniel 2",
     "notes": "2025-02-05",
     "tag": "text",
@@ -2935,7 +2935,7 @@
   },
   {
     "key": "argenteus",
-    "text": "Codex Argenteus c. 505",
+    "text": "Codex Argenteus ca. 505",
     "english": "Codex Argenteus c. 505",
     "notes": "written copy of Wulfila Bible",
     "tag": "text",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "aleppo_codex",
-    "text": "Aleppo-codex c. 920",
+    "text": "Aleppo-codex ca. 920",
     "english": "Aleppo Codex c. 920",
     "notes": "2025-10-03",
     "tag": "text",
@@ -3043,7 +3043,7 @@
   },
   {
     "key": "vandals",
-    "text": "Koninkrijk van de Vandalen en Alanen 435 – 534 G.T.",
+    "text": "Koninkrijk van de Vandalen en Alanen 435 – 534",
     "english": "Kingdom of the Vandals and Alans 435 – 534",
     "notes": "Vandals 435-534 C.E.",
     "tag": "text",
@@ -3061,7 +3061,7 @@
   },
   {
     "key": "francia",
-    "text": "C. 481/509 – 843 G.T., Merovingisch tot 751, daarna Karolingisch",
+    "text": "ca. 481/509 – 843, Merovingisch tot 751, daarna Karolingisch",
     "english": "c. 481/509 – 843, Merovingian until 751, then Carolingian",
     "notes": "Kingdom of the Franks (Regnum Francorum) c. 481/509-843 treaty of Verdun",
     "tag": "text",
@@ -3097,7 +3097,7 @@
   },
   {
     "key": "100_years_war",
-    "text": "Honderdjarige oorlog 1337 – 1453",
+    "text": "Honderdjarige Oorlog 1337 – 1453",
     "english": "Hundred Years’ War 1337 – 1453",
     "notes": "1337–1453",
     "tag": "text",
@@ -3115,7 +3115,7 @@
   },
   {
     "key": "black_death",
-    "text": "Zwarte dood 1346-1353",
+    "text": "Zwarte Dood 1346-1353",
     "english": "Black Death 1346-1353",
     "notes": "1346-1353",
     "tag": "text",
@@ -3169,7 +3169,7 @@
   },
   {
     "key": "tribulation",
-    "text": "De Grote Verdrukking (Marcus 13:19; Daniël 12:1; Matt 24:21, 22)",
+    "text": "De Grote Verdrukking (Markus 13:19; Daniël 12:1; Mattheüs 24:21, 22)",
     "english": "The Great Tribulation (Mark 13:19; Daniel 12:1; Matt 24:21, 22)",
     "notes": "",
     "tag": "text",
@@ -3673,7 +3673,7 @@
   },
   {
     "key": "Shamgar",
-    "text": "Shamgar",
+    "text": "Samgar",
     "english": "Shamgar",
     "notes": "Judges 3:31",
     "tag": "bible",
@@ -3691,7 +3691,7 @@
   },
   {
     "key": "Barak",
-    "text": "Barak",
+    "text": "Barak, Debora, Jaël",
     "english": "Barak, Deborah, Jael",
     "notes": "Judges 4:9, 17",
     "tag": "bible",
@@ -3835,7 +3835,7 @@
   },
   {
     "key": "Samson",
-    "text": "Samson",
+    "text": "Simson",
     "english": "Samson",
     "notes": "Judges 13:24",
     "tag": "bible",
@@ -3907,7 +3907,7 @@
   },
   {
     "key": "Solomon",
-    "text": "Solomon",
+    "text": "Salomo",
     "english": "Solomon",
     "notes": "1 Kings 2:1",
     "tag": "bible",
@@ -3961,7 +3961,7 @@
   },
   {
     "key": "Ezra",
-    "text": "Esra",
+    "text": "Ezra",
     "english": "Ezra",
     "notes": "Ezra 7:1; bible book ",
     "tag": "bible",
@@ -4015,7 +4015,7 @@
   },
   {
     "key": "Job",
-    "text": "Functie",
+    "text": "Job",
     "english": "Job",
     "notes": "Job 1:1; bible book ",
     "tag": "bible",
@@ -4285,7 +4285,7 @@
   },
   {
     "key": "Haran",
-    "text": "Haraan",
+    "text": "Haran",
     "english": "Haran",
     "notes": "Genesis 11:26",
     "tag": "bible",
@@ -4303,7 +4303,7 @@
   },
   {
     "key": "Reumah",
-    "text": "Reuma",
+    "text": "Reüma",
     "english": "Reumah",
     "notes": "Genesis 22:24; Concubine – 4 sons",
     "tag": "bible",
@@ -4321,7 +4321,7 @@
   },
   {
     "key": "Milcah",
-    "text": "Melk",
+    "text": "Milka",
     "english": "Milcah",
     "notes": "Genesis 22:20; 8 sons (Bethuel and 7 more)",
     "tag": "bible",
@@ -4339,7 +4339,7 @@
   },
   {
     "key": "Lot",
-    "text": "Kavel",
+    "text": "Lot",
     "english": "Lot",
     "notes": "Genesis 11:27",
     "tag": "bible",
@@ -4771,7 +4771,7 @@
   },
   {
     "key": "Gad",
-    "text": "Gadver",
+    "text": "Gad",
     "english": "Gad",
     "notes": "Genesis 35:26",
     "tag": "bible",
@@ -4807,7 +4807,7 @@
   },
   {
     "key": "Milcah1",
-    "text": "Uz, Buz, Kemuel,",
+    "text": "Uz, Buz, Kemuël,",
     "english": "Uz, Buz, Kemuel,",
     "notes": "Genesis 22:21",
     "tag": "bible",
@@ -4843,7 +4843,7 @@
   },
   {
     "key": "Milcah3",
-    "text": "Pildash, Jidlaph",
+    "text": "Pildas, Jidlaf",
     "english": "Pildash, Jidlaph",
     "notes": "Genesis 22:22",
     "tag": "bible",
@@ -4897,7 +4897,7 @@
   },
   {
     "key": "Tahash",
-    "text": "Tahash",
+    "text": "Tahas",
     "english": "Tahash",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -4915,7 +4915,7 @@
   },
   {
     "key": "Maacah",
-    "text": "Maacha",
+    "text": "Maächa",
     "english": "Maacah",
     "notes": "Genesis 22:24",
     "tag": "bible",
@@ -5437,7 +5437,7 @@
   },
   {
     "key": "Kedemah",
-    "text": "Kedema",
+    "text": "Kedma",
     "english": "Kedemah",
     "notes": "Genesis 25:15",
     "tag": "bible",
@@ -5491,7 +5491,7 @@
   },
   {
     "key": "Jokshan",
-    "text": "Jokshan",
+    "text": "Joksan",
     "english": "Jokshan",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5545,7 +5545,7 @@
   },
   {
     "key": "Ishbak",
-    "text": "Isbak",
+    "text": "Jisbak",
     "english": "Ishbak",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5563,7 +5563,7 @@
   },
   {
     "key": "Shuah",
-    "text": "Shua",
+    "text": "Suah",
     "english": "Shuah",
     "notes": "Genesis 25:2",
     "tag": "bible",
@@ -5617,7 +5617,7 @@
   },
   {
     "key": "Ham",
-    "text": "Ham",
+    "text": "Cham",
     "english": "Ham",
     "notes": "Genesis 10:1",
     "tag": "bible",
@@ -5725,7 +5725,7 @@
   },
   {
     "key": "Girgashite",
-    "text": "Gigashiet",
+    "text": "Girgasiet",
     "english": "Girgashite",
     "notes": "Genesis 10:16",
     "tag": "bible",
@@ -5761,7 +5761,7 @@
   },
   {
     "key": "Arkite",
-    "text": "Arkite",
+    "text": "Arkiet",
     "english": "Arkite",
     "notes": "Genesis 10:17",
     "tag": "bible",
@@ -5851,7 +5851,7 @@
   },
   {
     "key": "Cush",
-    "text": "Kus",
+    "text": "Kusch",
     "english": "Cush",
     "notes": "Genesis 10:6",
     "tag": "bible",
@@ -5887,7 +5887,7 @@
   },
   {
     "key": "Mizraim",
-    "text": "Mizraim",
+    "text": "Mizraïm",
     "english": "Mizraim",
     "notes": "Genesis 10:13",
     "tag": "bible",
@@ -5905,7 +5905,7 @@
   },
   {
     "key": "Casluh",
-    "text": "Casluh",
+    "text": "Kasluhim",
     "english": "Casluh",
     "notes": "1 Chronicles 1:12; Philistines",
     "tag": "bible",
@@ -5959,7 +5959,7 @@
   },
   {
     "key": "Lud",
-    "text": "Luid",
+    "text": "Lud",
     "english": "Lud",
     "notes": "Genesis 10:22",
     "tag": "bible",
@@ -6067,7 +6067,7 @@
   },
   {
     "key": "Hazarmaveth",
-    "text": "Hazmareth",
+    "text": "Hazarmaveth",
     "english": "Hazarmaveth",
     "notes": "Genesis 10:26",
     "tag": "bible",
@@ -6229,7 +6229,7 @@
   },
   {
     "key": "Ham_fn",
-    "text": "1) Egyptenaren: Psalmen 105:23",
+    "text": "1) Egyptenaren: Psalm 105:23",
     "english": "1) Egyptians: Psalm 105:23",
     "notes": "Psalms 105:23",
     "tag": "bible",
@@ -6337,7 +6337,7 @@
   },
   {
     "key": "Cush_fn",
-    "text": "7) Ethiopisch [Kushiet]: 2 Koningen 19:9",
+    "text": "7) Ethiopiërs [Kuschieten]: 2 Koningen 19:9",
     "english": "7) Ethiopians [Cushites]: 2 Kings 19:9",
     "notes": "2 Kings 19:9",
     "tag": "bible",
@@ -6571,7 +6571,7 @@
   },
   {
     "key": "Amorite_fn",
-    "text": "19) Amorieten: Richteren 6:10",
+    "text": "19) Amorieten: Rechters 6:10",
     "english": "19) Amorites: Judges 6:10",
     "notes": "Judges 6:10",
     "tag": "bible",
@@ -6661,7 +6661,7 @@
   },
   {
     "key": "Mehujael",
-    "text": "Mehujael",
+    "text": "Mehujaël",
     "english": "Mehujael",
     "notes": "Genesis 4:18",
     "tag": "bible",
@@ -6769,7 +6769,7 @@
   },
   {
     "key": "Naamah",
-    "text": "Naama",
+    "text": "Naäma",
     "english": "Naamah",
     "notes": "Genesis 4:22; his sister",
     "tag": "bible",
@@ -7327,7 +7327,7 @@
   },
   {
     "key": "Ahaz",
-    "text": "Achaz ",
+    "text": "Achaz",
     "english": "Ahaz",
     "notes": "",
     "tag": "A6-B",
@@ -7489,7 +7489,7 @@
   },
   {
     "key": "Zechariah",
-    "text": "Zacharias",
+    "text": "Zacharia",
     "english": "Zechariah",
     "notes": "reign only recorded 6 months, probably only established 792 BCE",
     "tag": "A6-B",
@@ -7507,7 +7507,7 @@
   },
   {
     "key": "Shallum",
-    "text": "Schallum",
+    "text": "Sallum",
     "english": "Shallum",
     "notes": "only one month",
     "tag": "A6-B",
@@ -8335,7 +8335,7 @@
   },
   {
     "key": "eastern-zhou",
-    "text": "770-256 v.Chr",
+    "text": "770-256 v.Chr.",
     "english": "770-256 B.C.E.",
     "notes": "",
     "tag": "span_bc",
@@ -8353,7 +8353,7 @@
   },
   {
     "key": "430years",
-    "text": "1943 – 1513 v.G.T.",
+    "text": "1943 – 1513 v.Chr.",
     "english": "1943 – 1513 B.C.E.",
     "notes": "",
     "tag": "span_bce",
@@ -8371,7 +8371,7 @@
   },
   {
     "key": "eastern-han",
-    "text": "25-220 n.Chr",
+    "text": "25-220 n.Chr.",
     "english": "25-220 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8389,7 +8389,7 @@
   },
   {
     "key": "northern-dynasties",
-    "text": "368-581 CE",
+    "text": "368-581 n.Chr.",
     "english": "368-581 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8407,7 +8407,7 @@
   },
   {
     "key": "southern-dynasties",
-    "text": "420-589 CE",
+    "text": "420-589 n.Chr.",
     "english": "420-589 C.E.",
     "notes": "",
     "tag": "span_ce",
@@ -8551,7 +8551,7 @@
   },
   {
     "key": "oxyrhynchus",
-    "text": "Oxyrhynchus Papyri",
+    "text": "Oxyrhynchus-papyri",
     "english": "Oxyrhynchus Papyri",
     "notes": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
     "tag": "wiki",
@@ -8641,7 +8641,7 @@
   },
   {
     "key": "southern-song_c",
-    "text": "Zuidelijk lied",
+    "text": "Zuidelijke Song",
     "english": "Southern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Southern_Song,_1127%E2%80%931279",
     "tag": "wiki",
@@ -8659,7 +8659,7 @@
   },
   {
     "key": "northern-song_c",
-    "text": "Noordelijk lied",
+    "text": "Noordelijke Song",
     "english": "Northern Song",
     "notes": "https://en.wikipedia.org/wiki/Song_dynasty#Northern_Song,_960%E2%80%931127",
     "tag": "wiki",
@@ -8929,7 +8929,7 @@
   },
   {
     "key": "byzantine_empire_c",
-    "text": "Byzantijnse rijk",
+    "text": "Byzantijnse Rijk",
     "english": "Byzantine Empire",
     "notes": "https://en.wikipedia.org/wiki/Byzantine_Empire",
     "tag": "wiki",
@@ -8965,7 +8965,7 @@
   },
   {
     "key": "Genghis",
-    "text": "Genghis Khan",
+    "text": "Dzjengis Khan",
     "english": "Genghis Khan",
     "notes": "https://en.wikipedia.org/wiki/Genghis_Khan",
     "tag": "wiki",
@@ -9091,7 +9091,7 @@
   },
   {
     "key": "wulfila",
-    "text": "Wulfila Bijbel",
+    "text": "Wulfila-bijbel",
     "english": "Wulfila Bible",
     "notes": "https://en.wikipedia.org/wiki/Gothic_Bible",
     "tag": "wiki",
@@ -9127,7 +9127,7 @@
   },
   {
     "key": "le_dynasty_c",
-    "text": "De dynastie",
+    "text": "Lê-dynastie",
     "english": "Lê dynasty",
     "notes": "https://en.wikipedia.org/wiki/L%C3%AA_dynasty",
     "tag": "wiki",
@@ -9163,7 +9163,7 @@
   },
   {
     "key": "seljuk_empire_c",
-    "text": "Seltsjoekse rijk",
+    "text": "Seltsjoekse Rijk",
     "english": "Seljuk Empire",
     "notes": "https://en.wikipedia.org/wiki/Seljuk_Empire",
     "tag": "wiki",
@@ -9199,7 +9199,7 @@
   },
   {
     "key": "lombard_c",
-    "text": "Lombardisch koninkrijk",
+    "text": "Lombardisch Koninkrijk",
     "english": "Lombard Kingdom",
     "notes": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards",
     "tag": "wiki",
