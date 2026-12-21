@@ -26,6 +26,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v7
@@ -38,6 +40,13 @@ jobs:
 
       - name: Build Vite application
         run: npm run build
+
+      - name: Generate /api/v1/status.json
+        uses: kreier/status-api/.github/actions/generate-status@main
+        with:
+          site_dir: './dist'
+          build_type: 'node'
+          source_path: '.'
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
